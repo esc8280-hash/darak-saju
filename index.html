@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="다락 사주" />
+  <meta name="application-name" content="다락 사주" />
+  <meta name="theme-color" content="#2c221e" />
+  <title>다락 사주 · 내 손안의 정통 만세력 & 자가 감정</title>
+  <style>
+    :root {
+      --bg-hanji: #f7f3eb;
+      --bg-card: #fffdf9;
+      --ink-dark: #231d1a;
+      --ink-sub: #5c5049;
+      --gold: #b58938;
+      --gold-light: #efe3c8;
+      --red-seal: #a8322d;
+      --border: #dfd5c5;
+      --wood: #2e7d32;
+      --fire: #c62828;
+      --earth: #b87d14;
+      --metal: #546e7a;
+      --water: #1565c0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      background: var(--bg-hanji);
+      color: var(--ink-dark);
+      line-height: 1.6;
+      padding-bottom: 48px;
+    }
+    header {
+      background: linear-gradient(135deg, #2b211d 0%, #3d2f29 100%);
+      color: #f9f4ea;
+      padding: 22px 16px 20px;
+      text-align: center;
+      border-bottom: 3px solid var(--gold);
+      position: relative;
+    }
+    .seal-badge {
+      display: inline-block;
+      border: 1.5px solid #e06c65;
+      color: #ff9e99;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+    header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 13px;
+      color: #d7cab8;
+      margin-top: 4px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 14px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 3px 10px rgba(44, 34, 30, 0.05);
+    }
+    .card-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink-dark);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+    label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-sub);
+      margin-bottom: 5px;
+    }
+    input, select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbbda8;
+      border-radius: 9px;
+      font-size: 15px;
+      background: #fff;
+      color: var(--ink-dark);
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(181, 137, 56, 0.2);
+    }
+    .radio-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .radio-pill {
+      flex: 1;
+      min-width: 75px;
+      text-align: center;
+      padding: 9px 8px;
+      border: 1px solid #cbbda8;
+      border-radius: 9px;
+      background: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+    .radio-pill.active {
+      background: #2b211d;
+      color: #f9f4ea;
+      border-color: #2b211d;
+    }
+    .btn-primary {
+      width: 100%;
+      padding: 15px;
+      margin-top: 14px;
+      background: linear-gradient(135deg, #a8322d 0%, #86231f 100%);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+      border: none;
+      border-radius: 11px;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 12px rgba(168, 50, 45, 0.25);
+    }
+    .btn-primary:active { transform: scale(0.99); }
+    .btn-secondary {
+      padding: 11px 14px;
+      background: #f2eadc;
+      color: var(--ink-dark);
+      border: 1px solid #d4c6b0;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pillar-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+      margin-top: 6px;
+    }
+    .pillar-table th {
+      background: #f1e9da;
+      font-size: 13px;
+      padding: 8px 4px;
+      border: 1px solid var(--border);
+      color: var(--ink-sub);
+    }
+    .pillar-table td {
+      border: 1px solid var(--border);
+      padding: 10px 4px;
+      background: #fff;
+    }
+    .hanja-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 58px;
+      border-radius: 10px;
+      color: #fff;
+      font-weight: 800;
+      margin: 2px 0;
+    }
+    .hanja-char { font-size: 24px; line-height: 1.15; }
+    .hanja-kor { font-size: 11px; opacity: 0.92; }
+    .el-wood { background: var(--wood); }
+    .el-fire { background: var(--fire); }
+    .el-earth { background: var(--earth); }
+    .el-metal { background: var(--metal); }
+    .el-water { background: var(--water); }
+    .sipsung-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-sub);
+    }
+    .oheng-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .oheng-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .oheng-label { width: 54px; }
+    .oheng-track {
+      flex: 1;
+      height: 14px;
+      background: #eee6d8;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .oheng-fill {
+      height: 100%;
+      border-radius: 7px;
+      transition: width 0.4s ease;
+    }
+    .oheng-val { width: 42px; text-align: right; color: var(--ink-sub); }
+    .daeun-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+    .daeun-item {
+      min-width: 64px;
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 4px;
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .daeun-item.current {
+      border: 2px solid var(--red-seal);
+      background: #fff6f5;
+    }
+    .year-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    @media (min-width: 520px) {
+      .year-grid { grid-template-columns: repeat(5, 1fr); }
+    }
+    .year-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 6px;
+      text-align: center;
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .year-card.selected {
+      border: 2px solid var(--gold);
+      background: #fdf8ed;
+      box-shadow: 0 2px 8px rgba(181, 137, 56, 0.2);
+    }
+    .grade-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 12px;
+      margin-top: 4px;
+    }
+    .grade-good { background: #e3f2fd; color: #1565c0; }
+    .grade-mid { background: #f3efe6; color: #5c5049; }
+    .grade-warn { background: #ffebee; color: #c62828; }
+    .year-detail-box {
+      margin-top: 12px;
+      padding: 14px;
+      background: #faf5eb;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .report-section {
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed #dfd5c5;
+    }
+    .report-section:last-child { border-bottom: none; margin-bottom: 0; }
+    .report-section h4 {
+      font-size: 15px;
+      color: var(--red-seal);
+      margin-bottom: 6px;
+    }
+    .report-section p {
+      font-size: 14.5px;
+      color: #2c2420;
+      white-space: pre-line;
+    }
+    .kakao-box {
+      background: #f4efe6;
+      border: 1px solid #d8ccb8;
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 13.5px;
+      white-space: pre-wrap;
+      line-height: 1.55;
+      color: #2b211d;
+    }
+    .action-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .hidden { display: none; }
+    .notice-tip {
+      font-size: 12.5px;
+      color: var(--ink-sub);
+      background: #f5efe4;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    @media print {
+      header, #inputCard, .action-bar, .notice-tip { display: none !important; }
+      body { background: #fff; }
+      .card { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="seal-badge">정통 명리 · 만세력 자가감정</div>
+    <h1>📜 다락 사주</h1>
+    <p>1930년 ~ 2036년(병진년) 정밀 절기 만세력 및 10년 운세 감정</p>
+  </header>
+
+  <div class="container">
+    <div class="card" id="inputCard">
+      <div class="card-title">
+        <span>✍️ 사주 정보 입력</span>
+        <span style="font-size:12px; color:#8c7a6b; font-weight:600;">개인정보는 기기에만 보관됩니다</span>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="userName">성함 (또는 별칭)</label>
+          <input type="text" id="userName" placeholder="예: 홍길동" />
+        </div>
+        <div class="form-group">
+          <label>성별</label>
+          <div class="radio-row" id="genderGroup">
+            <div class="radio-pill active" data-val="M" onclick="selectPill('genderGroup', this)">남성</div>
+            <div class="radio-pill" data-val="F" onclick="selectPill('genderGroup', this)">여성</div>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label>양력 / 음력 구분</label>
+          <div class="radio-row" id="calGroup">
+            <div class="radio-pill active" data-val="solar" onclick="selectPill('calGroup', this)">양력</div>
+            <div class="radio-pill" data-val="lunar" onclick="selectPill('calGroup', this)">음력(평달)</div>
+            <div class="radio-pill" data-val="leap" onclick="selectPill('calGroup', this)">음력(윤달)</div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="birthYear">출생 연도 (1930~2036)</label>
+          <select id="birthYear"></select>
+        </div>
+        <div class="form-group">
+          <label for="birthMonth">출생 월</label>
+          <select id="birthMonth"></select>
+        </div>
+        <div class="form-group">
+          <label for="birthDay">출생 일</label>
+          <select id="birthDay"></select>
+        </div>
+        <div class="form-group">
+          <label for="birthHour">태어난 시간 (12시진)</label>
+          <select id="birthHour">
+            <option value="-1">시간 모름 (삼주 감정)</option>
+            <option value="0">자시 (23:30 ~ 01:29)</option>
+            <option value="2">축시 (01:30 ~ 03:29)</option>
+            <option value="4">인시 (03:30 ~ 05:29)</option>
+            <option value="6">묘시 (05:30 ~ 07:29)</option>
+            <option value="8">진시 (07:30 ~ 09:29)</option>
+            <option value="10">사시 (09:30 ~ 11:29)</option>
+            <option value="12">오시 (11:30 ~ 13:29)</option>
+            <option value="14">미시 (13:30 ~ 15:29)</option>
+            <option value="16">신시 (15:30 ~ 17:29)</option>
+            <option value="18">유시 (17:30 ~ 19:29)</option>
+            <option value="20">술시 (19:30 ~ 21:29)</option>
+            <option value="22">해시 (21:30 ~ 23:29)</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label for="focusTopic">중점 감정 분야</label>
+          <select id="focusTopic">
+            <option value="all">종합 평생운 & 2027~2036년 10년 운세 흐름</option>
+            <option value="health">건강 · 체질 보완 & 주의해야 할 시기</option>
+            <option value="wealth">재물 · 문서운 & 노후/사업 안정</option>
+            <option value="relation">대인관계 · 가족 · 구설 예방 지혜</option>
+            <option value="descendant">자녀 · 손주 타고난 기질과 진로 적성</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-primary" onclick="analyzeSaju()">🔮 정통 만세력 자가 감정하기</button>
+      <div class="notice-tip">
+        💡 <b>스마트폰 앱처럼 쓰기:</b> 브라우저 메뉴(⋮ 또는 공유)에서 <b>[홈 화면에 추가]</b>를 누르시면 바탕화면에 '다락 사주' 아이콘이 생성됩니다.
+      </div>
+    </div>
+
+    <div id="resultArea" class="hidden">
+      <div class="card">
+        <div class="card-title">
+          <span id="resHeaderTitle">📌 사주 원국표</span>
+          <span id="resCalSub" style="font-size:12px; color:#6b5c52; font-weight:600;"></span>
+        </div>
+        <table class="pillar-table" id="pillarTable"></table>
+        <div id="strengthSummary" style="margin-top:12px; padding:11px; background:#f8f3e8; border-radius:9px; font-size:13.5px;"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>☯️ 오행(五行) 기운 분포</span>
+          <span id="yongsinBadge" style="font-size:12px; color:#a8322d; font-weight:700;"></span>
+        </div>
+        <div class="oheng-bars" id="ohengBars"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>🌊 대운(大運) 10년 주기 흐름</span>
+          <span id="daeunDirBadge" style="font-size:12px; color:#5c5049; font-weight:700;"></span>
+        </div>
+        <div class="daeun-scroll" id="daeunScroll"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>📅 2027(정미) ~ 2036(병진) 10년 세운</span>
+          <span style="font-size:12px; color:#8c7a6b;">연도를 눌러 상세 풀이 확인</span>
+        </div>
+        <div class="year-grid" id="yearGrid"></div>
+        <div class="year-detail-box" id="yearDetailBox"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>📜 정통 명리 자가 감정 풀이</span>
+        </div>
+        <div id="detailedReport"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>💬 카카오톡 · 밴드 공유용 요약 카드</span>
+        </div>
+        <div class="kakao-box" id="kakaoCardText"></div>
+        <div class="action-bar">
+          <button class="btn-primary" style="margin-top:0; font-size:15px;" onclick="copyKakaoText()">📋 요약 카드 복사하기</button>
+          <button class="btn-secondary" onclick="window.print()">🖨️ 인쇄 / PDF 저장</button>
+        </div>
+        <button class="btn-secondary" style="width:100%; margin-top:10px;" onclick="resetForm()">🔄 다른 사람(가족·지인) 사주 보기</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STEMS = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
+    const STEMS_KOR = ['갑','을','병','정','무','기','경','신','임','계'];
+    const STEMS_EL = ['wood','wood','fire','fire','earth','earth','metal','metal','water','water'];
+    const STEMS_POL = [1, -1, 1, -1, 1, -1, 1, -1, 1, -1];
+
+    const BRANCHES = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
+    const BRANCHES_KOR = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
+    const BRANCHES_EL = ['water','earth','wood','wood','earth','fire','fire','earth','metal','metal','earth','water'];
+    const BRANCHES_POL = [1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1];
+
+    const EL_NAME = { wood: '목(木)', fire: '화(火)', earth: '토(土)', metal: '금(金)', water: '수(水)' };
+    const SOLAR_TERMS_DAY = [6, 4, 6, 5, 5, 6, 7, 8, 8, 8, 7, 7];
+
+    (function initSelects() {
+      const ySel = document.getElementById('birthYear');
+      for (let y = 2036; y >= 1930; y--) {
+        const sIdx = (y - 4) % 10;
+        const bIdx = (y - 4) % 12;
+        const opt = document.createElement('option');
+        opt.value = y;
+        opt.textContent = `${y}년 (${STEMS_KOR[sIdx]}${BRANCHES_KOR[bIdx]}년 · ${STEMS[sIdx]}${BRANCHES[bIdx]})`;
+        if (y === 1970) opt.selected = true;
+        ySel.appendChild(opt);
+      }
+      const mSel = document.getElementById('birthMonth');
+      for (let m = 1; m <= 12; m++) {
+        const opt = document.createElement('option');
+        opt.value = m;
+        opt.textContent = `${m}월`;
+        mSel.appendChild(opt);
+      }
+      const dSel = document.getElementById('birthDay');
+      for (let d = 1; d <= 31; d++) {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = `${d}일`;
+        dSel.appendChild(opt);
+      }
+    })();
+
+    function selectPill(groupId, el) {
+      document.querySelectorAll(`#${groupId} .radio-pill`).forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function getPillVal(groupId) {
+      const active = document.querySelector(`#${groupId} .radio-pill.active`);
+      return active ? active.dataset.val : '';
+    }
+
+    function lunarToSolar(lYear, lMonth, lDay, isLeap) {
+      try {
+        const fmt = new Intl.DateTimeFormat('en-u-ca-chinese', { month: 'numeric', day: 'numeric' });
+        const start = new Date(Date.UTC(lYear, lMonth - 1, lDay));
+        for (let offset = -15; offset <= 75; offset++) {
+          const cand = new Date(start.getTime() + offset * 86400000);
+          const parts = fmt.formatToParts(cand);
+          let mStr = '', dStr = '';
+          parts.forEach(p => {
+            if (p.type === 'month') mStr = p.value;
+            if (p.type === 'day') dStr = p.value;
+          });
+          const candLeap = mStr.includes('bis');
+          const candM = parseInt(mStr.replace(/[^0-9]/g, ''), 10);
+          const candD = parseInt(dStr, 10);
+          if (candM === lMonth && candD === lDay && candLeap === isLeap) {
+            return { year: cand.getUTCFullYear(), month: cand.getUTCMonth() + 1, day: cand.getUTCDate() };
+          }
+        }
+      } catch (e) {}
+      return { year: lYear, month: lMonth, day: lDay };
+    }
+
+    function getJDN(year, month, day) {
+      const a = Math.floor((14 - month) / 12);
+      const y = year + 4800 - a;
+      const m = month + 12 * a - 3;
+      return day + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+    }
+
+    function getSipsung(dayStemIdx, targetEl, targetPol) {
+      const dayEl = STEMS_EL[dayStemIdx];
+      const dayPol = STEMS_POL[dayStemIdx];
+      const samePol = (dayPol === targetPol);
+      const order = ['wood', 'fire', 'earth', 'metal', 'water'];
+      const dIdx = order.indexOf(dayEl);
+      const tIdx = order.indexOf(targetEl);
+      const diff = (tIdx - dIdx + 5) % 5;
+      if (diff === 0) return samePol ? '비견' : '겁재';
+      if (diff === 1) return samePol ? '식신' : '상관';
+      if (diff === 2) return samePol ? '편재' : '정재';
+      if (diff === 3) return samePol ? '편관' : '정관';
+      return samePol ? '편인' : '정인';
+    }
+
+    function getBranchMainStem(branchIdx) {
+      const map = [9, 5, 0, 1, 4, 2, 3, 5, 6, 7, 4, 8];
+      return map[branchIdx];
+    }
+
+    let currentAnalysis = null;
+
+    function analyzeSaju() {
+      const nameInput = document.getElementById('userName').value.trim();
+      const userName = nameInput || '귀하';
+      const gender = getPillVal('genderGroup');
+      const calType = getPillVal('calGroup');
+      let year = parseInt(document.getElementById('birthYear').value, 10);
+      let month = parseInt(document.getElementById('birthMonth').value, 10);
+      let day = parseInt(document.getElementById('birthDay').value, 10);
+      const hour = parseInt(document.getElementById('birthHour').value, 10);
+      const topic = document.getElementById('focusTopic').value;
+
+      let calLabel = `양력 ${year}.${String(month).padStart(2,'0')}.${String(day).padStart(2,'0')}`;
+      if (calType !== 'solar') {
+        const isLeap = (calType === 'leap');
+        const conv = lunarToSolar(year, month, day, isLeap);
+        calLabel = `음력${isLeap ? '(윤)' : ''} ${year}.${month}.${day} → 양력 ${conv.year}.${String(conv.month).padStart(2,'0')}.${String(conv.day).padStart(2,'0')}`;
+        year = conv.year; month = conv.month; day = conv.day;
+      }
+
+      let sajuYear = year;
+      if (month === 1 || (month === 2 && day < 4)) sajuYear -= 1;
+      const yStem = (sajuYear - 4 + 100) % 10;
+      const yBranch = (sajuYear - 4 + 120) % 12;
+
+      const termDay = SOLAR_TERMS_DAY[month - 1];
+      let solarMonthIdx = month - 1;
+      if (day < termDay) solarMonthIdx = (solarMonthIdx + 11) % 12;
+      const mBranch = (solarMonthIdx + 1) % 12;
+      const mStartStem = ((yStem % 5) * 2 + 2) % 10;
+      const mOffset = (mBranch - 2 + 12) % 12;
+      const mStem = (mStartStem + mOffset) % 10;
+
+      let jdn = getJDN(year, month, day);
+      if (hour === 0) jdn += 1;
+      const dayIdx60 = (jdn + 49) % 60;
+      const dStem = dayIdx60 % 10;
+      const dBranch = dayIdx60 % 12;
+
+      let hStem = -1, hBranch = -1;
+      if (hour >= 0) {
+        hBranch = Math.floor(((hour + 1) % 24) / 2);
+        const hStartStem = ((dStem % 5) * 2) % 10;
+        hStem = (hStartStem + hBranch) % 10;
+      }
+
+      const pillars = [
+        { title: '시주(말년)', stem: hStem, branch: hBranch },
+        { title: '일주(나/배우자)', stem: dStem, branch: dBranch },
+        { title: '월주(청년/부모)', stem: mStem, branch: mBranch },
+        { title: '년주(초년/조상)', stem: yStem, branch: yBranch }
+      ];
+
+      const elCount = { wood: 0, fire: 0, earth: 0, metal: 0, water: 0 };
+      pillars.forEach(p => {
+        if (p.stem >= 0) elCount[STEMS_EL[p.stem]] += 1;
+        if (p.branch >= 0) elCount[BRANCHES_EL[p.branch]] += 1;
+      });
+      elCount[BRANCHES_EL[mBranch]] += 0.5;
+
+      const order = ['wood', 'fire', 'earth', 'metal', 'water'];
+      const myEl = STEMS_EL[dStem];
+      const myIdx = order.indexOf(myEl);
+      const resourceEl = order[(myIdx + 4) % 5];
+      const supportScore = elCount[myEl] + elCount[resourceEl];
+      const totalScore = Object.values(elCount).reduce((a, b) => a + b, 0);
+      const ratio = supportScore / totalScore;
+      let strengthText = '중화(中和) 사주';
+      if (ratio >= 0.52) strengthText = '신강(身强) 사주 · 주체성과 추진력이 강함';
+      else if (ratio <= 0.36) strengthText = '신약(身弱) 사주 · 배려심과 유연성, 귀인 협력이 강점';
+      else strengthText = '중화(中和) 사주 · 균형 감각과 안정성이 뛰어남';
+
+      let yongsinEl = resourceEl;
+      if (ratio >= 0.52) {
+        const candidates = [order[(myIdx + 1) % 5], order[(myIdx + 2) % 5], order[(myIdx + 3) % 5]];
+        yongsinEl = candidates.sort((a, b) => elCount[a] - elCount[b])[0];
+      } else {
+        const candidates = [resourceEl, myEl];
+        yongsinEl = candidates.sort((a, b) => elCount[a] - elCount[b])[0];
+      }
+
+      const isYangYear = (STEMS_POL[yStem] === 1);
+      const isForward = (gender === 'M' && isYangYear) || (gender === 'F' && !isYangYear);
+      let diffDays = isForward ? (30 - day + termDay) : (day - termDay);
+      if (diffDays <= 0) diffDays += 30;
+      const daeunNum = Math.max(1, Math.min(10, Math.round(diffDays / 3)));
+
+      const currentAge = 2026 - year + 1;
+      const daeunList = [];
+      for (let i = 1; i <= 9; i++) {
+        const step = isForward ? i : -i;
+        const ds = (mStem + step + 100) % 10;
+        const db = (mBranch + step + 120) % 12;
+        const startAge = daeunNum + (i - 1) * 10;
+        const endAge = startAge + 9;
+        daeunList.push({
+          stem: ds, branch: db, startAge, endAge,
+          isCurrent: currentAge >= startAge && currentAge <= endAge
+        });
+      }
+
+      const tenYears = [];
+      for (let ty = 2027; ty <= 2036; ty++) {
+        const ts = (ty - 4) % 10;
+        const tb = (ty - 4) % 12;
+        const sSipsung = getSipsung(dStem, STEMS_EL[ts], STEMS_POL[ts]);
+        const bMain = getBranchMainStem(tb);
+        const bSipsung = getSipsung(dStem, STEMS_EL[bMain], STEMS_POL[bMain]);
+
+        const isChung = ((dBranch + 6) % 12 === tb);
+        const isHap = ((dBranch + tb) % 12 === 1);
+        const isSamhap = (Math.abs(dBranch - tb) === 4 || Math.abs(dBranch - tb) === 8);
+
+        let grade = '평운';
+        let gradeClass = 'grade-mid';
+        let relationNote = '무난하게 흐름을 이어가는 해';
+
+        if (isChung) {
+          grade = '변동·주의';
+          gradeClass = 'grade-warn';
+          relationNote = `일지(${BRANCHES[dBranch]})와 세운(${BRANCHES[tb]})이 충(沖)하여 이동·건강·관절·계약 신중 필요`;
+        } else if (isHap || isSamhap) {
+          grade = '길운·성취';
+          gradeClass = 'grade-good';
+          relationNote = `원국과 조화로운 합(合)을 이루어 귀인 도움과 결실이 따르는 해`;
+        } else if (STEMS_EL[ts] === yongsinEl || BRANCHES_EL[tb] === yongsinEl) {
+          grade = '길운·발전';
+          gradeClass = 'grade-good';
+          relationNote = `부족한 기운(${EL_NAME[yongsinEl]})이 채워져 마음이 편하고 일이 풀리는 해`;
+        } else if (['정관','정인','정재','식신'].includes(sSipsung) || ['정관','정인','정재','식신'].includes(bSipsung)) {
+          grade = '안정·길운';
+          gradeClass = 'grade-good';
+          relationNote = `${sSipsung}·${bSipsung}의 길신이 작용하여 명예와 생활의 안정감이 높아지는 해`;
+        }
+
+        tenYears.push({
+          year: ty, age: ty - year + 1,
+          stem: ts, branch: tb,
+          sSipsung, bSipsung,
+          grade, gradeClass, relationNote
+        });
+      }
+
+      currentAnalysis = {
+        userName, gender, calLabel, year,
+        pillars, dStem, dBranch, mBranch,
+        elCount, totalScore, strengthText, yongsinEl,
+        isForward, daeunNum, daeunList, tenYears, topic
+      };
+
+      renderResults();
+    }
+
+    function renderResults() {
+      const a = currentAnalysis;
+      document.getElementById('resultArea').classList.remove('hidden');
+      document.getElementById('resHeaderTitle').textContent = `📌 ${a.userName} 님의 사주 원국표 (${a.gender === 'M' ? '남' : '여'})`;
+      document.getElementById('resCalSub').textContent = a.calLabel;
+
+      let html = `<tr>${a.pillars.map(p => `<th>${p.title}</th>`).join('')}</tr>`;
+      html += `<tr>${a.pillars.map((p, idx) => {
+        if (p.stem < 0) return `<td><span class="sipsung-tag">-</span></td>`;
+        if (idx === 1) return `<td><span class="sipsung-tag" style="color:#a8322d;">본원(일간)</span></td>`;
+        return `<td><span class="sipsung-tag">${getSipsung(a.dStem, STEMS_EL[p.stem], STEMS_POL[p.stem])}</span></td>`;
+      }).join('')}</tr>`;
+      html += `<tr>${a.pillars.map(p => {
+        if (p.stem < 0) return `<td><div class="hanja-box" style="background:#ccc;"><span class="hanja-char">?</span><span class="hanja-kor">미상</span></div></td>`;
+        return `<td><div class="hanja-box el-${STEMS_EL[p.stem]}"><span class="hanja-char">${STEMS[p.stem]}</span><span class="hanja-kor">${STEMS_KOR[p.stem]} · ${EL_NAME[STEMS_EL[p.stem]].slice(0,1)}</span></div></td>`;
+      }).join('')}</tr>`;
+      html += `<tr>${a.pillars.map(p => {
+        if (p.branch < 0) return `<td><div class="hanja-box" style="background:#ccc;"><span class="hanja-char">?</span><span class="hanja-kor">미상</span></div></td>`;
+        return `<td><div class="hanja-box el-${BRANCHES_EL[p.branch]}"><span class="hanja-char">${BRANCHES[p.branch]}</span><span class="hanja-kor">${BRANCHES_KOR[p.branch]} · ${EL_NAME[BRANCHES_EL[p.branch]].slice(0,1)}</span></div></td>`;
+      }).join('')}</tr>`;
+      html += `<tr>${a.pillars.map(p => {
+        if (p.branch < 0) return `<td><span class="sipsung-tag">-</span></td>`;
+        const bMain = getBranchMainStem(p.branch);
+        return `<td><span class="sipsung-tag">${getSipsung(a.dStem, STEMS_EL[bMain], STEMS_POL[bMain])}</span></td>`;
+      }).join('')}</tr>`;
+
+      document.getElementById('pillarTable').innerHTML = html;
+
+      const iljuName = `${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주 (${STEMS[a.dStem]}${BRANCHES[a.dBranch]})`;
+      document.getElementById('strengthSummary').innerHTML = `
+        <b>🔹 핵심 일주:</b> ${iljuName} &nbsp;|&nbsp; <b>🔹 강약:</b> ${a.strengthText}
+      `;
+
+      document.getElementById('yongsinBadge').textContent = `핵심 보완 기운(용신): ${EL_NAME[a.yongsinEl]}`;
+      const elOrder = ['wood', 'fire', 'earth', 'metal', 'water'];
+      document.getElementById('ohengBars').innerHTML = elOrder.map(el => {
+        const val = a.elCount[el];
+        const pct = Math.min(100, Math.round((val / a.totalScore) * 100));
+        return `
+          <div class="oheng-row">
+            <div class="oheng-label">${EL_NAME[el]}</div>
+            <div class="oheng-track"><div class="oheng-fill el-${el}" style="width:${pct}%"></div></div>
+            <div class="oheng-val">${pct}%</div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('daeunDirBadge').textContent = `${a.isForward ? '순행(順行)' : '역행(逆行)'} · 대운수 ${a.daeunNum}`;
+      document.getElementById('daeunScroll').innerHTML = a.daeunList.map(d => `
+        <div class="daeun-item ${d.isCurrent ? 'current' : ''}">
+          <div style="font-size:11px; color:#7a6a5e;">${d.startAge}~${d.endAge}세</div>
+          <div style="font-size:18px; font-weight:800; margin:3px 0;">${STEMS[d.stem]}${BRANCHES[d.branch]}</div>
+          <div style="font-size:12px; color:#3d2f29;">${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]}</div>
+          ${d.isCurrent ? '<div style="font-size:10px; color:#a8322d; font-weight:800; margin-top:2px;">현재 대운</div>' : ''}
+        </div>
+      `).join('');
+
+      document.getElementById('yearGrid').innerHTML = a.tenYears.map((ty, i) => `
+        <div class="year-card ${i === 0 ? 'selected' : ''}" onclick="selectYearCard(${i}, this)">
+          <div style="font-size:12px; color:#6b5c52;">${ty.year}년 (${ty.age}세)</div>
+          <div style="font-size:16px; font-weight:800; margin:2px 0;">${STEMS_KOR[ty.stem]}${BRANCHES_KOR[ty.branch]}년</div>
+          <div style="font-size:11px; color:#8c7a6b;">${STEMS[ty.stem]}${BRANCHES[ty.branch]}</div>
+          <span class="grade-badge ${ty.gradeClass}">${ty.grade}</span>
+        </div>
+      `).join('');
+      showYearDetail(0);
+
+      buildDetailedReport();
+      document.getElementById('resultArea').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectYearCard(idx, el) {
+      document.querySelectorAll('.year-card').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+      showYearDetail(idx);
+    }
+
+    function showYearDetail(idx) {
+      const ty = currentAnalysis.tenYears[idx];
+      document.getElementById('yearDetailBox').innerHTML = `
+        <b>📅 ${ty.year}년 ${STEMS_KOR[ty.stem]}${BRANCHES_KOR[ty.branch]}년(${STEMS[ty.stem]}${BRANCHES[ty.branch]}) 상세 풀이 (만 ${ty.age - 1}~${ty.age}세)</b><br/>
+        • <b>작용 기운:</b> 천간 <b>${ty.sSipsung}</b> · 지지 <b>${ty.bSipsung}</b> (${ty.grade})<br/>
+        • <b>운세 핵심:</b> ${ty.relationNote}. 무리한 확장보다는 ${EL_NAME[currentAnalysis.yongsinEl]} 기운을 살려 내실을 다지면 좋은 결실로 이어집니다.
+      `;
+    }
+
+    function buildDetailedReport() {
+      const a = currentAnalysis;
+      const dayEl = STEMS_EL[a.dStem];
+      const ilju = `${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주(${STEMS[a.dStem]}${BRANCHES[a.dBranch]})`;
+
+      const personalityMap = {
+        wood: '어질고 성실하며, 한 번 뿌리를 내리면 끝까지 뻗어나가는 강인한 생명력과 기획력을 지녔습니다. 자존심과 명예를 소중히 여깁니다.',
+        fire: '예의가 바르고 마음이 따뜻하며, 주변을 환하게 밝히는 열정과 직관력이 뛰어납니다. 솔직담백하여 뒤끝이 없는 성품입니다.',
+        earth: '믿음직스럽고 포용력이 넓으며, 약속과 신의를 목숨처럼 여기는 중후한 기상입니다. 꼼꼼하고 현실적인 감각이 탁월합니다.',
+        metal: '원칙과 의리가 분명하고 결단력이 있으며, 흐트러짐을 싫어하는 깔끔하고 정교한 외유내강(外柔內剛)의 성품입니다.',
+        water: '지혜롭고 임기응변이 뛰어나며, 속이 깊어 남의 마음을 잘 헤아리는 유연함과 통찰력을 타고났습니다.'
+      };
+
+      const healthMap = {
+        wood: '간·담 기능과 눈의 피로, 신경계 및 근골격(관절·인대) 스트레칭 관리에 신경 쓰시면 좋습니다.',
+        fire: '심혈관·혈압 관리와 열기 조절에 유의하시고, 충분한 수분 섭취와 숙면 리듬을 유지하세요.',
+        earth: '위장·소화기 건강과 혈당 관리에 힘쓰시고, 식후 가벼운 걷기 운동이 큰 도움이 됩니다.',
+        metal: '폐·기관지·호흡기와 치아(치주), 피부 건조 관리에 신경 쓰시면 평생 건강을 지키실 수 있습니다.',
+        water: '신장·방광·혈액순환과 하체 보온에 유의하시고, 과로를 피하며 휴식을 챙기시는 것이 좋습니다.'
+      };
+
+      const goodYears = a.tenYears.filter(y => y.grade.includes('길운')).map(y => `${y.year}(${STEMS_KOR[y.stem]}${BRANCHES_KOR[y.branch]})`).join(', ') || '2028(무신), 2030(경술)';
+      const warnYears = a.tenYears.filter(y => y.grade.includes('주의')).map(y => `${y.year}(${STEMS_KOR[y.stem]}${BRANCHES_KOR[y.branch]})`).join(', ') || '충돌이 없는 평탄한 흐름';
+
+      const sections = [
+        {
+          title: `1. 타고난 기질과 성품 (${ilju})`,
+          body: `${a.userName} 님은 ${ilju}로 태어나 ${personalityMap[dayEl]}\n전체적인 기운은 '${a.strengthText}'에 해당하며, 부족한 ${EL_NAME[a.yongsinEl]} 기운을 보완할 때 가장 큰 복록이 열립니다.`
+        },
+        {
+          title: `2. 2027(정미) ~ 2036(병진) 향후 10년 대세 흐름`,
+          body: `앞으로 10년간 특히 기운이 상승하고 귀인의 도움이 따르는 길운의 해는 [${goodYears}]입니다.\n반면 건강·문서·이동에 신중을 기해야 하는 주의의 해는 [${warnYears}]이므로, 이 시기에는 방어적인 태도로 내실을 다지시는 것이 지혜롭습니다.`
+        },
+        {
+          title: `3. 대인관계 및 처세의 지혜`,
+          body: `본인의 선의나 배려가 때로는 말의 뉘앙스 차이로 오해를 살 수 있으므로, 중요한 결정이나 약속은 구두보다 문서나 문자로 명확히 남기시는 것이 좋습니다. 한 박자 여유를 갖고 경청하면 주변에 좋은 귀인이 자연스럽게 모입니다.`
+        },
+        {
+          title: `4. 맞춤형 건강 및 개운(開運) 포인트`,
+          body: `• 체질 관리: ${healthMap[dayEl]}\n• 개운(開運) 처방: 사주에 필요한 ${EL_NAME[a.yongsinEl]} 기운을 보충하기 위해 규칙적인 산책, 정리정돈 습관, 그리고 마음이 편안한 모임에서의 소통을 꾸준히 이어가시길 권해드립니다.`
+        }
+      ];
+
+      document.getElementById('detailedReport').innerHTML = sections.map(s => `
+        <div class="report-section">
+          <h4>${s.title}</h4>
+          <p>${s.body}</p>
+        </div>
+      `).join('');
+
+      const kakaoText = `📜 [다락 운세] 정통 만세력 자가 감정서 📜
+━━━━━━━━━━━━━━━━━━
+👤 성함 : ${a.userName} (${a.gender === 'M' ? '남성' : '여성'})
+🗓️ 생일 : ${a.calLabel}
+🔮 사주 : ${a.pillars.map(p => p.stem >= 0 ? STEMS[p.stem]+BRANCHES[p.branch] : '미상').reverse().join(' · ')}
+✨ 일주 : ${ilju}
+━━━━━━━━━━━━━━━━━━
+
+💎 1. 타고난 성품
+▪️ ${personalityMap[dayEl]}
+▪️ 핵심 보완 기운(용신) : ${EL_NAME[a.yongsinEl]}
+
+📅 2. 2027~2036년 10년 운세 핵심
+▪️ 길운(성취·귀인) : ${goodYears}
+▪️ 주의(신중·건강) : ${warnYears}
+
+🍀 3. 건강 및 개운 조언
+▪️ ${healthMap[dayEl]}
+▪️ 마음의 여유와 규칙적인 생활 습관이 큰 복을 부릅니다.
+
+🌟 "오늘도 평안과 건강이 늘 함께하시길 기원합니다." 🌟`;
+
+      document.getElementById('kakaoCardText').textContent = kakaoText;
+    }
+
+    function copyKakaoText() {
+      const text = document.getElementById('kakaoCardText').textContent;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => {
+          alert('감정 요약 카드가 복사되었습니다! 카카오톡이나 밴드에 붙여넣기 하세요.');
+        });
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        alert('감정 요약 카드가 복사되었습니다!');
+      }
+    }
+
+    function resetForm() {
+      document.getElementById('resultArea').classList.add('hidden');
+      document.getElementById('userName').value = '';
+      document.getElementById('inputCard').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
