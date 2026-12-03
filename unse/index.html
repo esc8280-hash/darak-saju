@@ -167,17 +167,17 @@
         [다락(多樂) 운세감정] 입장 선택
       </h2>
       <p class="text-xs sm:text-sm text-[#4c433b] mb-3.5">
-        <strong>지인·VIP 프리패스 코드(14일(2주) 전관 개방)</strong>를 입력하시거나,<br/>
+        <strong>지인·VIP 프리패스 코드 또는 연장 코드</strong>(14일(2주) 전관 개방)를 입력하시거나,<br/>
         <strong>일반 고객 무료 사주 맛보기</strong>로 유료 서비스 화면을 체험해 보세요.
       </p>
 
       <div id="expiredNoticeBox" class="hidden mb-3 p-3 rounded-2xl bg-amber-100 border border-amber-400 text-xs font-extrabold text-[#785312]">
-        ⏰ 14일(2주) 이용 기간이 만료되었습니다. 운영자에게 문의 후 프리패스 코드를 다시 입력해 주세요.
+        ⏰ 14일(2주) 무료 이용 기간이 만료되었습니다. 운영자에게 문의 후 연장 코드를 입력해 주세요.
       </div>
 
       <!-- VIP / 지인 프리패스 입력 -->
       <div class="p-3.5 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc] mb-3">
-        <div class="text-xs font-black text-[#1b2d48] mb-2">🔑 지인 · VIP 프리패스 입장 (7대 캐릭터 전관 14일(2주) 무료)</div>
+        <div class="text-xs font-black text-[#1b2d48] mb-2">🔑 지인 · VIP 프리패스 / 연장 코드 입장 (7대 캐릭터 전관 14일(2주) 개방)</div>
         <div class="flex gap-2">
           <input
             type="password"
@@ -196,6 +196,9 @@
             입장
           </button>
         </div>
+        <p class="text-[11px] leading-relaxed text-[#7a6d62] mt-2 text-left">
+          · 처음 받으신 무료 코드는 1회만 사용할 수 있습니다. 이용 기간이 끝나면 운영자에게 <strong>연장 코드</strong>를 받아 입력해 주세요.
+        </p>
         <p id="passcodeError" class="hidden text-xs font-extrabold text-[#9e2a2b] mt-2">
           ⚠️ 입장코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.
         </p>
@@ -274,9 +277,9 @@
 
       <!-- 지인 VIP 프리패스 즉시 해제 입력란 -->
       <div class="p-3 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc] flex items-center justify-between gap-2">
-        <span class="text-xs font-extrabold text-[#1b2d48]">🔑 VIP 프리패스 코드 보유 시:</span>
+        <span class="text-xs font-extrabold text-[#1b2d48]">🔑 VIP 프리패스 · 연장 코드 보유 시:</span>
         <div class="flex gap-1.5">
-          <input type="password" id="modalVipInput" inputmode="numeric" maxlength="6" placeholder="4653" class="w-24 h-10 text-center font-black rounded-lg border border-[#c8b99e] bg-white text-sm" />
+          <input type="password" id="modalVipInput" inputmode="numeric" maxlength="6" placeholder="코드 4자리" class="w-24 h-10 text-center font-black rounded-lg border border-[#c8b99e] bg-white text-sm" />
           <button type="button" id="modalVipUnlockBtn" class="px-3 h-10 rounded-lg bg-[#1b2d48] text-[#fbe7a1] text-xs font-extrabold">전관 해제</button>
         </div>
       </div>
@@ -986,14 +989,28 @@
      * 0. 회원 인증 · VIP 프리패스(4653 · 14일(2주) 자동 타이머) & 유료 잠금해제 상태 관리
      * ============================================================================
      */
-    const ENTRY_PASSCODE = '4653';
+    const ENTRY_PASSCODE = '4653';   // 최초 무료 코드 (1회 한정 · 14일 개방)
+    const EXTEND_PASSCODE = '2465';  // 연장 코드 (1회 한정 · 14일 추가 개방) — 화면에는 숫자를 적지 않는다
+    const FIRST_CODE = ENTRY_PASSCODE;
+    const EXTEND_CODE = EXTEND_PASSCODE;
     const AUTH_TS_KEY = 'darak_vip_ts_v20';
+    const AUTH_CODE_KEY = 'darak_vip_active_code';
+    const AUTH_EXTRA_MS_KEY = 'darak_vip_extra_ms';
+    const USED_CODES_KEY = 'darak_vip_used_codes';
     const UNLOCKED_DOM_KEY = 'darak_unlocked_domains_v1';
-    const VIP_PERIOD_DAYS = 14; // 무료 이용 기간: 14일(2주)
+    const VIP_PERIOD_DAYS = 14; // 1회 개방 기간: 14일(2주)
     const VIP_PERIOD_MS = VIP_PERIOD_DAYS * 24 * 60 * 60 * 1000;
+    const DAY_MS = 24 * 60 * 60 * 1000;
+
+    const PASSCODE_ERROR_DEFAULT = '⚠️ 입장코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.';
+    const CODE_EXPIRED_MSG = {
+      [FIRST_CODE]: '최초 2주 무료 코드(4653) 이용 기간이 만료되었습니다. 연장 코드를 입력해 주세요.',
+      [EXTEND_CODE]: '연장 코드 이용 기간이 모두 만료되었습니다. 추가 연장이 필요하시면 운영자에게 문의해 주세요.'
+    };
 
     let isVipMember = false;
     let vipDaysLeft = 0;
+    let activeVipCode = FIRST_CODE;
     let unlockedDomains = new Set();
     let activeCharKey = 'chongun';
     let pendingPayCharKey = 'chongun';
@@ -1026,24 +1043,73 @@
       return isVipMember || unlockedDomains.has(domKey);
     }
 
+    // ── 코드 사용 기록 (한 번 쓴 코드는 기간이 끝나면 다시 쓸 수 없다) ──
+    function loadUsedCodes() {
+      try {
+        const raw = localStorage.getItem(USED_CODES_KEY);
+        if (raw) {
+          const obj = JSON.parse(raw);
+          if (obj && typeof obj === 'object' && !Array.isArray(obj)) return obj;
+        }
+      } catch (e) {}
+      return {};
+    }
+
+    function saveUsedCodes(obj) {
+      try { localStorage.setItem(USED_CODES_KEY, JSON.stringify(obj)); } catch (e) {}
+    }
+
+    function markCodeUsed(code, usedAt) {
+      if (!code) return;
+      const used = loadUsedCodes();
+      if (!used[code]) {
+        used[code] = { usedAt: usedAt || Date.now() };
+        saveUsedCodes(used);
+      }
+    }
+
+    function getActiveExtraMs() {
+      try {
+        const v = parseInt(localStorage.getItem(AUTH_EXTRA_MS_KEY) || '0', 10);
+        return (isNaN(v) || v < 0) ? 0 : v;
+      } catch (e) { return 0; }
+    }
+
+    function getActivePeriodMs() {
+      return VIP_PERIOD_MS + getActiveExtraMs();
+    }
+
+    function getActiveCode() {
+      try {
+        const c = localStorage.getItem(AUTH_CODE_KEY);
+        return (c === FIRST_CODE || c === EXTEND_CODE) ? c : FIRST_CODE;
+      } catch (e) { return FIRST_CODE; }
+    }
+
     function checkValidAuthSession() {
       try {
         const rawTs = localStorage.getItem(AUTH_TS_KEY);
-        if (!rawTs) return { valid: false, expired: false, daysLeft: 0 };
+        if (!rawTs) return { valid: false, expired: false, daysLeft: 0, code: null };
         const ts = parseInt(rawTs, 10);
         if (isNaN(ts) || ts <= 0) {
           localStorage.removeItem(AUTH_TS_KEY);
-          return { valid: false, expired: false, daysLeft: 0 };
+          return { valid: false, expired: false, daysLeft: 0, code: null };
         }
+        const code = getActiveCode();
+        // 이 판 이전(코드 사용 기록이 없던 시절)에 시작한 이용도 '사용 완료'로 남겨 재사용을 막는다
+        markCodeUsed(code, ts);
+        const periodMs = getActivePeriodMs();
         const elapsed = Date.now() - ts;
-        if (elapsed >= VIP_PERIOD_MS) {
+        if (elapsed >= periodMs) {
           localStorage.removeItem(AUTH_TS_KEY);
-          return { valid: false, expired: true, daysLeft: 0 };
+          localStorage.removeItem(AUTH_CODE_KEY);
+          localStorage.removeItem(AUTH_EXTRA_MS_KEY);
+          return { valid: false, expired: true, daysLeft: 0, code };
         }
-        const daysLeft = Math.max(1, Math.ceil((VIP_PERIOD_MS - elapsed) / (24 * 60 * 60 * 1000)));
-        return { valid: true, expired: false, daysLeft };
+        const daysLeft = Math.max(1, Math.ceil((periodMs - elapsed) / DAY_MS));
+        return { valid: true, expired: false, daysLeft, code };
       } catch (e) {
-        return { valid: false, expired: false, daysLeft: 0 };
+        return { valid: false, expired: false, daysLeft: 0, code: null };
       }
     }
 
@@ -1051,7 +1117,8 @@
       const badge = document.getElementById('memberStatusBadge');
       if (!badge) return;
       if (isVipMember) {
-        badge.textContent = `👑 VIP 전관 개방 (D-${vipDaysLeft}일 남음)`;
+        const label = (activeVipCode === EXTEND_CODE) ? '👑 VIP 연장 개방' : '👑 VIP 전관 개방';
+        badge.textContent = `${label} (D-${vipDaysLeft}일 남음)`;
         badge.className = 'px-3 py-1.5 rounded-xl bg-amber-500/25 border border-amber-300 text-[#fbe7a1] text-xs font-extrabold';
       } else if (unlockedDomains.size > 0) {
         badge.textContent = `✨ 유료 열람 중 (${unlockedDomains.size}/7 분야 개방)`;
@@ -1062,14 +1129,19 @@
       }
     }
 
-    function enterAppAsVip(silent, daysLeft) {
+    function enterAppAsVip(silent, daysLeft, code) {
       isVipMember = true;
       vipDaysLeft = daysLeft || VIP_PERIOD_DAYS;
+      activeVipCode = (code === EXTEND_CODE) ? EXTEND_CODE : FIRST_CODE;
       document.getElementById('lockScreen').classList.add('hidden');
       document.getElementById('mainAppWrapper').classList.remove('hidden');
       updateMemberBadgeUI();
       if (!silent) {
-        showToast(`VIP 프리패스(4653) 인증 완료! 7대 도사 전관이 14일간 개방됩니다.`);
+        if (activeVipCode === EXTEND_CODE) {
+          showToast(`연장 코드 인증 완료! 14일간 추가로 개방됩니다. (남은 기간 D-${vipDaysLeft}일)`);
+        } else {
+          showToast(`VIP 프리패스(4653) 인증 완료! 7대 도사 전관이 14일간 개방됩니다.`);
+        }
       }
       if (currentAnalysis) renderCharacterSection(currentAnalysis);
     }
@@ -1085,11 +1157,55 @@
 
     function openGateScreen(showExpiredMsg) {
       document.getElementById('passcodeInput').value = '';
-      document.getElementById('passcodeError').classList.add('hidden');
+      const errEl = document.getElementById('passcodeError');
+      errEl.textContent = PASSCODE_ERROR_DEFAULT;
+      errEl.classList.add('hidden');
       const expBox = document.getElementById('expiredNoticeBox');
       if (expBox) expBox.classList.toggle('hidden', !showExpiredMsg);
       document.getElementById('mainAppWrapper').classList.add('hidden');
       document.getElementById('lockScreen').classList.remove('hidden');
+    }
+
+    // 코드 인증: 성공하면 앱을 열고, 실패하면 안내 문구를 돌려준다
+    function redeemPasscode(val) {
+      const isFirst = (val === FIRST_CODE);
+      const isExtend = (val === EXTEND_CODE);
+      if (!isFirst && !isExtend) return { ok: false, message: '' };
+
+      const session = checkValidAuthSession();
+      const used = loadUsedCodes();
+
+      if (used[val]) {
+        // 이미 이 코드로 이용 중이면 그대로 다시 입장 (기간은 늘지 않음)
+        if (session.valid && session.code === val) {
+          enterAppAsVip(true, session.daysLeft, val);
+          return { ok: true, message: '' };
+        }
+        return { ok: false, message: CODE_EXPIRED_MSG[val] };
+      }
+
+      activateVipWithCode(val, session);
+      return { ok: true, message: '' };
+    }
+
+    function activateVipWithCode(code, session) {
+      const now = Date.now();
+      let extraMs = 0;
+      // 이용 중에 코드를 넣으면 남은 기간을 잃지 않고 그대로 이어 간다
+      if (session && session.valid) {
+        const start = parseInt(localStorage.getItem(AUTH_TS_KEY) || '0', 10);
+        const elapsed = isNaN(start) || start <= 0 ? 0 : (now - start);
+        extraMs = Math.max(0, getActivePeriodMs() - elapsed);
+      }
+      try {
+        localStorage.setItem(AUTH_TS_KEY, String(now));
+        localStorage.setItem(AUTH_CODE_KEY, code);
+        if (extraMs > 0) localStorage.setItem(AUTH_EXTRA_MS_KEY, String(extraMs));
+        else localStorage.removeItem(AUTH_EXTRA_MS_KEY);
+      } catch (e) {}
+      markCodeUsed(code, now);
+      const totalMs = VIP_PERIOD_MS + extraMs;
+      enterAppAsVip(false, Math.max(1, Math.ceil(totalMs / DAY_MS)), code);
     }
 
     function verifyPasscode() {
@@ -1098,21 +1214,22 @@
       const cardEl = document.getElementById('gateCard');
       const val = (inputEl.value || '').trim();
 
-      if (val === ENTRY_PASSCODE) {
+      const result = redeemPasscode(val);
+      if (result.ok) {
+        errEl.textContent = PASSCODE_ERROR_DEFAULT;
         errEl.classList.add('hidden');
         document.getElementById('expiredNoticeBox').classList.add('hidden');
-        try {
-          localStorage.setItem(AUTH_TS_KEY, String(Date.now()));
-        } catch (e) {}
-        enterAppAsVip(false, VIP_PERIOD_DAYS);
-      } else {
-        errEl.classList.remove('hidden');
-        cardEl.classList.remove('shake-anim');
-        void cardEl.offsetWidth;
-        cardEl.classList.add('shake-anim');
         inputEl.value = '';
-        inputEl.focus();
+        return;
       }
+
+      errEl.textContent = result.message ? ('⚠️ ' + result.message) : PASSCODE_ERROR_DEFAULT;
+      errEl.classList.remove('hidden');
+      cardEl.classList.remove('shake-anim');
+      void cardEl.offsetWidth;
+      cardEl.classList.add('shake-anim');
+      inputEl.value = '';
+      inputEl.focus();
     }
 
     /**
@@ -3052,7 +3169,7 @@
                 🔓 복채 결제하고 전체 열기 (특가 ${ch.price})
               </button>
               <button type="button" id="unlockVipInCardBtn" class="px-4 py-3.5 rounded-2xl bg-[#1b2d48] text-[#fbe7a1] border border-[#d4a338] font-extrabold text-xs sm:text-sm">
-                🔑 지인 VIP 코드(4653) 입력
+                🔑 지인 · 연장 코드 입력
               </button>
             </div>
           </div>
@@ -3550,7 +3667,7 @@
 
       const authState = checkValidAuthSession();
       if (authState.valid) {
-        enterAppAsVip(true, authState.daysLeft);
+        enterAppAsVip(true, authState.daysLeft, authState.code);
       } else if (authState.expired) {
         openGateScreen(true);
       }
@@ -3562,7 +3679,8 @@
         if (e.key === 'Enter') verifyPasscode();
       });
       document.getElementById('passcodeInput').addEventListener('input', (e) => {
-        if (e.target.value.trim() === ENTRY_PASSCODE) {
+        const v = e.target.value.trim();
+        if (v === FIRST_CODE || v === EXTEND_CODE) {
           verifyPasscode();
         }
       });
@@ -3600,13 +3718,14 @@
       });
 
       document.getElementById('modalVipUnlockBtn').addEventListener('click', () => {
-        const v = (document.getElementById('modalVipInput').value || '').trim();
-        if (v === ENTRY_PASSCODE) {
-          try { localStorage.setItem(AUTH_TS_KEY, String(Date.now())); } catch (e) {}
+        const inputEl = document.getElementById('modalVipInput');
+        const v = (inputEl.value || '').trim();
+        const result = redeemPasscode(v);
+        if (result.ok) {
+          inputEl.value = '';
           payModal.classList.add('hidden');
-          enterAppAsVip(false, VIP_PERIOD_DAYS);
         } else {
-          showToast('⚠️ VIP 프리패스 코드가 일치하지 않습니다.');
+          showToast(result.message ? ('⚠️ ' + result.message) : '⚠️ 코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.');
         }
       });
 
