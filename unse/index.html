@@ -143,8 +143,8 @@
       width: 100%;
       padding: 14px 12px;
       text-align: center;
-      letter-spacing: 0.7em;
-      text-indent: 0.7em;
+      letter-spacing: 0.5em;
+      text-indent: 0.5em;
       font-size: 1.6rem;
       font-weight: 900;
       border-radius: 14px;
@@ -214,7 +214,7 @@
         <h2 class="font-serif-kr text-base sm:text-lg font-extrabold text-[#231d1a] mb-1">🔒 입장코드</h2>
         <p class="text-xs text-[#5c5049] mb-3 leading-relaxed">지인에게 안내받은 <strong>4자리 숫자</strong>를 입력해 주세요.</p>
         <label for="gatePin" class="sr-only">입장코드</label>
-        <input id="gatePin" class="gate-pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="••••" />
+        <input id="gatePin" class="gate-pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="4자리 입장코드" />
         <button type="submit" class="w-full mt-3.5 py-3.5 rounded-xl bg-gradient-to-r from-[#a8322d] to-[#86231f] text-white font-serif-kr font-extrabold text-base shadow-md active:scale-[0.99]">입장하기</button>
         <p id="gateError" role="alert" class="text-xs font-bold text-[#a8322d] mt-2.5 min-h-[1.1rem] leading-relaxed"></p>
       </form>
