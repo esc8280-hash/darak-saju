@@ -107,7 +107,7 @@
     </div>
   </div>
 
-  <!-- 1. 입장 게이트: VIP 프리패스(4653 · 20일) OR 일반 고객 무료 맛보기 체험 선택 -->
+  <!-- 1. 입장 게이트: VIP 프리패스(4653 · 14일) OR 일반 고객 무료 맛보기 체험 선택 -->
   <div id="lockScreen" class="gate-bg fixed inset-0 z-50 flex items-center justify-center p-4 overflow-y-auto">
     <div id="gateCard" class="w-full max-w-md bg-[#fffdf8] border-2 border-[#b8860b] rounded-3xl p-6 sm:p-7 shadow-2xl text-center my-auto">
       <div class="flex justify-center mb-2.5" aria-label="다락 을상 금빛 월계수 엠블럼">
@@ -167,17 +167,17 @@
         [다락(多樂) 운세감정] 입장 선택
       </h2>
       <p class="text-xs sm:text-sm text-[#4c433b] mb-3.5">
-        <strong>지인·VIP 프리패스 코드(20일 전관 개방)</strong>를 입력하시거나,<br/>
+        <strong>지인·VIP 프리패스 코드(14일(2주) 전관 개방)</strong>를 입력하시거나,<br/>
         <strong>일반 고객 무료 사주 맛보기</strong>로 유료 서비스 화면을 체험해 보세요.
       </p>
 
       <div id="expiredNoticeBox" class="hidden mb-3 p-3 rounded-2xl bg-amber-100 border border-amber-400 text-xs font-extrabold text-[#785312]">
-        ⏰ 20일 이용 기간이 만료되었습니다. 운영자에게 문의 후 프리패스 코드를 다시 입력해 주세요.
+        ⏰ 14일(2주) 이용 기간이 만료되었습니다. 운영자에게 문의 후 프리패스 코드를 다시 입력해 주세요.
       </div>
 
       <!-- VIP / 지인 프리패스 입력 -->
       <div class="p-3.5 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc] mb-3">
-        <div class="text-xs font-black text-[#1b2d48] mb-2">🔑 지인 · VIP 프리패스 입장 (7대 캐릭터 전관 20일 무료)</div>
+        <div class="text-xs font-black text-[#1b2d48] mb-2">🔑 지인 · VIP 프리패스 입장 (7대 캐릭터 전관 14일(2주) 무료)</div>
         <div class="flex gap-2">
           <input
             type="password"
@@ -306,7 +306,7 @@
           <ul class="space-y-1">
             <li>• <strong>단품 캐릭터 감정서 (1개 분야):</strong> 정가 39,800원 → 런칭 특가 <strong>19,900원</strong> (부담 없는 첫 결제 유도)</li>
             <li>• <strong>7대 분야 전관 올인원 패키지:</strong> 정가 139,300원 → 특가 <strong>49,800원</strong> (7명 도사 전체 감정서 + 월간 길흉일 달력 무제한)</li>
-            <li>• <strong>가족·지인 20일 프리패스 이용권:</strong> 1인 <strong>29,000원</strong> (결제 확인 후 전용 입장코드 발송 → 20일 자동 만료로 재구매 순환)</li>
+            <li>• <strong>가족·지인 14일(2주) 프리패스 이용권:</strong> 1인 <strong>29,000원</strong> (결제 확인 후 전용 입장코드 발송 → 14일 자동 만료로 재구매 순환)</li>
           </ul>
         </div>
 
@@ -983,13 +983,14 @@
   <script>
     /**
      * ============================================================================
-     * 0. 회원 인증 · VIP 프리패스(4653 · 20일 자동 타이머) & 유료 잠금해제 상태 관리
+     * 0. 회원 인증 · VIP 프리패스(4653 · 14일(2주) 자동 타이머) & 유료 잠금해제 상태 관리
      * ============================================================================
      */
     const ENTRY_PASSCODE = '4653';
     const AUTH_TS_KEY = 'darak_vip_ts_v20';
     const UNLOCKED_DOM_KEY = 'darak_unlocked_domains_v1';
-    const TWENTY_DAYS_MS = 20 * 24 * 60 * 60 * 1000;
+    const VIP_PERIOD_DAYS = 14; // 무료 이용 기간: 14일(2주)
+    const VIP_PERIOD_MS = VIP_PERIOD_DAYS * 24 * 60 * 60 * 1000;
 
     let isVipMember = false;
     let vipDaysLeft = 0;
@@ -1035,11 +1036,11 @@
           return { valid: false, expired: false, daysLeft: 0 };
         }
         const elapsed = Date.now() - ts;
-        if (elapsed >= TWENTY_DAYS_MS) {
+        if (elapsed >= VIP_PERIOD_MS) {
           localStorage.removeItem(AUTH_TS_KEY);
           return { valid: false, expired: true, daysLeft: 0 };
         }
-        const daysLeft = Math.max(1, Math.ceil((TWENTY_DAYS_MS - elapsed) / (24 * 60 * 60 * 1000)));
+        const daysLeft = Math.max(1, Math.ceil((VIP_PERIOD_MS - elapsed) / (24 * 60 * 60 * 1000)));
         return { valid: true, expired: false, daysLeft };
       } catch (e) {
         return { valid: false, expired: false, daysLeft: 0 };
@@ -1063,12 +1064,12 @@
 
     function enterAppAsVip(silent, daysLeft) {
       isVipMember = true;
-      vipDaysLeft = daysLeft || 20;
+      vipDaysLeft = daysLeft || VIP_PERIOD_DAYS;
       document.getElementById('lockScreen').classList.add('hidden');
       document.getElementById('mainAppWrapper').classList.remove('hidden');
       updateMemberBadgeUI();
       if (!silent) {
-        showToast(`VIP 프리패스(4653) 인증 완료! 7대 도사 전관이 20일간 개방됩니다.`);
+        showToast(`VIP 프리패스(4653) 인증 완료! 7대 도사 전관이 14일간 개방됩니다.`);
       }
       if (currentAnalysis) renderCharacterSection(currentAnalysis);
     }
@@ -1103,7 +1104,7 @@
         try {
           localStorage.setItem(AUTH_TS_KEY, String(Date.now()));
         } catch (e) {}
-        enterAppAsVip(false, 20);
+        enterAppAsVip(false, VIP_PERIOD_DAYS);
       } else {
         errEl.classList.remove('hidden');
         cardEl.classList.remove('shake-anim');
@@ -3603,7 +3604,7 @@
         if (v === ENTRY_PASSCODE) {
           try { localStorage.setItem(AUTH_TS_KEY, String(Date.now())); } catch (e) {}
           payModal.classList.add('hidden');
-          enterAppAsVip(false, 20);
+          enterAppAsVip(false, VIP_PERIOD_DAYS);
         } else {
           showToast('⚠️ VIP 프리패스 코드가 일치하지 않습니다.');
         }
