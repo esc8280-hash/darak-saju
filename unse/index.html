@@ -1739,7 +1739,7 @@ ${linkNotice}
           </div>
           <div class="p-3 rounded-xl bg-[#f8f3e8] border border-[#e5dac6]">
             <strong>조후(調候):</strong> ${seasonText}<br/>
-            <span class="text-[11px] text-[#5c5049]">${a.johuNote}</span>
+            <span class="text-[11px] text-[#5c5049]">이 앱의 용신 판정: ${EL_NAME[a.yongsinEl]} · 희신 ${EL_NAME[a.huisinEl]} — 위 오행 분포의 용신 처방을 함께 보세요.</span>
           </div>
           <div class="p-3 rounded-xl bg-[#f8f3e8] border border-[#e5dac6]">
             <strong>삼합·방합 구성:</strong> ${found.length ? found.join(' / ') : '완전 구성 없음'}<br/>
@@ -1814,7 +1814,7 @@ ${linkNotice}
       const selInfo = getDayScoreInfo(a, sel);
       const selEl = document.getElementById('calSelected');
       if (selEl) {
-        selEl.innerHTML = `선택한 날: <strong>${sel}</strong> (${STEMS_KOR[selInfo.stem]}${BRANCHES_KOR[selInfo.branch]}일 · ${selInfo.sipsung} · ${selInfo.score}점) — 아래 일운 탭에 이 날의 풀이가 열려 있습니다.`;
+        selEl.innerHTML = `선택한 날: <strong>${sel}</strong> (${STEMS_KOR[selInfo.stem]}${BRANCHES_KOR[selInfo.branch]}일 · ${selInfo.sipsung} · ${selInfo.score}점) — 아래 일운 탭에서 이 날의 풀이를 볼 수 있습니다.`;
       }
     }
 
