@@ -1870,7 +1870,7 @@
 
       // 천덕귀인은 절에 따라 천간이 되기도 하고 지지가 되기도 한다.
       // 寅=丁 · 辰=壬 · 巳=辛 · 未=甲 · 申=癸 · 戌=丙 · 亥=乙 · 丑=庚(천간) / 卯=申 · 午=亥 · 酉=寅 · 子=巳(지지)
-      const cheondeokStemMap = { 1: 6, 2: 3, 4: 8, 5: 6, 7: 0, 8: 9, 10: 2, 11: 1 };
+      const cheondeokStemMap = { 1: 6, 2: 3, 4: 8, 5: 7, 7: 0, 8: 9, 10: 2, 11: 1 };
       const cheondeokBranchMap = { 0: 5, 3: 8, 6: 11, 9: 2 };
       const hasCheondeok = (mBranch in cheondeokStemMap)
         ? allStems.includes(cheondeokStemMap[mBranch])
