@@ -2367,9 +2367,12 @@
           const lowRisk = riskScore < 4.0;
           /* 충(衝)이 아닌 형·파만 걸린 해를 '충살'이라 부르면 제1부 등급(형파·주의)과 어긋난다 */
           const chungLike = riskReasons.some(t => t.includes('정면 충') || (t.includes('년지') && t.includes('충')));
-          /* 일지·월지가 아닌 년지 쪽에서만 충·형을 맞은 해는 '충살'이 아니라 '년지 충·형 변동'으로 낮춰 적는다 */
+          /* 일지·월지가 아닌 년지 쪽에서만 충·형을 맞은 해는 '충살'이 아니라 '년지 충·형 변동'으로 낮춰 적는다.
+             (대운만 부딪히고 원국 년지에는 마찰이 없는 해는 여기 해당하지 않는다) */
+          const palaceChung = yrRelY.some(r => r.type === '충');
+          const palaceHyeong = yrYHyeongRels.length > 0;
           const palaceOnly = !(yrRelD.some(r => r.type === '충') || yrRelM.some(r => r.type === '충')
-            || [...yrRelD, ...yrRelM].some(r => r.type === '형'));
+            || [...yrRelD, ...yrRelM].some(r => r.type === '형')) && (palaceChung || palaceHyeong);
           lifeDangerYears.push({
             year: y,
             age,
@@ -2381,7 +2384,7 @@
               || [...yrRelD, ...yrRelM].some(r => r.type === '형') || yrRelY.some(r => r.type === '충')),
             tone: (isChungYear && yearIsYong) ? 'leap' : ((yearIsGisin && !lowRisk && chungLike && !palaceOnly) ? 'danger' : 'warn'),
             toneLabel: (isChungYear && yearIsYong) ? `변동·도약(희용신 ${EL_SHORT[yearBranchEl]} 도래)`
-              : ((lowRisk || palaceOnly) ? (chungLike ? '년지 충 · 변동/조정' : '년지 형 · 변동/조정')
+              : ((lowRisk || palaceOnly) ? (palaceChung ? '년지 충 · 변동/조정' : '년지 형 · 변동/조정')
                 : (chungLike
                   ? (yearIsGisin ? `충살·경계(기신 ${EL_SHORT[gisinEl]} 겹침)` : '충·변동/조정')
                   : (yearIsGisin ? `형파·주의(기신 ${EL_SHORT[gisinEl]} 겹침)` : '형파·주의'))),
