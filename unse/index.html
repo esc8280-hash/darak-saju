@@ -333,7 +333,7 @@
             [다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트
           </h1>
           <p class="text-xs sm:text-sm text-[#d8cbb8] mt-1.5">
-            득령(45)·득지(20)·득세(35) 100점 정밀 판별 · 성별 육친·병증 직설 진단 · 🔵 길일 · ⚪ 중립일 · 🔴 주의일 달력
+            월령 가중 일간 세력 100점 정밀 판별 · 격국·종격·억부/조후 용신 · 성별 육친·병증 직설 진단 · 🔵 길일 · ⚪ 중립일 · 🔴 주의일 달력
           </p>
         </div>
       </div>
@@ -484,15 +484,16 @@
           </div>
 
           <div>
-            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">진태양시 (동경 135도 표준시 보정)</label>
+            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">진태양시 (출생 당시 표준자오선 반영)</label>
             <div id="solarTimeGroup" class="grid grid-cols-2 gap-2">
               <button type="button" data-val="-30" class="pill-btn active h-12 px-2 rounded-xl border border-[#102a2e] bg-[#102a2e] text-[#faf6ee] text-xs sm:text-sm font-extrabold transition">
-                한국 -30분 보정 (권장)
+                서울 기준 자동 보정 (권장)
               </button>
               <button type="button" data-val="0" class="pill-btn h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-[#1c1917] text-xs sm:text-sm font-bold transition">
                 보정 미적용 (0분)
               </button>
             </div>
+            <p class="text-[11px] text-[#57534e] font-bold mt-1.5 leading-relaxed">동경 135도 표준시 시대는 -30분, 127.5도 시대(1954.3.21~1961.8.9 등)는 -2분으로 자동 보정합니다.</p>
           </div>
 
           <div>
@@ -561,7 +562,8 @@
             <p id="resDeukScoreText" class="text-xs sm:text-sm mb-3 leading-relaxed"></p>
 
             <div id="ohengBars" class="space-y-2 mb-3"></div>
-            <div id="sipsungBars" class="space-y-2 pt-3 mb-3 border-t border-dashed border-[#dcd0bc]"></div>
+            <div class="text-[11px] font-bold text-[#57534e] mb-1">오행·십성 분포 (월령 2.0 · 일지 1.5 · 지장간 배분 가중)</div>
+            <div id="sipsungBars" class="space-y-2 pt-1 mb-3 border-t border-dashed border-[#dcd0bc]"></div>
 
             <div class="flex flex-wrap gap-1.5 mb-2.5">
               <span id="badgeEokbuYongsin" class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#e3f2fd] text-[#0d47a1]">억부용신</span>
@@ -570,6 +572,11 @@
               <span id="badgeGisin" class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#ffebee] text-[#b71c1c]">기신</span>
             </div>
             <p id="yongsinAdviceText" class="text-xs sm:text-sm text-[#1c1917] leading-relaxed"></p>
+
+            <div class="pt-3 mt-3 border-t border-dashed border-[#dcd0bc]">
+              <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1.5">🪷 일간 본질 · 십성 배치 성향 (성정론)</h4>
+              <div id="ilganTraitBox" class="text-xs sm:text-sm text-[#1c1917] leading-relaxed"></div>
+            </div>
           </div>
         </section>
 
@@ -1299,7 +1306,7 @@
       [1, 9, 4],
       [4, 6, 2],
       [2, 5, 3],
-      [3, 1, 5],
+      [3, 3, 5],
       [4, 8, 6],
       [6, -1, 7],
       [7, 3, 4],
@@ -1442,6 +1449,19 @@
         utcMs: bestDate.getTime(),
         label: `${month}/${d} ${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`
       };
+    }
+
+    /**
+     * 출생 당시 표준자오선을 반영한 서울 기준 진태양시 보정
+     *  · 동경 135도 표준시 시대(1912~1954.3.20, 1961.8.10~현재): 서울(126.98도) 진태양시는 약 -32분
+     *    → 30분 단위 시진 체계에 맞춰 -30분으로 보정 (시진 라벨도 이 기준)
+     *  · 동경 127.5도 표준시 시대(1908.4.1~1912.1.1, 1954.3.21~1961.8.9): 서울 기준 약 -2분
+     *  (국가기록원 「한국 표준시간 변경」: 1908.4.1 127.5도 → 1912.1.1 135도 → 1954.3.21 127.5도 → 1961.8.10 135도)
+     */
+    function getEraSolarOffset(year, month, day) {
+      const ymd = year * 10000 + month * 100 + day;
+      if ((ymd >= 19080401 && ymd < 19120101) || (ymd >= 19540321 && ymd < 19610810)) return -2;
+      return -30;
     }
 
     function getMonthPillarForDate(year, month, day, hour = 12, minute = 0) {
@@ -1921,7 +1941,8 @@
         gender, yStem, yBranch, mStem, mBranch, dStem, dBranch, hStem, hBranch,
         elRaw, elCount, interactions, sinsalList, daeunList, sajuYear,
         myEl, resourceEl, outputEl, wealthEl, officerEl,
-        yongsinEl, huisinEl, johuYongsinEl, gisinEl, strengthScore100, strengthType, gyeokgukName
+        yongsinEl, huisinEl, johuYongsinEl, gisinEl, strengthScore100, strengthType, gyeokgukName,
+        specialGrid
       } = ctx;
 
       const gongmang = getGongmangBranches(dStem, dBranch);
@@ -2110,7 +2131,12 @@
       let wealthRealityText = '';
       const wealthEvidence = [`재성(${EL_SHORT[wealthEl]}): ${totalJaeseong}자 · 식상(${EL_SHORT[outputEl]}): ${totalSiksang}자 · 비겁(${EL_SHORT[myEl]}): ${totalBigeop}자`];
 
-      if (totalJaeseong === 0) {
+      if (specialGrid) {
+        wealthBadge = specialGrid.key === 'jaeseong' ? '종재 · 재물 순응형'
+          : (specialGrid.key === 'gwanseong' ? '종살 · 권위 순응형' : '종아 · 재능 순응형');
+        wealthEvidence.push(`${specialGrid.name} — ${specialGrid.label}(${specialGrid.pct}%)가 일간을 압도하여 억부가 아닌 순세(順勢)로 재물을 다루는 구조`);
+        wealthRealityText = `이 명식은 재물을 내 힘으로 붙드는 <strong>재다신약(財多身弱)</strong>이 아니라, <strong>${specialGrid.name}</strong>으로 보아 이미 판을 쥔 기세(${specialGrid.label})에 몸을 싣는 구조입니다. 내가 돈을 쫓기보다 <strong>돈이 도는 자리·조직·사람 곁에 서 있을 때</strong> 재물이 따라오며, 기세를 거스리는 독립·무리한 투자·보증은 곧바로 손실로 돌아옵니다. 큰 조직·플랫폼·거래처의 흐름을 읽고 그 안에서 실력을 쌓는 방식이 몸에 맞습니다.`;
+      } else if (totalJaeseong === 0) {
         wealthBadge = '무재사주 · 투기 파재 경계';
         wealthEvidence.push('원국 천간·지지 본기에 재성(정재·편재)이 없는 무재(無財) 구조');
         wealthRealityText = `원국에 재물 별(재성)이 뚜렷하게 자리 잡지 못한 <strong>무재(無財) 사주</strong>입니다. 이런 명식은 큰돈을 굴리는 사업이나 주식·부동산 투기에 손을 대면 십중팔구 손실을 보며, 오직 <strong>직장·기술·자격·연금처럼 고정적인 수입원</strong>을 통해서만 재물을 지킬 수 있습니다. 현금을 쥐고 있으면 주변 일로 다 흩어지므로 반드시 안전 자산으로 묶어 두어야 합니다.`;
@@ -2271,7 +2297,7 @@
         const rawDay = parseInt(document.getElementById('birthDay').value, 10);
         const hourSlot = parseInt(document.getElementById('birthHour').value, 10);
         const exactTimeStr = document.getElementById('exactTimeInput').value;
-        const solarOffsetMin = parseInt(getPillVal('solarTimeGroup'), 10);
+        const solarOffsetChoice = parseInt(getPillVal('solarTimeGroup'), 10);
         const jasiRule = getPillVal('jasiRuleGroup');
 
         const valid = validateInputDate(calType, rawYear, rawMonth, rawDay);
@@ -2285,6 +2311,8 @@
         let year = valid.solar.year;
         let month = valid.solar.month;
         let day = valid.solar.day;
+        /* 진태양시 보정: 선택한 경우 양력 생일의 시대 표준자오선(127.5도·135도)에 따라 자동 산정 */
+        const solarOffsetMin = (solarOffsetChoice === 0) ? 0 : getEraSolarOffset(year, month, day);
 
         let calLabel = `양력 ${year}년 ${month}월 ${day}일`;
         let lunarSub = '';
@@ -2310,7 +2338,7 @@
           effectiveHour = adjH;
           effectiveMinute = adjM;
           if (adjH === 23 && adjM >= 30) isLateNightJasi = true;
-          timeDetailNote = `${exactTimeStr} (보정 후 ${String(adjH).padStart(2, '0')}:${String(adjM).padStart(2, '0')})`;
+          timeDetailNote = `${exactTimeStr} (진태양시 ${solarOffsetMin}분 보정 후 ${String(adjH).padStart(2, '0')}:${String(adjM).padStart(2, '0')})`;
         } else if (hourSlot >= 0) {
           effectiveHour = hourSlot;
           effectiveMinute = 0;
@@ -2400,45 +2428,131 @@
         const wealthEl = order[(myIdx + 2) % 5];
         const officerEl = order[(myIdx + 3) % 5];
 
-        const isDeukRyeong = [myEl, resourceEl].includes(BRANCHES_EL[mBranch]);
-        const isDeukJi = [myEl, resourceEl].includes(BRANCHES_EL[dBranch]);
-
-        const scoreRyeong = isDeukRyeong ? 45 : 0;
-        const scoreJi = isDeukJi ? 20 : 0;
-
-        let otherSupportCount = 0;
-        let otherTotalCount = 0;
-        [
-          { el: yStem >= 0 ? STEMS_EL[yStem] : null },
-          { el: mStem >= 0 ? STEMS_EL[mStem] : null },
-          { el: hStem >= 0 ? STEMS_EL[hStem] : null },
-          { el: yBranch >= 0 ? BRANCHES_EL[yBranch] : null },
-          { el: hBranch >= 0 ? BRANCHES_EL[hBranch] : null }
-        ].forEach(item => {
-          if (item.el) {
-            otherTotalCount += 1;
-            if (item.el === myEl || item.el === resourceEl) otherSupportCount += 1;
+        /* ── 일간 세력 100점 정량 산정 (자평진전·적천수 가중 세력 배분) ────────────
+           천간 1.0 · 년지 1.0 · 월지 2.0(계절) · 일지 1.5 · 시지 1.0의 무게를 두고,
+           지지의 무게는 지장간(초기 15% · 중기 25% · 정기 60%)에 나눠 배분한다.
+           비겁+인성 = 일간 편(아군), 식상+재성+관성 = 소모·압박(적군)으로 보고
+           점수 = 아군 세력 ÷ 전체 세력 × 100  (0점·100점에 붙는 포화 없이 실제 비율) ── */
+        const JIJANGGAN_W = [0.15, 0.25, 0.6];
+        const elPower = { wood: 0, fire: 0, earth: 0, metal: 0, water: 0 };
+        const posSupport = { ryeong: 0, ji: 0, se: 0 };
+        const addPower = (el, w, posKey) => {
+          if (!el || !(w > 0)) return;
+          elPower[el] += w;
+          if (posKey && (el === myEl || el === resourceEl)) posSupport[posKey] += w;
+        };
+        pillars.forEach(p => {
+          if (p.stem >= 0) {
+            if (p.key === 'day') addPower(myEl, 1.0, 'se');
+            else addPower(STEMS_EL[p.stem], 1.0, 'se');
+          }
+          if (p.branch >= 0) {
+            const bw = (p.key === 'month') ? 2.0 : (p.key === 'day' ? 1.5 : 1.0);
+            const posKey = (p.key === 'month') ? 'ryeong' : (p.key === 'day' ? 'ji' : 'se');
+            const hidden = JIJANGGAN[p.branch].map((s, i) => ({ s, i })).filter(x => x.s >= 0);
+            const wSum = hidden.reduce((acc, x) => acc + JIJANGGAN_W[x.i], 0) || 1;
+            hidden.forEach(x => addPower(STEMS_EL[x.s], bw * JIJANGGAN_W[x.i] / wSum, posKey));
           }
         });
-        const scoreSe = otherTotalCount > 0 ? Math.round((otherSupportCount / otherTotalCount) * 35) : 17;
-        const strengthScore100 = scoreRyeong + scoreJi + scoreSe;
-        const isDeukSe = scoreSe >= 18;
+
+        const totalPower = order.reduce((s, el) => s + elPower[el], 0) || 1;
+        const supportPower = elPower[myEl] + elPower[resourceEl];
+        const strengthScore100 = Math.max(1, Math.min(99, Math.round((supportPower / totalPower) * 100)));
+        const pctOf = (el) => Math.round((elPower[el] / totalPower) * 100);
+        const scoreRyeong = Math.round((posSupport.ryeong / (supportPower || 1)) * 100);
+        const scoreJi = Math.round((posSupport.ji / (supportPower || 1)) * 100);
+        const scoreSe = Math.max(0, 100 - scoreRyeong - scoreJi);
+        const isDeukRyeong = posSupport.ryeong > 0;
+        const isDeukJi = posSupport.ji > 0;
+        const isDeukSe = posSupport.se > 0;
+        const hasRoot = (el) => pillars.some(p => p.branch >= 0 && JIJANGGAN[p.branch].some(s => s >= 0 && STEMS_EL[s] === el));
+        const isMyRooted = hasRoot(myEl);
         const grandTotal = Object.values(elCount).reduce((a, b) => a + b, 0);
 
         let strengthType = '중화(中和)';
-        let strengthPlain = `득령(${scoreRyeong}/45) + 득지(${scoreJi}/20) + 득세(${scoreSe}/35) = 총 ${strengthScore100}점으로, 비겁·인성과 식상·재관이 균형을 이루는 중화 명식입니다.`;
+        const strengthBase = `일간 편(비겁 ${EL_SHORT[myEl]} + 인성 ${EL_SHORT[resourceEl]}) 세력 ${supportPower.toFixed(1)} / 전체 ${totalPower.toFixed(1)} = ${strengthScore100}점이며, 그중 월지(계절) ${scoreRyeong}% · 일지 ${scoreJi}% · 천간·년지·시지 ${scoreSe}%가 일간을 받쳐 주고 있습니다.`;
+        let strengthPlain = `${strengthBase} 비겁·인성과 식상·재관이 균형을 이루는 중화 명식입니다.`;
         if (strengthScore100 >= 55) {
-          strengthType = '신강(身强)';
-          strengthPlain = `득령(${scoreRyeong}/45) + 득지(${scoreJi}/20) + 득세(${scoreSe}/35) = 총 ${strengthScore100}점(55점 이상)으로 주체성과 자존심이 강하나, 지나치면 독단·고집과 군겁쟁재(재물·육친 충돌)로 흐르기 쉬운 신강 명식입니다.`;
+          strengthType = strengthScore100 >= 85 ? '극신강(極身强)' : '신강(身强)';
+          strengthPlain = `${strengthBase} 일간의 뿌리와 세력이 두터워 주체성과 자존심이 강하나, 지나치면 독단·고집과 군겁쟁재(재물·육친 충돌)로 흐르기 쉬운 신강 명식입니다.`;
         } else if (strengthScore100 <= 44) {
-          strengthType = '신약(身弱)';
-          strengthPlain = `득령(${scoreRyeong}/45) + 득지(${scoreJi}/20) + 득세(${scoreSe}/35) = 총 ${strengthScore100}점(44점 이하)으로 식상·재관에 기운을 많이 빼앗기므로, 체력 소진과 환경 압박을 받기 쉬운 신약 명식입니다.`;
+          strengthType = strengthScore100 <= 15 ? '극신약(極身弱)' : '신약(身弱)';
+          strengthPlain = `${strengthBase} 식상·재관에 기운을 많이 빼앗기므로, 체력 소진과 환경 압박을 받기 쉬운 신약 명식입니다.`;
+        }
+        if (!isMyRooted) {
+          strengthPlain += ` 특히 일간 ${STEMS[dStem]}(${STEMS_KOR[dStem]})은 지지 지장간 어디에도 같은 오행의 뿌리(通根)를 두지 못한 무근(無根) 명식입니다.`;
         }
 
+        /* ── 격국: 월지 지장간의 투간(透干) 우선 원칙 (자평진전) ─────────────────────
+           정기 → 중기 → 초기 순으로 천간(년·월·시)에 투출한 글자를 찾아 격을 세우고,
+           투출한 글자가 없으면 월지 정기(本氣)로 격을 취한다. ─────────────────── */
+        const visibleStems = [
+          { s: yStem, pos: '년간' }, { s: mStem, pos: '월간' }, { s: hStem, pos: '시간' }
+        ].filter(x => x.s >= 0);
+        const JIJANG_POS_NAME = ['초기', '중기', '정기'];
+        const monthHidden = JIJANGGAN[mBranch].map((s, i) => ({ s, i })).filter(x => x.s >= 0)
+          .sort((a, b) => b.i - a.i);
+        let gyeokStemIdx = -1;
+        let gyeokStemPos = '';
+        let gyeokHiddenPos = '정기';
         const monthMainSip = getSipsung(dStem, getBranchMainStem(mBranch));
-        const gyeokgukName = (monthMainSip === '비견' || monthMainSip === '겁재')
-          ? (monthMainSip === '비견' ? '건록격(建祿格)' : '양인격(羊刃格)')
-          : `${monthMainSip}격(${monthMainSip}格)`;
+        const monthIsBigeop = (monthMainSip === '비견' || monthMainSip === '겁재');
+        if (!monthIsBigeop) {
+          for (const h of monthHidden) {
+            const hit = visibleStems.find(v => v.s === h.s);
+            if (!hit) continue;
+            const hitSip = getSipsung(dStem, h.s);
+            if (hitSip === '비견' || hitSip === '겁재') continue;
+            gyeokStemIdx = h.s;
+            gyeokStemPos = hit.pos;
+            gyeokHiddenPos = JIJANG_POS_NAME[h.i];
+            break;
+          }
+        }
+        if (gyeokStemIdx < 0) {
+          gyeokStemIdx = getBranchMainStem(mBranch);
+          gyeokStemPos = '미투간';
+        }
+        const gyeokSip = getSipsung(dStem, gyeokStemIdx);
+        const gyeokgukBase = (gyeokSip === '비견' || gyeokSip === '겁재')
+          ? (gyeokSip === '비견' ? '건록격(建祿格)' : '양인격(羊刃格)')
+          : `${gyeokSip}격(${gyeokSip}格)`;
+
+        /* ── 종격(從格) 판정 (적천수·삼명통회·자평진전) ─────────────────────────────
+           조건: ① 일간이 극신약(10% 내외)이고 지장간에도 뿌리가 없음
+                 ② 특정 십성(식상·재성·관살)이 전체 세력의 28% 이상으로 압도
+                 ③ 천간에 인성이 투출하지 않음 (투출하면 종하지 못함)
+                 ④ 양간 갑목(甲)은 종살하지 않는다 (삼명통회) ────────────────── */
+        const ipPct = {
+          bigeop: pctOf(myEl), inseong: pctOf(resourceEl), siksang: pctOf(outputEl),
+          jaeseong: pctOf(wealthEl), gwanseong: pctOf(officerEl)
+        };
+        const hasInseongVisible = [yStem, mStem, hStem].some(s => s >= 0 && STEMS_EL[s] === resourceEl);
+        let specialGrid = null;
+        if (strengthScore100 <= 15 && !isMyRooted) {
+          const cand = [
+            { key: 'siksang', el: outputEl, name: '종아격(從兒格)', label: '식상' },
+            { key: 'jaeseong', el: wealthEl, name: '종재격(從財格)', label: '재성' },
+            { key: 'gwanseong', el: officerEl, name: '종살격(從殺格)', label: '관살' }
+          ].sort((a, b) => elPower[b.el] - elPower[a.el]);
+          const top = cand[0];
+          const runnerUp = cand[1];
+          const topShare = elPower[top.el] / totalPower;
+          if (topShare >= 0.28 && !hasInseongVisible && !(dStem === 0 && top.key === 'gwanseong')) {
+            const pure = topShare >= 0.42 && (elPower[runnerUp.el] / totalPower) < 0.2;
+            specialGrid = {
+              key: top.key,
+              el: top.el,
+              name: top.name,
+              label: top.label,
+              pct: pctOf(top.el),
+              pure,
+              runnerUpLabel: runnerUp.label,
+              runnerUpPct: pctOf(runnerUp.el)
+            };
+          }
+        }
+        const gyeokgukName = specialGrid ? specialGrid.name : gyeokgukBase;
 
         let eokbuYongsinEl = resourceEl;
         let huisinEl = myEl;
@@ -2450,7 +2564,22 @@
         const pctInseong = Math.round((sipsungGroup['인성(학문·귀인)'] / sipsungSum) * 100);
         const isInseongExcess = (sipsungGroup['인성(학문·귀인)'] >= sipsungGroup['비겁(주체성)']) && (pctInseong >= 30);
 
-        if (strengthScore100 >= 55) {
+        if (specialGrid) {
+          /* 종격(從格): 일간을 살리는 억부가 아니라, 강한 기세를 그대로 따르는 순세(順勢)가 용신이다 */
+          const followEl = specialGrid.el;
+          eokbuYongsinEl = followEl;
+          if (specialGrid.key === 'gwanseong') {
+            huisinEl = wealthEl;
+            gisinEl = outputEl;
+          } else if (specialGrid.key === 'jaeseong') {
+            huisinEl = outputEl;
+            gisinEl = myEl;
+          } else {
+            huisinEl = wealthEl;
+            gisinEl = resourceEl;
+          }
+          eokbuReason = `일간 ${STEMS[dStem]}(${STEMS_KOR[dStem]})의 편 세력이 ${strengthScore100}점이고 지지 지장간에도 뿌리가 없는 극신약 명식이지만, 원국 기세가 ${specialGrid.label}(${EL_SHORT[followEl]}) ${specialGrid.pct}%로 압도하여(2순위 ${specialGrid.runnerUpLabel} ${specialGrid.runnerUpPct}%) 정격의 억부(扶抑)로는 살릴 수 없습니다. 이때는 적천수·삼명통회의 '棄命從${specialGrid.key === 'gwanseong' ? '殺' : (specialGrid.key === 'jaeseong' ? '財' : '兒')}' 원칙대로 압도하는 기세를 거스리지 않고 따르는 <strong>${specialGrid.name}</strong>으로 보아, 용신을 ${specialGrid.label}(${EL_SHORT[followEl]})으로, 희신을 ${specialGrid.key === 'jaeseong' ? `식상(${EL_SHORT[outputEl]})` : `재성(${EL_SHORT[wealthEl]})`}으로 잡습니다. 이때는 일간을 생조하는 인성·비겁을 반기는 통상의 신약 풀이와 정반대이므로, 기신인 ${EL_SHORT[gisinEl]}·${EL_SHORT[resourceEl]} 기운이 겹치는 해를 가장 경계해야 합니다. ${specialGrid.pure ? '기세가 순수한 진종(眞從)에 가깝습니다.' : `다만 ${specialGrid.runnerUpLabel} ${specialGrid.runnerUpPct}%가 섞여 순수하지 못하므로 가종(假從)으로 보아 그 기세가 보강되는 운에서 발복합니다.`}`;
+        } else if (strengthScore100 >= 55) {
           if (isInseongExcess) {
             /* 인다신강(印多身强) — 자평진전 '인다용재(印多用財)' : 재성으로 인성을 제압하고 식상이 재성을 생조 */
             gisinEl = resourceEl;
@@ -2505,7 +2634,7 @@
         }
 
         let yongsinEl = eokbuYongsinEl;
-        if (([5, 6, 7].includes(mBranch) && elRaw.water === 0) || ([11, 0, 1].includes(mBranch) && elRaw.fire === 0)) {
+        if (!specialGrid && (([5, 6, 7].includes(mBranch) && elRaw.water === 0) || ([11, 0, 1].includes(mBranch) && elRaw.fire === 0))) {
           yongsinEl = johuYongsinEl;
           huisinEl = order[(order.indexOf(yongsinEl) + 4) % 5];
         }
@@ -2599,14 +2728,15 @@
 
         const saeunList = [];
         for (let ty = baseNowYear; ty <= baseNowYear + 10; ty++) {
-          saeunList.push(buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl));
+          saeunList.push(buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList));
         }
 
         const coldDiag = buildSupremeColdDiagnostics({
           gender, yStem, yBranch, mStem, mBranch, dStem, dBranch, hStem, hBranch,
           elRaw, elCount, interactions, sinsalList, daeunList, sajuYear,
           myEl, resourceEl, outputEl, wealthEl, officerEl,
-          yongsinEl, huisinEl, johuYongsinEl, gisinEl, strengthScore100, strengthType, gyeokgukName
+          yongsinEl, huisinEl, johuYongsinEl, gisinEl, strengthScore100, strengthType, gyeokgukName,
+          specialGrid
         });
 
         const fullGanjiKor = `${STEMS_KOR[yStem]}${BRANCHES_KOR[yBranch]}년 ${STEMS_KOR[mStem]}${BRANCHES_KOR[mBranch]}월 ${STEMS_KOR[dStem]}${BRANCHES_KOR[dBranch]}일${hStem >= 0 ? ` ${STEMS_KOR[hStem]}${BRANCHES_KOR[hBranch]}시` : ''}`;
@@ -2655,6 +2785,17 @@
           strengthType,
           strengthPlain,
           gyeokgukName,
+          gyeokgukBase,
+          gyeokSip,
+          gyeokStem: gyeokStemIdx,
+          gyeokStemPos,
+          gyeokHiddenPos,
+          specialGrid,
+          elPower,
+          ipPct,
+          totalPower,
+          supportPower,
+          isMyRooted,
           eokbuYongsinEl,
           eokbuReason,
           johuYongsinEl,
@@ -2682,7 +2823,7 @@
       }
     }
 
-    function buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl) {
+    function buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList) {
       const ts = ((ty - 4) % 10 + 10) % 10;
       const tb = ((ty - 4) % 12 + 12) % 12;
       const sSip = getSipsung(dStem, ts);
@@ -2693,6 +2834,28 @@
       const mRels = getBranchRelations(mBranch, tb).map(r => `월지 ${r.label}`);
       const sRels = getStemRelations(dStem, ts).map(r => `일간 ${r.label}`);
       const rels = [...sRels, ...dRels, ...mRels];
+
+      /* ── 대운 × 세운 상호작용 (10년 물줄기와 그 해의 맞물림) ─────────────── */
+      const ageVal = ty - sajuYear + 1;
+      const ageLabel = ageVal >= 1 ? `${ageVal}세` : `출생 ${Math.abs(ageVal - 1)}년 전`;
+      const curDw = (daeunList || []).find(d => ageVal >= d.startAge && ageVal <= d.endAge) || null;
+      let dwNote = '대운 범위 밖(유년)이라 대운과의 맞물림은 보지 않습니다.';
+      let dwSignal = 'none';
+      if (curDw) {
+        const dwStemRels = getStemRelations(curDw.stem, ts).map(r => `대운·세운 천간 ${r.label}`);
+        const dwBranchRels = getBranchRelations(curDw.branch, tb).map(r => `대운·세운 지지 ${r.label}`);
+        const dwHap = [...dwStemRels, ...dwBranchRels].filter(x => x.includes('합'));
+        const dwChung = [...dwStemRels, ...dwBranchRels].filter(x => x.includes('충') || x.includes('형') || x.includes('파'));
+        const dwIsYong = [yongsinEl, huisinEl].includes(STEMS_EL[curDw.stem]) || [yongsinEl, huisinEl].includes(BRANCHES_EL[curDw.branch]);
+        const dwIsGisin = STEMS_EL[curDw.stem] === gisinEl || BRANCHES_EL[curDw.branch] === gisinEl;
+        const parts = [`${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)`];
+        if (dwHap.length) parts.push(`대운-세운 ${dwHap.join(', ')}`);
+        if (dwChung.length) parts.push(`대운-세운 ${dwChung.join(', ')}`);
+        parts.push(dwIsYong ? `대운이 용신·희신(${EL_SHORT[yongsinEl]}·${EL_SHORT[huisinEl]}) 기운을 실어 옴` : (dwIsGisin ? `대운이 기신(${EL_SHORT[gisinEl]}) 기운` : '대운은 중립 기운'));
+        dwNote = parts.join(' · ') + '.';
+        if (dwChung.length && dwIsGisin) dwSignal = 'risk';
+        else if (dwHap.length && dwIsYong) dwSignal = 'boost';
+      }
 
       const hasChung = rels.some(x => x.includes('충'));
       const hasHyeongPa = rels.some(x => x.includes('형') || x.includes('파') || x.includes('해'));
@@ -2756,13 +2919,25 @@
         p4 = `④ 현실 처방: 말수를 줄이고 건강검진 및 기존 서류 점검에 집중하십시오.`;
       }
 
-      const ageVal = ty - sajuYear + 1;
-      const ageLabel = ageVal >= 1 ? `${ageVal}세` : `출생 ${Math.abs(ageVal - 1)}년 전`;
+      /* 대운·세운 맞물림을 근거 문장에 붙이고, 중립 등급은 대운 신호로 한 단계 조정 */
+      if (curDw) {
+        p1 += ` <strong>대운 연동:</strong> ${dwNote}`;
+        if (dwSignal === 'risk' && (grade === '평운 · 보합' || grade === '순항 · 발전')) {
+          grade = '형파 · 주의';
+          badgeCls = 'bg-[#efe2c6] text-[#7c2d12]';
+          p3 = `③ 위험 시기·변수: 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})과 세운이 부딪히고 그 기운이 기신(${EL_SHORT[gisinEl]})에 걸려, 건강·계약·이동에서 마찰이 겹치는 해입니다.`;
+        } else if (dwSignal === 'boost' && grade === '평운 · 보합') {
+          grade = '순항 · 발전';
+          badgeCls = 'bg-[#e8f5e9] text-[#166534]';
+          p2 = '② 현실 전개: 대운과 세운이 합을 이루며 용신·희신이 함께 들어와, 큰 파동 없이 실속과 협조를 얻는 순항의 해입니다.';
+        }
+      }
 
       return {
         year: ty,
         ageVal,
         ageLabel,
+        dwNote,
         stem: ts,
         branch: tb,
         sSip,
@@ -2958,6 +3133,84 @@
      * 7. 전체 화면 렌더링 & 제0부 정통 고전 직설 진단서
      * ============================================================================
      */
+    /**
+     * ============================================================================
+     * 7-B. 일간(日干) 본질 · 십성 배치 · 일지 12운성 성정론
+     * ============================================================================
+     */
+    const DAY_STEM_PROFILE = [
+      { title: '갑목(甲木) · 큰 나무', body: '곧게 뻗어 하늘을 향하는 기상으로 정직·개척·책임을 앞세웁니다. 남 밑에 굽히기보다 스스로 판을 세우려 하고 한번 정한 방향은 잘 꺾지 않습니다. 다만 유연성이 떨어져 큰 고비에서 툭 부러지고, 자기 기준이 강해 남의 말을 흘려듣는 독선이 흠입니다.' },
+      { title: '을목(乙木) · 덩굴·화초', body: '밟혀도 다시 뻗는 끈질긴 생명력과 처세의 유연함이 무기입니다. 모난 곳 없이 사람 사이를 잇고 환경에 맞춰 자신을 바꾸는 재주가 있습니다. 다만 속을 잘 드러내지 않아 우유부단해 보이거나, 약한 자세로 실리를 챙기는 계산이 앞설 수 있습니다.' },
+      { title: '병화(丙火) · 태양', body: '환하게 비추는 태양처럼 열정·표현·리더십이 밝고 시원합니다. 숨기는 것이 없어 신뢰를 얻고 판을 끌어가는 힘이 큽니다. 다만 감정 기복과 과시욕이 앞서면 주변을 태우고 허세로 흐르기 쉬우니 속도를 조절해야 합니다.' },
+      { title: '정화(丁火) · 촛불·등불', body: '은은하지만 오래 타는 불로 섬세한 관찰력과 정서적 배려가 깊습니다. 가까운 사람에게 집중하고 마음을 잘 읽으며 맡은 일을 조용히 끝냅니다. 다만 속내를 감추고 혼자 삭히는 습성이 있어 상처를 오래 품고, 결정을 미루다 때를 놓치는 약점이 있습니다.' },
+      { title: '무토(戊土) · 큰 산', body: '큰 산처럼 듬직하고 신용을 지키며 도맡아 버티는 힘이 있습니다. 통이 크고 포용력이 있어 사람들이 기대게 됩니다. 다만 고집과 느린 판단·체면이 발목을 잡고, 바꾸는 일보다 지키는 일에 익숙해 집니다.' },
+      { title: '기토(己土) · 밭흙', body: '만물을 기르는 밭처럼 꼼꼼하고 현실적이며 뒷바라지에 강합니다. 실속을 잘 챙기고 가족·조직의 살림을 도맡습니다. 다만 속을 좁히면 의심과 계산이 많아지고, 손해 보지 않으려는 소심함이 기회를 놓치게 합니다.' },
+      { title: '경금(庚金) · 도끼·바위', body: '베고 끊는 결단과 의리의 금입니다. 옳고 그름이 분명하고 맺고 끊는 것이 확실해 조직에서 강한 힘을 발휘합니다. 다만 직설과 원칙을 앞세우다 인간관계를 끊거나, 급하게 밀어붙여 일을 그르칠 수 있습니다.' },
+      { title: '신금(辛金) · 보석·칼날', body: '잘 벼려진 보석처럼 정교하고 감각이 예민합니다. 완성도를 중시하고 세부를 놓지 않아 전문성에서 앞섭니다. 다만 예민한 자존심과 날카로운 비판으로 가까운 사람을 다치게 하고, 스스로를 몰아붙이는 완벽주의가 병이 됩니다.' },
+      { title: '임수(壬水) · 큰 강·바다', body: '큰 강물처럼 지혜롭고 스케일이 크며 유연합니다. 돌아갈 길을 스스로 만들어 넓게 사람을 품는 힘이 있습니다. 다만 흘러가는 대로 두다 책임을 미루거나, 넘치는 자신감이 거만으로 비칠 수 있습니다.' },
+      { title: '계수(癸水) · 이슬·빗물', body: '가늘고 맑은 물처럼 섬세하고 지혜로우며 스며들어 일합니다. 남이 말하지 않은 것까지 읽어내는 감각이 있으나, 생각이 많아 스스로에게 상처를 주고 겉으로는 약해 보입니다. 다만 한번 스민 곳에는 오래 남습니다.' }
+    ];
+
+    const SIPSUNG_GROUP_PROFILE = {
+      '비겁(주체성)': '주체성과 자존심, 경쟁·동업의 힘입니다. 내 힘으로 밀고 나가는 추진력이 강한 대신 사람과 재물이 흩어지기 쉬워, 혼자 다 하려는 습성이 손실을 부릅니다.',
+      '식상(표현·재능)': '재능과 말·기술·표현의 힘입니다. 만들고 알리며 돈을 버는 구조라 실력과 성과로 인정을 받습니다. 다만 말이 앞서거나 재능을 믿고 기본을 건너뛰면 구설과 탈이 따릅니다.',
+      '재성(재물·현실)': '현실 감각과 재물·성과를 다루는 힘입니다. 셈이 빠르고 목표가 분명해 실속을 챙기지만, 재물이 넘치면 그것을 지키느라 몸과 마음이 먼저 지칩니다.',
+      '관성(명예·직장)': '책임·규율·명예와 조직의 힘입니다. 맡은 바를 지키고 인정받는 자리에 강하지만, 압박이 지나치면 스스로를 옥죄고 몸의 병으로 드러납니다.',
+      '인성(학문·귀인)': '배움·사고·보호와 윗사람의 힘입니다. 생각이 깊고 배경 지식이 탄탄해 오래 쌓는 일에 강하지만, 생각만 늘고 실행이 늦어지거나 누군가에게 기대는 습성이 흠입니다.'
+    };
+
+    const UNSEONG_TRAIT = {
+      '장생': '태어나 자라나는 자리로 사람을 끌고 이끄는 기품이 있습니다',
+      '목욕': '몸을 씻는 자리로 감각과 인기가 많으나 안팎의 풍파가 잦습니다',
+      '관대': '관을 쓰고 예를 갖추는 자리로 품위와 인망이 두텁습니다',
+      '건록': '녹을 받아 먹는 자리로 자수성가와 자립의 힘이 강합니다',
+      '제왕': '기운이 절정에 이른 자리로 앞장서 맡는 힘이 세나 충돌도 큽니다',
+      '쇠': '기운이 꺾여 가는 자리로 결실보다 정비와 절제가 맞습니다',
+      '병': '안으로 곪는 자리로 배려가 깊으나 건강·관계의 신경 쓰임이 많습니다',
+      '사': '기운이 끊긴 자리로 옛 것을 지키고 마무리하는 데 강합니다',
+      '묘': '안에 모아 감추는 자리로 보관·정리·재산 관리에 밝습니다',
+      '절': '기운이 끊어져 다시 잇는 자리로 단절과 재출발이 반복됩니다',
+      '태': '새 기운이 잉태되는 자리로 사람을 받아들이고 새로 시작합니다',
+      '양': '뱃속에서 자라는 자리로 보살핌을 받으며 천천히 자랍니다'
+    };
+
+    function renderIlganTrait(a) {
+      const host = document.getElementById('ilganTraitBox');
+      if (!host) return;
+      const prof = DAY_STEM_PROFILE[a.dStem];
+      const groupDefs = [
+        { label: '비겁(주체성)', pct: a.ipPct.bigeop },
+        { label: '식상(표현·재능)', pct: a.ipPct.siksang },
+        { label: '재성(재물·현실)', pct: a.ipPct.jaeseong },
+        { label: '관성(명예·직장)', pct: a.ipPct.gwanseong },
+        { label: '인성(학문·귀인)', pct: a.ipPct.inseong }
+      ].sort((x, y) => y.pct - x.pct);
+      const top = groupDefs[0];
+      const second = groupDefs[1];
+      const shortOf = (lbl) => lbl.split('(')[0];
+      const iljiSip = a.dBranch >= 0 ? getSipsung(a.dStem, getBranchMainStem(a.dBranch)) : '';
+      const hiddenSip = a.dBranch >= 0
+        ? JIJANGGAN[a.dBranch].filter(x => x >= 0).map(x => `${STEMS[x]}(${getSipsung(a.dStem, x)})`).join('·')
+        : '';
+      host.innerHTML = `
+        <div class="p-3 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] mb-2">
+          <div class="font-black text-[#7c2d12] mb-1">${prof.title}</div>
+          <p>${prof.body}</p>
+        </div>
+        <p class="mb-1.5"><strong>십성 배치(월령 가중 세력비):</strong> ${groupDefs.map(e => `${shortOf(e.label)} <strong>${e.pct}%</strong>`).join(' · ')}
+          → <strong>${shortOf(top.label)}</strong>이 가장 강한 명식입니다. ${SIPSUNG_GROUP_PROFILE[top.label] || ''}
+          두 번째인 <strong>${shortOf(second.label)}</strong>(${second.pct}%) 기운이 함께 작용합니다.</p>
+        <p class="mb-1.5"><strong>일주·일지:</strong> ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주 — 일지 ${BRANCHES_KOR[a.dBranch]}(${BRANCHES_FULL[a.dBranch]})의 본기는 ${iljiSip}, 지장간은 ${hiddenSip}이며 12운성은 <strong>${getUnseong(a.dStem, a.dBranch)}</strong>입니다. ${UNSEONG_TRAIT[getUnseong(a.dStem, a.dBranch)] || ''}.</p>
+        <p><strong>종합 성정:</strong> ${a.strengthScore100 >= 55
+          ? '기운이 두터워 스스로 밀고 나가는 힘이 세니, 남의 말을 듣고 속도를 줄이는 것이 평생의 숙제입니다.'
+          : (a.strengthScore100 <= 44
+            ? '기운이 얇아 혼자 다 짊어지면 먼저 지치므로, 사람과 제도·조직의 힘을 빌릴 때 크게 풀립니다.'
+            : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}과 기신 ${EL_SHORT[a.gisinEl]}의 흐름을 살펴 해마다 속도를 정하십시오.`}
+        </p>
+        <p class="text-[11px] text-[#57534e] font-bold mt-1.5">※ 일간 성정(性情)은 자평진전·적천수의 십간론을, 십성 배치는 월령 가중 세력비를 기준으로 판독했습니다.</p>
+      `;
+    }
+
     function renderAllSections() {
       const a = currentAnalysis;
       document.getElementById('resultArea').classList.remove('hidden');
@@ -3070,14 +3323,16 @@
       `;
 
       document.getElementById('resDeukScoreText').innerHTML = `
-        • <strong>적천수 100점 정량 판정:</strong> 득령 <strong>${a.scoreRyeong}/45점</strong> · 득지 <strong>${a.scoreJi}/20점</strong> · 득세 <strong>${a.scoreSe}/35점</strong> → 합계 <strong>${a.strengthScore100}점 (${a.strengthType})</strong> (${a.strengthPlain})<br/>
+        • <strong>적천수 100점 정량 판정:</strong> 월지(계절) <strong>${a.scoreRyeong}%</strong> · 일지 <strong>${a.scoreJi}%</strong> · 천간·년지·시지 <strong>${a.scoreSe}%</strong> → 일간 편 세력 <strong>${a.strengthScore100}점 (${a.strengthType})</strong> (${a.strengthPlain})<br/>
+        • <strong>격국 산출:</strong> 월지 ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})의 ${a.gyeokHiddenPos} ${STEMS[a.gyeokStem]}(${a.gyeokSip})${a.gyeokStemPos === '미투간' ? '이 천간에 투출하지 않아 본기로 취격' : `이 ${a.gyeokStemPos}에 투출하여 취격`} → <strong>${a.gyeokgukBase}</strong>, 최종 격국은 <strong>${a.gyeokgukName}</strong>입니다.<br/>
         • <strong>궁통보감 조후 판정:</strong> ${a.johuSeasonDesc}<br/>
-        • <strong>억부용신 산출:</strong> ${a.eokbuReason || `신강·신약 ${a.strengthScore100}점 기준으로 억부용신 <strong>${EL_NAME[a.eokbuYongsinEl]}</strong>을 잡았습니다.`}
+        • <strong>용신 산출:</strong> ${a.eokbuReason || `신강·신약 ${a.strengthScore100}점 기준으로 억부용신 <strong>${EL_NAME[a.eokbuYongsinEl]}</strong>을 잡았습니다.`}
+        ${a.specialGrid ? `<br/>• <strong>특수격:</strong> ${a.specialGrid.name} — ${a.specialGrid.label} ${a.specialGrid.pct}%가 원국을 압도하고 일간 ${STEMS[a.dStem]}(은)은 지장간에도 뿌리가 없어, 일간을 돕는 정격 억부를 버리고 그 기세를 따릅니다.` : ''}
       `;
 
       const elOrder = ['wood', 'fire', 'earth', 'metal', 'water'];
       document.getElementById('ohengBars').innerHTML = elOrder.map(el => {
-        const pct = Math.min(100, Math.round((a.elCount[el] / a.grandTotal) * 100));
+        const pct = Math.min(100, Math.round((a.elPower[el] / a.totalPower) * 100));
         return `
           <div class="flex items-center gap-2.5 text-xs sm:text-sm font-extrabold">
             <div class="w-24 shrink-0 text-[#1c1917]">${EL_NAME[el]}</div>
@@ -3089,9 +3344,15 @@
         `;
       }).join('');
 
-      document.getElementById('sipsungBars').innerHTML = Object.entries(a.sipsungGroup).map(([label, val]) => {
-        const sipTotal = Object.values(a.sipsungGroup).reduce((x, y) => x + y, 0) || 1;
-        const pct = Math.min(100, Math.round((val / sipTotal) * 100));
+      document.getElementById('sipsungBars').innerHTML = Object.keys(a.sipsungGroup).map((label) => {
+        const keyMap = {
+          '비겁(주체성)': a.ipPct.bigeop,
+          '식상(표현·재능)': a.ipPct.siksang,
+          '재성(재물·현실)': a.ipPct.jaeseong,
+          '관성(명예·직장)': a.ipPct.gwanseong,
+          '인성(학문·귀인)': a.ipPct.inseong
+        };
+        const pct = Math.min(100, keyMap[label] || 0);
         return `
           <div class="flex items-center gap-2.5 text-xs sm:text-sm font-extrabold">
             <div class="w-28 shrink-0 text-[#1c1917]">${label}</div>
@@ -3111,6 +3372,7 @@
         `<strong>💡 약신(藥神) 처방:</strong> 원국의 병증을 다스리는 핵심 약신은 <strong>${EL_NAME[a.yongsinEl]}</strong>(<strong>${EL_COLOR_ADVICE[a.yongsinEl]}</strong>)이며, 기신인 <strong>${EL_NAME[a.gisinEl]}</strong>이 겹치는 해에는 모든 확장과 이동을 멈추고 방어에 집중해야 합니다.`;
 
       renderCoreBlueprint(a);
+      renderIlganTrait(a);
       renderHolisticTimeFlow(a);
       renderCharacterSection(a);
       renderAuspiciousCalendar(a, calViewYear, calViewMonth);
@@ -3182,7 +3444,7 @@
       const reports = {
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
-          p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점(${a.strengthType})</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국 최다 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elCount[strongest] / a.grandTotal * 100)}%)</strong>, 최약 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elCount[weakest] / a.grandTotal * 100)}%)</strong>입니다. ${a.eokbuReason || ''}`,
+          p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국 최다 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elPower[strongest] / a.totalPower * 100)}%)</strong>, 최약 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elPower[weakest] / a.totalPower * 100)}%)</strong>입니다. ${a.eokbuReason || ''}`,
           p2: `${a.strengthPlain} ${cd.hanhanDetail} 평생 순탄하게 남의 덕을 보며 편히 가는 사주가 아니라, 본인의 고집과 책임감으로 파도를 맞서며 육친·건강의 풍파를 스스로 감당해야 하는 굴곡진 명식입니다.`,
           p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도는 <strong>[${dangerYearStr}]</strong>입니다. 원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다. 현재 <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 기운의 정비가 시급한 시기입니다.`,
           p4: `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>과 조후 보약 <strong>${EL_NAME[a.johuYongsinEl]}</strong>을 생활 속에 보충하십시오. 무리한 사업 확장, 보증, 과로를 즉각 중단하고 <strong>건강 보존과 현금성 안전 자산 확보</strong>에만 집중해야 말년의 화액을 막을 수 있습니다.`
@@ -4134,18 +4396,19 @@
       const jung = ((daysInBirthMonth + wolgeonSoo) % 6) || 6;
 
       const birthDay = Math.min(lunar.day, daysInBirthMonth);
+      const birthDayNum = lunar.day;   /* 하괘 생일수는 음력 생일 그대로(초하루 1 ~ 30일 30) */
       let dp = { stem: 0, branch: 0 };
       if (monthInfo) {
         const bd = tjAddDays(monthInfo.start.y, monthInfo.start.m, monthInfo.start.d, birthDay - 1);
         dp = getDayPillar(bd.y, bd.m, bd.d);
       }
       const iljinSoo = (TJ_STEM_SOO[dp.stem] + TJ_TAESE_ADD[dp.branch]) - 2;
-      const ha = ((birthDay + iljinSoo) % 3) || 3;
+      const ha = ((birthDayNum + iljinSoo) % 3) || 3;
 
       return {
         code: `${sang}${jung}${ha}`,
         sang, jung, ha, koreanAge, taeseSoo, wolgeonSoo, iljinSoo,
-        daysInBirthMonth, birthDay, yearStem: yStemT, yearBranch: yBranchT,
+        daysInBirthMonth, birthDay, birthDayNum, yearStem: yStemT, yearBranch: yBranchT,
         wolStem, wolBranch, dayStem: dp.stem, dayBranch: dp.branch
       };
     }
