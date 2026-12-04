@@ -2295,11 +2295,11 @@
         const yearIsGisin = (yearBranchEl === gisinEl) || (STEMS_EL[ys] === gisinEl);
         const isChungYear = [...yrRelD, ...yrRelM, ...yrRelY].some(r => r.type === '충');
 
-        /* 일지·월지 충은 위험 점수 4.5 이상만, 년지(가족·초년 자리)만 충하는 해는
+        /* 일지·월지 정면 충(위험 점수 4.0 이상)과 년지(가족·초년 자리)만 충하는 해는
            점수가 낮아도 충년 목록에 포함해 최근 중요 연도가 빠지지 않게 한다. */
         const yearJiOnlyChung = yrRelY.some(r => r.type === '충');
-        if (riskScore >= 4.5 || yearJiOnlyChung) {
-          const lowRisk = riskScore < 4.5;
+        if (riskScore >= 4.0 || yearJiOnlyChung) {
+          const lowRisk = riskScore < 4.0;
           lifeDangerYears.push({
             year: y,
             age,
@@ -3355,7 +3355,7 @@
           ? '기운이 두터워 스스로 밀고 나가는 힘이 세니, 남의 말을 듣고 속도를 줄이는 것이 평생의 숙제입니다.'
           : (a.strengthScore100 <= 44
             ? '기운이 얇아 혼자 다 짊어지면 먼저 지치므로, 사람과 제도·조직의 힘을 빌릴 때 크게 풀립니다.'
-            : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}과 기신 ${EL_SHORT[a.gisinEl]}의 흐름을 살펴 해마다 속도를 정하십시오.`}
+            : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}${elJosa(a.yongsinEl, 'conj')} 기신 ${EL_SHORT[a.gisinEl]}${elJosa(a.gisinEl, 'conj')} 흐름을 살펴 해마다 속도를 정하십시오.`}
         </p>
         <p class="text-[11px] text-[#57534e] font-bold mt-1.5">※ 일간 성정(性情)은 자평진전·적천수의 십간론을, 십성 배치는 월령 가중 세력비를 기준으로 판독했습니다.</p>
       `;
