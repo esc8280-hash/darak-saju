@@ -1381,6 +1381,15 @@
       water: '수(水)'
     };
 
+    /* 한글 받침에 따라 '로/으로'를 고른다 (한자 병기 괄호는 무시) */
+    function roJosa(label) {
+      const core = String(label || '').replace(/\([^)]*\)/g, '').trim();
+      const ch = core.slice(-1);
+      const code = ch.charCodeAt(0);
+      if (!(code >= 0xAC00 && code <= 0xD7A3)) return '으로';
+      return ((code - 0xAC00) % 28) ? '으로' : '로';
+    }
+
     /* 오행 이름(예: '화(火 · 불)') 뒤에 붙는 조사를 받침에 맞춰 고른다 */
     function elJosa(el, kind) {
       const hasBatchim = { wood: true, fire: false, earth: false, metal: true, water: false }[el];
@@ -2041,7 +2050,7 @@
         hanhanTitle = hasJaohChung
           ? '화염토조(火炎土燥) · 자오수화상전(子午水火相戰) 명식'
           : '화염토조(火炎土燥) · 진액 고갈 및 심혈관 과열 명식';
-        hanhanDetail = `${isSummerHot ? `여름철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 치열한 화기(火氣)` : `원국의 화(火) ${elRaw.fire}자와 토(土) ${elRaw.earth}자가 서로 힘을 보태는 화토(火土) 과열이`} 원국의 수분(水)을 말려버리는 <strong>화염토조(火炎土燥)</strong> 구조입니다. ${hasJaohChung ? '특히 일지 자수(子水)와 월지 오화(午火)가 정면으로 부딪히는 <strong>자오충(子午沖 · 수화상전)</strong>이 걸려 정신적 중압감과 문서·신변 파동이 극심합니다.' : '몸 안의 진액이 고갈되고 열기가 상부로 치솟아 신경계와 혈관이 쉽게 과열됩니다.'}`;
+        hanhanDetail = `${isSummerHot ? `여름철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 치열한 화기(火氣)가` : `원국의 화(火) ${elRaw.fire}자와 토(土) ${elRaw.earth}자가 서로 힘을 보태는 화토(火土) 과열이`} 원국의 수분(水)을 말려버리는 <strong>화염토조(火炎土燥)</strong> 구조입니다. ${hasJaohChung ? '특히 일지 자수(子水)와 월지 오화(午火)가 정면으로 부딪히는 <strong>자오충(子午沖 · 수화상전)</strong>이 걸려 정신적 중압감과 문서·신변 파동이 극심합니다.' : '몸 안의 진액이 고갈되고 열기가 상부로 치솟아 신경계와 혈관이 쉽게 과열됩니다.'}`;
         organWarning = `<strong>심혈관·고혈압·뇌혈관 순환 장애 및 신장·방광 진액 고갈, 폐·대장 열성 염증</strong>을 가장 주의해야 하며, 화·토 세운에는 급성 질환이나 수술수를 경계해야 합니다.`;
       } else if (isWinterCold || (elRaw.water >= 3 && elRaw.fire <= 1)) {
         const waterHeavy = (elRaw.water >= 2);
@@ -3073,7 +3082,7 @@
             : (prevGrade === '합덕 · 길운' ? '합덕 · 건강 유의' : '순항 · 건강 유의');
           badgeCls = 'bg-[#fff8e1] text-[#8d6e00]';
           const balanceReasons = [];
-          if (dwWonHarsh.length) balanceReasons.push(`현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${dwWonHarsh.map(r => r.label).join('·')}으로 부딪히는 흐름`);
+          if (dwWonHarsh.length) balanceReasons.push(`현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${dwWonHarsh.map(r => r.label).join('·')}${roJosa(dwWonHarsh[dwWonHarsh.length - 1].label)} 부딪히는 흐름`);
           else if (dwGisinLoad) balanceReasons.push(`대운이 기신(${EL_SHORT[gisinEl]}) 기운을 실은 흐름`);
           if (heavyWon && wonRisk.signals.length) balanceReasons.push(wonRisk.signals.join('·'));
           cautionNote = `<br/><strong>⚖️ 균형 안내:</strong> ${balanceReasons.join(', ') || '원국의 주의점'}이 함께 있는 해입니다. 세운 자체는 ${prevGrade.includes('합덕') ? '합덕의 기운이 들어오는' : '순조롭게 열리는'} 편이지만, <strong>기운이 열리더라도 원국과 대운 흐름상 무리한 확장보다 건강·안정 관리가 최우선</strong>입니다. 큰 결정은 서두르지 말고 몸과 가정을 먼저 살피십시오.`;
@@ -3355,7 +3364,7 @@
           ? '기운이 두터워 스스로 밀고 나가는 힘이 세니, 남의 말을 듣고 속도를 줄이는 것이 평생의 숙제입니다.'
           : (a.strengthScore100 <= 44
             ? '기운이 얇아 혼자 다 짊어지면 먼저 지치므로, 사람과 제도·조직의 힘을 빌릴 때 크게 풀립니다.'
-            : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}${elJosa(a.yongsinEl, 'conj')} 기신 ${EL_SHORT[a.gisinEl]}${elJosa(a.gisinEl, 'conj')} 흐름을 살펴 해마다 속도를 정하십시오.`}
+            : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}${elJosa(a.yongsinEl, 'conj')} 기신 ${EL_SHORT[a.gisinEl]}의 흐름을 살펴 해마다 속도를 정하십시오.`}
         </p>
         <p class="text-[11px] text-[#57534e] font-bold mt-1.5">※ 일간 성정(性情)은 자평진전·적천수의 십간론을, 십성 배치는 월령 가중 세력비를 기준으로 판독했습니다.</p>
       `;
@@ -3751,7 +3760,7 @@
       const guardActive = curDwWarnRels.length > 0 || !!(a.wonRisk && a.wonRisk.heavy);
       const guardHtml = guardActive
         ? `<p class="text-xs sm:text-sm text-[#78350f] font-bold leading-relaxed mt-2 p-2.5 rounded-xl bg-[#fff8e1] border border-[#e0b752]">
-             <strong>⚖️ 균형 안내:</strong> ${curDwWarnRels.length ? `현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${curDwWarnRels.map(r => r.label).join('·')}으로 부딪히는 흐름` : `원국의 ${(a.wonRisk && a.wonRisk.signals.length) ? a.wonRisk.signals.join('·') : '주의점'}`}이 함께 있습니다. 올해·내년의 좋은 기운이 열리더라도 <strong>무리한 확장보다 건강·안정 관리가 최우선</strong>이며, 큰 결정은 가족·전문가와 천천히 상의하십시오.
+             <strong>⚖️ 균형 안내:</strong> ${curDwWarnRels.length ? `현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${curDwWarnRels.map(r => r.label).join('·')}${roJosa(curDwWarnRels[curDwWarnRels.length - 1].label)} 부딪히는 흐름` : `원국의 ${(a.wonRisk && a.wonRisk.signals.length) ? a.wonRisk.signals.join('·') : '주의점'}`}이 함께 있습니다. 올해·내년의 좋은 기운이 열리더라도 <strong>무리한 확장보다 건강·안정 관리가 최우선</strong>이며, 큰 결정은 가족·전문가와 천천히 상의하십시오.
            </p>`
         : '';
 
