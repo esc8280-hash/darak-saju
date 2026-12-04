@@ -376,10 +376,10 @@
               <strong class="text-[#1c1917]">🌟 1. 총운 · 청운도사(靑雲道士):</strong> 격국 성패, 100점 정량 신강·신약, 한난조습 병약 및 일생 충형 위험 연도
             </div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]">
-              <strong class="text-[#1c1917]">💰 2. 재물운 · 금화선생(金花先生):</strong> 재성 유무·편재고립·군겁쟁재(비겁탈재) 판독을 통한 축적 vs 파재 경계
+              <strong class="text-[#1c1917]">💰 2. 재물운 · 금화선생(金花先生):</strong> 재성 유무·편재고립·군겁쟁재(비겁탈재) 판독을 통한 축적 vs 지출 관리
             </div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]">
-              <strong class="text-[#1c1917]">🤝 3. 대인관계운 · 화담선생(花潭先生):</strong> 비겁·관살·인사형·원진 판독을 통한 인덕 유무와 내부 배신·구설 경계
+              <strong class="text-[#1c1917]">🤝 3. 대인관계운 · 화담선생(花潭先生):</strong> 비겁·관살·인사형·원진 판독을 통한 인덕 유무와 구설·서운함 관리
             </div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]">
               <strong class="text-[#1c1917]">🌿 4. 건강운 · 백련선생(白蓮先生):</strong> 수토혼탁·조토매금·화염토조·화다목분 등 오행 상극에 따른 장부 기혈 응결(적취) 진단
@@ -388,7 +388,7 @@
               <strong class="text-[#1c1917]">👶 5. 자녀운 · 칠성할매(七星할매):</strong> 남명(관살)·여명(식상) 성별 공식, 도식(편인극식), 시주 자식궁 충형·공망 냉철 판독
             </div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]">
-              <strong class="text-[#1c1917]">💞 6. 배우자운 · 연홍선생(蓮紅先生):</strong> 일지(배우자궁) 자오충·축오원진·공망과 재관 혼잡에 따른 해로 vs 갈등·이별수 직설 분석
+              <strong class="text-[#1c1917]">💞 6. 배우자운 · 연홍선생(蓮紅先生):</strong> 일지(배우자궁) 자오충·축오원진·공망과 재관 혼잡에 따른 해로 vs 양보·소통 필요성 분석
             </div>
             <div class="sm:col-span-2 p-2.5 rounded-xl bg-white border border-[#e3d7c3]">
               <strong class="text-[#1c1917]">🧭 7. 행동운 · 천기진인(天機眞人):</strong> 백호·양인·역마·금목상전·진술충·인신충 기반 <strong>차량·금속 사고수(교통사고·낙상) 위험 시기 및 길방위</strong>
@@ -400,6 +400,14 @@
         <div class="mt-2.5 p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee] border border-[#b45309]/60 text-xs sm:text-sm leading-relaxed">
           <span class="font-black text-[#fbe7a1]">🔮 제4부 · 토정비결 144괘 신수</span>
           <span class="opacity-95"> — 올해·내년 144괘 풀이, 삼재·아홉수, 귀인·조심할 띠, 오늘의 맞춤 행운 처방까지 함께 봅니다.</span>
+        </div>
+
+        <!-- 참고용 성격·전문가 상담 안내 -->
+        <div class="mt-2.5 p-3 rounded-2xl bg-[#fff8e1] border border-[#e0b752] text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+          <span class="font-black text-[#78350f]">📌 꼭 함께 읽어 주세요</span>
+          — 이 사이트의 풀이는 자평진전·궁통보감·적천수 등 정통 만세력 이론에 기반한 <strong>참고용 감정</strong>입니다.
+          건강 진단과 치료, 수술·투자·계약 같은 중대한 결정은 반드시 의사·전문가·가족과 상의하시고, 마음의 여유를 위한 참고 자료로만 활용해 주십시오.
+          출생 시간을 모르시면 <strong>시간 미상(삼주 기준)</strong>으로 풀이되며, 말년·자녀운 등 세부 내용은 실제 출생 시간에 따라 달라질 수 있습니다.
         </div>
       </section>
 
@@ -523,6 +531,11 @@
       <!-- 2. 감정 결과 영역 -->
       <div id="resultArea" class="hidden space-y-5">
 
+        <!-- [0] 시간 미상(삼주 기준) 안내 -->
+        <div id="timeUnknownNotice" class="hidden p-3.5 sm:p-4 rounded-2xl bg-[#fff8e1] border-2 border-[#e0b752] text-xs sm:text-sm font-bold text-[#78350f] leading-relaxed">
+          ⏳ <strong>시간 미상(삼주 기준) 분석입니다.</strong> 출생 시간을 모르시므로 시주(자녀궁·말년궁)를 제외한 년·월·일 세 기둥으로 풀이했습니다. 실제 출생 시간에 따라 <strong>말년운·자녀운과 세부 운세가 달라질 수 있으니</strong> 참고로 보시기 바랍니다.
+        </div>
+
         <!-- [A] 사주 원국표 · 합충형파해 · 신살 · 억부/조후 용신 -->
         <section class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
           <div class="flex flex-wrap items-start justify-between gap-2 pb-3 mb-4 border-b-2 border-[#efe2c6]">
@@ -585,7 +598,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
             <div>
               <span class="text-xs font-extrabold text-[#7c2d12]">제0부 · 자평진전 · 궁통보감 · 적천수 원국 실데이터 판독</span>
-              <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">📜 원국 핵심 병증(病症) · 육친 손상 · 일생 충형 시기 직설 총평</h2>
+              <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">📜 원국 핵심 병증(病症) · 육친 인연 · 일생 충형 시기 직설 총평</h2>
             </div>
             <span class="text-xs font-black px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">✓ 무가감 직설 판독</span>
           </div>
@@ -751,6 +764,7 @@
             <div>
               <h3 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">🔮 제4부 · 토정비결 144괘 신수</h3>
               <p class="text-[11px] sm:text-xs text-[#57534e] font-bold mt-0.5">음력 생년월일만으로 뽑는 정통 3·6·8 조견표 · 올해·내년 신수와 달별 흐름</p>
+              <p class="text-[11px] sm:text-xs text-[#78350f] font-bold mt-1">※ 음력 생년월일 기준의 <strong>전통 한 해 참고 풀이</strong>입니다. 개인의 건강·대운 흐름은 제0부·제1부와 함께 보시기 바랍니다.</p>
             </div>
             <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-[#102a2e] text-[#fbe7a1]">多樂 神數</span>
           </div>
@@ -1064,7 +1078,7 @@
       daein: {
         key: 'daein',
         tabLabel: '🤝 3. 대인관계운',
-        domainTitle: '제3분야 · 대인관계운 (인덕 유무 · 인사형/원진 · 배신·송사 경계)',
+        domainTitle: '제3분야 · 대인관계운 (인덕 유무 · 인사형/원진 · 구설·서운함 관리)',
         name: '화담선생 (花潭先生)',
         role: '50대 통찰력 깊은 · 인간관계·처세술·시비 판독가',
         greeting: (u, a) => `${u}님, 사람 복이 있는지 없는지는 월주(<strong>${STEMS_KOR[a.mStem]}${BRANCHES_KOR[a.mBranch]}</strong>)와 원국의 <strong>비겁·인성 배치 및 형·충·파·해·원진</strong>이 정확히 말해줍니다. 베풀고도 뒤통수를 맞는 사주인지, 귀인의 덕을 보는 사주인지 솔직하게 말씀드리겠습니다.`,
@@ -1186,7 +1200,7 @@
         domainTitle: '제6분야 · 배우자운 (일지 배우자궁 충형·공망 · 재관 혼잡 직설 분석)',
         name: '연홍선생 (蓮紅先生)',
         role: '40대 냉철하고 세련된 · 배우자궁·부부 갈등·해로 판독가',
-        greeting: (u, a) => `${u}님, 부부 인연은 사주 <strong>일지 배우자궁(${BRANCHES[a.dBranch]} · ${BRANCHES_FULL[a.dBranch]})</strong>과 <strong>배우자별(${a.gender === 'M' ? '재성' : '관성'})</strong>의 생극제화에 그대로 찍혀 있습니다. 해로할 명식인지, 아니면 일지 충형·공망으로 각방·이별·근심을 겪는 명식인지 직설적으로 풀어드리겠습니다.`,
+        greeting: (u, a) => `${u}님, 부부 인연은 사주 <strong>일지 배우자궁(${BRANCHES[a.dBranch]} · ${BRANCHES_FULL[a.dBranch]})</strong>과 <strong>배우자별(${a.gender === 'M' ? '재성' : '관성'})</strong>의 생극제화에 그대로 나타납니다. 해로하는 흐름인지, 일지의 충형·공망으로 부부 사이에 마음 쓰임이 생기는 흐름인지 차분히 풀어드리겠습니다.`,
         svg: `<svg viewBox="0 0 120 120" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl border-2 border-[#d97706] shadow-md shrink-0">
           <defs>
             <radialGradient id="studioBae" cx="50%" cy="35%" r="68%">
@@ -2074,7 +2088,7 @@
         childWeakSignals.push('관살혼잡');
       }
       if (isChildStarZeroOrWeak) {
-        childEvidenceList.push(`삼주 천간·지지 본기에 자식성(${gender === 'M' ? '관살' : '식상'})이 투출하지 못해 자식 인연과 덕이 박약함`);
+        childEvidenceList.push(`삼주 천간·지지 본기에 자식성(${gender === 'M' ? '관살' : '식상'})이 투출하지 못해 자녀와의 정서적 거리가 생기기 쉬움`);
         childWeakSignals.push('자식성 부재');
       }
       if (isChildStarExcessDrain) {
@@ -2095,14 +2109,14 @@
 
       let childRealityText = '';
       if (childWeakSignals.length >= 2) {
-        childVerdictBadge = isTimeUnknown ? '자식덕 박약 · 부모 소모형 (시주 미상)' : '자식덕 박약 · 부모 소모형';
-        childRealityText = `${isTimeUnknown ? '출생시간이 밝혀지지 않아 시주(자식궁)의 충형·공망은 판정에서 제외하고, 년·월·일 삼주만으로 ' : '명리학 육친 공식으로 '}냉정히 판독할 때, 귀하의 명식은 <strong>자식에게서 경제적·정서적 덕(孝)을 기대하기 어려운 구조</strong>입니다. 오히려 자식이 있더라도 부모와 가치관·성향이 어긋나 대화가 단절되거나, 자식의 진로·경제·가정 문제로 부모가 말년까지 속을 끓이고 뒷바라지(재물·기력 소모)를 해야 하는 <strong>‘부모 헌신·자식 근심형’</strong>의 전개가 강하게 나타납니다. 자식에게 기대를 걸수록 실망과 마음의 병만 깊어지므로, 일찌감치 부모 자신의 노후 자금과 건강을 철저히 분리해 지키셔야 합니다.${isTimeUnknown ? ' (시주가 확인되면 자식궁의 충형·공망 여부에 따라 판독이 달라질 수 있습니다.)' : ''}`;
+        childVerdictBadge = isTimeUnknown ? '자녀 인연 · 각자 삶을 존중하는 형 (시주 미상)' : '자녀 인연 · 각자 삶을 존중하는 형';
+        childRealityText = `${isTimeUnknown ? '출생시간이 밝혀지지 않아 시주(자식궁)의 충형·공망은 판정에서 제외하고, 년·월·일 삼주만으로 ' : '명리학 육친 공식으로 '}살펴보면, 이 명식은 자녀와의 인연이 <strong>서로의 삶을 존중하는 거리에서 한결 편안해지는 구조</strong>입니다. 자녀에 대한 기대와 간섭이 커질수록 서로의 방식이 부딪히기 쉬우므로, 자녀의 진로·경제·가정 문제는 자녀의 몫으로 두고 조언이 필요할 때만 힘을 보태는 편이 좋습니다. 부모 자신의 노후 자금과 건강을 자녀의 일과 미리 분리해 두시면 오히려 관계가 가벼워지고 정이 오래갑니다.${isTimeUnknown ? ' (시주가 확인되면 자식궁의 충형·공망 여부에 따라 판독이 보완됩니다.)' : ''}`;
       } else if (childWeakSignals.length === 1) {
-        childVerdictBadge = isTimeUnknown ? '자식 인연 굴곡 · 분리형 (시주 미상)' : '자식 인연 굴곡 · 분리형';
-        childRealityText = `${isTimeUnknown ? '시주(자식궁) 미상이므로 시주 충형·공망으로 단정하지 않고, 삼주에서 확인되는 자식성 구조만 본 결과 ' : ''}자식성(식상·관살)이 원국에 자리하고는 있으나 <strong>[${childWeakSignals.join(', ')}]</strong>이라는 흠이 하나 걸려 있습니다. 자식과의 인연이 끊기는 것은 아니나 잔소리·간섭·경제적 기대가 부딪히면 관계가 틀어지고, 자식이 멀리 떨어져 사는 <strong>분리형</strong>으로 흐르기 쉽습니다. 부모가 먼저 기대를 접고 각자의 생활을 인정할 때 도리어 정이 남습니다.`;
+        childVerdictBadge = isTimeUnknown ? '자녀 인연 · 거리 두고 배려하는 형 (시주 미상)' : '자녀 인연 · 거리 두고 배려하는 형';
+        childRealityText = `${isTimeUnknown ? '시주(자식궁) 미상이므로 시주 충형·공망으로 단정하지 않고, 삼주에서 확인되는 자식성 구조만 본 결과 ' : ''}자식성(식상·관살)이 원국에 자리하고는 있으나 <strong>[${childWeakSignals.join(', ')}]</strong>이라는 흠이 하나 걸려 있습니다. 자녀와의 인연이 끊기는 것은 아니나, 잔소리·간섭·경제적 기대가 부딪히면 서로 마음이 상하기 쉽고 자녀가 멀리서 제 삶을 꾸리는 형태로 흐르기 쉽습니다. 부모가 먼저 자녀의 생활을 인정하고 적당한 거리를 두면 도리어 정이 깊어집니다.`;
       } else {
-        childVerdictBadge = isTimeUnknown ? '자식 인연 · 각자 도생형 (시주 미상)' : '자식 인연 · 각자 도생형';
-        childRealityText = `${isTimeUnknown ? '시주(자식궁) 미상이므로 시주 충형·공망은 판정에서 제외하고, 년·월·일 삼주만으로 보면 ' : '원국에서 '}자식성(${gender === 'M' ? '관살·식상' : '식상'})이 큰 파극 없이 자리를 지키고 있습니다. 다만 현대 명리학적으로 부모 곁에 붙어 효도하기보다는 각자 독립하여 제 앞가림을 하는 <strong>각자 도생형</strong>의 구조이므로, 부모가 간섭하지 않고 거리를 둘 때 원만한 관계를 유지합니다.${isTimeUnknown ? ' 시주가 밝혀지면 자식궁의 충형·공망 여부로 판독이 보완됩니다.' : ''}`;
+        childVerdictBadge = isTimeUnknown ? '자녀 인연 · 각자 자립하는 형 (시주 미상)' : '자녀 인연 · 각자 자립하는 형';
+        childRealityText = `${isTimeUnknown ? '시주(자식궁) 미상이므로 시주 충형·공망은 판정에서 제외하고, 년·월·일 삼주만으로 보면 ' : '원국에서 '}자식성(${gender === 'M' ? '관살·식상' : '식상'})이 큰 마찰 없이 자리를 지키고 있습니다. 다만 자녀가 부모 곁에 붙기보다 각자 자립해 제 삶을 꾸리는 구조이므로, 부모가 간섭하지 않고 거리를 둘 때 원만한 관계를 유지합니다.${isTimeUnknown ? ' 시주가 밝혀지면 자식궁의 충형·공망 여부로 판독이 보완됩니다.' : ''}`;
       }
 
       const dayRels = interactions.filter(i => i.pair.includes('일'));
@@ -2115,14 +2129,14 @@
       let spouseBadge = '일지 안정 · 평탄 해로형';
       let spouseRealityText = '';
       const spouseEvidence = [`일지 배우자궁: ${BRANCHES[dBranch]}(${BRANCHES_FULL[dBranch]}) · 본기 ${getSipsung(dStem, getBranchMainStem(dBranch))} · 12운성 ${getUnseong(dStem, dBranch)}`];
-      if (isDayChungHyeong) spouseEvidence.push(`일지 파극: ${dayRels.filter(r => ['충', '형', '파', '해', '원진'].includes(r.type)).map(r => r.label).join(', ')}`);
+      if (isDayChungHyeong) spouseEvidence.push(`일지 마찰: ${dayRels.filter(r => ['충', '형', '파', '해', '원진'].includes(r.type)).map(r => r.label).join(', ')}`);
       if (isSpouseMuddy) spouseEvidence.push(`${gender === 'M' ? '정재·편재 혼잡' : '정관·편관 혼잡'}으로 인연의 굴곡 내재`);
       if (isSpouseZero) spouseEvidence.push(`원국 본기에 배우자성(${gender === 'M' ? '재성' : '관성'}) 부재로 배우자 덕 약화`);
       if (isSpouseRobbed) spouseEvidence.push(`군겁쟁재(비겁 ${totalBigeop}자)로 배우자 자리와 재물에 경쟁·풍파 발생`);
 
       if (isDayChungHyeong || isSpouseMuddy || isSpouseZero || isSpouseRobbed) {
-        spouseBadge = '배우자궁 파극 · 갈등/이별 경계';
-        spouseRealityText = `일지 배우자궁과 배우자성의 배치를 냉정히 보면, 평온하게 백년해로하기보다는 <strong>부부간 성격 충돌, 가치관 불화, 혹은 일지 충·형이 발동하는 시기에 별거·이혼·각방·배우자 병환 등 큰 풍파</strong>를 겪기 쉬운 명식입니다. 서로의 고집을 꺾으려 들면 가정이 깨지므로, 적당한 거리 유지와 서로의 영역 존중이 필수적입니다.`;
+        spouseBadge = '부부궁 · 양보와 소통이 필요한 형';
+        spouseRealityText = `일지 배우자궁과 배우자성의 배치를 보면, 부부 사이에 성격과 가치관의 차이가 드러나기 쉬운 구조입니다. 특히 일지에 충·형이 발동하는 시기에는 사소한 말이 오해로 번지거나 서로 지쳐 각자의 시간을 갖게 되기 쉽습니다. 다만 이는 관계의 끝을 뜻하는 것이 아니라 <strong>서로의 영역을 존중하고 말로 풀어 가는 노력이 필요한 구조</strong>이므로, 고집을 꺾으려 하기보다 대화의 때와 방식을 정해 두면 오히려 정이 깊어집니다.`;
       } else {
         spouseRealityText = `일지 배우자궁(<strong>${BRANCHES[dBranch]}</strong>)이 원국 내에서 직접적인 충·형을 피하고 있어 큰 파국 없이 가정을 유지하는 구조입니다. 다만 대운·세운에서 일지를 정면 충(沖)하는 해에는 부부 갈등이나 배우자 건강 이상이 찾아오므로 해당 연도를 주의해야 합니다.`;
       }
@@ -2137,24 +2151,24 @@
         wealthEvidence.push(`${specialGrid.name} — ${specialGrid.label}(${specialGrid.pct}%)가 일간을 압도하여 억부가 아닌 순세(順勢)로 재물을 다루는 구조`);
         wealthRealityText = `이 명식은 재물을 내 힘으로 붙드는 <strong>재다신약(財多身弱)</strong>이 아니라, <strong>${specialGrid.name}</strong>으로 보아 이미 판을 쥔 기세(${specialGrid.label})에 몸을 싣는 구조입니다. 내가 돈을 쫓기보다 <strong>돈이 도는 자리·조직·사람 곁에 서 있을 때</strong> 재물이 따라오며, 기세를 거스리는 독립·무리한 투자·보증은 곧바로 손실로 돌아옵니다. 큰 조직·플랫폼·거래처의 흐름을 읽고 그 안에서 실력을 쌓는 방식이 몸에 맞습니다.`;
       } else if (totalJaeseong === 0) {
-        wealthBadge = '무재사주 · 투기 파재 경계';
+        wealthBadge = '무재(無財) · 고정 수입 중시형';
         wealthEvidence.push('원국 천간·지지 본기에 재성(정재·편재)이 없는 무재(無財) 구조');
-        wealthRealityText = `원국에 재물 별(재성)이 뚜렷하게 자리 잡지 못한 <strong>무재(無財) 사주</strong>입니다. 이런 명식은 큰돈을 굴리는 사업이나 주식·부동산 투기에 손을 대면 십중팔구 손실을 보며, 오직 <strong>직장·기술·자격·연금처럼 고정적인 수입원</strong>을 통해서만 재물을 지킬 수 있습니다. 현금을 쥐고 있으면 주변 일로 다 흩어지므로 반드시 안전 자산으로 묶어 두어야 합니다.`;
+        wealthRealityText = `원국에 재물 별(재성)이 뚜렷하게 자리 잡지 못한 <strong>무재(無財) 사주</strong>입니다. 이런 명식은 큰돈을 굴리는 사업이나 주식·부동산 투기에서 손실 위험이 커지므로, <strong>직장·기술·자격·연금처럼 고정적인 수입원</strong>을 중심으로 재물을 지키는 편이 안전합니다. 현금을 그대로 두면 주변 일로 흩어지기 쉬우니, 여유 자금은 안전 자산으로 나누어 묶어 두시는 것이 좋습니다.`;
       } else if (totalBigeop >= 3) {
-        wealthBadge = '군겁쟁재 · 재물 누수 경계';
+        wealthBadge = '군겁쟁재 · 재물 관리 유의형';
         wealthEvidence.push(`비겁(${totalBigeop}자)이 재성(${totalJaeseong}자)을 극하는 군겁쟁재(群劫爭財) 구조`);
-        wealthRealityText = `나와 같은 오행인 비겁(${totalBigeop}자)이 왕성하여 재성을 노리는 <strong>군겁쟁재(群劫爭財)</strong> 구조입니다. 돈을 벌어도 형제·지인·자식 문제나 예기치 못한 사고·병원비로 돈이 빠져나가는 누수가 심합니다. 동업, 보증, 돈 빌려주기는 절대 금물이며 철저한 단독 명의 관리만이 재산을 지키는 길입니다.`;
+        wealthRealityText = `나와 같은 오행인 비겁(${totalBigeop}자)이 왕성하여 재성을 나누어 가지려는 <strong>군겁쟁재(群劫爭財)</strong> 구조입니다. 돈이 들어와도 가족·지인 문제나 예기치 못한 지출로 새어 나가기 쉬우므로, 동업·보증·큰돈 대여는 신중히 하고 재산은 본인 명의로 단단히 관리하시는 편이 좋습니다.`;
       } else if (totalJaeseong === 1 && BRANCHES_EL[dBranch] === wealthEl && isDayChungHyeong) {
-        wealthBadge = '편재고립 · 재산분할/파동 경계';
+        wealthBadge = '편재고립 · 문서·재산 관리형';
         wealthEvidence.push('원국 재성이 일지(배우자궁) 한 자리에 고립되어 충·원진을 받는 구조');
-        wealthRealityText = `재물 창고가 일지(배우자궁) 한 곳에 고립된 구조이므로, <strong>가정사·이혼·소송이나 문서 파동이 발생할 때 막대한 재산 분할이나 금전 손실로 직결</strong>되는 명식입니다. 철저한 법적·문서적 방어가 필수입니다.`;
+        wealthRealityText = `재물 창고가 일지(배우자궁) 한 곳에 고립된 구조입니다. 가정사나 문서 문제가 생길 때 금전적 이해가 얽히기 쉬우므로, 재산·계약은 처음부터 문서로 분명히 남겨 두는 습관이 재산을 지키는 길입니다.`;
       } else if (totalSiksang >= 1 && totalJaeseong >= 1) {
-        wealthBadge = strengthScore100 <= 44 ? '재다신약 · 문서구속 경계형' : '식상생재 · 자수성가형';
+        wealthBadge = strengthScore100 <= 44 ? '재다신약 · 문서 관리 유의형' : '식상생재 · 자수성가형';
         wealthEvidence.push(strengthScore100 <= 44
           ? '재성·식상은 왕성하나 일간이 신약(44점 이하)하여 재물을 감당하다 관재·압박을 겪는 구조'
           : '식상(재능·노동) → 재성(결실)으로 이어지는 식상생재(食傷生財) 구조');
         wealthRealityText = strengthScore100 <= 44
-          ? `재물의 규모는 크나 일간이 신약하여 재성이 오히려 관살(법적 구속·압박)을 생하는 <strong>재다신약(財多身弱)</strong> 구조입니다. 재산과 명예가 커질수록 세무·법적 시비와 문서 구설이 따라붙으므로 투명한 관리와 문서 보완이 최우선입니다.`
+          ? `재물의 규모는 크나 일간이 신약하여 재성이 오히려 관살(법적 구속·압박)을 생하는 <strong>재다신약(財多身弱)</strong> 구조입니다. 재산과 명예가 커질수록 세무·문서 문제가 따라붙기 쉬우므로 투명한 관리와 문서 보완이 최우선입니다.`
           : `식상이 재성을 생하는 <strong>식상생재</strong> 구조를 갖추어, 본인의 성실한 노력과 전문성을 통해 자수성가하는 재물 그릇입니다. 다만 원국을 충하는 대운·세운에는 재물 손실과 건강 지출이 동반되므로 방어적 운용이 필요합니다.`;
       } else {
         wealthBadge = '관인상생 · 신용·문서형';
@@ -2726,11 +2740,6 @@
           });
         }
 
-        const saeunList = [];
-        for (let ty = baseNowYear; ty <= baseNowYear + 10; ty++) {
-          saeunList.push(buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList));
-        }
-
         const coldDiag = buildSupremeColdDiagnostics({
           gender, yStem, yBranch, mStem, mBranch, dStem, dBranch, hStem, hBranch,
           elRaw, elCount, interactions, sinsalList, daeunList, sajuYear,
@@ -2738,6 +2747,25 @@
           yongsinEl, huisinEl, johuYongsinEl, gisinEl, strengthScore100, strengthType, gyeokgukName,
           specialGrid
         });
+
+        /* 원국의 큰 주의점(흉살·충형·사고수 인자)을 세운 해석에 함께 반영하기 위한 맥락 */
+        const wonWarnRels = interactions.filter(i => ['충', '형', '파', '해', '원진'].includes(i.type));
+        const wonHarshRels = wonWarnRels.filter(i => ['충', '형'].includes(i.type));
+        const wonSignals = [];
+        if (sinsalList.some(s => s.name.includes('백호'))) wonSignals.push('백호대살');
+        if (sinsalList.some(s => s.name.includes('양인'))) wonSignals.push('양인살');
+        if (sinsalList.some(s => s.name.includes('괴강'))) wonSignals.push('괴강살');
+        if (wonHarshRels.length) wonSignals.push(`원국 ${wonHarshRels.map(i => i.label).join('·')}`);
+        if (coldDiag.accidentSignals.length >= 2) wonSignals.push(`사고수 인자 ${coldDiag.accidentSignals.length}종`);
+        const wonRisk = {
+          heavy: wonSignals.length > 0,
+          signals: wonSignals
+        };
+
+        const saeunList = [];
+        for (let ty = baseNowYear; ty <= baseNowYear + 10; ty++) {
+          saeunList.push(buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk));
+        }
 
         const fullGanjiKor = `${STEMS_KOR[yStem]}${BRANCHES_KOR[yBranch]}년 ${STEMS_KOR[mStem]}${BRANCHES_KOR[mBranch]}월 ${STEMS_KOR[dStem]}${BRANCHES_KOR[dBranch]}일${hStem >= 0 ? ` ${STEMS_KOR[hStem]}${BRANCHES_KOR[hBranch]}시` : ''}`;
         const fullGanjiHanja = `${STEMS[yStem]}${BRANCHES[yBranch]}年 ${STEMS[mStem]}${BRANCHES[mBranch]}月 ${STEMS[dStem]}${BRANCHES[dBranch]}日${hStem >= 0 ? ` ${STEMS[hStem]}${BRANCHES[hBranch]}時` : ''}`;
@@ -2809,6 +2837,7 @@
           daeunNum,
           daeunList,
           saeunList,
+          wonRisk,
           coldDiag,
           fullGanjiKor,
           fullGanjiHanja,
@@ -2823,7 +2852,7 @@
       }
     }
 
-    function buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList) {
+    function buildSingleYearFortune(ty, sajuYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk) {
       const ts = ((ty - 4) % 10 + 10) % 10;
       const tb = ((ty - 4) % 12 + 12) % 12;
       const sSip = getSipsung(dStem, ts);
@@ -2933,11 +2962,37 @@
         }
       }
 
+      /* ── 원국·대운의 주의 흐름과 세운 길운의 균형 보정 ───────────────── */
+      let cautionNote = '';
+      const brightGrades = ['합덕 · 길운', '순항 · 발전', '변동 · 이동/도약수'];
+      if (brightGrades.includes(grade)) {
+        const dwWonRels = curDw
+          ? [...getBranchRelations(dBranch, curDw.branch), ...getBranchRelations(mBranch, curDw.branch)]
+          : [];
+        const dwWonHarsh = dwWonRels.filter(r => ['충', '형', '파', '해'].includes(r.type));
+        const dwGisinLoad = curDw ? (STEMS_EL[curDw.stem] === gisinEl || BRANCHES_EL[curDw.branch] === gisinEl) : false;
+        const heavyWon = !!(wonRisk && wonRisk.heavy);
+        if (dwWonHarsh.length || heavyWon) {
+          const prevGrade = grade;
+          grade = prevGrade === '변동 · 이동/도약수' ? '변동 · 신중 도약'
+            : (prevGrade === '합덕 · 길운' ? '합덕 · 건강 유의' : '순항 · 건강 유의');
+          badgeCls = 'bg-[#fff8e1] text-[#8d6e00]';
+          const balanceReasons = [];
+          if (dwWonHarsh.length) balanceReasons.push(`현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${dwWonHarsh.map(r => r.label).join('·')}으로 부딪히는 흐름`);
+          else if (dwGisinLoad) balanceReasons.push(`대운이 기신(${EL_SHORT[gisinEl]}) 기운을 실은 흐름`);
+          if (heavyWon && wonRisk.signals.length) balanceReasons.push(`원국의 ${wonRisk.signals.join('·')}`);
+          cautionNote = `<br/><strong>⚖️ 균형 안내:</strong> ${balanceReasons.join(', ') || '원국의 주의점'}이 함께 있는 해입니다. 세운 자체는 ${prevGrade.includes('합덕') ? '합덕의 기운이 들어오는' : '순조롭게 열리는'} 편이지만, <strong>기운이 열리더라도 원국과 대운 흐름상 무리한 확장보다 건강·안정 관리가 최우선</strong>입니다. 큰 결정은 서두르지 말고 몸과 가정을 먼저 살피십시오.`;
+          p2 += cautionNote;
+          p4 = `④ 현실 처방: 용신 <strong>${EL_NAME[yongsinEl]}</strong> 기운으로 몸을 돌보는 데 쓰고, 새 일을 크게 벌이기보다 정기 검진·복약·휴식과 기존 자산 정리에 힘쓰십시오. 중요한 계약·이동은 <strong>🔵 길일</strong> 오전으로 잡으십시오.`;
+        }
+      }
+
       return {
         year: ty,
         ageVal,
         ageLabel,
         dwNote,
+        cautionNote,
         stem: ts,
         branch: tb,
         sSip,
@@ -3215,6 +3270,9 @@
       const a = currentAnalysis;
       document.getElementById('resultArea').classList.remove('hidden');
 
+      const tuNotice = document.getElementById('timeUnknownNotice');
+      if (tuNotice) tuNotice.classList.toggle('hidden', !(a.hBranch < 0));
+
       document.getElementById('resGyeokBadge').textContent = a.gyeokgukName;
       document.getElementById('resStrengthBadge').textContent = `${a.strengthType} (${a.strengthScore100}점)`;
       document.getElementById('resAnimalBadge').textContent = `${BRANCHES_ANIMAL[a.yBranch]}띠 (${STEMS_KOR[a.yStem]}${BRANCHES_KOR[a.yBranch]}생)`;
@@ -3457,37 +3515,37 @@
           p4: `① 절대 타인(형제·지인·자식 포함)에게 돈을 빌려주거나 보증을 서지 마십시오. ② 현금을 통장에 두지 말고 <strong>본인 단독 명의의 연금·정기예금·안전 부동산</strong>으로 묶어 두십시오. ③ 계약은 반드시 달력의 <strong>🔵 길일</strong>에만 진행하십시오.`
         },
         daein: {
-          badge: cd.hasInsaHyeong ? '인사형 · 내부배신 경계형' : (cd.sipCounts['편관'] + cd.sipCounts['정관'] >= 2 ? '관살압박 · 시비경계형' : (cd.totalBigeop >= 2 ? '비겁경쟁 · 배신주의형' : '독립고독 · 소수정예형')),
+          badge: cd.hasInsaHyeong ? '인사형 · 인연 관리 신중형' : (cd.sipCounts['편관'] + cd.sipCounts['정관'] >= 2 ? '관살압박 · 말조심 필요형' : (cd.totalBigeop >= 2 ? '비겁경쟁 · 담백한 거리형' : '독립적 · 소수정예형')),
           p1: `비겁(<strong>${cd.totalBigeop}자</strong>) · 식상(<strong>${cd.totalSiksang}자</strong>) · 관성(<strong>${cd.totalGwanseong}자</strong>) · 인성(<strong>${cd.totalInseong}자</strong>). 원국 내 충·형·파·해·원진: <strong>${a.interactions.filter(i => ['충', '형', '파', '해', '원진'].includes(i.type)).map(i => i.label).join(', ') || '원국 내 직접 마찰 없음'}</strong>.`,
-          p2: `${cd.hasInsaHyeong ? '원국에 <strong>인사형(寅巳刑 · 배은지형)</strong>이 잠복해 있어, 내가 은혜를 베풀고 믿었던 측근이나 내부 인물이 결정적인 순간에 등을 돌리거나 조직 내 분열·구설을 일으키기 쉬운 구조입니다.' : (cd.totalBigeop >= 2 ? '주변에 사람이 모여들어도 실속 있는 귀인보다 내 재물이나 에너지를 나누어 가려는 경쟁자·부탁하는 사람이 많은 구조입니다. 베풀고도 고맙다는 소리를 듣기 어렵고 오히려 원망을 사기 쉽습니다.' : '가볍게 어울리는 인맥은 많지 않으나, 사주 내 충·형이 발동할 때 믿었던 지인이나 가까운 사람과 의가 상해 돌아서는 고독감이 찾아옵니다.')}`,
-          p3: `대인 구설, 배신, 관재·시비가 발생하는 위험 시기는 <strong>[${dangerYearStr}]</strong> 및 월지(<strong>${BRANCHES[a.mBranch]}</strong>)가 충을 맞는 해입니다.`,
+          p2: `${cd.hasInsaHyeong ? '원국에 <strong>인사형(寅巳刑 · 배은지형)</strong>이 잠복해 있어, 은혜를 베푼 측근과 결정적인 순간에 서먹해지거나 조직 안에서 구설이 생기기 쉬운 구조입니다. 사람을 볼 때 말보다 오래된 행동을 살피면 한결 편안합니다.' : (cd.totalBigeop >= 2 ? '주변에 사람이 모여들어도 실속 있는 귀인보다 내 재물이나 에너지를 나누어 가려는 경쟁자·부탁하는 사람이 많은 구조입니다. 베푼 만큼의 고마움을 기대하기는 어려우니, 베풀 때는 되돌아올 것을 바라지 않는 편이 마음이 편합니다.' : '가볍게 어울리는 인맥은 많지 않으나, 사주 내 충·형이 발동할 때 가까운 지인과 잠시 서먹해지는 순간이 찾아옵니다. 깊은 인연 몇 사람을 오래 지키는 쪽이 귀합니다.')}`,
+          p3: `말로 인한 오해나 서운함이 생기기 쉬운 시기는 <strong>[${dangerYearStr}]</strong> 및 월지(<strong>${BRANCHES[a.mBranch]}</strong>)가 충을 맞는 해입니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다.`,
           p4: `남의 사정을 딱하게 여겨 대신 나서거나 금전·중재를 맡지 마십시오. 인간관계는 <strong>‘얕고 담백하게’</strong> 유지하며, <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 가진 차분한 성향의 사람만 곁에 두십시오.`
         },
         geongang: {
-          badge: `${cd.hanhanTitle.split(' ')[0]} · 중증병증 경계`,
+          badge: `${cd.hanhanTitle.split(' ')[0]} · 건강 관리 유의`,
           p1: `원국 오행 분포: <strong>목(${a.elRaw.wood}) · 화(${a.elRaw.fire}) · 토(${a.elRaw.earth}) · 금(${a.elRaw.metal}) · 수(${a.elRaw.water})</strong>. 최다 과잉 오행 <strong>${EL_NAME[strongest]}</strong> vs 최약 결핍 오행 <strong>${EL_NAME[weakest]}</strong>. 한난조습 병증: <strong>${cd.hanhanTitle}</strong>.`,
-          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong> 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 중증(암·종양·혈관·장기 수술)으로 발견되기 쉬운 전형적인 명식입니다.`,
-          p3: `건강이 급격히 악화되거나 수술·입원이 집중되는 실제 위험 연도는 <strong>[${dangerYearStr}]</strong>입니다. 현재 <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong> 역시 기혈 순환과 면역 관리에 사활을 걸어야 하는 시기입니다.`,
+          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong> 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다.`,
+          p3: `건강 관리에 특히 마음을 써야 하는 연도는 <strong>[${dangerYearStr}]</strong>입니다. 현재 <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong>도 기혈 순환과 면역을 각별히 챙기면 좋은 시기입니다.`,
           p4: `① 증상이 없어도 6개월~1년 단위로 <strong>정밀 영상·내시경 추적 검진</strong>을 반드시 받으십시오. ② <strong>${EL_NAME[a.yongsinEl]}</strong>과 <strong>${EL_NAME[a.johuYongsinEl]}</strong>의 기운을 보충하기 위해 기상 직후 미지근한 물 섭취, 식후 20분 햇볕 산책, 밤 11시 이전 취침을 엄수하십시오.`
         },
         janyeo: {
           badge: cd.childVerdictBadge,
           p1: `<strong>${cd.childEvidenceList.join(' / ')}</strong>. 시주(자식궁): <strong>${a.hStem >= 0 ? `${STEMS[a.hStem]}${BRANCHES[a.hBranch]}(${STEMS_KOR[a.hStem]}${BRANCHES_KOR[a.hBranch]} · ${getSipsung(a.dStem, a.hStem)}/${getSipsung(a.dStem, getBranchMainStem(a.hBranch))})` : '시간 미상(시주 미산정)'}</strong> · 시지 공망 여부: <strong>${a.hBranch < 0 ? '시주 미상으로 판정 불가' : (cd.isHourGm ? '공망(空亡) 해당' : '공망 아님')}</strong>.`,
           p2: `${cd.childRealityText}`,
-          p3: `자식 문제로 인한 금전 지출, 갈등, 속앓이가 극심해지는 시기는 식상·관성이 파극되거나 시주(<strong>${a.hBranch >= 0 ? BRANCHES[a.hBranch] : '자식궁'}</strong>)·일지가 충을 받는 <strong>[${dangerYearStr}]</strong>입니다.`,
+          p3: `자녀 일로 마음 쓰임과 지출이 늘어나기 쉬운 시기는 식상·관성이 흔들리거나 시주(<strong>${a.hBranch >= 0 ? BRANCHES[a.hBranch] : '자식궁'}</strong>)·일지가 충을 받는 <strong>[${dangerYearStr}]</strong>입니다. 미리 마음을 넓게 두면 지나칠 수 있습니다.`,
           p4: cd.childWeakSignals.length >= 2
-            ? `① <strong>자식에게 경제적·정서적 보답(효도)을 기대하는 마음을 완전히 내려놓으십시오.</strong> ② 자식이 성인이 된 이후의 경제적 문제나 실패를 부모의 노후 자금으로 메워주려 하면 부모까지 함께 무너집니다. ③ 자식의 인생은 자식 몫으로 분리하고, 부모 자신의 치료비와 노후 생활비만 철저히 지키십시오.`
+            ? `① 자녀의 효도나 경제적 보답을 기대하기보다 서로의 삶을 존중하는 마음으로 거리를 두십시오. ② 자녀의 경제 문제를 부모의 노후 자금으로 메우면 부모의 생활까지 흔들리기 쉬우니, 도움은 감당할 수 있는 범위에서만 하십시오. ③ 자녀의 인생은 자녀 몫으로 두고, 부모 자신의 치료비와 노후 생활비를 먼저 든든히 지키십시오.`
             : `① 자식의 인생은 자식 몫으로 분리하고, 노후 자금·치료비는 자식의 사업이나 빚 보증에 절대 담보로 내주지 마십시오. ② 잔소리와 간섭 대신 필요한 순간에만 돕는 '거리 두는 지원'이 관계를 오래 유지합니다. ③ 시주가 미상이라면 정확한 출생시간을 확인해 다시 감정하면 자식궁 판독이 보완됩니다.`
         },
         baewooja: {
           badge: cd.spouseBadge,
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
           p2: `${cd.spouseRealityText}`,
-          p3: `부부 갈등 심화, 별거·각방, 혹은 배우자 신병(건강 이상)이 닥치는 위험 시기는 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 정면 충을 받는 <strong>[${dangerYearStr}]</strong>입니다.`,
+          p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 시기는 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 정면 충을 받는 <strong>[${dangerYearStr}]</strong>입니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
           p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오.`
         },
         haengdong: {
-          badge: cd.accidentSignals.length ? '사고수 · 이동충격 경계형' : '충형일 회피 · 신중이동형',
+          badge: cd.accidentSignals.length ? '이동 신중 · 안전 우선형' : '충형일 회피 · 신중이동형',
           p1: `원국 내 사고·충돌 인자: <strong>${cd.accidentSignals.join(' / ') || '원국 내 직접적 백호·양인 없음'}</strong>. 길방위: <strong>${EL_DIRECTION_ONLY[a.yongsinEl]}</strong>.`,
           p2: `귀하의 원국은 <strong>금속(차량)·토석(도로·지형)의 급작스러운 충돌수</strong>가 내재되어 있어, 평탄하게 이동하다가도 충·형이 겹치는 해에는 본인의 과실 여부와 무관하게 <strong>교통사고(다중 추돌 포함)·낙상·골절·수술수</strong>가 현실로 닥치는 명식입니다.`,
           p3: `차량 이동 충격(교통사고) 및 외상 사고가 집중되는 일생의 실제 위험 연도는 원국 일지·월지가 충·형으로 깨지는 <strong>[${dangerYearStr}]</strong>입니다.`,
@@ -3582,6 +3640,17 @@
       const mStem = targetMonthPillar.mStem;
       const mIdx = targetMonthPillar.mBranch;
 
+      const curDwWarnRels = [
+        ...getBranchRelations(a.dBranch, curDw.branch),
+        ...getBranchRelations(a.mBranch, curDw.branch)
+      ].filter(r => ['충', '형', '파', '해'].includes(r.type));
+      const guardActive = curDwWarnRels.length > 0 || !!(a.wonRisk && a.wonRisk.heavy);
+      const guardHtml = guardActive
+        ? `<p class="text-xs sm:text-sm text-[#78350f] font-bold leading-relaxed mt-2 p-2.5 rounded-xl bg-[#fff8e1] border border-[#e0b752]">
+             <strong>⚖️ 균형 안내:</strong> ${curDwWarnRels.length ? `현재 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${curDwWarnRels.map(r => r.label).join('·')}으로 부딪히는 흐름` : '원국의 주의점'}이 함께 있습니다. 올해·내년의 좋은 기운이 열리더라도 <strong>무리한 확장보다 건강·안정 관리가 최우선</strong>이며, 큰 결정은 가족·전문가와 천천히 상의하십시오.
+           </p>`
+        : '';
+
       document.getElementById('holisticLinkSummary').innerHTML = `
         <div class="font-black text-[#1c1917] mb-1.5">🔗 선택 시점 5중 시공간 기운 연계 판독 (${todayParts[0]}.${todayParts[1]}.${todayParts[2]} · ${targetMonthPillar.jeolgiLabel} 기준)</div>
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center text-xs font-extrabold my-2">
@@ -3594,6 +3663,7 @@
         <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">
           <strong>• 시공간 연계 판독:</strong> <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>의 큰 물줄기 위에서 올해 <strong>${curYear.year}년(${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]}년 · ${curYear.grade})</strong>과 절기 기준 이달 <strong>${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월(${STEMS[mStem]}${BRANCHES[mIdx]}月)</strong>, 오늘 <strong>${todayEval.marker} ${todayEval.label}</strong>이 맞물려 작동합니다.
         </p>
+        ${guardHtml}
       `;
 
       document.getElementById('daeunDirBadge').textContent = `${a.isForward ? '순행(順行)' : '역행(逆行)'} · 대운수 ${a.daeunNum}세`;
@@ -4120,7 +4190,7 @@
     const TJ_JUNG = {
       1: {
         name: '대통(大通) · 크게 열림', title: '막힌 것이 풀리는',
-        narrative: '올해의 흐름은 크게 열린 대통(大通)입니다. 막혀 있던 일이 풀리고 미뤄 둔 결정이 술술 진행됩니다. 다만 길이 트일 때 너무 멀리 나가면 돌아올 길을 잃으니, 한 걸음씩 확인하며 나아가십시오.',
+        narrative: '올해의 흐름은 막힘이 풀리는 대통(大通)입니다. 미뤄 둔 일과 결정이 조금씩 진행되고 답답하던 자리가 트입니다. 다만 이는 전통 조견표가 보는 한 해의 흐름일 뿐이니, 몸과 가정의 사정은 따로 살펴야 합니다. 길이 트일 때일수록 한 걸음씩 확인하며 나아가십시오.',
         money: '들어오는 돈이 늘어나니 벌 때 모으는 습관이 한 해 전체의 그릇을 정합니다.',
         health: '좋은 기운에 무리하기 쉬우니 일정 사이사이 쉼을 넣으십시오.',
         people: '만남에서 좋은 소식이 오고, 먼저 인사한 사람이 복을 가져옵니다.',
@@ -4196,14 +4266,14 @@
       daegil: {
         label: '대길(大吉)', cls: 'bg-[#e8f5e9] text-[#1b5e20] border-[#a5d6a7]',
         lines: [
-          '일이 크게 열리는 달입니다. 미뤄 두었던 일을 이때 밀고 나가면 좋은 결과가 따릅니다.',
-          '막혔던 곳이 뚫리는 달입니다. 중요한 약속과 결정을 이 시기에 잡아 두십시오.',
-          '귀인의 도움이 크게 따르는 달입니다. 먼저 손을 내미는 사람에게 복이 옵니다.'
+          '막혀 있던 일이 조금씩 풀리는 달입니다. 미뤄 두었던 일을 이때 무리 없이 밀고 나가 보십시오.',
+          '답답하던 자리가 트이는 달입니다. 중요한 약속과 결정을 이 시기에 잡아 두십시오.',
+          '도와주는 사람이 나타나는 달입니다. 먼저 손을 내미는 사람에게 복이 옵니다.'
         ],
         advice: [
           '다만 욕심을 크게 내면 좋은 기운도 흩어지니 한 가지에 힘을 모으십시오.',
           '기회가 왔을 때 서류와 약속을 꼼꼼히 챙기면 두 배로 이롭습니다.',
-          '몸이 바쁜 달이니 잠은 미루지 마십시오.'
+          '기운이 좋은 달일수록 무리하기 쉬우니 잠과 식사를 거르지 마십시오.'
         ]
       },
       gil: {
@@ -4558,6 +4628,15 @@
       const sang = TJ_SANG[d.sang];
       const jung = TJ_JUNG[d.jung];
       const ha = TJ_HA[d.ha];
+      let tjGuard = false;
+      try {
+        const curDwTj = a.daeunList.find(x => x.isCurrent) || a.daeunList[Math.min(5, a.daeunList.length - 1)];
+        const harshTj = curDwTj
+          ? [...getBranchRelations(a.dBranch, curDwTj.branch), ...getBranchRelations(a.mBranch, curDwTj.branch)].filter(r => ['충', '형', '파', '해'].includes(r.type))
+          : [];
+        tjGuard = harshTj.length > 0 || !!(a.wonRisk && a.wonRisk.heavy);
+      } catch (e) { tjGuard = false; }
+
       const bestTxt = d.flow.best.map(m => `음력 ${m}월`).join(' · ');
       const worstTxt = d.flow.worst.map(m => `음력 ${m}월`).join(' · ');
 
@@ -4626,6 +4705,12 @@
           : `${d.year}년은 ${BRANCHES_ANIMAL[gwiin.yearBranch]}띠 해로, 귀인 띠도 조심할 띠도 아니어서 담담하게 지나갑니다.`);
 
       host.innerHTML = `
+        <!-- 전통 참고 풀이 안내 -->
+        <div class="mb-3 p-3 rounded-2xl bg-[#f1f8ff] border border-[#bdd9f7] text-[11.5px] sm:text-xs text-[#1c1917] font-bold leading-relaxed">
+          ℹ️ 이 괘는 <strong>음력 생년월일 기준의 전통 한 해 참고 풀이</strong>입니다. 개인의 건강·대운 흐름은 <strong>제0부·제1부</strong>와 함께 보시고, 중대한 결정은 가족·전문가와 상의하십시오.
+          ${tjGuard ? '<br/><strong>⚖️ 올해는 원국·대운 흐름상 건강과 안정을 먼저 챙기는 해</strong>이므로, 좋은 괘의 기운도 무리한 확장보다 몸과 가정을 돌보는 데 쓰시기 바랍니다.' : ''}
+        </div>
+
         <!-- 괘 머리 -->
         <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-[#09171a] via-[#102a2e] to-[#1b3c42] text-[#faf6ee] border-b-4 border-[#b45309] shadow-lg">
           <div class="flex flex-wrap items-end justify-between gap-2">
