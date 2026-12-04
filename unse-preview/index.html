@@ -3837,7 +3837,7 @@
       const parts = fmt.formatToParts(new Date(Date.UTC(y, m - 1, d)));
       let yy = '', mm = '', dd = '';
       parts.forEach(p => {
-        if (p.type === 'year') yy = p.value;
+        if (p.type === 'year' || p.type === 'relatedYear') yy = p.value;
         if (p.type === 'month') mm = p.value;
         if (p.type === 'day') dd = p.value;
       });
@@ -3867,7 +3867,7 @@
         const parts = fmt.formatToParts(dt);
         let yy = '', mm = '', dd = '';
         parts.forEach(p => {
-          if (p.type === 'year') yy = p.value;
+          if (p.type === 'year' || p.type === 'relatedYear') yy = p.value;
           if (p.type === 'month') mm = p.value;
           if (p.type === 'day') dd = p.value;
         });
