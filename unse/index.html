@@ -2634,7 +2634,7 @@
           eokbuYongsinEl = cands.sort((a, b) => elCount[a] - elCount[b])[0];
           huisinEl = (eokbuYongsinEl === resourceEl) ? myEl : resourceEl;
           gisinEl = officerEl;
-          eokbuReason = `신약 ${strengthScore100}점으로 일간이 식상·재관에 기운을 빼앗기므로, 일간을 생조하는 ${eokbuYongsinEl === resourceEl ? `인성(${EL_SHORT[resourceEl]})` : `비겁(${EL_SHORT[myEl]})`}을 억부용신으로 잡고 ${eokbuYongsinEl === resourceEl ? `비겁(${EL_SHORT[myEl]})` : `인성(${EL_SHORT[resourceEl]})`}을 희신으로 삼아 뿌리를 보강합니다.`;
+          eokbuReason = `${strengthType} ${strengthScore100}점으로 일간이 식상·재관에 기운을 많이 내주는 편이므로, 일간을 생조하는 ${eokbuYongsinEl === resourceEl ? `인성(${EL_SHORT[resourceEl]})` : `비겁(${EL_SHORT[myEl]})`}을 억부용신으로 잡고 ${eokbuYongsinEl === resourceEl ? `비겁(${EL_SHORT[myEl]})` : `인성(${EL_SHORT[resourceEl]})`}을 희신으로 삼아 뿌리를 보강합니다.`;
         }
 
         let johuYongsinEl = eokbuYongsinEl;
@@ -3510,7 +3510,7 @@
         ? cd.dangerDaeuns.map(d => `${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]} 대운(${d.startAge}~${d.endAge}세)`).join(', ')
         : '직접적 충형 대운 없음';
 
-      const curYearIsCaution = /주의|경계|신중|형파|충살|보합/.test(curYear.grade);
+      const curYearIsCaution = /^충|주의|경계|형파|보합/.test(curYear.grade);
       const reports = {
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
@@ -3749,6 +3749,7 @@
       const allRels = [...sRels, ...dRels, ...mRels];
 
       const isGoodDw = [a.yongsinEl, a.huisinEl].includes(STEMS_EL[dw.stem]) || [a.yongsinEl, a.huisinEl].includes(BRANCHES_EL[dw.branch]);
+      const dwGoodEl = [STEMS_EL[dw.stem], BRANCHES_EL[dw.branch]].find(e => [a.yongsinEl, a.huisinEl].includes(e)) || a.yongsinEl;
       const hasChungDw = allRels.some(x => x.includes('충') || x.includes('형'));
 
       let miniYearsHtml = `<div class="grid grid-cols-5 gap-1.5 my-3">`;
@@ -3773,7 +3774,7 @@
       const p2 = hasChungDw
         ? `대운이 원국의 일지·월지와 <strong>[${allRels.filter(x => x.includes('충') || x.includes('형')).join(', ')}]</strong>을 일으키는 파동기입니다. 이 10년 동안은 <strong>신병 발현(수술·입원), 차량·금속 이동 사고수, 재물 손실 또는 육친 불화</strong>가 현실로 나타나기 쉬우므로 철저한 방어 태세가 필요합니다.`
         : (isGoodDw
-          ? `용신 <strong>${EL_NAME[a.yongsinEl]}</strong>이 대운에서 받쳐주어 비교적 큰 파국 없이 기존 기반을 유지하고 안정시키는 10년입니다.`
+          ? `대운의 <strong>${EL_NAME[dwGoodEl]}</strong> 기운이 ${dwGoodEl === a.yongsinEl ? '용신' : '희신'}에 닿아, 비교적 큰 파국 없이 기존 기반을 유지하고 안정시키는 10년입니다.`
           : `기운이 정체되기 쉬운 10년이므로 무리한 확장이나 새로운 투자를 피하고 건강과 기존 자산 보존에 집중해야 합니다.`);
       const p3 = `위 10년 연동표에서 <strong>붉은색으로 표시된 세운 연도</strong>에는 대운과 세운의 충살이 중첩되어 사고수와 건강 악화가 집중됩니다.`;
       const p4 = `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 보충하고, 보증·동업·장거리 직접 운전을 삼가며 정기검진을 철저히 이행하십시오.`;
