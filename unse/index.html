@@ -2573,6 +2573,7 @@
         let gyeokStemIdx = -1;
         let gyeokStemPos = '';
         let gyeokHiddenPos = '정기';
+        let gyeokFallbackPos = '';
         const monthMainSip = getSipsung(dStem, getBranchMainStem(mBranch));
         const monthUnseong = getUnseong(dStem, mBranch);
         const isTrueGeonrokMonth = (monthUnseong === '건록');
@@ -2602,6 +2603,7 @@
               if (fsSip === '비견' || fsSip === '겁재') continue;
               gyeokStemIdx = fs;
               gyeokStemPos = '천간투출';
+              gyeokFallbackPos = (fs === mStem) ? '월간' : (fs === yStem ? '년간' : '시간');
               break;
             }
           }
@@ -2917,6 +2919,7 @@
           gyeokStem: gyeokStemIdx,
           gyeokStemPos,
           gyeokHiddenPos,
+          gyeokFallbackPos,
           specialGrid,
           elPower,
           ipPct,
@@ -3486,7 +3489,9 @@
 
       document.getElementById('resDeukScoreText').innerHTML = `
         • <strong>적천수 100점 정량 판정:</strong> 월지(계절) <strong>${a.scoreRyeong}%</strong> · 일지 <strong>${a.scoreJi}%</strong> · 천간·년지·시지 <strong>${a.scoreSe}%</strong> → 일간 편 세력 <strong>${a.strengthScore100}점 (${a.strengthType})</strong> (${a.strengthPlain})<br/>
-        • <strong>격국 산출:</strong> 월지 ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})의 ${a.gyeokHiddenPos} ${STEMS[a.gyeokStem]}(${a.gyeokSip})${a.gyeokStemPos === '미투간' ? '이 천간에 투출하지 않아 본기로 취격' : `이 ${a.gyeokStemPos}에 투출하여 취격`} → <strong>${a.gyeokgukBase}</strong>, 최종 격국은 <strong>${a.gyeokgukName}</strong>입니다.<br/>
+        • <strong>격국 산출:</strong> ${a.gyeokStemPos === '천간투출'
+          ? `월지 ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})의 정기 ${STEMS[getBranchMainStem(a.mBranch)]}(비견·겁재)로는 격을 세울 수 없어, ${a.gyeokFallbackPos}에 투출한 ${STEMS[a.gyeokStem]}(${a.gyeokSip})으로 취격`
+          : `월지 ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})의 ${a.gyeokHiddenPos} ${STEMS[a.gyeokStem]}(${a.gyeokSip})${a.gyeokStemPos === '미투간' ? '이 천간에 투출하지 않아 본기로 취격' : `이 ${a.gyeokStemPos}에 투출하여 취격`}`} → <strong>${a.gyeokgukBase}</strong>, 최종 격국은 <strong>${a.gyeokgukName}</strong>입니다.<br/>
         • <strong>궁통보감 조후 판정:</strong> ${a.johuSeasonDesc}<br/>
         • <strong>용신 산출:</strong> ${a.eokbuReason || `신강·신약 ${a.strengthScore100}점 기준으로 억부용신 <strong>${EL_NAME[a.eokbuYongsinEl]}</strong>${elJosa(a.eokbuYongsinEl, 'obj')} 잡았습니다.`}
         ${a.specialGrid ? `<br/>• <strong>특수격:</strong> ${a.specialGrid.name} — ${a.specialGrid.label} ${a.specialGrid.pct}%가 원국을 압도하고 일간 ${STEMS[a.dStem]}(은)은 지장간에도 뿌리가 없어, 일간을 돕는 정격 억부를 버리고 그 기세를 따릅니다.` : ''}
