@@ -2470,7 +2470,7 @@
         const grandTotal = Object.values(elCount).reduce((a, b) => a + b, 0);
 
         let strengthType = '중화(中和)';
-        const strengthBase = `일간 편(비겁 ${EL_SHORT[myEl]} + 인성 ${EL_SHORT[resourceEl]}) 세력 ${supportPower.toFixed(1)} / 전체 ${totalPower.toFixed(1)} = ${strengthScore100}점이며, 그중 월지(계절) ${scoreRyeong}% · 일지 ${scoreJi}% · 천간·년지·시지 ${scoreSe}%가 일간을 받쳐 주고 있습니다.`;
+        const strengthBase = `일간 편(비겁 ${EL_SHORT[myEl]} + 인성 ${EL_SHORT[resourceEl]}) 세력 ${supportPower.toFixed(1)} / 전체 ${totalPower.toFixed(1)} = ${strengthScore100}점입니다. 이 일간 편 세력의 출처는 월지(계절) ${scoreRyeong}% · 일지 ${scoreJi}% · 천간·년지·시지 ${scoreSe}%(일간 본원 포함)입니다.`;
         let strengthPlain = `${strengthBase} 비겁·인성과 식상·재관이 균형을 이루는 중화 명식입니다.`;
         if (strengthScore100 >= 55) {
           strengthType = strengthScore100 >= 85 ? '극신강(極身强)' : '신강(身强)';
