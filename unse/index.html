@@ -2755,8 +2755,8 @@
         if (sinsalList.some(s => s.name.includes('백호'))) wonSignals.push('백호대살');
         if (sinsalList.some(s => s.name.includes('양인'))) wonSignals.push('양인살');
         if (sinsalList.some(s => s.name.includes('괴강'))) wonSignals.push('괴강살');
-        if (wonHarshRels.length) wonSignals.push(`원국 ${wonHarshRels.map(i => i.label).join('·')}`);
-        if (coldDiag.accidentSignals.length >= 2) wonSignals.push(`사고수 인자 ${coldDiag.accidentSignals.length}종`);
+        if (wonWarnRels.length) wonSignals.push(`원국 ${wonWarnRels.slice(0, 3).map(i => i.label).join('·')}${wonWarnRels.length > 3 ? ' 등' : ''}`);
+        if (coldDiag.accidentSignals.length >= 1) wonSignals.push(`사고수 인자 ${coldDiag.accidentSignals.length}종`);
         const wonRisk = {
           heavy: wonSignals.length > 0,
           signals: wonSignals
