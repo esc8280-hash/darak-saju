@@ -2333,21 +2333,19 @@
 
         if (effectiveHour >= 0) {
           const calcBranch = Math.floor(((effectiveHour + 1) % 24) / 2);
-          if (calcBranch === 0) {
-            if (jasiRule === 'jojasi' && !isLateNightJasi) {
-              jasiRuleNote = ' · 조자시(익일 일주)';
-            } else if (jasiRule === 'jojasi' && isLateNightJasi) {
+          if (calcBranch === 0 && effectiveHour >= 23) {
+            /* 23:00~23:59 자시: 조자시설은 일주를 익일로 넘기고, 야자시설은 당일 일주·당일 일간 기준 */
+            if (jasiRule === 'jojasi') {
               jdn += 1;
-              jasiRuleNote = ' · 익일 일주 기준';
+              jasiRuleNote = ' · 조자시(익일 일주 기준)';
             } else {
-              jasiRuleNote = ' · 야자시 기준';
-              if (isLateNightJasi) {
-                const nextDayIdx60 = ((jdn + 1 + 49) % 60 + 60) % 60;
-                hourStemBaseDayStem = nextDayIdx60 % 10;
-              }
+              jasiRuleNote = ' · 야자시(당일 일주·당일 일간 기준)';
             }
+          } else if (calcBranch === 0) {
+            jasiRuleNote = jasiRule === 'jojasi' ? ' · 조자시(00시 이후 당일)' : ' · 야자시 기준';
           }
         }
+
         const dayIdx60 = ((jdn + 49) % 60 + 60) % 60;
         const dStem = dayIdx60 % 10;
         const dBranch = dayIdx60 % 12;
