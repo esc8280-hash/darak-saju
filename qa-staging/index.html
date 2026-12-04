@@ -3177,10 +3177,15 @@
       const host = document.getElementById('ilganTraitBox');
       if (!host) return;
       const prof = DAY_STEM_PROFILE[a.dStem];
-      const entries = Object.entries(a.sipsungGroup).sort((x, y) => y[1] - x[1]);
-      const sum = entries.reduce((acc, e) => acc + e[1], 0) || 1;
-      const top = entries[0];
-      const second = entries[1];
+      const groupDefs = [
+        { label: '비겁(주체성)', pct: a.ipPct.bigeop },
+        { label: '식상(표현·재능)', pct: a.ipPct.siksang },
+        { label: '재성(재물·현실)', pct: a.ipPct.jaeseong },
+        { label: '관성(명예·직장)', pct: a.ipPct.gwanseong },
+        { label: '인성(학문·귀인)', pct: a.ipPct.inseong }
+      ].sort((x, y) => y.pct - x.pct);
+      const top = groupDefs[0];
+      const second = groupDefs[1];
       const shortOf = (lbl) => lbl.split('(')[0];
       const iljiSip = a.dBranch >= 0 ? getSipsung(a.dStem, getBranchMainStem(a.dBranch)) : '';
       const hiddenSip = a.dBranch >= 0
@@ -3191,9 +3196,9 @@
           <div class="font-black text-[#7c2d12] mb-1">${prof.title}</div>
           <p>${prof.body}</p>
         </div>
-        <p class="mb-1.5"><strong>십성 배치:</strong> ${entries.map(e => `${shortOf(e[0])} <strong>${Math.round((e[1] / sum) * 100)}%</strong>`).join(' · ')}
-          → <strong>${shortOf(top[0])}</strong>이 가장 강한 명식입니다. ${SIPSUNG_GROUP_PROFILE[top[0]] || ''}
-          두 번째인 <strong>${shortOf(second[0])}</strong>(${Math.round((second[1] / sum) * 100)}%) 기운이 함께 작용합니다.</p>
+        <p class="mb-1.5"><strong>십성 배치(월령 가중 세력비):</strong> ${groupDefs.map(e => `${shortOf(e.label)} <strong>${e.pct}%</strong>`).join(' · ')}
+          → <strong>${shortOf(top.label)}</strong>이 가장 강한 명식입니다. ${SIPSUNG_GROUP_PROFILE[top.label] || ''}
+          두 번째인 <strong>${shortOf(second.label)}</strong>(${second.pct}%) 기운이 함께 작용합니다.</p>
         <p class="mb-1.5"><strong>일주·일지:</strong> ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주 — 일지 ${BRANCHES_KOR[a.dBranch]}(${BRANCHES_FULL[a.dBranch]})의 본기는 ${iljiSip}, 지장간은 ${hiddenSip}이며 12운성은 <strong>${getUnseong(a.dStem, a.dBranch)}</strong>입니다. ${UNSEONG_TRAIT[getUnseong(a.dStem, a.dBranch)] || ''}.</p>
         <p><strong>종합 성정:</strong> ${a.strengthScore100 >= 60
           ? '기운이 두터워 스스로 밀고 나가는 힘이 세니, 남의 말을 듣고 속도를 줄이는 것이 평생의 숙제입니다.'
@@ -3432,7 +3437,7 @@
       const reports = {
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
-          p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점(${a.strengthType})</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국 최다 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elCount[strongest] / a.grandTotal * 100)}%)</strong>, 최약 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elCount[weakest] / a.grandTotal * 100)}%)</strong>입니다. ${a.eokbuReason || ''}`,
+          p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국 최다 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elCount[strongest] / a.grandTotal * 100)}%)</strong>, 최약 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elCount[weakest] / a.grandTotal * 100)}%)</strong>입니다. ${a.eokbuReason || ''}`,
           p2: `${a.strengthPlain} ${cd.hanhanDetail} 평생 순탄하게 남의 덕을 보며 편히 가는 사주가 아니라, 본인의 고집과 책임감으로 파도를 맞서며 육친·건강의 풍파를 스스로 감당해야 하는 굴곡진 명식입니다.`,
           p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도는 <strong>[${dangerYearStr}]</strong>입니다. 원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다. 현재 <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 기운의 정비가 시급한 시기입니다.`,
           p4: `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>과 조후 보약 <strong>${EL_NAME[a.johuYongsinEl]}</strong>을 생활 속에 보충하십시오. 무리한 사업 확장, 보증, 과로를 즉각 중단하고 <strong>건강 보존과 현금성 안전 자산 확보</strong>에만 집중해야 말년의 화액을 막을 수 있습니다.`
@@ -5025,5 +5030,55 @@
       });
     });
   </script>
+
+<script>
+(function(){
+  function ready(fn){ if(document.readyState==='complete') setTimeout(fn,400); else window.addEventListener('load',function(){setTimeout(fn,400);}); }
+  ready(function(){
+    var cases = [
+      {name:'유재석', gender:'M', y:1972,m:8,d:14},
+      {name:'김연아', gender:'F', y:1990,m:9,d:5},
+      {name:'이건희', gender:'M', y:1942,m:1,d:9},
+      {name:'손흥민', gender:'M', y:1992,m:7,d:8},
+      {name:'이병철', gender:'M', y:1910,m:2,d:12},
+      {name:'조을상', gender:'M', y:1952,m:5,d:15, hour:0, exact:'23:30'},
+      {name:'입춘전2026', gender:'M', y:2026,m:1,d:20},
+      {name:'대설전2026', gender:'M', y:2026,m:12,d:3},
+      {name:'음력조을상', gender:'M', cal:'lunar', y:1952,m:4,d:22, hour:0, exact:'23:30'}
+    ];
+    var out = [];
+    function setPill(gid,val){ var b=document.querySelector('#'+gid+' .pill-btn[data-val="'+val+'"]'); if(b) b.click(); }
+    cases.forEach(function(c){
+      document.getElementById('userName').value=c.name;
+      setPill('genderGroup',c.gender);
+      setPill('calGroup', c.cal||'solar');
+      document.getElementById('birthYear').value=String(c.y);
+      document.getElementById('birthMonth').value=String(c.m);
+      document.getElementById('birthDay').value=String(c.d);
+      document.getElementById('birthHour').value=String(c.hour===undefined?-1:c.hour);
+      document.getElementById('exactTimeInput').value=c.exact||'';
+      setPill('solarTimeGroup', String(c.offset===undefined?-30:c.offset));
+      setPill('jasiRuleGroup', c.jasi||'yajasi');
+      var t0=performance.now();
+      var ok=runSajuDiagnosis();
+      var a=currentAnalysis;
+      out.push({name:c.name, ok:ok, ms:Math.round(performance.now()-t0),
+        ganji:a? a.pillars.slice().reverse().map(function(p){return (p.stem>=0?STEMS[p.stem]:'X')+(p.branch>=0?BRANCHES[p.branch]:'X');}).join(' '):'',
+        strength:a? a.strengthScore100+' '+a.strengthType:'',
+        gyeok:a? a.gyeokgukName:'',
+        gyebase:a? a.gyeokgukBase:'',
+        yong:a? a.eokbuYongsinEl+'/'+a.huisinEl+'/'+a.gisinEl:'',
+        daeun:a? a.daeunNum+(a.isForward?'F':'B'):'',
+        tj:(typeof currentTojeong!=='undefined'&&currentTojeong)?Object.keys(currentTojeong.data).map(function(y){return y+':'+currentTojeong.data[y].code;}).join(','):'',
+        toast:(document.getElementById('toastText')||{}).textContent||''
+      });
+    });
+    var pre=document.createElement('pre'); pre.id='qaOut';
+    pre.style.cssText='position:fixed;top:0;left:0;z-index:9999;background:#fff;font-size:10px;max-height:100vh;overflow:auto;white-space:pre-wrap;width:100%;margin:0';
+    pre.textContent='QAOUT\n'+JSON.stringify(out,null,1);
+    document.body.appendChild(pre);
+  });
+})();
+</script>
 </body>
 </html>
