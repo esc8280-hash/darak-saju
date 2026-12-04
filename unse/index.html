@@ -2877,8 +2877,8 @@
       let dwNote = '대운 범위 밖(유년)이라 대운과의 맞물림은 보지 않습니다.';
       let dwSignal = 'none';
       if (curDw) {
-        const dwStemRels = getStemRelations(curDw.stem, ts).map(r => `대운·세운 천간 ${r.label}`);
-        const dwBranchRels = getBranchRelations(curDw.branch, tb).map(r => `대운·세운 지지 ${r.label}`);
+        const dwStemRels = getStemRelations(curDw.stem, ts).map(r => `천간 ${r.label}`);
+        const dwBranchRels = getBranchRelations(curDw.branch, tb).map(r => `지지 ${r.label}`);
         const dwHap = [...dwStemRels, ...dwBranchRels].filter(x => x.includes('합'));
         const dwChung = [...dwStemRels, ...dwBranchRels].filter(x => x.includes('충') || x.includes('형') || x.includes('파'));
         const dwIsYong = [yongsinEl, huisinEl].includes(STEMS_EL[curDw.stem]) || [yongsinEl, huisinEl].includes(BRANCHES_EL[curDw.branch]);
