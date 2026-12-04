@@ -2343,7 +2343,7 @@
         let isLateNightJasi = false;
         let timeDetailNote = '시간 미상';
 
-        if (exactTimeStr) {
+        if (hourSlot >= 0 && exactTimeStr) {
           const [eh, em] = exactTimeStr.split(':').map(Number);
           let totalMin = eh * 60 + em + solarOffsetMin;
           if (totalMin < 0) totalMin += 1440;
