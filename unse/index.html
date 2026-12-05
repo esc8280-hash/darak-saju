@@ -3235,7 +3235,11 @@
          젊은 명식은 종전대로 2040년에서 멈춰 목록이 쓸데없이 길어지지 않게 한다. */
       /* 종전에는 100세(또는 2040년)에서 끊어, 1925년 이전 출생자는 2020년대 후반 이후가
          목록에 아예 없어 '지금 전후 주요 충형 시기'가 과거만 가리켰다. 현재 연도+10년은 반드시 훑는다. */
-      const endScanY = Math.min(2040, Math.max((birthYear + 90 < 2040) ? Math.min(birthYear + 100, 2040) : 2040, getBaseCurrentYear() + 10));
+      /* v37: 1880~1915년생 표본에서 '현재+10년' 규칙이 2036년까지 늘어나 위험연도가 150세를 넘는
+         해로 찍히는 사례가 확인됐다(50,000명 중 672건). 대운표는 12주기(최대 126세)까지만 있으므로
+         스캔 상한을 출생+120년으로 함께 묶어, 대운 근거가 없는 120세 초과 연도는 싣지 않는다.
+         (1916년 이후 출생자는 종전과 완전히 동일하다.) */
+      const endScanY = Math.min(2040, birthYear + 120, Math.max((birthYear + 90 < 2040) ? Math.min(birthYear + 100, 2040) : 2040, getBaseCurrentYear() + 10));
 
       for (let y = startScanY; y <= endScanY; y++) {
         const ys = ((y - 4) % 10 + 10) % 10;
@@ -5299,7 +5303,7 @@
           <div class="col-span-2 sm:col-span-1 p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">선택 일진</div><div class="text-sm">${STEMS[todayEval.dp.stem]}${BRANCHES[todayEval.dp.branch]} ${todayEval.marker}</div></div>
         </div>
         <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">
-          <strong>• 시공간 연계 판독:</strong> <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>의 큰 물줄기 위에서 올해 <strong>${curYear.year}년(${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]}년 · ${curYear.grade})</strong>과 절기 기준 이달 <strong>${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월(${STEMS[mStem]}${BRANCHES[mIdx]}月)</strong>, 오늘 <strong>${todayEval.marker} ${todayEval.label}</strong>이 맞물려 작동합니다.
+          <strong>• 시공간 연계 판독:</strong> <strong>${curDw.beyondTable ? '말년 ' : ''}${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>의 큰 물줄기 위에서 올해 <strong>${curYear.year}년(${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]}년 · ${curYear.grade})</strong>과 절기 기준 이달 <strong>${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월(${STEMS[mStem]}${BRANCHES[mIdx]}月)</strong>, 오늘 <strong>${todayEval.marker} ${todayEval.label}</strong>이 맞물려 작동합니다.
         </p>
         ${guardHtml}
       `;
