@@ -342,7 +342,7 @@
           </div>
 
           <div class="inline-block border border-amber-300/45 bg-amber-500/15 text-[#f6dc9c] text-xs font-bold px-3.5 py-1 rounded-full tracking-wide mb-2">
-            자평진전 · 궁통보감 · 적천수 원전 공식 기반 정통 만세력 (1910~2040년)
+            자평진전 · 궁통보감 · 적천수 원전 공식 기반 정통 만세력 (1900~2040년)
           </div>
           <h1 class="font-serif-kr text-xl sm:text-2xl font-black text-[#fffaf0] leading-snug">
             [다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트
@@ -371,7 +371,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3.5 text-xs sm:text-sm">
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
             <div class="font-black text-[#fbe7a1] mb-0.5">1단계 · 생년월일시 입력</div>
-            <p class="opacity-95 leading-snug">양력·음력과 생년월일(1910~2040), 출생 시진을 선택해 만세력을 산출합니다.</p>
+            <p class="opacity-95 leading-snug">양력·음력과 생년월일(1900~2040), 출생 시진을 선택해 만세력을 산출합니다.</p>
           </div>
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
             <div class="font-black text-[#fbe7a1] mb-0.5">2단계 · 원국 병증·충형 진단</div>
@@ -472,7 +472,7 @@
           </div>
 
           <div class="sm:col-span-2">
-            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">출생 연 · 월 · 일 (1910년 ~ 2040년)</label>
+            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">출생 연 · 월 · 일 (1900년 ~ 2040년)</label>
             <div class="grid grid-cols-12 gap-2">
               <select id="birthYear" aria-label="출생 연도" class="col-span-6 h-12 px-2.5 rounded-xl border border-[#c8b99e] bg-white text-sm sm:text-base font-bold text-[#1c1917]"></select>
               <select id="birthMonth" aria-label="출생 월" class="col-span-3 h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-sm sm:text-base font-bold text-[#1c1917]"></select>
@@ -2108,7 +2108,9 @@
       const baseNowYear = getBaseCurrentYear();
 
       const ySel = document.getElementById('birthYear');
-      for (let y = 2040; y >= 1910; y--) {
+      /* 20,000명 전수 점검에서 1900~1909년생 721명이 입력 범위 밖이었다.
+         24절기는 1910년 이전 해도 태양 황경 계산으로 산출되므로 하한을 1900년으로 넓힌다. */
+      for (let y = 2040; y >= 1900; y--) {
         const sIdx = ((y - 4) % 10 + 10) % 10;
         const bIdx = ((y - 4) % 12 + 12) % 12;
         const opt = document.createElement('option');
@@ -3570,7 +3572,10 @@
         let lunarSub = '';
         if (calType === 'solar') {
           const lTxt = solarToLunarText(year, month, day);
-          lunarSub = lTxt ? `음력: ${lTxt}` : '';
+          /* 1910년 이전 출생은 한국천문연구원 월력표(1910~2040) 범위 밖이라 음력 환산을 하지 않는다.
+             빈칸으로 두면 표기 누락처럼 보이므로 사유를 밝힌다. */
+          lunarSub = lTxt ? `음력: ${lTxt}`
+            : (year < 1910 ? '음력 환산: 1910년 이전 출생은 월력표(1910~2040) 범위 밖이라 양력 기준으로 산출합니다.' : '');
         } else {
           const isLeap = (calType === 'leap');
           calLabel = `음력${isLeap ? '(윤)' : ''} ${rawYear}.${rawMonth}.${rawDay} → 양력 ${year}.${month}.${day}${valid.fallbackNote}`;
