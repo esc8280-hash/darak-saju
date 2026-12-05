@@ -1741,9 +1741,11 @@
       '육해살': '세심한 배려·건강 점검',
       '화개살': '깊은 사색·학문·예술·철학'
     };
-    /* 12신살은 년지(또는 일지)의 삼합국 묘지(墓支)에서 겁살이 시작한다.
-       申子辰→辰 · 巳酉丑→丑 · 寅午戌→戌 · 亥卯未→未  (구표는 +1칸 밀려 있어 한 칸씩 바로잡았다) */
-    const SINSAL_12_START = [4, 1, 10, 7];
+    /* 12신살은 년지(또는 일지)가 속한 삼합국의 '절지(絶地)'에서 겁살이 시작해 순행한다.
+       申子辰→巳 · 巳酉丑→寅 · 寅午戌→亥 · 亥卯未→申.
+       (v25에서 이 자리를 삼합의 묘지로 옮겼는데, 묘지는 겁살이 아니라 화개 자리다.
+        그 결과 12신살이 한 칸씩 밀려 辰을 겁살, 酉를 월살로 표시했다. 표준표로 되돌린다.) */
+    const SINSAL_12_START = [5, 2, 11, 8];
 
     function getTwelveSinsal(baseBranch, targetBranch) {
       if (baseBranch < 0 || targetBranch < 0) return '';
@@ -3966,6 +3968,11 @@
       /* 스캔이 '충살'(경계·주의)로 본 해는 세운에서도 도약으로 띄우지 않는다. */
       const scanHeavy = !!(scanHint && (scanHint.tone === 'danger' || String(scanHint.toneLabel || '').indexOf('충살') === 0));
       const scanBurn = !!(scanHint && String(scanHint.toneLabel || '').indexOf('기운 소진') >= 0);
+      /* 스캔이 '합거'(합이 형에 깨짐)나 '형파'로 본 해는 세운에서도 밝은 등급으로 두지 않는다.
+         같은 해를 제0부에서는 주의로, 제1부에서는 합덕·길운으로 보여 주면 판정을 믿을 수 없다. */
+      const scanLabelTxt = String((scanHint && scanHint.toneLabel) || '');
+      const scanHapGeo = /^합거/.test(scanLabelTxt);
+      const scanHyeongPa = /^형파/.test(scanLabelTxt);
 
       let grade = '평운 · 보합';
       let badgeCls = 'bg-[#f3ece0] text-[#44403c]';
@@ -4116,6 +4123,10 @@
         grade = '순항 · 건강 유의';
         badgeCls = 'bg-[#fff8e1] text-[#8d6e00]';
         p2 += `<br/><strong>⚖️ 종합 판정:</strong> 제0부 일생 스캔에서는 이 해를 <strong>${scanHint.toneLabel}</strong>로 잡았습니다. 일은 순조로워도 몸과 기력이 바닥나는 해이므로, 성과보다 건강 관리가 먼저입니다.`;
+      } else if ((scanHapGeo || scanHyeongPa) && ['합덕 · 길운', '순항 · 발전', '변동 · 이동/도약수', '합덕 · 건강 유의', '순항 · 건강 유의', '문서·명예 유의'].includes(grade)) {
+        grade = scanHapGeo ? '합거 · 주의' : '형파 · 주의';
+        badgeCls = 'bg-[#efe2c6] text-[#7c2d12]';
+        p2 += `<br/><strong>⚖️ 종합 판정:</strong> 제0부 일생 스캔에서는 이 해를 <strong>${scanHint.toneLabel}</strong>로 잡았습니다. 세운의 합만 보면 풀리는 해이나 그 합이 형에 깨지는 구조이므로, <strong>맺은 약속·계약을 끝까지 문서로 확인</strong>해야 실속이 남습니다.`;
       }
 
       return {
@@ -4850,9 +4861,19 @@
       ].filter(r => ['충', '형'].includes(r.type));
       const wonStrongSignals = (a.wonRisk ? a.wonRisk.signals : []).filter(x => /백호|양인|괴강|충|형/.test(x));
       const guardActive = curDwWarnRels.length > 0 || wonStrongSignals.length > 0;
+      /* 원국·대운에 주의 신호가 있어도, 올해 세운이 '형파·주의·충'인데 "좋은 기운이 열리더라도"라고
+         쓰면 그 해 등급과 정면으로 어긋난다. 세운 등급에 맞춰 조언을 고른다. */
+      const curGradeTxt = String(curYear.grade || '');
+      const yearBright = /^(합덕 · 길운|순항 · 발전|변동 · 이동\/도약수|변동 · 신중 도약)/.test(curGradeTxt);
+      const yearWarn = /(주의|경계|변동\/조정|건강 유의|합거)/.test(curGradeTxt);
+      const guardAdvice = yearBright
+        ? '올해는 기운이 열리는 해이니 <strong>실속을 챙기되 무리한 확장은 삼가고</strong>, 큰 결정은 가족·전문가와 천천히 상의하십시오.'
+        : (yearWarn
+          ? `올해 세운이 <strong>${curGradeTxt}</strong>로 겹치는 해이므로 <strong>확장보다 방어가 먼저</strong>입니다. 큰 결정은 미루고 몸과 기존 자산을 지키십시오.`
+          : '올해는 크게 기울지 않는 보합의 해이니 <strong>기존 것을 다지고 건강·안정을 우선</strong>하십시오. 큰 결정은 가족·전문가와 상의하십시오.');
       const guardHtml = guardActive
         ? `<p class="text-xs sm:text-sm text-[#78350f] font-bold leading-relaxed mt-2 p-2.5 rounded-xl bg-[#fff8e1] border border-[#e0b752]">
-             <strong>⚖️ 균형 안내:</strong> ${curDwWarnRels.length ? `${curDw.beyondTable ? '말년' : '현재'} 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${[...new Set(curDwWarnRels.map(r => r.label))].join('·')}${roJosa(curDwWarnRels[curDwWarnRels.length - 1].label)} 부딪히는 흐름` : `원국의 ${wonStrongSignals.join('·')}`}이 함께 있습니다. 올해·내년의 좋은 기운이 열리더라도 <strong>무리한 확장보다 건강·안정 관리가 최우선</strong>이며, 큰 결정은 가족·전문가와 천천히 상의하십시오.
+             <strong>⚖️ 균형 안내:</strong> ${curDwWarnRels.length ? `${curDw.beyondTable ? '말년' : '현재'} 대운(${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})이 원국과 ${[...new Set(curDwWarnRels.map(r => r.label))].join('·')}${roJosa(curDwWarnRels[curDwWarnRels.length - 1].label)} 부딪히는 흐름` : `원국의 ${wonStrongSignals.join('·')}`}이 함께 있습니다. ${guardAdvice}
            </p>`
         : '';
 
@@ -5022,9 +5043,19 @@
         const bSip = getSipsung(a.dStem, getBranchMainStem(mb));
         const unseong = getUnseong(a.dStem, mb);
         const ss12 = getTwelveSinsal(a.dBranch, mb);
+        /* 월운은 일주만이 아니라 원국 몸통(월지)과 뿌리(년지)까지 함께 본다.
+           일주만 보면 직장·가족 자리에서 오는 충을 놓쳐 그 달을 '길월'로 잘못 표시한다. */
         const dRels = getBranchRelations(a.dBranch, mb).map(r => r.label);
+        const mMRel = getBranchRelations(a.mBranch, mb).map(r => `월지 ${r.label}`);
+        const yMRel = getBranchRelations(a.yBranch, mb).map(r => `년지 ${r.label}`);
         const sRels = getStemRelations(a.dStem, ms).map(r => r.label);
-        const rels = [...sRels, ...dRels];
+        const rels = [...sRels, ...dRels, ...mMRel, ...yMRel];
+        const chungWhere = [
+          ...(sRels.some(x => x.includes('충')) ? ['천간'] : []),
+          ...(dRels.some(x => x.includes('충')) ? ['일지'] : []),
+          ...(mMRel.some(x => x.includes('충')) ? ['월지'] : []),
+          ...(yMRel.some(x => x.includes('충')) ? ['년지'] : [])
+        ];
 
         const isChung = rels.some(x => x.includes('충'));
         const isGood = rels.some(x => x.includes('합')) || [a.yongsinEl, a.huisinEl].includes(STEMS_EL[ms]) || [a.yongsinEl, a.huisinEl].includes(BRANCHES_EL[mb]);
@@ -5045,6 +5076,7 @@
           unseong,
           ss12,
           rels,
+          chungWhere,
           grade,
           badgeCls,
           isCurrentMonthCard,
@@ -5095,11 +5127,38 @@
       const ssMean = SINSAL_12_MEANING[item.ss12] || '';
       const currentTag = item.isCurrentMonthCard ? '📍 [이번 달 현재 적용 월운] ' : '';
       const p1 = `${currentTag}${targetYear}년 ${item.title}: 절기 기준(<strong>${item.activeJeolgiLabel}</strong>)으로 <strong>${STEMS_KOR[item.ms]}${BRANCHES_KOR[item.mb]}월(${STEMS[item.ms]}${BRANCHES[item.mb]}月)</strong>. <span class="text-xs text-[#44403c]">(절기 전환: ${item.termTransitionNote})</span><br/>천간 <strong>${item.sSip}</strong> · 지지 <strong>${item.bSip}(12운성 ${item.unseong} · 12신살 ${item.ss12}: ${ssMean})</strong>. 원국 감응: ${item.rels.length ? `<strong>${item.rels.join(', ')}</strong>` : '직접 충형 없음'}.`;
+      /* 같은 '길월'이라도 월운 십성이 무엇으로 들어오느냐에 따라 현실에서 벌어지는 일이 다르다.
+         71%가 한 문장을 받던 것을 십성 10종 + 충 위치 4종으로 나눈다. */
+      const sipMonthTone = {
+        '비견': '동료·형제·모임 자리가 살아나 함께하는 일이 늘지만, 그만큼 보증·동업·지출이 새기 쉬우니 나눠 쓸 돈은 미리 정해 두십시오.',
+        '겁재': '경쟁·동업·지출이 겹치기 쉬운 달입니다. 큰돈을 맡기거나 보증을 서지 말고 현금 흐름과 지출 내역을 먼저 확인하십시오.',
+        '식신': '표현·요리·건강 관리처럼 몸과 생활을 살찌우는 일에 실속이 붙습니다. 새 일을 벌이기보다 익힌 것을 펼치기에 맞습니다.',
+        '상관': '말과 표현이 앞서는 달입니다. 창의적인 일은 잘 풀리지만 윗사람·기관과의 언쟁과 문서상 실수는 조심하십시오.',
+        '편재': '재물·거래·외부 활동이 넓어지는 달입니다. 다만 들고 나는 돈이 커지니 수입과 지출을 장부로 확인하십시오.',
+        '정재': '급여·계약·생활비처럼 정해진 돈의 흐름이 안정되는 달입니다. 새 투자보다 기존 수입을 단단히 다지십시오.',
+        '편관': '책임·압박·일정이 몰리는 달입니다. 조직·상사와의 마찰을 피하고 몸의 피로를 먼저 살피십시오.',
+        '정관': '직장·명예·공적 절차가 힘을 받는 달입니다. 승진·발령·계약 서류를 정식 절차로 진행하기에 맞습니다.',
+        '편인': '생각·공부·문서 정리에 몰입하는 달입니다. 다만 혼자만의 판단이 깊어지니 중요한 결정은 사람에게 한 번 더 확인하십시오.',
+        '정인': '문서·자격·병원·학습처럼 나를 채우는 일에 길합니다. 미뤄둔 서류와 건강검진을 정리하기에 좋습니다.'
+      };
+      const chungMonthTone = {
+        '일지': '일지(배우자·신체궁)에 충(沖)이 걸리는 달입니다. 차량 이동 사고수, 컨디션 저하, 금전 손실, 언쟁이 발생하기 쉬우므로 모든 확장과 무리한 일정을 중단해야 합니다.',
+        '월지': '월지(직장·사회궁)에 충(沖)이 걸리는 달입니다. 소속·업무 자리가 흔들리고 이직·계약 변동, 윗사람과의 마찰이 생기기 쉬우니 새 약속은 미루고 기존 일만 매듭지으십시오.',
+        '년지': '년지(가족·거주 자리)에 충(沖)이 걸리는 달입니다. 집안·거주·고향 쪽에서 움직임이 생기고 가족과의 말이 어긋나기 쉬우니, 주거·가족 관련 결정은 서두르지 마십시오.',
+        '천간': '천간(대외 활동·마음)에 충(沖)이 걸리는 달입니다. 생각과 계획이 자주 바뀌고 말이 앞서 나가기 쉬우니, 문서·발언을 남기고 확인한 뒤 움직이십시오.'
+      };
+      const chungPlaces = (item.chungWhere || []).filter(x => chungMonthTone[x]);
+      const chungText = chungPlaces.length
+        ? chungPlaces.map(x => chungMonthTone[x]).join(' ')
+        : '원국과 충(沖)이 걸리는 달입니다. 일정이 갈아엎히기 쉬우니 확장과 무리한 이동을 줄이십시오.';
+      const hapInMonth = (item.rels || []).some(x => x.includes('합'));
+      /* 비견·겁재 달은 '좋은 기운이 들어왔다'고 여는 말과 어울리지 않는다(경쟁·지출이 주제). */
+      const goodSipOpen = !['비견', '겁재'].includes(item.sSip);
       const p2 = item.grade === '길월'
-        ? '용신·합덕 기운이 작용하여 문서 처리, 병원 진료, 중요한 의논에서 실속이 따르는 달입니다.'
+        ? `${goodSipOpen ? (hapInMonth ? '원국과 합이 들어 ' : '용신·희신 기운이 들어 ') : ''}${sipMonthTone[item.sSip] || '문서 처리, 병원 진료, 중요한 의논에서 실속이 따르는 달입니다.'}`
         : (item.grade === '충월·주의'
-          ? '일지(배우자·신체궁)에 충(沖)이 걸리는 달입니다. 차량 이동 사고수, 컨디션 저하, 금전 손실, 언쟁이 발생하기 쉬우므로 모든 확장과 무리한 일정을 중단해야 합니다.'
-          : '큰 변동 없이 기존 일상을 보합세로 유지하는 달입니다.');
+          ? chungText
+          : `큰 변동 없이 기존 일상을 보합세로 유지하는 달입니다. ${sipMonthTone[item.sSip] || ''}`.trim());
       const p3 = '이달 중에서도 월간 달력의 <strong>🔴 주의일(일지충일)</strong>이 겹치는 날에 사고와 시비가 집중됩니다.';
       const p4 = `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 보충하고, 중요한 계약·이동은 반드시 <strong>🔵 길일</strong>로 잡으십시오.`;
 
