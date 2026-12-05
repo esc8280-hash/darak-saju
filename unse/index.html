@@ -2463,6 +2463,10 @@
         wealthBadge = '군겁쟁재 · 재물 관리 유의형';
         wealthEvidence.push(`비겁(${totalBigeop}자)이 재성(${totalJaeseong}자)을 극하는 군겁쟁재(群劫爭財) 구조`);
         wealthRealityText = `나와 같은 오행인 비겁(${totalBigeop}자)이 왕성하여 재성을 나누어 가지려는 <strong>군겁쟁재(群劫爭財)</strong> 구조입니다. 돈이 들어와도 가족·지인 문제나 예기치 못한 지출로 새어 나가기 쉬우므로, 동업·보증·큰돈 대여는 신중히 하고 재산은 본인 명의로 단단히 관리하시는 편이 좋습니다.`;
+      } else if (totalGwanseong >= 2 && totalGwanseong > totalJaeseong && totalInseong === 0) {
+        wealthBadge = '관살중심 · 조직 압박형';
+        wealthEvidence.push(`관성(관살) ${totalGwanseong}자로 명예·직책의 압박이 크고, 그 압박을 化(화)해 줄 인성이 원국에 0자인 구조`);
+        wealthRealityText = `재물보다 <strong>명예·직책·조직의 압박</strong>이 앞서는 명식입니다. 관살(${totalGwanseong}자)이 태왕한데 그 기운을 인성으로 化(화)해 줄 통로가 없어, 조직·규율·윗사람의 요구를 몸으로 받아 내며 살게 됩니다. 이런 구조는 <strong>직함과 평판이 곧 재물</strong>이 되므로, 명예를 지키는 것이 재산을 지키는 길입니다. 다만 계약·명의·문서를 남에게 맡기면 책임만 뒤집어쓰기 쉬우니, 서명과 등기·자격 서류는 본인이 원본과 대조해 확인하십시오.`;
       } else if (totalJaeseong === 1 && BRANCHES_EL[dBranch] === wealthEl && isDayChungHyeong) {
         wealthBadge = '편재고립 · 문서·재산 관리형';
         wealthEvidence.push('원국 재성이 일지(배우자궁) 한 자리에 고립되어 충·원진을 받는 구조');
@@ -2476,13 +2480,20 @@
         wealthEvidence.push(`재성(${EL_SHORT[wealthEl]}) ${totalJaeseong}자로 재물을 직접 다루는 힘이 뚜렷한 구조`);
         wealthRealityText = `재성이 ${totalJaeseong}자로 뚜렷하여 재물을 직접 다루는 힘이 있는 명식입니다. <strong>실물·거래·사업·전문 수입</strong>처럼 손에 잡히는 재물을 움직이는 쪽이 몸에 맞고, 문서와 계약을 꼼꼼히 챙기면 그만큼 실속이 남습니다. 다만 비겁이 재성을 다투는 해에는 지출과 손실이 겹치므로 큰 지출은 분산하십시오.`;
       } else if (totalSiksang >= 1 && totalJaeseong >= 1) {
-        wealthBadge = strengthScore100 <= 44 ? '재다신약 · 문서 관리 유의형' : '식상생재 · 자수성가형';
-        wealthEvidence.push(strengthScore100 <= 44
-          ? '재성·식상은 왕성하나 일간이 신약(44점 이하)하여 재물을 감당하다 관재·압박을 겪는 구조'
-          : '식상(재능·노동) → 재성(결실)으로 이어지는 식상생재(食傷生財) 구조');
-        wealthRealityText = strengthScore100 <= 44
+        /* 재다신약은 '재성이 실제로 많을 때'만 쓴다. 재성 1자인데 신약이라는 이유로
+           재다신약이라 적으면 같은 화면의 '재성 1자' 표와 어긋난다. */
+        const heavyWealthLabel = (strengthScore100 <= 44 && totalJaeseong >= 2);
+        wealthBadge = heavyWealthLabel ? '재다신약 · 문서 관리 유의형' : '식상생재 · 자수성가형';
+        wealthEvidence.push(heavyWealthLabel
+          ? `재성·식상은 왕성하나 일간이 신약(44점 이하)하여 재물을 감당하다 관재·압박을 겪는 구조`
+          : (strengthScore100 <= 44
+            ? `식상(${totalSiksang}자)이 재성(${totalJaeseong}자)을 생하는 식상생재 구조이나, 일간이 신약(${strengthScore100}점)해 결실을 받아 내는 힘은 운에 달린 구조`
+            : `식상(재능·노동) → 재성(결실)로 이어지는 식상생재(食傷生財) 구조`));
+        wealthRealityText = heavyWealthLabel
           ? `재물의 규모는 크나 일간이 신약하여 재성이 오히려 관살(법적 구속·압박)을 생하는 <strong>재다신약(財多身弱)</strong> 구조입니다. 재산과 명예가 커질수록 세무·문서 문제가 따라붙기 쉬우므로 투명한 관리와 문서 보완이 최우선입니다. 다만 비겁·인성(희신) 운이 들어와 일간의 힘이 붙는 때는 그 그릇을 채우는 큰 재물이 따르니, 그 시기를 기다려 실속을 챙기십시오.`
-          : `식상이 재성을 생하는 <strong>식상생재</strong> 구조를 갖추어, 본인의 성실한 노력과 전문성을 통해 자수성가하는 재물 그릇입니다. 다만 원국을 충하는 대운·세운에는 재물 손실과 건강 지출이 동반되므로 방어적 운용이 필요합니다.`;
+          : (strengthScore100 <= 44
+            ? `식상(재능·표현)이 재성(결실)로 이어지는 <strong>식상생재</strong> 구조입니다. 다만 일간이 신약(${strengthScore100}점)해 벌이는 힘에 비해 붙드는 힘이 약하므로, <strong>혼자 크게 벌이기보다 전문성·기술·연봉·계약처럼 정해진 통로</strong>로 받는 재물이 안전합니다. 비겁·인성(희신)이 들어와 일간의 힘이 붙는 해에 실속이 커집니다.`
+            : `식상이 재성을 생하는 <strong>식상생재</strong> 구조를 갖추어, 본인의 성실한 노력과 전문성을 통해 자수성가하는 재물 그릇입니다. 다만 원국을 충하는 대운·세운에는 재물 손실과 건강 지출이 동반되므로 방어적 운용이 필요합니다.`);
       } else if (totalGwanseong >= 1 && totalInseong >= 1) {
         wealthBadge = '관인상생 · 신용·문서형';
         wealthEvidence.push(`재성(${totalJaeseong}자)보다 인성(${totalInseong}자)·관성(${totalGwanseong}자)이 주도하는 명예·문서 중심 구조`);
@@ -2579,7 +2590,61 @@
           riskReasons.push(`기신(${EL_SHORT[gisinEl]}) 천지 과열`);
         }
 
+        /* 세운 천간이 일간·월간·년간과 천간충(갑경·을신·병임·정계)을 이루는 해.
+           제1부 세운 판독은 이미 이 충을 경고하므로, 두 화면이 어긋나지 않게 함께 센다. */
+        const yrStemD = getStemRelations(dStem, ys);
+        const yrStemM = getStemRelations(mStem, ys);
+        const yrStemY = getStemRelations(yStem, ys);
+        const stemChungLabel = (arr) => { const f = arr.find(r => r.type === '충'); return f ? f.label : ''; };
+        if (yrStemD.some(r => r.type === '충')) {
+          riskScore += 2.0;
+          riskReasons.push(`일간(${STEMS[dStem]}) 천간충(${stemChungLabel(yrStemD)})`);
+        }
+        if (yrStemM.some(r => r.type === '충')) {
+          riskScore += 1.2;
+          riskReasons.push(`월간(${STEMS[mStem]}) 천간충(${stemChungLabel(yrStemM)})`);
+        }
+        if (yrStemY.some(r => r.type === '충')) {
+          riskScore += 0.8;
+          riskReasons.push(`년간(${STEMS[yStem]}) 천간충(${stemChungLabel(yrStemY)})`);
+        }
+        /* 대운 교운기 — 10년 물줄기가 바뀌는 해는 사람과 환경이 함께 갈린다 */
+        if (age === dw.startAge) {
+          riskScore += 1.0;
+          riskReasons.push(`대운 교운기(${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운 시작)`);
+        }
+        /* 일지·월지의 파(破)·해(害)·원진(怨嗔) — 충·형보다 약하나 관계·문서가 어긋나는 자리 */
+        const pickPHH = (rels, posLabel) => {
+          const pa = rels.find(r => r.type === '파');
+          const hae = rels.find(r => r.type === '해');
+          const won = rels.find(r => r.type === '원진');
+          let sc = 0; const lb = [];
+          if (pa) { sc += (posLabel === '일지' ? 1.0 : 0.8); lb.push(pa.label); }
+          if (hae) { sc += (posLabel === '일지' ? 0.6 : 0.5); lb.push(hae.label); }
+          if (won) { sc += (posLabel === '일지' ? 1.2 : 1.0); lb.push(won.label); }
+          return { sc, lb };
+        };
+        const phhD = pickPHH(yrRelD, '일지');
+        const phhM = pickPHH(yrRelM, '월지');
+        if (phhD.sc > 0 || phhM.sc > 0) {
+          riskScore += phhD.sc + phhM.sc;
+          riskReasons.push(`${[...new Set([...phhD.lb, ...phhM.lb])].join('·')}(파·해·원진)`);
+        }
+
         const yearBranchEl = BRANCHES_EL[yb];
+        /* 기신 오행이 세운 지지로 홀로 들어오는 해(+1.0) — 천지가 함께 오면 위에서 이미 +2.0 */
+        if (yearBranchEl === gisinEl) {
+          riskScore += 0.8;
+          riskReasons.push(`기신(${EL_SHORT[gisinEl]}) 세운 도래`);
+        }
+        /* 합(合)과 형(刑)이 같은 해에 겹치면 합이 깨져 일이 다시 묶인다(合處逢刑) */
+        const yrHapToWon = [...yrRelD, ...yrRelM, ...yrRelY].some(r => r.type === '합');
+        const yrHyeongToWon = [...yrRelD, ...yrRelM, ...yrRelY].some(r => r.type === '형');
+        const hapGeopYear = yrHapToWon && yrHyeongToWon;
+        if (hapGeopYear) {
+          riskScore += 1.0;
+          riskReasons.push('합(合)과 형(刑)이 겹쳐 합이 깨지는 해');
+        }
         const yearIsYong = [yongsinEl, huisinEl].includes(yearBranchEl);
         const yearIsGisin = (yearBranchEl === gisinEl) || (STEMS_EL[ys] === gisinEl);
         const isChungYear = [...yrRelD, ...yrRelM, ...yrRelY].some(r => r.type === '충');
@@ -2595,11 +2660,24 @@
         if (riskScore >= 4.0 || yearJiOnlyChung || yearJiOnlyHyeong || dayMonthHyeong) {
           const lowRisk = riskScore < 4.0;
           /* 충(衝)이 아닌 형·파만 걸린 해를 '충살'이라 부르면 제1부 등급(형파·주의)과 어긋난다 */
-          const chungLike = riskReasons.some(t => t.includes('정면 충') || (t.includes('년지') && t.includes('충')));
+          const chungLike = riskReasons.some(t => t.includes('정면 충') || (t.includes('년지') && t.includes('충')))
+            || yrStemD.some(r => r.type === '충');
           /* 일지·월지가 아닌 년지 쪽에서만 충·형을 맞은 해는 '충살'이 아니라 '년지 충·형 변동'으로 낮춰 적는다.
              (대운만 부딪히고 원국 년지에는 마찰이 없는 해는 여기 해당하지 않는다) */
           const palaceChung = yrRelY.some(r => r.type === '충');
           const palaceHyeong = yrYHyeongRels.length > 0;
+          /* 일지·월지의 충·형 또는 일간 천간충 — 몸과 생활의 중심이 흔들리는 자리 */
+          const palaceHitStrong = yrRelD.some(r => r.type === '충' || r.type === '형')
+            || yrRelM.some(r => r.type === '충' || r.type === '형')
+            || yrStemD.some(r => r.type === '충');
+          const giTag = yearIsGisin ? `(기신 ${EL_SHORT[gisinEl]} 겹침)` : '';
+          /* '고비'로 단정하려면 ① 몸통(일지·월지·일간)이 맞았고 ② 위험도가 높으며
+             ③ 기신이 겹치거나 충이 두 자리 이상이거나 합이 깨지는 근거가 있어야 한다.
+             이 세 가지를 모두 갖춘 해만 빨간 테두리로 올린다. */
+          const chungCount = [...yrRelD, ...yrRelM, ...yrRelY].filter(r => r.type === '충').length
+            + (yrStemD.some(r => r.type === '충') ? 1 : 0);
+          const isHeavyYear = palaceHitStrong && riskScore >= 6.5
+            && (yearIsGisin || chungCount >= 2 || hapGeopYear || riskScore >= 8.0);
           const palaceOnly = !(yrRelD.some(r => r.type === '충') || yrRelM.some(r => r.type === '충')
             || [...yrRelD, ...yrRelM].some(r => r.type === '형')) && (palaceChung || palaceHyeong);
           lifeDangerYears.push({
@@ -2610,13 +2688,17 @@
             score: riskScore,
             /* 일지·월지가 정면으로 충·형을 맞은 '본격' 위험 연도인지 (년지 형만 걸린 잔잔한 해와 구분) */
             major: (yrRelD.some(r => r.type === '충') || yrRelM.some(r => r.type === '충')
-              || [...yrRelD, ...yrRelM].some(r => r.type === '형') || yrRelY.some(r => r.type === '충')),
-            tone: (isChungYear && yearIsYong) ? 'leap' : ((yearIsGisin && !lowRisk && chungLike && !palaceOnly) ? 'danger' : 'warn'),
+              || [...yrRelD, ...yrRelM].some(r => r.type === '형') || yrRelY.some(r => r.type === '충')
+              || yrStemD.some(r => r.type === '충') || hapGeopYear),
+            /* '고비(danger)'는 일지·월지·일간이 직접 충·형을 맞은 해 가운데 위험도가 높은 해만.
+               나머지는 변동·주의로 남겨, 목록이 온통 빨간 테두리가 되지 않게 한다. */
+            tone: (isChungYear && yearIsYong) ? 'leap'
+              : (isHeavyYear ? 'danger' : 'warn'),
             toneLabel: (isChungYear && yearIsYong) ? `변동·도약(희용신 ${EL_SHORT[yearBranchEl]} 도래)`
               : ((lowRisk && !dayMonthHyeong) || palaceOnly ? (palaceChung ? '년지 충 · 변동/조정' : '년지 형 · 변동/조정')
-                : (chungLike
-                  ? (yearIsGisin ? `충살·경계(기신 ${EL_SHORT[gisinEl]} 겹침)` : '충·변동/조정')
-                  : (yearIsGisin ? `형파·주의(기신 ${EL_SHORT[gisinEl]} 겹침)` : '형파·주의'))),
+                : (isHeavyYear
+                  ? (chungLike ? `충살·경계${giTag}` : (hapGeopYear ? `합거·경계(합이 형에 깨짐)${giTag}` : `형파·경계${giTag}`))
+                  : (hapGeopYear ? `합거·주의(합이 형에 깨짐)` : (chungLike ? '충·변동/조정' : '형파·주의')))),
             reasons: riskReasons.join(' · ')
           });
         }
@@ -3094,8 +3176,17 @@
           : [officerEl, wealthEl, outputEl, myEl, resourceEl];
         if (johuYongsinEl === gisinEl || yongsinEl === gisinEl) {
           const giAlt = [officerEl, wealthEl].filter(e => !giForbidden().includes(e));
-          if (giAlt.length) {
-            gisinEl = giAlt.slice().sort((x, y2) => elCount[y2] - elCount[x])[0];
+          /* 기신은 '실제로 억제해야 할 기운'이므로 원국에 자리한 오행을 먼저 고른다.
+             후보가 모두 원국에 없으면 비겁·인성까지 넓혀 실제로 눌러야 할 기운을 잡는다. */
+          const giAltPresent = giAlt.filter(e => elCount[e] > 0);
+          const giWide = [officerEl, wealthEl, myEl, resourceEl, outputEl]
+            .filter(e => !giForbidden().includes(e) && elCount[e] > 0);
+          if (giAltPresent.length) {
+            gisinEl = giAltPresent.slice().sort((x, y2) => elCount[y2] - elCount[x])[0];
+          } else if (giWide.length) {
+            gisinEl = giWide.slice().sort((x, y2) => elCount[y2] - elCount[x])[0];
+          } else if (giAlt.length) {
+            gisinEl = giAlt[0];
           } else {
             const giPool = giRoleOrder.filter(e => !giForbidden().includes(e));
             if (giPool.length) gisinEl = giPool[0];
@@ -3112,6 +3203,30 @@
         if (johuYongsinEl === gisinEl || yongsinEl === gisinEl || huisinEl === gisinEl) {
           const giPool2 = giRoleOrder.filter(e => e !== johuYongsinEl && e !== yongsinEl && e !== huisinEl);
           if (giPool2.length) gisinEl = giPool2[0];
+        }
+        /* ── 격국(格局)과 억부·조후 용신의 정합 점검 ────────────────────────────
+           자평진전: 격국은 '그릇', 용신은 '그 그릇을 채우는 약'이다. 두 원칙이 어긋난 채로
+           배지와 연도만 찍으면 '정관격인데 관성이 기신' 같은 모순 문장이 나온다.
+           어긋남은 실제 명리 규칙(관다신약·化官生印·재파인)으로 풀어서 적는다. */
+        let gyeokNote = '';
+        {
+          const gwanGyeok = /정관격|편관격/.test(gyeokgukBase);
+          if (gwanGyeok && gisinEl === officerEl) {
+            gyeokNote += ` 정관격·편관격은 본래 관성을 귀하게 여기는 격이지만, 이 명식은 관살(${EL_SHORT[officerEl]})이 ${elCount[officerEl]}자로 태왕하고 일간 세력이 ${strengthScore100}점(${strengthType})이라 관을 그대로 받으면 일간이 짓눌리는 '관다신약(官多身弱)'입니다. 그래서 인성(${EL_SHORT[resourceEl]})으로 化官生印(화관생인)해 격을 살리고, 이미 넘치는 관성은 억부상 기신으로 봅니다 — 격국 용신(인성)과 억부 기신(관성)은 서로 어긋난 것이 아니라 같은 결론입니다.`;
+          } else if (gwanGyeok && yongsinEl === resourceEl) {
+            gyeokNote += ` 정관격·편관격의 정법대로 인성으로 化官生印(화관생인)하는 용신이 격국과 맞물립니다.`;
+          } else if (/정재격|편재격/.test(gyeokgukBase) && strengthScore100 <= 44) {
+            gyeokNote += ` 재격(財格)에 일간이 신약하므로, 재성보다 인성·비겁으로 몸을 받쳐 재물을 감당하게 하는 것이 격을 살리는 길입니다.`;
+          } else if (/식신격|상관격/.test(gyeokgukBase) && strengthScore100 <= 44) {
+            gyeokNote += ` 식상격에 일간이 신약하므로, 인성으로 식상의 설기(泄氣)를 눌러 주는 것이 격을 지키는 길입니다(식상이 지나치면 재능은 앞서나 몸이 먼저 상합니다).`;
+          }
+          /* 용신이 원국에 한 자도 없으면 '무근(無根)'이다 — 운에서만 들어오는 약이라는 사실을 밝힌다. */
+          if (!specialGrid && elCount[yongsinEl] === 0) {
+            gyeokNote += ` 다만 원국에 ${EL_SHORT[yongsinEl]} 기운이 한 자도 없어, 용신이 운(대운·세운)에서만 들어오는 '용신무근(用神無根)' 명식입니다. 용신이 들어오는 해에 힘이 붙고 그 기운이 끊긴 해에 본래의 병이 드러나므로, 때를 가려 승부해야 합니다.`;
+          }
+          if (elCount[gisinEl] === 0) {
+            gyeokNote += ` 기신인 ${EL_SHORT[gisinEl]} 기운도 원국에는 없어, 대운·세운으로 그 기운이 들어오는 해에만 경계하면 됩니다.`;
+          }
         }
         /* ── 최종 확정값으로 '용신 산출' 문장 재조립 (배지·약신·연도와 100% 동기화) ── */
         {
@@ -3135,7 +3250,7 @@
             if (branchGi === huisinEl) giClash.push('희신');
             reason += ` 기신은 원래 ${EL_SHORT[branchGi]}${elJosa(branchGi, 'obj')} 잡았으나, 그 기운이 ${giClash.length ? giClash.join('·') : '용신'} 자리에 들어와 '보약과 독약이 겹치는' 모순이 생깁니다. 그래서 기신은 실제로 억제할 ${EL_SHORT[gisinEl]}(${elRaw[gisinEl]}자) 기운으로 다시 잡았습니다.`;
           }
-          eokbuReason = reason.split('__GINAME__').join(EL_SHORT[gisinEl]);
+          eokbuReason = (reason + gyeokNote).split('__GINAME__').join(EL_SHORT[gisinEl]);
         }
 
         const interactions = [];
@@ -3279,7 +3394,8 @@
 
         const saeunList = [];
         for (let ty = baseNowYear; ty <= baseNowYear + 10; ty++) {
-          saeunList.push(buildSingleYearFortune(ty, year, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk));
+          saeunList.push(buildSingleYearFortune(ty, year, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk,
+            { elCount, resourceEl, wealthEl, officerEl, totalSiksang: coldDiag.totalSiksang, totalInseong: coldDiag.totalInseong }));
         }
 
         const fullGanjiKor = `${STEMS_KOR[yStem]}${BRANCHES_KOR[yBranch]}년 ${STEMS_KOR[mStem]}${BRANCHES_KOR[mBranch]}월 ${STEMS_KOR[dStem]}${BRANCHES_KOR[dBranch]}일${hStem >= 0 ? ` ${STEMS_KOR[hStem]}${BRANCHES_KOR[hBranch]}시` : ''}`;
@@ -3369,7 +3485,7 @@
       }
     }
 
-    function buildSingleYearFortune(ty, birthYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk) {
+    function buildSingleYearFortune(ty, birthYear, dStem, dBranch, mBranch, yongsinEl, huisinEl, gisinEl, daeunList, wonRisk, diag) {
       const ts = ((ty - 4) % 10 + 10) % 10;
       const tb = ((ty - 4) % 12 + 12) % 12;
       const sSip = getSipsung(dStem, ts);
@@ -3410,6 +3526,10 @@
       const hyeongPaNote = hasHyeongPa ? ` 다만 세운이 원국과 [${hyeongPaLabels}]의 형·파도 함께 일으키므로, 기운에 들떠 무리하면 구설·서류 착오·만성 지병 재발로 돌아올 수 있습니다.` : '';
       const hasHap = rels.some(x => x.includes('합'));
       const isYong = [yongsinEl, huisinEl].includes(STEMS_EL[ts]) || [yongsinEl, huisinEl].includes(BRANCHES_EL[tb]);
+      /* 합(合)과 형(刑)이 한 해에 겹치면 합이 깨져 일이 다시 묶인다(合處逢刑).
+         '합이니 풀린다'는 식의 낙관만 적으면 같은 해 제0부 목록(형파·주의)과 어긋난다. */
+      const palaceHyeong = dRels.some(x => x.includes('형')) || mRels.some(x => x.includes('형'));
+      const hapGeop = hasHap && palaceHyeong && !hasChung;
 
       let grade = '평운 · 보합';
       let badgeCls = 'bg-[#f3ece0] text-[#44403c]';
@@ -3445,6 +3565,13 @@
           p3 = '③ 위험 시기·변수: 충을 따라 충동적으로 움직이면 재산·관계 손실로 이어집니다. 특히 원국을 또다시 충하는 월과 <strong>🔴 주의일</strong>을 피하십시오.';
           p4 = `④ 현실 처방: 변동의 방향을 스스로 정하십시오. 용신 <strong>${EL_NAME[yongsinEl]}</strong> 기운이 강한 달·방위·사람을 곁에 두고, 계약과 이동은 <strong>🔵 길일</strong>로만 진행하십시오.`;
         }
+      } else if (hapGeop && !isYong) {
+        grade = '합거 · 주의';
+        badgeCls = 'bg-[#efe2c6] text-[#7c2d12]';
+        p1 = `① 공식 근거: 세운이 원국과 <strong>[${rels.filter(x => x.includes('합')).join(', ')}]</strong>의 합을 이루지만, 같은 해에 <strong>[${hyeongPaLabels}]</strong>의 형이 함께 들어와 <strong>합거(合去)</strong> — 애써 맺은 합이 형에 깨지는 구조입니다.`;
+        p2 = '② 현실 전개: 일이 풀리는 듯하다가 마지막에 다시 묶이는 해입니다. 새로 맺은 약속·계약이 조건 변경으로 흔들리거나, 도와주던 사람과의 관계가 결정적인 순간에 어긋나기 쉽습니다.';
+        p3 = '③ 위험 시기·변수: 구두 약속만 믿고 서류를 미루면 그 틈으로 문제가 생깁니다. 특히 합이 걸린 자리(관계·계약)에서 말과 문서가 달라지지 않게 하십시오.';
+        p4 = `④ 현실 처방: 계약은 조건·기한·책임을 문서로 못 박고, 사람 문제는 감정보다 사실 확인으로 푸십시오. 용신 <strong>${EL_NAME[yongsinEl]}</strong> 기운이 강한 달에 서류를 마무리하십시오.`;
       } else if (hasHap && isYong) {
         grade = '합덕 · 길운';
         badgeCls = 'bg-[#e3f2fd] text-[#1e40af]';
@@ -3473,6 +3600,23 @@
         p3 = '③ 위험 시기·변수: 감정이 격해지는 시기에 말실수나 성급한 계약으로 손해를 볼 수 있습니다.';
         p4 = `④ 현실 처방: 말수를 줄이고 건강검진 및 기존 서류 점검에 집중하십시오.`;
       }
+
+      /* ── 재파인(財剋印): 말·표현(식상)은 많은데 기록(인성)이 없는 명식이 재성 세운을 만나면
+         학력·경력·자격 같은 '기록'이 검증대에 오르고 구설이 붙는다. ── */
+      let docRiskNote = '';
+      if (diag && diag.wealthEl && diag.resourceEl) {
+        const yrWealth = (STEMS_EL[ts] === diag.wealthEl) || (BRANCHES_EL[tb] === diag.wealthEl);
+        const insNone = (diag.elCount[diag.resourceEl] || 0) === 0;
+        if (yrWealth && insNone && (diag.totalSiksang || 0) >= 2) {
+          docRiskNote = `<br/><strong>📄 문서·명예 검증 주의:</strong> 세운의 재성(${EL_SHORT[diag.wealthEl]})이 원국의 인성(${EL_SHORT[diag.resourceEl]})을 극하는 <strong>재파인(財剋印)</strong> 구조입니다. 이 명식은 말·표현(식상 ${diag.totalSiksang}자)이 앞서는 반면 학력·자격·경력 같은 '기록'의 뿌리(인성)가 원국에 한 자도 없습니다. 이런 해에는 학력·경력·자격 표기가 원본 서류와 어긋나지 않는지 직접 대조하고, 발언은 근거를 남겨 두십시오. 서류 한 줄 차이로 명예가 흔들리는 해입니다.`;
+        }
+      }
+      if (docRiskNote && ['합덕 · 길운', '순항 · 발전'].includes(grade)) {
+        grade = '문서·명예 유의';
+        badgeCls = 'bg-[#fff8e1] text-[#8d6e00]';
+      }
+
+      if (docRiskNote) p3 += docRiskNote;
 
       /* 대운·세운 맞물림을 근거 문장에 붙이고, 중립 등급은 대운 신호로 한 단계 조정 */
       if (curDw) {
@@ -4020,7 +4164,7 @@
 
         <div class="p-4 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc]">
           <h3 class="font-black text-[#1c1917] mb-1.5">3. 일생 대운·세운 전수 스캔 — 원국 충·형이 오는 해의 길흉 구분 (충살·경계 / 변동·도약) <span class="text-xs font-extrabold text-[#7c2d12]">· 총 ${cd.lifeDangerYears.length}건</span></h3>
-          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 아래 연도들은 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운·대운과 충(沖)하거나 형(刑)을 이루는 해입니다. 같은 충·형이라도 길흉은 다릅니다 — <span class="text-[#991b1b] font-extrabold">빨간 테두리(충살·경계)</span>는 기신이 겹쳐 중증 질환·수술·교통사고·육친 파동을 경계할 해, <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어와 이사·전직·시험·도전이 결실로 바뀌는 해, 노란 테두리는 길흉이 갈리는 중립적 변동해입니다.</p>
+          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 아래 연도들은 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운과 충(沖)·형(刑)·파(破)·해(害)·원진(怨嗔)을 이루거나, 일간·월간·년간이 세운 천간과 충(천간충)하는 해, 대운이 바뀌는 <strong>교운기</strong>, 합(合)과 형이 겹쳐 합이 깨지는(<strong>합거</strong>) 해, 기신 오행이 겹치는 해입니다. 같은 충·형이라도 길흉은 다릅니다 — <span class="text-[#991b1b] font-extrabold">빨간 테두리(충살·경계)</span>는 기신이 겹쳐 중증 질환·수술·교통사고·육친 파동을 경계할 해, <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어와 이사·전직·시험·도전이 결실로 바뀌는 해, 노란 테두리는 길흉이 갈리는 중립적 변동해입니다.</p>
           <div class="flex flex-wrap">${dangerListHtml || '<span class="text-xs font-bold">극단적 정면 충년은 적으나 기신 과열 해에는 각별한 주의가 필요합니다.</span>'}</div>
         </div>
       `;
@@ -4049,11 +4193,14 @@
 
       /* 위험 연도 문장에는 위험도 4.0 이상(일지·월지 정면 충, 기신 겹침 등)만 싣는다.
          년지 형만 걸린 잔잔한 해(위험도 4.0 미만)는 제0부 목록에만 남긴다. */
+      const pickNearYear = (arr, n) => arr.slice()
+        .sort((x, y) => Math.abs(x.year - a.baseNowYear) - Math.abs(y.year - a.baseNowYear) || x.year - y.year)
+        .slice(0, n).sort((x, y) => x.year - y.year);
       const dangerYearStr = cd.lifeDangerYears.length
-        ? cd.lifeDangerYears.filter(d => d.tone !== 'leap' && d.major).slice(-7).map(d => `${d.year}년(${d.age}세·${d.ganji}: ${d.reasons})`).join(' / ') || '원국 정면 충년 중 기신이 겹치는 해 없음'
+        ? pickNearYear(cd.lifeDangerYears.filter(d => d.tone !== 'leap' && d.major), 5).map(d => `${d.year}년(${d.age}세·${d.ganji}: ${d.reasons})`).join(' / ') || '원국 정면 충년 중 기신이 겹치는 해 없음'
         : '원국 정면 충년 없음';
       const leapYearStr = cd.lifeDangerYears.filter(d => d.tone === 'leap').length
-        ? cd.lifeDangerYears.filter(d => d.tone === 'leap').slice(-7).map(d => `${d.year}년(${d.age}세·${d.ganji})`).join(', ')
+        ? pickNearYear(cd.lifeDangerYears.filter(d => d.tone === 'leap'), 4).map(d => `${d.year}년(${d.age}세·${d.ganji})`).join(', ')
         : '없음';
 
       const dangerDaeunStr = cd.dangerDaeuns.length
@@ -4061,12 +4208,17 @@
         : '직접적 충형 대운 없음';
 
       const curYearIsCaution = /^충|주의|경계|형파|보합/.test(curYear.grade);
+      /* 인성은 학력·자격·경력 같은 '기록'과 명예의 뿌리다. 이것이 얇은데 말·표현(식상)이
+         앞서면, 말과 기록이 어긋나 보이는 순간 구설과 검증 압박이 붙는다 — 사실대로 적어 둔다. */
+      const docProfileNote = (cd.totalInseong === 0 && cd.totalSiksang >= 2)
+        ? ` 한편 문서·자격·학력 같은 <strong>기록(인성)</strong>이 ${cd.totalInseong}자로 얇고 말·표현(식상)이 ${cd.totalSiksang}자로 앞서는 구조입니다. 말과 실제 기록이 조금이라도 어긋나 보이면 구설과 검증 압박이 붙기 쉬우니, 학력·경력·자격 표기는 원본 서류와 한 글자도 다르지 않게 관리하고, 발언은 근거를 남겨 두십시오.`
+        : '';
       const reports = {
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
           p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국에서 기운이 가장 센 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elPower[strongest] / a.totalPower * 100)}%)</strong>, 가장 약한 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elPower[weakest] / a.totalPower * 100)}%)</strong>입니다.${maxRawEl !== strongest ? ` (본기 개수만 보면 ${EL_SHORT[maxRawEl]} ${maxRawCount}자${josaKo(EL_SHORT[maxRawEl], 'subj')} 가장 많아, 계절의 힘을 얹은 ${EL_SHORT[strongest]}${josaKo(EL_SHORT[strongest], 'conj')} 원국의 숫자가 다릅니다.)` : ''} ${a.eokbuReason || ''}`,
-          p2: `${a.strengthPlain} ${cd.hanhanDetail} 평생 순탄하게 남의 덕을 보며 편히 가는 사주가 아니라, 본인의 고집과 책임감으로 파도를 맞서며 육친·건강의 풍파를 스스로 감당해야 하는 굴곡진 명식입니다.`,
-          p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도는 <strong>[${dangerYearStr}]</strong>입니다. 원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 ${curYearIsCaution ? '기운을 가다듬고 지켜야 하는 시기' : '좋은 기운을 살려 지켜갈 시기'}입니다.`,
+          p2: `${a.strengthPlain} ${cd.hanhanDetail} 평생 순탄하게 남의 덕을 보며 편히 가는 사주가 아니라, 본인의 고집과 책임감으로 파도를 맞서며 육친·건강의 풍파를 스스로 감당해야 하는 굴곡진 명식입니다.${docProfileNote}`,
+          p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도(지금 전후 가까운 순)는 <strong>[${dangerYearStr}]</strong>입니다. 원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 ${curYearIsCaution ? '기운을 가다듬고 지켜야 하는 시기' : '좋은 기운을 살려 지켜갈 시기'}입니다.`,
           p4: `${a.yongsinEl === a.johuYongsinEl
             ? `용신이자 조후용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 생활 속에 보충하십시오.`
             : `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} 조후 보약 <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 생활 속에 보충하십시오.`} 무리한 사업 확장, 보증, 과로를 즉각 중단하고 <strong>건강 보존과 현금성 안전 자산 확보</strong>에만 집중해야 말년의 화액을 막을 수 있습니다.`
@@ -4659,8 +4811,13 @@
       const yNext = a.saeunList[1];
       const dangerAll = cd.lifeDangerYears.filter(d => d.tone !== 'leap');
       const leapAll = cd.lifeDangerYears.filter(d => d.tone === 'leap');
-      const dangerListStr = dangerAll.slice(-6).map(d => `${d.year}년(${d.age}세)`).join(', ') || '없음';
-      const leapListStr = leapAll.slice(-6).map(d => `${d.year}년(${d.age}세)`).join(', ') || '없음';
+      /* '최근 6건'을 연도순 마지막 6건으로 자르면, 젊은 명식에서는 20~30년 뒤만 남는다.
+         지금(baseNowYear)에서 가까운 해부터 보여 주어야 실제로 쓸 수 있는 목록이 된다. */
+      const pickNearSum = (arr, n) => arr.slice()
+        .sort((x, y) => Math.abs(x.year - a.baseNowYear) - Math.abs(y.year - a.baseNowYear) || x.year - y.year)
+        .slice(0, n).sort((x, y) => x.year - y.year);
+      const dangerListStr = pickNearSum(dangerAll, 6).map(d => `${d.year}년(${d.age}세)`).join(', ') || '없음';
+      const leapListStr = pickNearSum(leapAll, 6).map(d => `${d.year}년(${d.age}세)`).join(', ') || '없음';
 
       const txt = `📜 [다락(多樂) 운세감정] 정통 명리 공식 기반 직설 감정 요약서
 ━━━━━━━━━━━━━━━━━━━━
@@ -4679,7 +4836,7 @@
 ▪️ 자녀운 판정 : [${cd.childVerdictBadge}]
 ▪️ 배우자운 판정 : [${cd.spouseBadge}]
 ▪️ 재물운 판정 : [${cd.wealthBadge}]
-▪️ 최근·향후 주요 충형 시기(최근 ${Math.min(6, dangerAll.length)}건) : ${dangerListStr}
+▪️ 지금 전후 주요 충형 시기(가까운 ${Math.min(6, dangerAll.length)}건) : ${dangerListStr}
 ▪️ 변동·도약 연도(충+희용신, ${Math.min(6, leapAll.length)}건) : ${leapListStr}
 
 2. 시공간 운세 연계 (대운 · 올해 · 내년)
