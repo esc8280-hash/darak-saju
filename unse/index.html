@@ -2767,16 +2767,22 @@
       const monthSeason = MONTH_SEASON_LABEL[mBranch];
 
       if (isLateAutumnDryEarth || hasWaterEarthClash || hasEarthBuryMetal) {
+        /* 토(土)가 원국에 한 자뿐인데 '두터운 흙'이라 적으면 원국과 모순되므로 자수에 따라 표현을 나눈다 */
+        const earthThick = (elRaw.earth >= 2);
         const earthLead = isDryEarthMonth
           ? '메마른 조토(燥土)가 월령을 장악하고'
           : (isMetalMonth
-            ? '월령의 금기(金氣) 위에 두터운 흙이 겹겹이 쌓여'
-            : '두터운 흙이 월령에 뿌리를 내리고');
+            ? (earthThick ? '월령의 금기(金氣) 위에 두터운 흙이 겹겹이 쌓여' : '월령의 금기(金氣) 위에 흙이 한 겹 얹혀')
+            : (earthThick ? '두터운 흙이 월령에 뿌리를 내리고' : '월지의 흙이 계절의 기운을 잡고'));
         if (isDryEarthMonth) {
           /* 제목과 본문이 같은 조건에서 나오도록 단일 소스로 묶는다
-             (수(水) 1자 이상 → 수토혼탁·조토매금 / 0자 → 토중목절). */
+             (수(水) 1자 이상 → 수토혼탁 / 0자 → 토중목절).
+             조토매금(燥土埋金)은 금(金)이 원국(지장간 포함)에 실제로 있어야 성립하므로,
+             금이 하나도 없는데 '쇠를 묻는다'고 적으면 원국과 모순된다 — 이때는 소제목을 쓰지 않는다. */
           hanhanTitle = elRaw.water >= 1
-            ? '수토혼탁(水土混濁) · 조토매금(燥土埋金) 기혈 응결 명식'
+            ? (elPresent.metal
+              ? '수토혼탁(水土混濁) · 조토매금(燥土埋金) 기혈 응결 명식'
+              : '수토혼탁(水土混濁) · 기혈 응결 명식')
             : (elPresent.wood ? '토중목절(土重木折) · 목화순환 정체 명식' : '토중목무(土重木無) · 기혈 정체 명식');
         } else if (hasEarthBuryMetal) {
           hanhanTitle = '토다금매(土多金埋) · 기혈 응결 및 순환 정체 명식';
@@ -2787,7 +2793,9 @@
         }
         const hanhanCause = isDryEarthMonth
           ? (elRaw.water >= 1
-            ? '수기(水氣)와 뒤엉켜 <strong>수토혼탁(水土混濁)</strong>을 일으키며, 메마른 흙이 금(金)·수(水)의 유통을 틀어막는 <strong>조토매금(燥土埋金)</strong>'
+            ? (elPresent.metal
+              ? '수기(水氣)와 뒤엉켜 <strong>수토혼탁(水土混濁)</strong>을 일으키며, 메마른 흙이 금(金)·수(水)의 유통을 틀어막는 <strong>조토매금(燥土埋金)</strong>'
+              : '수기(水氣)와 뒤엉켜 <strong>수토혼탁(水土混濁)</strong>을 일으키며, 메마른 흙이 수(水)의 유통까지 막아 <strong>기혈 응결(氣血凝結)</strong>')
             : (elPresent.wood
               ? '수분과 목기의 흐름을 가로막는 <strong>토중목절(土重木折)</strong>'
               : '목기(木氣)가 원국에 아예 없어 疏通(소통)할 곳이 막히는 <strong>토중목무(土重木無)</strong>'))
@@ -2799,7 +2807,7 @@
         hanhanDetail = `${monthSeason.season} <strong>${monthSeason.label}</strong>에 태어나 ${earthLead} ${hanhanCause}의 병증을 띠고 있습니다. 적천수(滴天髓) 원리에 따라 기혈이 밖으로 발산되지 못하고 몸속 깊은 곳에 뭉쳐 단단한 덩어리(적취·積聚)로 굳어지기 쉬운 구조입니다.`;
         organWarning = elRaw.earth >= 3
           ? `토(土)가 과다하여 <strong>소화기(위장·대장)·간담 해독 통로·림프 및 폐·기관지</strong>에 기혈이 정체되기 쉽습니다. 용종·종양·결절 같은 중증 적취 질환을 평생 최우선으로 경계하고 정기 영상·내시경 검진을 거르지 말아야 하는 명식입니다.`
-          : `토(土)가 두텁게 깔려 <strong>소화기(위장·대장)·림프·간담 해독</strong> 기능이 눌리고, ${isMetalMonth ? '금(金)의 숙살지기까지 겹쳐 폐·기관지와 피부가 건조해지기' : '수(水)의 배설·순환과 하체 대사가 막히기'} 쉽습니다. 적취·결절 같은 중증 질환과 만성 소화기 질환을 평생 경계하고 정기 검진을 거르지 말아야 하는 명식입니다.`;
+          : `${earthThick ? '토(土)가 두텁게 깔려' : '월지의 흙이 계절 기운을 붙들어'} <strong>소화기(위장·대장)·림프·간담 해독</strong> 기능이 눌리고, ${isMetalMonth ? '금(金)의 숙살지기까지 겹쳐 폐·기관지와 피부가 건조해지기' : '수(水)의 배설·순환과 하체 대사가 막히기'} 쉽습니다. 적취·결절 같은 중증 질환과 만성 소화기 질환을 평생 경계하고 정기 검진을 거르지 말아야 하는 명식입니다.`;
       } else if (isSummerHot || (elRaw.fire >= 2 && elRaw.earth >= 2)) {
         const fireNoEarth = (elRaw.earth === 0);
         hanhanTitle = fireNoEarth
@@ -2817,11 +2825,23 @@
           : (waterHeavy
             ? (elPresent.wood ? '한습과다(寒濕過多) · 수다목표(水多木漂) 순환 저하 명식' : '한습과다(寒濕過多) · 수다목무(水多木無) 순환 저하 명식')
             : '한습과다(寒濕過多) · 양기 위축 및 순환 저하 명식');
+        /* 조후(寒濕) 판정은 수(水) 과다로도 내려지므로, 월지가 겨울이 아닐 때 '겨울철 ○월'로 적으면
+           계절과 어긋난다. 월지 계절에 맞는 문구를 미리 만들어 둔다. */
+        const coldSeasonLead = isWinterCold
+          ? `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어나 계절의 냉습(寒濕)이 아래에 깔린 가운데`
+          : `${monthSeason.season} <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어났으나 원국의 수기(水氣) ${elRaw.water}자가 겨울 못지않게 차갑게 깔린 가운데`;
+        const coldWaterLead = isWinterCold
+          ? `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 냉한 수기(水氣)가`
+          : `${monthSeason.season} <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월임에도 원국의 수기(水氣) ${elRaw.water}자가 겨울 못지않게 차가워`;
+        const coldWeakLead = isWinterCold
+          ? `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어나`
+          : `${monthSeason.season} <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어났으나`;
+        const coldDampPhrase = isWinterCold ? '계절의 냉습(寒濕)' : '겨울 못지않은 냉습(寒濕)';
         hanhanDetail = fireStoked
-          ? `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어나 계절의 냉습(寒濕)이 아래에 깔린 가운데 천간·지지에 화(火) ${elRaw.fire}자가 떠올라 냉기와 열기가 한 몸에서 서로 엉키는 <strong>한난교착(寒暖交錯)</strong> 구조입니다. 겉은 차갑게 굳고 속은 뜨겁게 고이는 형이라, 몸의 순환이 막히며 위장이 냉하면서도 심혈관·신경은 쉽게 달아오릅니다. 화(火)가 이미 자리하고 있으므로 무조건 덥히기보다 <strong>순환을 열고 진액을 지키는</strong> 쪽이 관건입니다.`
+          ? `${coldSeasonLead} 천간·지지에 화(火) ${elRaw.fire}자가 떠올라 냉기와 열기가 한 몸에서 서로 엉키는 <strong>한난교착(寒暖交錯)</strong> 구조입니다. 겉은 차갑게 굳고 속은 뜨겁게 고이는 형이라, 몸의 순환이 막히며 위장이 냉하면서도 심혈관·신경은 쉽게 달아오릅니다. 화(火)가 이미 자리하고 있으므로 무조건 덥히기보다 <strong>순환을 열고 진액을 지키는</strong> 쪽이 관건입니다.`
           : (waterHeavy
-            ? `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 냉한 수기(水氣)가 원국을 차갑게 식혀 심장(火)과 비위(土)의 양기가 위축된 <strong>한습(寒濕)</strong> 구조입니다.`
-            : `겨울철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>월에 태어나 원국의 수기(水氣)가 본기 ${elRaw.water}자로 넘치는 명식은 아니나, 계절의 냉습(寒濕)이 심장(火)과 비위(土)의 양기를 위축시킨 <strong>한습(寒濕)</strong> 구조입니다. 수(水)가 넘치는 명식이 아니므로 '수다목표'가 아니라 <strong>양기(陽氣) 보강</strong>이 관건입니다.`);
+            ? `${coldWaterLead} 원국을 차갑게 식혀 심장(火)과 비위(土)의 양기가 위축된 <strong>한습(寒濕)</strong> 구조입니다.`
+            : `${coldWeakLead} 원국의 수기(水氣)가 본기 ${elRaw.water}자로 넘치는 명식은 아니나, ${coldDampPhrase}이 심장(火)과 비위(土)의 양기를 위축시킨 <strong>한습(寒濕)</strong> 구조입니다. 수(水)가 넘치는 명식이 아니므로 '수다목표'가 아니라 <strong>양기(陽氣) 보강</strong>이 관건입니다.`);
         organWarning = (elRaw.earth >= 3
           ? `<strong>비위(脾胃)의 한습(寒濕)으로 인한 만성 소화기 질환(위장·대장 냉증, 복부 팽만·부종)과 하체 혈액순환 장애</strong>가 고질병이 되기 쉽습니다.${elRaw.metal === 0 ? ' 토(土)가 두터운데 금(金)이 없어 폐·기관지(호흡기)까지 함께 약해지기 쉬우니 환절기 호흡기 관리가 중요합니다.' : ''}`
           : `<strong>신장·방광·비뇨기·하체 혈액순환 장애 및 냉증성 위장 질환</strong>이 고질병이 되기 쉽습니다.`);
