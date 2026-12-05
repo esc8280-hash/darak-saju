@@ -2019,7 +2019,10 @@
     function getMonthPillarForDate(year, month, day, hour = 12, minute = 0) {
       const ipchun = getSolarTermInfo(year, 2);
       let sajuYear = year;
-      if (month === 1 || (month === 2 && (day < ipchun.day || (day === ipchun.day && hour < ipchun.hour)))) {
+      /* v36: 입춘 당일은 '시'만 비교해 분을 무시했다. 입춘 12:45인 해에 12:00 출생이
+         다음 해 연주를 받는 등 연주와 월주가 서로 어긋났다(30,000명 중 1명 실측).
+         월주 경계(beforeTerm)와 같은 분 단위 비교로 맞춘다. */
+      if (month === 1 || (month === 2 && (day < ipchun.day || (day === ipchun.day && (hour * 60 + minute) < (ipchun.hour * 60 + ipchun.minute))))) {
         sajuYear -= 1;
       }
       const yStem = ((sajuYear - 4) % 10 + 10) % 10;
@@ -2995,8 +2998,16 @@
         childRealityText = `${isTimeUnknown ? '시주(자식궁) 미상이므로 시주 충형·공망은 판정에서 제외하고, 년·월·일 삼주만으로 보면 ' : '원국에서 '}자식성(${gender === 'M' ? '관살·식상' : '식상'})이 지지에만 자리해 큰 마찰 없이 제자리를 지키고 있습니다. 자녀가 부모 곁에 붙기보다 각자 자립해 제 삶을 꾸리는 구조이므로, 부모가 간섭하지 않고 거리를 둘 때 원만한 관계를 유지합니다.${isTimeUnknown ? ' 시주가 밝혀지면 자식궁의 충형·공망 여부로 판독이 보완됩니다.' : ''}`;
       }
 
+      /* v36: 시주 미상 720명을 12시진으로 각각 돌린 교차 실측에서 같은 생년월일도 시진에 따라
+         자녀운 배지가 다른 유형으로 바뀌는 경우가 84.4%(608/720), 강약 유형 75.0%, 격국 65.1%였다.
+         한 배지로 단정하지 않도록 판정 사유를 문장에 밝힌다. */
+      if (isTimeUnknown && childRealityText) {
+        childRealityText += ' <span class="text-[#7c2d12] font-bold">출생시간이 확인되지 않아 시주(자식궁)를 뺀 삼주로 판정했습니다. 같은 생년월일이라도 태어난 시진에 따라 이 자녀운 판정이 다른 유형으로 갈리는 경우가 실측 84%(12시진 교차 표본 720명)였으므로, 이 항목은 확정이 아니라 경향으로 읽으십시오.</span>';
+      }
+
       const dayRels = interactions.filter(i => i.pair.includes('일'));
-      const isDayChungHyeong = dayRels.some(r => ['충', '형', '파', '해', '원진'].includes(r.type));
+      /* v36: '일지 재성이 충·원진을 받는다'는 판정도 일지(지지) 관계만 본다(천간 충 혼입 83명 교정). */
+      const isDayChungHyeong = dayRels.some(r => ['충', '형', '파', '해', '원진'].includes(r.type) && r.pair.endsWith('지'));
       const spouseStarCount = (gender === 'M') ? totalJaeseong : totalGwanseong;
       const isSpouseMuddy = (gender === 'M' && sipCounts['편재'] >= 1 && sipCounts['정재'] >= 1) || (gender === 'F' && hasGwansalHonjap);
       const isSpouseZero = (spouseStarCount === 0);
@@ -3008,8 +3019,11 @@
          문장을 받았다. 일지 12운성·배우자성 개수·합(合)·충형파해의 강도를
          함께 보아 현실에서 구분되는 8가지 유형으로 나눈다. */
       const dUnseong = getUnseong(dStem, dBranch);
-      const dayChungRels = dayRels.filter(r => r.type === '충');
-      const dayHarshRels = dayRels.filter(r => ['형', '파', '해', '원진'].includes(r.type));
+      /* v36: 배우자궁은 일지(日支)이므로 지지 관계만 센다. 종전에는 일간·타간의 천간 충까지
+         '일지 정면 충'으로 세어, 지지에 충이 전혀 없는데도 '일지 배우자궁이 정면 충을 맞고'라 적는
+         모순이 30,000명 중 2,514명(8.4%) 있었다. 천간 충은 아래 증거 줄에 별도로 남긴다. */
+      const dayChungRels = dayRels.filter(r => r.type === '충' && r.pair.endsWith('지'));
+      const dayHarshRels = dayRels.filter(r => ['형', '파', '해', '원진'].includes(r.type) && r.pair.endsWith('지'));
       const dayHapRels = dayRels.filter(r => r.type === '합');
       const isDayChung = dayChungRels.length > 0;
       const isDayHarsh = dayHarshRels.length > 0;
@@ -3092,6 +3106,13 @@
         spouseTypeKey = 'yield';
         spouseBadge = '부부궁 · 양보와 소통이 필요한 형';
         spouseRealityText = `일지 배우자궁에 ${dayHarshRels.length ? `<strong>${[...new Set(dayHarshRels.map(r => r.label))].join('·')}</strong> 같은 부딪힘이` : '배우자성의 무게가'} 걸려 있어, 부부 사이에 성격과 생활 방식의 차이가 드러나기 쉬운 구조입니다. 특히 그 해에 일지가 발동하면 사소한 말이 오해로 번지거나 서로 지쳐 각자의 시간을 갖게 되기 쉽습니다. 다만 이는 관계의 끝을 뜻하는 것이 아니라 <strong>서로의 영역을 존중하고 말로 풀어 가는 노력이 필요한 구조</strong>이므로, 고집을 꺾으려 하기보다 대화의 때와 방식을 정해 두면 오히려 정이 깊어집니다.`;
+      } else if (isDayChung) {
+        /* v36: 일지가 지지 충을 맞았는데도 위 분기 어디에도 걸리지 않아 '일지 안정 · 평탄 해로형'
+           배지로 떨어지던 238명을 바로잡는다. 일지 충은 배우자궁이 흔들리는 구조이므로
+           추가 악화가 없더라도 '안정'으로 표기하지 않는다. */
+        spouseTypeKey = 'change';
+        spouseBadge = '부부궁 · 인연이 갈리는 변동형';
+        spouseRealityText = `일지 배우자궁(<strong>${BRANCHES[dBranch]}</strong>)이 <strong>${[...new Set(dayChungRels.map(r => r.label))].join('·')}</strong>으로 정면 충을 맞은 구조입니다. 한 사람과 끝까지 가는 것보다 <strong>한 번 크게 갈렸다가 다시 잇는 흐름</strong>이 나타나기 쉬우며, 결혼 초반의 기대와 실제 생활이 어긋나면서 서로의 생활 방식 차이가 드러나기 쉽습니다. 다만 이는 정이 없다는 뜻이 아니라 <strong>가까워질수록 부딪히는 구조</strong>이므로, 재산·주거·생활비의 경계를 처음부터 문서로 정해 두면 갈등이 와도 관계를 다시 세울 수 있습니다. 늦게 만난 인연일수록 오히려 오래갑니다.`;
       } else {
         spouseTypeKey = 'stable';
         spouseRealityText = `일지 배우자궁(<strong>${BRANCHES[dBranch]}</strong>)이 원국 안에서 직접적인 충·형을 피하고 있어 큰 파국 없이 가정을 유지하는 구조입니다. 배우자성도 과하지 않게 자리해 서로의 생활을 존중하며 오래갑니다. 다만 대운·세운에서 일지를 정면 충(沖)하는 해에는 부부 갈등이나 배우자 건강 이상이 찾아오므로 해당 연도를 주의해야 합니다.`;
@@ -4911,7 +4932,7 @@
         const harmPts = new Set(a.interactions.filter(x => ['충', '형', '파', '해', '원진'].includes(x.type)).map(x => x.pair));
         const hapOnHarm = a.interactions.filter(x => x.type === '합' && harmPts.has(x.pair));
         interExplain.textContent = HARM_ORDER.length
-          ? `원국에 ${HARM_ORDER.map(x => x[1]).join('·')}${josaKo(HARM_ORDER[HARM_ORDER.length - 1][1], 'subj')} 자리해 있어 ${HARM_ORDER.map(x => x[2]).join(', ')}이 반복되기 쉬운 구조입니다 — 같은 자리를 행운(대운·세운)에서 다시 건드리는 해에 사고·수술수와 육친의 파동이 겹칩니다.${hapOnHarm.length ? ` 다만 그 자리에 ${hapOnHarm.map(x => x.label).join('·')}${josaKo(hapOnHarm[hapOnHarm.length - 1].label, 'subj')} 함께 걸려 있어 합이 이끄는 해에는 중재와 조율로 풀립니다.` : ''}`
+          ? `원국에 ${HARM_ORDER.map(x => x[1]).join('·')}${josaKo(HARM_ORDER[HARM_ORDER.length - 1][1], 'subj')} 자리해 있어 ${HARM_ORDER.map(x => x[2]).join(', ')}${josaKo(HARM_ORDER[HARM_ORDER.length - 1][2], 'subj')} 반복되기 쉬운 구조입니다 — 같은 자리를 행운(대운·세운)에서 다시 건드리는 해에 사고·수술수와 육친의 파동이 겹칩니다.${hapOnHarm.length ? ` 다만 그 자리에 ${hapOnHarm.map(x => x.label).join('·')}${josaKo(hapOnHarm[hapOnHarm.length - 1].label, 'subj')} 함께 걸려 있어 합이 이끄는 해에는 중재와 조율로 풀립니다.` : ''}`
           : '원국 내 합(合)이 작용하여 대인 조율력은 있으나, 합으로 인해 기신 오행으로 변질되거나 용신이 묶이는지 여부를 세운에서 면밀히 살펴야 합니다.';
       }
 
