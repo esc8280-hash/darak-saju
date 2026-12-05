@@ -3594,12 +3594,19 @@
         .slice()
         .sort((x, y2) => (critOf(y2) - critOf(x)) || ((y2.score || 0) - (x.score || 0)));
       const keyDangerYears = [];
-      for (let i = 0; i < keyCandidates.length && keyDangerYears.length < 5; i++) {
-        const d = keyCandidates[i];
-        /* 같은 사건이 앞뒤 해에 걸쳐 찍히는 것을 피하려고 3년 안쪽 연도는 하나만 고른다 */
-        if (keyDangerYears.some(k => Math.abs(k.year - d.year) < 3)) continue;
-        keyDangerYears.push(d);
-      }
+      const fillKeys = (gap) => {
+        for (let i = 0; i < keyCandidates.length && keyDangerYears.length < 5; i++) {
+          const d = keyCandidates[i];
+          if (keyDangerYears.indexOf(d) >= 0) continue;
+          if (keyDangerYears.some(k => Math.abs(k.year - d.year) < gap)) continue;
+          keyDangerYears.push(d);
+        }
+      };
+      /* 같은 사건이 앞뒤 해에 걸쳐 찍히는 것을 피하려고 3년 안쪽 연도는 하나만 고른다.
+         그래도 3개가 안 되면 간격을 2년·1년으로 넓혀 최소 3개는 보여 준다. */
+      fillKeys(3);
+      if (keyDangerYears.length < 3) fillKeys(2);
+      if (keyDangerYears.length < 3) fillKeys(1);
       keyDangerYears.forEach(d => { d.crit = critOf(d); d.key = true; });
       keyDangerYears.sort((x, y2) => x.year - y2.year);
 
