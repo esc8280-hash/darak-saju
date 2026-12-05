@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>390px 점검 하네스</title>
+<style>
+  body { margin:0; background:#2b2b2b; font-family:system-ui,sans-serif; }
+  #wrap { display:flex; gap:16px; align-items:flex-start; padding:8px; }
+  iframe { width:390px; height:844px; border:2px solid #f59e0b; background:#fff; }
+  #out { color:#e5e5e5; font-size:12px; white-space:pre-wrap; width:640px; margin:0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <iframe id="f" src="./index.html?v=24"></iframe>
+  <pre id="out">측정 준비 중…</pre>
+</div>
+<script>
+const f = document.getElementById('f');
+const out = document.getElementById('out');
+
+function overflowReport() {
+  const d = f.contentDocument, w = f.contentWindow;
+  const vw = w.innerWidth;
+  const de = d.documentElement;
+  const bad = [];
+  d.querySelectorAll('body *').forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 && r.height === 0) return;
+    if (r.right > vw + 1 || r.left < -1) {
+      let p = el.parentElement, clipped = false;
+      while (p && p !== d.body) {
+        const s = w.getComputedStyle(p);
+        if (s.overflowX !== 'visible') { clipped = true; break; }
+        p = p.parentElement;
+      }
+      if (!clipped) {
+        const cls = (el.getAttribute('class') || '').slice(0, 50);
+        bad.push(el.tagName.toLowerCase() + '.' + cls + ' | right=' + Math.round(r.right) + ' left=' + Math.round(r.left));
+      }
+    }
+  });
+  const btn = d.getElementById('analyzeBtn');
+  const br = btn ? btn.getBoundingClientRect() : null;
+  const bcs = btn ? w.getComputedStyle(btn) : null;
+  const btnLine = br
+    ? '분석버튼: width=' + Math.round(br.width) + ' height=' + Math.round(br.height) +
+      ' scrollWidth=' + btn.scrollWidth + ' clientWidth=' + btn.clientWidth +
+      ' 줄수(높이/줄높이)=' + Math.round(br.height / parseFloat(bcs.lineHeight)) +
+      ' color=' + bcs.color + ' weight=' + bcs.fontWeight
+    : '분석버튼 없음';
+  return 'vw=' + vw + '  doc.scrollWidth=' + de.scrollWidth + '  doc.clientWidth=' + de.clientWidth +
+    '  (가로 넘침 ' + (de.scrollWidth > de.clientWidth ? '있음' : '0건') + ')\n' +
+    btnLine + '\n' +
+    '넘치는 요소 ' + bad.length + '건\n' + bad.slice(0, 15).join('\n');
+}
+
+function refresh() {
+  try { out.textContent = overflowReport(); } catch (e) { out.textContent = '오류: ' + e.message; }
+}
+f.addEventListener('load', refresh);
+window.refresh = refresh;
+window.fitHeight = () => { f.style.height = f.contentDocument.documentElement.scrollHeight + 'px'; };
+window.scrollInner = (y) => { f.contentWindow.scrollTo(0, y); };
+setTimeout(refresh, 1200);
+</script>
+</body>
+</html>
