@@ -3643,7 +3643,20 @@
         {
           const gwanGyeok = /정관격|편관격/.test(gyeokgukBase);
           if (gwanGyeok && gisinEl === officerEl) {
-            gyeokNote += ` 정관격·편관격은 본래 관성을 귀하게 여기는 격이지만, 이 명식은 관살(${EL_SHORT[officerEl]})이 ${elRaw[officerEl]}자(월령 가중 ${elCount[officerEl]})로 태왕하고 일간 세력이 ${strengthScore100}점(${strengthType})이라 관을 그대로 받으면 일간이 짓눌리는 '관다신약(官多身弱)'입니다. 그래서 인성(${EL_SHORT[resourceEl]})으로 化官生印(화관생인)해 격을 살리고, 이미 넘치는 관성은 억부상 기신으로 봅니다 — 격국 용신(인성)과 억부 기신(관성)은 서로 어긋난 것이 아니라 같은 결론입니다.`;
+            /* 관다신약은 '관성이 많은데 일간이 약한' 구조에만 쓴다. 일간이 중화(45~54점)인데
+               관성 1~2자에 '관다신약'을 붙이면 강약 판정과 문장이 어긋난다(2,000명 중 20%대).
+               관성을 '태왕'이라 부르려면 실제로 세 자리 이상이어야 한다. */
+            const gwanCnt = elRaw[officerEl];
+            const gwanW = elCount[officerEl];
+            const gwanStrong = gwanCnt >= 3;
+            const weakMan = strengthScore100 <= 44;
+            if (weakMan && gwanCnt >= 2) {
+              gyeokNote += ` 정관격·편관격은 본래 관성을 귀하게 여기는 격이지만, 이 명식은 관살(${EL_SHORT[officerEl]})이 ${gwanCnt}자(월령 가중 ${gwanW})로 ${gwanStrong ? '태왕' : '왕성'}하고 일간 세력이 ${strengthScore100}점(${strengthType})이라 관을 그대로 받으면 일간이 짓눌리는 '관다신약(官多身弱)'입니다. 그래서 인성(${EL_SHORT[resourceEl]})으로 化官生印(화관생인)해 격을 살리고, ${gwanStrong ? '이미 넘치는 관성은' : '관성은'} 억부상 기신으로 봅니다 — 격국 용신(인성)과 억부 기신(관성)은 서로 어긋난 것이 아니라 같은 결론입니다.`;
+            } else if (weakMan) {
+              gyeokNote += ` 정관격·편관격은 본래 관성을 귀하게 여기는 격이지만, 이 명식은 일간 세력이 ${strengthScore100}점(${strengthType})으로 약해 관살(${EL_SHORT[officerEl]})이 ${gwanCnt}자(월령 가중 ${gwanW})만 있어도 그대로 받으면 부담이 됩니다. 그래서 인성(${EL_SHORT[resourceEl]})으로 化官生印(화관생인)해 격을 살리고, 관성은 억부상 기신으로 봅니다 — 격국 용법(화관생인)과 억부가 같은 결론입니다.`;
+            } else {
+              gyeokNote += ` 정관격·편관격은 본래 관성을 귀하게 여기는 격이고, 이 명식은 일간 세력이 ${strengthScore100}점(${strengthType})으로 버틸 힘은 있습니다. 다만 관살(${EL_SHORT[officerEl]})이 ${gwanCnt}자(월령 가중 ${gwanW})로 억부상 기신 자리에 놓여, 관을 그대로 받기보다 인성(${EL_SHORT[resourceEl]})으로 化官生印(화관생인)해 격을 살리는 쪽이 낫습니다 — 격국 용신(인성)과 억부가 같은 방향입니다.`;
+            }
           } else if (gwanGyeok && yongsinEl === resourceEl) {
             gyeokNote += ` 정관격·편관격의 정법대로 인성으로 化官生印(화관생인)하는 용신이 격국과 맞물립니다.`;
           } else if (/정재격|편재격/.test(gyeokgukBase) && strengthScore100 <= 44) {
