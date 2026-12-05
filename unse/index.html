@@ -105,6 +105,21 @@
       print-color-adjust: exact;
     }
 
+    /* ===== v28 가독성 보정: 설명·주석·안내의 작은 글씨를 1.5~2px 키움 (11~12.5px → 13.5~14.5px) ===== */
+    .text-xs { font-size: 14px !important; }
+    .text-\[11px\], .text-\[10px\], .text-\[10\.5px\], .text-\[9\.5px\] { font-size: 13.5px !important; }
+    .text-\[12px\], .text-\[12\.5px\] { font-size: 14px !important; }
+    .text-\[13px\] { font-size: 14.5px !important; }
+    /* leading-none·leading-tight로 짜여진 표·달력 칸은 줄간격을 건드리지 않음 */
+    .text-xs:not(.leading-none):not(.leading-tight),
+    .text-\[11px\]:not(.leading-none),
+    .text-\[10px\]:not(.leading-none),
+    .text-\[10\.5px\]:not(.leading-none),
+    .text-\[9\.5px\]:not(.leading-none),
+    .text-\[12px\]:not(.leading-none),
+    .text-\[12\.5px\]:not(.leading-none),
+    .text-\[13px\]:not(.leading-none) { line-height: 1.5 !important; }
+
     @media print {
       #lockScreen, header, #topGuideCard, #inputCard, #installModal, .no-print { display: none !important; }
       body { background: #ffffff !important; padding: 0 !important; font-size: 13.5px !important; line-height: 1.6 !important; }
@@ -522,9 +537,9 @@
         <button
           type="button"
           id="analyzeBtn"
-          class="w-full min-h-14 py-2.5 mt-4 rounded-2xl bg-[#fff8e1] hover:bg-[#fdecc4] text-[#c62828] border-[3px] border-[#7c2d12] font-serif-kr font-black text-[16px] sm:text-lg tracking-tight leading-tight shadow-lg transition active:scale-[0.99]"
+          class="w-full min-h-14 py-2.5 mt-4 rounded-2xl bg-[#fff8e1] hover:bg-[#fdecc4] text-[#b71c1c] border-[3px] border-[#7c2d12] font-serif-kr font-black text-[16px] sm:text-lg tracking-tight leading-tight shadow-lg transition active:scale-[0.99]"
         >
-          🔮 정통 만세력 분석 및 길일 달력 열기
+          <span class="text-[#b71c1c] font-black">👆 정통 만세력 분석 및 길일 달력 열기</span>
         </button>
       </section>
 
