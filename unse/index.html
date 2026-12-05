@@ -4931,9 +4931,13 @@
       ].sort((x, y2) => y2.pct - x.pct);
       const firstSent = (prof.body || '').split('. ')[0];
       const key = (cd.keyDangerYears || [])[0];
-      const healthTail = key
-        ? `평생 가장 조심할 해는 <strong>${key.year}년(${key.age}세)</strong>입니다 — ${key.reasons}이 겹칩니다.`
-        : '원국에 정면으로 부딪히는 해는 드문 대신, 기신이 겹치는 해마다 몸과 재물을 지키는 것이 우선입니다.';
+      const upKey = (cd.keyDangerYears || []).filter(d => d.year >= a.baseNowYear).sort((x, y2) => x.year - y2.year)[0];
+      const futureDanger = (cd.lifeDangerYears || []).filter(d => d.year >= a.baseNowYear).sort((x, y2) => x.year - y2.year)[0];
+      const healthTail = upKey
+        ? `앞으로 다가올 가장 큰 고비는 <strong>${upKey.year}년(${upKey.age}세)</strong>입니다 — ${upKey.reasons}이 겹칩니다.`
+        : (key
+          ? `지나온 평생의 급소는 <strong>${key.year}년(${key.age}세)</strong>였습니다. 앞으로는 ${futureDanger ? `<strong>${futureDanger.year}년(${futureDanger.age}세)</strong> 같은 주의 연도` : '기신이 겹치는 해'}를 미리 챙기십시오.`
+          : '원국에 정면으로 부딪히는 해는 드문 대신, 기신이 겹치는 해마다 몸과 재물을 지키는 것이 우선입니다.');
       const isCaution = /^충|주의|경계|형파|보합/.test(curYear.grade || '');
       const nextCaution = /^충|주의|경계|형파|보합/.test(nextYear.grade || '');
       host.innerHTML = `
@@ -5061,7 +5065,7 @@
             const badge = String(ca.coldDiag.childVerdictBadge || '');
             let best = null;
             Object.keys(map).forEach(k => { if (badge.indexOf(k) >= 0) best = k; });
-            if (best) { score += map[best]; if (map[best] > 0) why.push(`자녀운이 ‘${badge.split('·').pop().trim().split(' (')[0]}’로 답과 방향이 맞습니다`); }
+            if (best) { score += map[best]; if (map[best] > 0) why.push(`자녀운이 ‘${badge.split('·').pop().trim().split(' (')[0]}’ 쪽이라 답하신 자녀 인연과 방향이 맞습니다`); }
           }
           /* ② 힘이 실렸던 시기 — 대운이 용신·희신을 실어 오는 때를 센다 */
           if (ans.period && ans.period !== 'unk' && ans.period !== 'even') {
@@ -5079,7 +5083,7 @@
               band[part] += fav(d) * (d.endAge - d.startAge + 1);
             });
             const bestBand = Object.keys(band).sort((x, y2) => band[y2] - band[x])[0];
-            if (bestBand === ans.period) { score += 2; why.push('대운의 흐름이 ‘' + (ans.period === 'early' ? '초년' : (ans.period === 'mid' ? '청·장년' : '말년')) + '에 기운이 실리는 구조와 맞습니다'); }
+            if (bestBand === ans.period) { score += 2; why.push('대운이 ‘' + (ans.period === 'early' ? '초년' : (ans.period === 'mid' ? '청·장년' : '말년')) + '’에 기운을 실어 오는 흐름과 맞습니다'); }
             else if (band[bestBand] - band[ans.period] <= 2) score += 0.5;
           }
           /* ③ 크게 워청인 해 */
@@ -5354,7 +5358,7 @@
         <div class="w-full sm:w-[calc(50%-0.375rem)] p-3 rounded-2xl bg-[#fff5f4] border-2 border-[#b71c1c] shadow-sm">
           <div class="flex items-center justify-between gap-2">
             <span class="text-[17px] sm:text-[19px] font-black text-[#b71c1c] leading-tight">${d.year}년 · ${d.age}세</span>
-            <span class="text-[11px] font-black px-2 py-0.5 rounded-full bg-[#b71c1c] text-white shrink-0">급소 ${i + 1}순위</span>
+            <span class="text-[10.5px] font-black px-2 py-0.5 rounded-full ${d.year < a.baseNowYear ? 'bg-stone-400 text-white' : 'bg-[#b71c1c] text-white'} shrink-0">${d.year < a.baseNowYear ? '지나간 해' : '다가올 해'} · 급소 ${i + 1}순위</span>
           </div>
           <div class="text-[12px] sm:text-[13px] font-extrabold text-[#7c2d12] mt-1">${d.ganji} · ${d.toneLabel}</div>
           <div class="text-[12.5px] sm:text-[13.5px] font-bold text-[#1c1917] mt-1 leading-relaxed">${d.reasons}</div>
