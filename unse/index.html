@@ -345,7 +345,7 @@
       <section id="topGuideCard" class="hanji-card bg-[#fffdf9] border-2 border-[#b45309]/80 rounded-3xl p-4 sm:p-6 mb-5 shadow-sm no-print">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
           <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">
-            📖 [다락(多樂) 운세감정] 이용 안내 및 7대 분야·토정비결 판독 기준
+            📖 [다락(多樂) 운세감정] <span class="text-xl sm:text-2xl font-black text-[#c62828] tracking-tight">이용 안내</span> 및 7대 분야·토정비결 판독 기준
           </h2>
           <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">
             원전 공식 · 길흉 직설 판독
@@ -414,7 +414,7 @@
       <!-- 1. 생년월일시(명식) 입력 카드 (불필요한 테스트 버튼 제거, 깔끔한 입력 전용 구성) -->
       <section id="inputCard" class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 mb-5 shadow-sm no-print">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b-2 border-[#efe2c6]">
-          <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">✍️ 생년월일시(명식) 입력</h2>
+          <h2 class="font-serif-kr text-lg sm:text-xl font-black text-[#c62828] tracking-tight">✍️ 생년월일시(명식) 입력</h2>
           <span class="text-xs font-bold text-[#57534e]">정확한 출생 정보를 선택해 주세요</span>
         </div>
 
@@ -524,7 +524,7 @@
           id="analyzeBtn"
           class="w-full h-14 mt-4 rounded-2xl bg-gradient-to-r from-[#7c2d12] to-[#5c1f0b] hover:brightness-110 text-white font-serif-kr font-black text-base sm:text-lg shadow-lg transition active:scale-[0.99]"
         >
-          🔮 정통 만세력 분석 및 길일 달력 열기
+          🔮 정통 만세력 분석 및 길일 달력 <span class="inline-block px-1.5 rounded-md bg-[#fff8e1] text-[#c62828] font-black text-lg sm:text-xl leading-tight">열기</span>
         </button>
       </section>
 
@@ -727,6 +727,10 @@
               </div>
             </div>
 
+            <p class="text-sm sm:text-base font-black text-[#1e40af] bg-blue-50 border-2 border-blue-300 rounded-xl px-3 py-2.5 leading-relaxed">
+              🔍 두 손가락으로 화면을 확대해서 보시면 날짜별 한자 일진과 이모지를 더 크게 보실 수 있습니다.
+            </p>
+
             <p class="text-xs sm:text-sm font-extrabold text-[#7c2d12] pt-1">
               👆 달력의 날짜 칸을 터치하시면 아래에 그날의 5단 정밀 택일 풀이가 펼쳐집니다.
             </p>
@@ -806,6 +810,96 @@
               🔄 다른 사람 사주 보기
             </button>
           </div>
+        </section>
+
+        <!-- [G] 사주·운세 주요 용어 설명 (어르신·초보자용 쉬운 우리말 풀이) -->
+        <section id="glossaryCard" class="hanji-card bg-[#fffdf9] border-2 border-[#b45309]/70 rounded-3xl p-4 sm:p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
+            <h3 class="font-serif-kr text-lg sm:text-xl font-black text-[#c62828]">📖 사주·운세 주요 용어 설명</h3>
+            <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">쉬운 우리말 풀이</span>
+          </div>
+
+          <p class="text-xs sm:text-sm font-bold text-[#44403c] leading-relaxed mb-3">
+            위 풀이에 나오는 어려운 말을 알기 쉬운 우리말로 풀었습니다. 궁금한 낱말만 찾아 읽으셔도 됩니다.
+          </p>
+
+          <div class="space-y-2.5">
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">① 사주의 뼈대</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">사주(四柱)·사주원국(四柱原局)</dt><dd class="inline"> — 태어난 해·달·날·시를 각각 한 기둥으로 세운 여덟 글자. 시간을 모르면 세 기둥(삼주)만 봅니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">천간(天干)</dt><dd class="inline"> — 기둥 위에 놓이는 열 글자(甲·乙·丙·丁·戊·己·庚·辛·壬·癸). 하늘의 기운입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">지지(地支)</dt><dd class="inline"> — 기둥 아래에 놓이는 열두 글자(子·丑·寅…亥). 쥐부터 돼지까지 열두 띠의 땅 기운입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">일간(日干)</dt><dd class="inline"> — 태어난 날의 천간 한 글자로, 사주에서 '나 자신'을 뜻합니다. 이 앱의 모든 풀이가 일간을 기준으로 이뤄집니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">일진(日辰)</dt><dd class="inline"> — 어느 하루의 간지. 달력 칸에 한자로 적힌 '甲子(갑자)'는 그날의 기운이 갑자라는 뜻입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">절기(節氣)·월주(月柱)</dt><dd class="inline"> — 사주는 달력의 1일이 아니라 입춘·경칩 같은 절기로 달을 나눕니다. 그래서 1~2월생은 입춘 전이면 앞해의 사주가 됩니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">진태양시(眞太陽時)</dt><dd class="inline"> — 사는 지역의 해 움직임에 맞춰 시각을 보정하는 것. 서울은 표준시보다 약 30분 늦습니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">지장간(支藏干)</dt><dd class="inline"> — 지지 속에 숨어 있는 천간. 겉으로 드러나지 않는 속마음과 잠재력으로 봅니다.</dd></div>
+              </dl>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">② 오행과 세력</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">오행(五行)</dt><dd class="inline"> — 목(木)·화(火)·토(土)·금(金)·수(水) 다섯 기운.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">상생(相生)</dt><dd class="inline"> — 서로 살려 주는 순환(목→화→토→금→수→목).</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">상극(相剋)</dt><dd class="inline"> — 서로 누르는 관계(목→토→수→화→금→목).</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">신강(身强)·신약(身弱)</dt><dd class="inline"> — 내 편 기운이 100점 기준으로 센지 약한지. 세다고 다 좋은 것도, 약하다고 다 나쁜 것도 아닙니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">격국(格局)·종격(從格)</dt><dd class="inline"> — 사주의 짜임새에 붙이는 이름(정관격·편재격 등). 종격은 기운이 한쪽으로 쏠려 그 세력을 따라가는 격입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">십성(十星)</dt><dd class="inline"> — 오행의 관계를 열 가지 이름(비견·겁재·식신·상관·편재·정재·편관·정관·편인·정인)으로 부르는 것. 성격과 가족(육친)을 읽는 열쇠입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">한난조습(寒暖燥濕)</dt><dd class="inline"> — 사주가 춥고 덥고 마르고 습한 정도. 몸의 약한 곳(장부)을 판단하는 기준입니다.</dd></div>
+              </dl>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">③ 용신과 병증</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">억부용신(抑扶用神)</dt><dd class="inline"> — 넘치는 기운은 눌러 주고(抑) 모자란 기운은 도와주는(扶) 오행.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">조후용신(調候用神)</dt><dd class="inline"> — 계절의 춥고 더움을 조절해 주는 오행. 겨울 사주에는 따뜻한 기운, 여름 사주에는 서늘한 기운입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">용신(用神)</dt><dd class="inline"> — 나에게 가장 이로운 기운. 이 앱 풀이의 중심입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">희신(喜神)</dt><dd class="inline"> — 용신을 도와 함께 좋게 하는 기운.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">기신(忌神)</dt><dd class="inline"> — 나에게 해가 되는 기운. 이 기운이 겹치는 해에는 확장보다 방어가 좋습니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">약신(藥神)</dt><dd class="inline"> — 원국의 병증을 다스리는 '약'이 되는 기운.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">병증(病證)</dt><dd class="inline"> — 오행이 한쪽으로 기울어 생기는 몸·마음의 약점(예: 적취·소화기 응결).</dd></div>
+              </dl>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">④ 운의 흐름</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">대운(大運)</dt><dd class="inline"> — 10년 단위로 바뀌는 큰 흐름. 인생의 계절과 같습니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">세운(歲運)·년운</dt><dd class="inline"> — 한 해의 흐름. 그해의 간지가 원국과 어떻게 어울리는지 봅니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">월운(月運)·일운(日運)</dt><dd class="inline"> — 달과 하루의 흐름. 약속·이사·계약 날짜를 고를 때 봅니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">삼재(三災)</dt><dd class="inline"> — 3년에 걸쳐 조심하라고 이르는 전통 표시(들삼재·눌삼재·날삼재).</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">아홉수</dt><dd class="inline"> — 9·19·29처럼 끝자리가 9가 되는 나이의 고비.</dd></div>
+              </dl>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">⑤ 관계와 길흉</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">합(合)</dt><dd class="inline"> — 서로 어울려 묶이는 관계. 사람이나 일이 맺어지는 힘입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">충(沖)</dt><dd class="inline"> — 정면으로 부딪히는 관계. 이사·변동·사고의 신호로 봅니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">형(刑)·파(破)·해(害)</dt><dd class="inline"> — 서로 벌하고 깨고 해치는 관계. 아픔·구설·서운함으로 나타납니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">원진(怨嗔)</dt><dd class="inline"> — 이유 없이 서운해지고 미워지는 관계.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">공망(空亡)</dt><dd class="inline"> — 자리는 있으나 비어 있어 헛일이 되기 쉬운 곳.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">귀인(貴人)·천을귀인(天乙貴人)</dt><dd class="inline"> — 어려울 때 도와주는 사람이 나타나는 길한 별.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">신살(神煞)</dt><dd class="inline"> — 백호·양인·역마처럼 특별한 기운을 표시하는 별. 역마는 이동, 백호·양인은 사고수를 뜻합니다.</dd></div>
+              </dl>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
+              <div class="font-black text-sm sm:text-base text-[#7c2d12] mb-1.5">⑥ 토정비결</div>
+              <dl class="space-y-1.5 text-xs sm:text-sm text-[#1c1917] leading-relaxed">
+                <div><dt class="inline font-black text-[#7c2d12]">토정비결(土亭秘訣)</dt><dd class="inline"> — 조선 때 이지함이 지었다고 전하는 신수 풀이. 생년·생월·생일을 3·6·8로 계산해 괘를 뽑습니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">괘(卦)</dt><dd class="inline"> — 점의 한 칸. 토정비결은 모두 144괘입니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <p class="text-[11px] sm:text-xs text-[#57534e] font-bold leading-relaxed mt-3">
+            ※ 위 설명은 처음 접하시는 분을 위해 뜻을 쉽게 풀어 쓴 것이며, 실제 풀이는 원국 전체의 짜임새를 함께 보아 판단합니다.
+          </p>
         </section>
 
       </div>
@@ -4255,7 +4349,7 @@
         cell.dataset.day = d;
         cell.innerHTML = `
           <div class="text-xs sm:text-sm font-black leading-none">${d}</div>
-          <div class="text-[10px] font-bold opacity-85 mt-0.5">${STEMS_KOR[ev.dp.stem]}${BRANCHES_KOR[ev.dp.branch]}</div>
+          <div class="font-serif-kr text-[11px] sm:text-xs font-black opacity-90 mt-0.5 whitespace-nowrap leading-none">${STEMS[ev.dp.stem]}${BRANCHES[ev.dp.branch]}</div>
           <div class="text-xs mt-0.5 leading-none">${ev.marker}</div>
         `;
         cell.addEventListener('click', () => {
@@ -4280,12 +4374,12 @@
 
       const goodListEl = document.getElementById('monthlyGoodList');
       goodListEl.innerHTML = goodDays.length
-        ? goodDays.slice(0, 7).map(g => `<li>• <strong>${g.month}월 ${g.day}일 (${STEMS_KOR[g.dp.stem]}${BRANCHES_KOR[g.dp.branch]}일):</strong> ${g.label} — 계약·모임·이동 길일</li>`).join('')
+        ? goodDays.slice(0, 7).map(g => `<li>• <strong>${g.month}월 ${g.day}일 (${STEMS_KOR[g.dp.stem]}${BRANCHES_KOR[g.dp.branch]}·${STEMS[g.dp.stem]}${BRANCHES[g.dp.branch]}일):</strong> ${g.label} — 계약·모임·이동 길일</li>`).join('')
         : '<li>• 이달은 중립일(평일) 위주로 보합 유지하는 달입니다.</li>';
 
       const warnListEl = document.getElementById('monthlyWarnList');
       warnListEl.innerHTML = warnDays.length
-        ? warnDays.slice(0, 7).map(w => `<li>• <strong>${w.month}월 ${w.day}일 (${STEMS_KOR[w.dp.stem]}${BRANCHES_KOR[w.dp.branch]}일):</strong> ${w.label} — 계약·장거리 운전 자제</li>`).join('')
+        ? warnDays.slice(0, 7).map(w => `<li>• <strong>${w.month}월 ${w.day}일 (${STEMS_KOR[w.dp.stem]}${BRANCHES_KOR[w.dp.branch]}·${STEMS[w.dp.stem]}${BRANCHES[w.dp.branch]}일):</strong> ${w.label} — 계약·장거리 운전 자제</li>`).join('')
         : '<li>• 이달은 큰 충살이 비껴가는 평이한 달입니다.</li>';
     }
 
