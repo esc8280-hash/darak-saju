@@ -822,7 +822,7 @@
         <section id="hourFinderBox" class="hidden hanji-card bg-[#fffdf9] border-2 border-[#102a2e] rounded-3xl p-4 sm:p-5 shadow-md no-print">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-[#efe2c6]">
             <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#102a2e]">🕰️ 내 태어난 시간 찾아보기</h2>
-            <button type="button" id="hourFinderClose" class="text-xs font-extrabold text-[#7c2d12] px-2 py-1 rounded-lg border border-[#d4bc8c] bg-white">닫기</button>
+            <button type="button" id="hourFinderClose" class="min-h-11 text-[15px] font-black text-[#7c2d12] px-3 py-1.5 rounded-lg border border-[#d4bc8c] bg-white">닫기 ✕</button>
           </div>
           <div id="hourFinderBody" class="text-xs sm:text-sm text-[#1c1917] leading-relaxed"></div>
         </section>
@@ -3237,9 +3237,9 @@
 
       /* v43 ②: 오행·장부 전수 점검 — 위 organWarning 이 놓친 장부를 구조 신호로 보완한다
          (특정 인물 하드코딩 없이 목·화·토·금·수 = 간담·심뇌혈관·위장췌장·폐대장·신장방광으로 대응) */
-      const organMatrix = buildOrganRiskMatrix({ elRaw, interactions, mBranch, gender, myEl, gisinEl, strengthScore100 });
+      const organMatrix = buildOrganRiskMatrix({ elRaw, interactions, mBranch, gender, myEl, gisinEl, strengthScore100, hanhanTitle });
       const organBrief = organMatrix.alerts.length ? organMatrix.alerts[0] : `${organMatrix.list[0].organ}을(를) 1순위로`;
-      organWarning += ` ${organMatrix.alerts.length ? '<strong>⚠ 핵심 경고:</strong> ' + organMatrix.alerts.map(a => '· ' + a).join(' ') + ' ' : ''}<strong>5장부 전수 점검:</strong> ${organMatrix.brief}. ${organMatrix.list.slice(0, 2).map(o => `${o.organ}(${o.why[0]})`).join(', ')} — 여기를 먼저 살피고, ${organMatrix.list.slice(2).map(o => o.organ).join('·')}도 정기 검진에 함께 넣으십시오.`;
+
       const hourRels = interactions.filter(i => i.pair.includes('시'));
       const isTimeUnknown = (hBranch < 0);
       const hourDamagedRels = hourRels.filter(r => ['충', '형', '파', '해', '원진'].includes(r.type));
@@ -4053,7 +4053,10 @@
         let timeDetailNote = '시간 미상';
         let dstNote = '';
 
-        if (hourSlot >= 0 && exactTimeStr) {
+        /* v46: 역추정 도우미가 {hourSlot:N}으로 계산할 때는 화면의 정밀 시각을 쓰지 않는다
+           (정밀 시각이 남아 있으면 12시진을 돌려도 모두 같은 시주로 계산되는 문제). */
+        const __forceSlot = !!(opts && typeof opts.hourSlot === 'number');
+        if (hourSlot >= 0 && exactTimeStr && !__forceSlot) {
           const [eh, em] = exactTimeStr.split(':').map(Number);
           /* v40: 서머타임(일광절약시간) 보정 — 그 기간의 기록 시각은 1시간 앞당긴 시계 값이므로 60분을 뺀다.
              진태양시 보정을 끄더라도 '시계 자체가 앞당겨져 있던' 사실은 그대로 적용하고, 화면에 근거를 밝힌다. */
@@ -5250,24 +5253,138 @@
       '양': '뱃속에서 자라는 자리로 보살핌을 받으며 천천히 자랍니다'
     };
 
-    /* ── v44: 인성(성격·성품) — 타고난 기질·대인 성품·장점·보완할 점을 독립 카드로 ── */
+    /* ── v46: 인성(성격·성품) — 교차 조합 카드와 '같은 문장을 되풀이하지 않도록'
+       체질·기질 / 사람 대하는 습관 / 장점 / 보완점을 각각 다른 각도로 새로 쓴 표입니다.
+       표에 없는 값을 지어내지 않고, 원국에서 계산된 일간 오행·강약·계절·십성·신살·합충만 조합합니다. ── */
+    const INSA_BODY = {
+      wood: { t: '간·담·눈', s: '몸의 결은 간·담과 눈·힘줄 쪽이라, 잠이 모자라거나 화를 참으면 눈이 뻑뻑해지고 목·어깨가 먼저 굳습니다' },
+      fire: { t: '심장·혈관', s: '몸의 결은 심장·혈관 쪽이라, 더위와 흥분에 얼굴이 붉어지고 가슴이 두근거리며 잠이 얕아집니다' },
+      earth: { t: '위장·소화', s: '몸의 결은 위장·소화 쪽이라, 걱정이 겹치면 속이 더부룩해지고 짜고 기름진 음식에 몸이 무거워집니다' },
+      metal: { t: '폐·기관지·피부', s: '몸의 결은 폐·기관지와 살갗 쪽이라, 건조한 날 목이 칼칼하고 환절기마다 코와 기침이 먼저 옵니다' },
+      water: { t: '신장·방광·허리', s: '몸의 결은 신장·방광과 허리·무릎 쪽이라, 추위에 하체가 시리고 밤에 화장실을 자주 갑니다' }
+    };
+    const INSA_TEMPER = {
+      '신강': '기운이 두터워 내 뜻을 접기 어렵습니다. 한번 정하면 끝까지 밀고, 누가 말릴수록 더 세게 나갑니다',
+      '중화': '기운이 고르게 잡혀 어느 쪽으로도 치우치지 않습니다. 다만 결단할 때 남의 눈치를 한 번 더 보느라 한 박자 늦습니다',
+      '신약': '기운이 얇아 겉으로는 부드러워 보이지만, 속으로는 실수할까 봐 긴장을 놓지 않습니다. 준비가 끝나야 움직입니다'
+    };
+    const INSA_WEATHER = {
+      cold: '겨울에 태어나 감정의 온도가 낮습니다. 좋아도 크게 웃지 않고 서운해도 말보다 표정이 먼저 굳습니다. 한번 닫으면 다시 열기까지 오래 걸립니다',
+      wetEarth: '환절기 습한 땅에 태어나 감정이 잘 마르지 않습니다. 서운한 일을 오래 담아 두었다가 쌓인 것이 한꺼번에 터집니다',
+      wood: '봄기운에 태어나 마음이 자주 새로워집니다. 답답한 상태를 견디지 못해 새 일과 새 사람을 찾고, 싫증이 나면 발길이 빨라집니다',
+      hot: '더운 철에 태어나 화가 빨리 오릅니다. 말이 먼저 나가고 나서 후회가 남으며, 열이 식으면 평소보다 잘 웃습니다',
+      metal: '가을에 태어나 선이 분명합니다. 옳고 그름이 갈리면 넘기지 못하고, 서운함을 다듬어 말하기보다 끊어 버리는 쪽을 택합니다',
+      dryEarth: '마른 땅에 태어나 원칙이 단단합니다. 한번 세운 생각은 웬만해선 바꾸지 않고, 마음이 상해도 혼자 삭이는 편입니다'
+    };
+    const INSA_DAEIN = {
+      '비겁': '사람을 대할 때 선을 먼저 긋습니다. 정이 없어서가 아니라 내 몫과 내 결정을 남이 건드리는 것을 견디기 어려워서입니다. 부탁은 들어도 빚은 지지 않으려 하고, 손해 나는 약속은 웃으면서도 끝까지 하지 않습니다',
+      '식상': '속을 말과 표정으로 다 보이는 쪽입니다. 웃기고 설명하고 가르치기를 좋아해 자리가 뜨겁지만, 서운한 것도 바로 말해 버려 관계가 자주 흔들립니다',
+      '재성': '사람을 볼 때 이 사람과 무엇이 남는가를 먼저 셉니다. 쓸데없는 모임은 줄이고 실속 있는 인연에 오래 집중하는 대신, 셈이 앞서면 정이 식습니다',
+      '관성': '체면과 도리를 무겁게 여겨 남에게 폐 끼치지 않으려 혼자 견디다 속앓이를 합니다. 윗사람에게는 예를 갖추고 아랫사람에게는 책임을 지지만, 서운함을 말로 잘 풀지 못해 벽이 생깁니다',
+      '인성': '사람을 쉽게 들이지 않고 한 번 들이면 오래 갑니다. 말보다 그 사람의 형편을 먼저 헤아려 주지만, 속마음을 늦게 열어 가까운 사이에서도 서먹함이 남습니다'
+    };
+    const INSA_SECOND = { '비겁': '내 몫을 또렷이 긋는 힘', '식상': '말과 솜씨로 풀어내는 힘', '재성': '실리를 셈하는 힘', '관성': '책임을 지려는 힘', '인성': '근거를 세우고 배우는 힘' };
+    const INSA_MERIT_BAND = {
+      '신강': '밀어붙여야 할 때 망설이지 않는 결단',
+      '중화': '여러 사람의 형편을 함께 보는 눈',
+      '신약': '상대의 사정을 먼저 헤아리는 배려'
+    };
+    const INSA_MERIT_SEASON = {
+      cold: '쉽게 흔들리지 않는 인내', wetEarth: '힘든 일도 묵묵히 견디는 힘',
+      wood: '새로 시작하고 사람을 키우는 힘', hot: '사람을 움직여 판을 키우는 추진',
+      metal: '기준을 세우고 마무리를 정확히 하는 힘', dryEarth: '맡은 바를 끝까지 지키는 신의'
+    };
+    const INSA_MERIT_SIPSUNG = {
+      '비겁': '내 이름으로 책임진 일은 끝까지 놓지 않는 뚝심',
+      '식상': '어려운 것을 쉽게 풀어 설명하는 솜씨',
+      '재성': '새는 돈을 먼저 찾아 막는 셈',
+      '관성': '어려운 자리에서도 도리를 지키는 태도',
+      '인성': '한 번 배운 것을 오래 남기는 기록'
+    };
+    const INSA_MERIT_SINSAL = {
+      '천을': '어려울 때 누가 먼저 손을 내미는 복이 있어, 혼자 버티기보다 도움을 청하는 편이 길합니다',
+      '도화': '처음 보는 사람도 나를 기억하게 하는 기품이 있어, 모임에서 자연스레 중심에 섭니다',
+      '화개': '여럿이 떠드는 자리보다 조용한 자리에서 더 깊어지는 사람입니다',
+      '역마': '한자리에 오래 머무는 것보다 오가며 인연을 넓히는 쪽이 맞습니다',
+      '양인': '부당한 일에는 물러서지 않아 주위가 나를 믿습니다',
+      '백호': '큰일을 겪어도 표정을 지키는 담력이 있어, 위급할 때 사람들이 나를 찾습니다',
+      '괴강': '남들이 못 내리는 결단을 대신 내려 주는 자리에 섭니다',
+      '문창': '말로 길게 늘어놓기보다 글로 정리해 보여 줄 때 신뢰를 얻습니다',
+      '학당': '설명을 잘해 줘서 후배와 자식이 내 말을 따릅니다',
+      '건록': '한번 세운 자리는 남에게 맡기지 않고 끝까지 지키는 책임감이 있습니다',
+      '월덕': '다툼이 커지기 전에 눅여 주는 복이 있어, 중재를 맡으면 원만합니다',
+      '천덕': '막힌 데서 순리로 돌아서는 복이 있어, 어긋난 일도 마지막에 풀립니다'
+    };
+    const INSA_WEAK_BAND = {
+      '신강': '밀어붙이다 보면 주위가 지칠 틈을 주지 않아, 같이 일하던 사람이 먼저 지쳐 떠납니다',
+      '중화': '좋은 말이 나왔는데도 확답을 미루다 상대의 마음이 식는 일이 있습니다',
+      '신약': '거절을 잘 못 해 남의 일까지 떠안고, 정작 내 일은 밤으로 밀립니다'
+    };
+    const INSA_WEAK_SEASON = {
+      cold: '속을 너무 닫아 두어 서운한 것이 안에서 쌓입니다',
+      wetEarth: '받아 두기만 하다 보면 속으로 곪습니다',
+      wood: '벌이기만 하고 매듭을 짓지 않아 일이 엉킵니다',
+      hot: '열이 오르면 말이 앞서 가까운 사람을 다칩니다',
+      metal: '직설이 지나쳐 사람을 끊고 외톨이가 됩니다',
+      dryEarth: '융통성이 떨어져 좋은 기회를 막습니다'
+    };
+    const INSA_WEAK_SIPSUNG = {
+      '비겁': '내 몫을 너무 또렷이 그어 정작 도와줄 사람이 곁에 없습니다',
+      '식상': '말이 앞서 서운함을 키웁니다',
+      '재성': '셈이 앞서 정이 메마릅니다',
+      '관성': '체면에 눌려 속앓이를 합니다',
+      '인성': '근거만 찾다 때를 놓칩니다'
+    };
+    const INSA_ADVICE = {
+      '비겁': '큰돈이 오가는 일은 혼자 정하지 말고 종이에 적어 하루 묵혔다가 결정하십시오',
+      '식상': '서운한 말은 그 자리에서 다 쏟지 말고 가장 중요한 한 가지만 골라 말하십시오',
+      '재성': '가까운 사람과 돈 이야기를 할 때는 셈보다 그 사람 사정을 먼저 물으십시오',
+      '관성': '혼자 견디지 말고 힘들다는 말을 먼저 꺼내십시오',
+      '인성': '완벽하게 준비될 때까지 기다리지 말고 일곱 할에서 시작하십시오'
+    };
+    const INSA_ONELINE = {
+      '비겁': '정은 있지만 내 선은 넘지 않는 사람',
+      '식상': '속에 있는 것을 숨기지 못하는 사람',
+      '재성': '정보다 실속을 먼저 보는 사람',
+      '관성': '책임을 혼자 지려는 사람',
+      '인성': '한 번 믿으면 오래 가는 사람'
+    };
+    function insaRelationNote(a) {
+      const rels = a.interactions || [];
+      const dayChung = rels.some(i => i.type === '충' && String(i.pair || '').indexOf('일') >= 0 && String(i.pair || '').indexOf('지') >= 0);
+      if (dayChung) return '가까운 사람과 부딪히는 충이 일지(배우자 자리)에 있어, 말이 앞설 때 한 박자 늦추면 관계가 훨씬 부드러워집니다';
+      if (rels.some(i => i.type === '원진')) return '가까운 사이일수록 서운함이 오래 남는 원진이 원국에 있습니다. 서운한 것은 그날 말로 풀어 두십시오';
+      if (rels.some(i => i.type === '형')) return '은혜를 베푼 사람과 결정적인 순간에 어긋나기 쉬운 형(刑)이 원국에 있습니다. 큰 부탁을 받으면 한 번 더 확인하십시오';
+      if (rels.some(i => i.type === '합')) return '일지에 합이 있어 사람과 한번 얽히면 쉽게 끊지 못합니다. 그래서 인연은 적어도 깊습니다';
+      return '사람 사이를 흔드는 충·형·원진이 원국에 뚜렷하지 않아, 대체로 관계가 잔잔한 편입니다';
+    }
     function renderInnateCharacterHTML(a) {
       const p = a.persona || buildCrossPersona(a);
-      const prof = DAY_STEM_PROFILE[a.dStem] || { title: '', body: '' };
-      const band = PERSONA_BAND[p.bandKey] || PERSONA_BAND['중화'];
-      const season = PERSONA_SEASON[p.seasonKey] || PERSONA_SEASON.wetEarth;
-      const topDef = PERSONA_SIPSUNG[p.topGroup] || PERSONA_SIPSUNG['관성'];
-      const secondDef = PERSONA_SIPSUNG[p.secondGroup] || null;
-      const sinsalI = (p.sinsals || []).map(k => PERSONA_SINSAL[k]).filter(Boolean).map(x => x.i);
-      const profFirst = (prof.body || '').split('. ')[0];
+      const prof = DAY_STEM_PROFILE[a.dStem] || { title: '' };
+      const myEl = STEMS_EL[a.dStem];
+      const body = INSA_BODY[myEl] || INSA_BODY.metal;
+      const bandLabel = p.bandLabel || '중화';
+      const seasonKey = p.seasonKey || 'wetEarth';
+      const topKey = p.topGroup || '관성';
+      const secondKey = p.secondGroup || '';
+      const meritSinsal = (p.sinsals || []).map(k => INSA_MERIT_SINSAL[k]).filter(Boolean)[0] || '';
+      const chips = [
+        `일간 ${STEMS_FULL[a.dStem]}`,
+        `${bandLabel} ${a.strengthScore100}점`,
+        `${(PERSONA_SEASON[seasonKey] || {}).label || ''}(${BRANCHES_KOR[a.mBranch]}월)`,
+        `최다 ${topKey} ${p.topPct}% · 차순 ${secondKey} ${p.secondPct}%`,
+        `일간 장부 ${body.t}`
+      ].filter(Boolean);
       return `
         <div id="innateCharacterCard" class="p-4 rounded-2xl bg-[#fffaf0] border-2 border-[#b45309] mb-3">
           <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 인성(성격·성품) — 타고난 기질 · 대인 성품 · 장점 · 보완할 점</div>
-          <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[0]}의 결에 <strong>${band.label} ${a.strengthScore100}점</strong>, <strong>${season.label}</strong>(${BRANCHES_KOR[a.mBranch]}월)의 계절기운이 겹쳤습니다. ${profFirst}.</p>
-          <p class="mb-1.5"><strong>② 대인 성품</strong> — ${topDef.i}.${secondDef ? ` 여기에 두 번째 기운인 ${p.secondGroup}(${p.secondPct}%)이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${sinsalI.length ? ` ${sinsalI[0]}.` : ''}</p>
-          <p class="mb-1.5"><strong>③ 장점</strong> — ${band.w}. ${season.w}. ${topDef.w}에서 특히 강점이 드러납니다.</p>
-          <p class="mb-1.5"><strong>④ 보완할 점</strong> — ${band.caution}. ${season.risk}. ${topDef.avoid} 같은 자리는 힘이 새기 쉬우니 피하십시오.</p>
-          <p class="text-[11px] text-[#57534e] font-bold">※ 일간 십간론 · 강약 · 계절 · 십성 배치 · 원국 신살을 한 카드에 모아, 타고난 성품과 사람을 대하는 결을 정리한 것입니다.</p>
+          <div class="flex flex-wrap gap-1 mb-2">${chips.map(c => `<span class="text-[10.5px] font-extrabold px-1.5 py-0.5 rounded bg-white border border-[#e4cfa2] text-[#7c2d12]">${c}</span>`).join('')}</div>
+          <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[1] ? `${(prof.title || '').split(' · ')[1]}${roJosa((prof.title || '').split(' · ')[1])} 비유되는 ` : ''}${STEMS_FULL[a.dStem]}의 결에 <strong>${bandLabel} ${a.strengthScore100}점</strong>이 얹혔습니다. ${INSA_TEMPER[bandLabel] || ''}. ${INSA_WEATHER[seasonKey] || ''}. ${body.s}.</p>
+          <p class="mb-1.5"><strong>② 대인 성품</strong> — ${INSA_DAEIN[topKey] || ''}.${secondKey ? ` 두 번째 기운인 ${secondKey}(${p.secondPct}%)이 붙어 <strong>${INSA_SECOND[secondKey] || ''}</strong>이 더해집니다.` : ''} ${insaRelationNote(a)}.</p>
+          <p class="mb-1.5"><strong>③ 장점</strong> — 사람들이 먼저 알아보는 강점은 <strong>${INSA_MERIT_BAND[bandLabel] || ''}</strong>, <strong>${INSA_MERIT_SEASON[seasonKey] || ''}</strong>, <strong>${INSA_MERIT_SIPSUNG[topKey] || ''}</strong>입니다.${meritSinsal ? ` 여기에 ${meritSinsal}.` : ''}</p>
+          <p class="mb-1.5"><strong>④ 보완할 점</strong> — ${INSA_WEAK_BAND[bandLabel] || ''}. ${INSA_WEAK_SEASON[seasonKey] || ''}. ${INSA_WEAK_SIPSUNG[topKey] || ''} 같은 대목이 흠입니다. 그래서 ${INSA_ADVICE[topKey] || '큰일은 하루 묵혀 결정하십시오'}.</p>
+          <p class="mb-1.5"><strong>⑤ 한 마디로</strong> — ${INSA_ONELINE[topKey] || ''}입니다.</p>
+          <p class="text-[11px] text-[#57534e] font-bold">※ 일간 오행·강약·계절·십성 배치·원국 신살과 합충을 한 카드에 모아, 성품과 사람을 대하는 결만 따로 정리한 것입니다. 위 교차 조합 카드(겉모습·속의 힘·직업)와 같은 문장을 쓰지 않고 각도를 달리했습니다.</p>
         </div>`;
     }
 
@@ -5381,10 +5498,11 @@
       `;
     }
 
-    /* ── v39 ② '시간 모름' 12시진 역추정 도우미 ──────────────────────────────
-       태어난 시간을 모르는 분이 고령자도 이해할 수 있는 3~4개 질문에 고르면,
-       12시진 각각으로 원국·대운·세운을 실제로 다시 계산해 보고 답과 가장 잘 맞는
-       후보 1~2개를 점수와 근거로 보여 준다. (특정인 하드코딩 없이 계산값만 쓴다) */
+    /* ── v46 ② '시간 모름' 12시진 역추정 도우미 ──────────────────────────────
+       태어난 시간을 모르는 분이 고령자도 답하기 쉬운 항목을 '가족 → 나와 살아온 길'
+       두 단계로 나누어 고르면, 12시진 각각으로 원국·대운·세운을 실제로 다시 계산해
+       그 시진에서 실제로 달라지는 값(시주 십성·음양·12운성·자녀성 수·시지 공망·충형·
+       비겁·인성 수·5장부 1순위)과 답을 맞춰 본다. 특정인 하드코딩 없이 계산값만 쓴다. */
     const HOUR_SLOTS = [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22];
     const HOUR_SLOT_LABEL = {
       0: '자시(子時) 23:30~01:29', 2: '축시(丑時) 01:30~03:29', 4: '인시(寅時) 03:30~05:29',
@@ -5392,7 +5510,41 @@
       12: '오시(午時) 11:30~13:29', 14: '미시(未時) 13:30~15:29', 16: '신시(申時) 15:30~17:29',
       18: '유시(酉時) 17:30~19:29', 20: '술시(戌時) 19:30~21:29', 22: '해시(亥時) 21:30~23:29'
     };
-    let hourFinderAns = { child: '', period: '', event: '', rhythm: '' };
+    const HOUR_ANSWERS = {
+      child: [
+        ['none', '자녀가 없다'], ['son1', '아들 1명'], ['dau1', '딸 1명'],
+        ['pair', '아들·딸 각 1명'], ['sons', '아들 2명 이상'], ['many', '딸 2명 이상 · 여러 명'],
+        ['unk', '잘 모르겠다']
+      ],
+      sib: [['only', '외동'], ['two', '2남매'], ['three', '3남매'], ['many', '4남매 이상'], ['unk', '잘 모르겠다']],
+      parent: [
+        ['both', '부모님 두 분 다 오래 모시고 덕을 받았다'],
+        ['onedec', '한 분을 일찍 여의었다'],
+        ['early', '두 분 다 일찍 여의고 스스로 섰다'],
+        ['unk', '잘 모르겠다']
+      ],
+      temper: [
+        ['push', '앞장서서 밀어붙이는 편'], ['plan', '계획을 세워 차근차근 하는 편'],
+        ['talk', '말과 표현이 앞서고 사람 만나기를 좋아한다'], ['quiet', '조용히 맡은 일을 지키는 편'],
+        ['unk', '잘 모르겠다']
+      ],
+      body: [
+        ['head', '머리 · 혈압 · 심장'], ['digest', '위 · 장 · 소화'], ['breath', '기관지 · 폐 · 피부'],
+        ['back', '허리 · 신장 · 다리'], ['eye', '눈 · 간 · 근육'], ['unk', '잘 모르겠다']
+      ],
+      money: [
+        ['org', '월급 받는 조직 생활이 길었다'], ['own', '내 사업 · 장사를 했다'],
+        ['skill', '기술 · 전문직으로 일했다'], ['body', '몸을 쓰는 현장 일이 많았다'], ['unk', '잘 모르겠다']
+      ],
+      marry: [
+        ['early', '서른 전에 했다'], ['mid', '서른 전후에 했다'], ['late', '마흔 이후에 했다'],
+        ['nomarry', '혼인하지 않았거나 배우자와 사별했다'], ['unk', '잘 모르겠다']
+      ]
+    };
+    const HOUR_BODY_EL = { head: 'fire', digest: 'earth', breath: 'metal', back: 'water', eye: 'wood' };
+    const HOUR_ACTIVE_UNS = ['장생', '목욕', '관대', '건록', '제왕'];
+    let hourFinderAns = { child: '', sib: '', parent: '', temper: '', body: '', money: '', marry: '' };
+    let hourFinderStep = 1;
 
     function setHourFinderAns(q, v, btn) {
       hourFinderAns[q] = v;
@@ -5401,43 +5553,78 @@
         Array.prototype.forEach.call(wrap.querySelectorAll('button'), b => {
           b.classList.remove('bg-[#102a2e]', 'text-[#fbe7a1]', 'border-[#102a2e]');
           b.classList.add('bg-white', 'text-[#1c1917]', 'border-[#c8b99e]');
+          const mark = b.querySelector('.hour-sel-mark');
+          if (mark) mark.remove();
         });
         btn.classList.remove('bg-white', 'text-[#1c1917]', 'border-[#c8b99e]');
         btn.classList.add('bg-[#102a2e]', 'text-[#fbe7a1]', 'border-[#102a2e]');
+        const sp = document.createElement('span');
+        sp.className = 'hour-sel-mark';
+        sp.textContent = ' ✓';
+        btn.appendChild(sp);
       }
+    }
+
+    function goHourFinderStep(n) {
+      hourFinderStep = n;
+      renderHourFinder();
+      const box = document.getElementById('hourFinderBox');
+      if (box) box.scrollIntoView({ behavior: 'smooth' });
     }
 
     function renderHourFinder() {
       const host = document.getElementById('hourFinderBody');
       if (!host) return;
-      const pick = (q, opts) => `<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 mt-1.5" data-q="${q}">${opts.map(o =>
-        `<button type="button" class="min-h-11 px-3 py-2 rounded-xl border border-[#c8b99e] bg-white text-[12.5px] sm:text-sm font-extrabold text-[#1c1917] text-left" onclick="setHourFinderAns('${q}','${o[0]}',this)">${o[1]}</button>`).join('')}</div>`;
+      const pick = (q, opts) => `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2" data-q="${q}">${opts.map(o => {
+        const sel = hourFinderAns[q] === o[0];
+        return `<button type="button" class="min-h-[58px] px-4 py-3 rounded-2xl border-2 ${sel ? 'bg-[#102a2e] text-[#fbe7a1] border-[#102a2e]' : 'bg-white text-[#1c1917] border-[#c8b99e]'} text-[17px] sm:text-[18px] leading-relaxed font-extrabold text-left break-keep" onclick="setHourFinderAns('${q}','${o[0]}',this)">${o[1]}${sel ? '<span class="hour-sel-mark"> ✓</span>' : ''}</button>`;
+      }).join('')}</div>`;
+      const block = (n, q, key, hint) => `<div class="p-3.5 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2.5">
+          <div class="font-black text-[#7c2d12] text-[18px] sm:text-[20px] leading-snug">${n} ${q}</div>
+          ${hint ? `<div class="text-[13px] sm:text-[14px] font-bold text-[#57534e] mt-0.5">${hint}</div>` : ''}
+          ${pick(key, HOUR_ANSWERS[key])}
+        </div>`;
       const years = [];
       const nowY = new Date().getFullYear();
       for (let y2 = nowY; y2 >= nowY - 95; y2--) years.push(y2);
-      host.innerHTML = `
-        <p class="mb-2 font-bold">아래 네 가지만 골라 주세요. 모르시는 항목은 ‘잘 모르겠다’를 누르시면 됩니다.</p>
-        <div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2">
-          <div class="font-black text-[#7c2d12]">① 자녀 인연은 어떠셨나요?</div>
-          ${pick('child', [['many', '자녀가 여럿이고 사이가 가깝다'], ['normal', '보통이다 (큰 탈 없이 자랐다)'], ['few', '인연이 엳거나 늦게 얻었다'], ['none', '자녀가 없다'], ['unk', '잘 모르겠다']])}
+      const chip = (n, name, label) => `<span class="text-[13px] font-black px-2.5 py-1 rounded-full ${hourFinderStep === n ? 'bg-[#b45309] text-white' : 'bg-[#e7dbc4] text-[#7c2d12]'}">${n}단계 ${label}</span>`;
+      const stepBar = `<div class="flex flex-wrap items-center gap-1.5 mb-2">${chip(1, '가족', '가족')}${chip(2, '나', '나')}${chip(3, '살아온 길', '살아온 길')}</div>`;
+      const nextBtn = (n, label) => `<button type="button" class="w-full min-h-[58px] py-3 mt-1 rounded-2xl bg-[#102a2e] text-[#fbe7a1] font-black text-[17px] sm:text-[18px] shadow-sm" onclick="goHourFinderStep(${n})">${label}</button>`;
+      const prevBtn = (n, label) => `<button type="button" class="w-full min-h-[50px] py-2 rounded-2xl bg-white border-2 border-[#c8b99e] text-[#44403c] font-black text-[16px] sm:text-[17px]" onclick="goHourFinderStep(${n})">${label}</button>`;
+      const step1 = `
+        ${block('①', '자녀는 어떻게 두셨나요?', 'child', '자녀가 없거나 잘 모르셔도 괜찮습니다.')}
+        ${block('②', '형제·자매는 몇이었나요?', 'sib')}
+        ${nextBtn(2, '다음 단계 →')}
+      `;
+      const step2 = `
+        ${block('③', '부모님은 어떠셨나요?', 'parent', '부모님과의 인연은 인성(보호·후원) 세력으로 봅니다.')}
+        ${block('④', '성격과 일 처리는 어느 쪽에 가깝나요?', 'temper')}
+        ${block('⑤', '몸에서 먼저 약해지는 곳은 어디인가요?', 'body')}
+        <div class="grid grid-cols-1 gap-2 mt-1">
+          ${nextBtn(3, '다음 단계 →')}
+          ${prevBtn(1, '← 1단계 가족으로')}
         </div>
-        <div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2">
-          <div class="font-black text-[#7c2d12]">② 살아오시면서 가장 힘이 실렸던 때는 언제였나요?</div>
-          ${pick('period', [['early', '초년 · 20대까지'], ['mid', '청·장년 · 30~50대'], ['late', '말년 · 60대 이후'], ['even', '어느 때나 고르게'], ['unk', '잘 모르겠다']])}
-        </div>
-        <div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2">
-          <div class="font-black text-[#7c2d12]">③ 크게 앓거나 크게 휘청인 해가 있다면 그 연도는? (선택)</div>
-          <select id="hourFinderEventYear" class="mt-1.5 w-full h-11 px-3 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]">
+      `;
+      const step3 = `
+        ${block('⑥', '평생 돈은 주로 어떻게 버셨나요?', 'money')}
+        ${block('⑦', '결혼은 언제쯤 하셨나요?', 'marry')}
+        <div class="p-3.5 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2.5">
+          <div class="font-black text-[#7c2d12] text-[18px] sm:text-[20px] leading-snug">⑧ 크게 앓거나 크게 휘청인 해가 있다면? (선택)</div>
+          <select id="hourFinderEventYear" class="mt-2 w-full h-[58px] px-3 rounded-xl border-2 border-[#c8b99e] bg-white text-[17px] font-extrabold text-[#1c1917]">
             <option value="">해당 없음 · 잘 모르겠다</option>
             ${years.map(y2 => `<option value="${y2}">${y2}년</option>`).join('')}
           </select>
         </div>
-        <div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-2">
-          <div class="font-black text-[#7c2d12]">④ 평소 생활 리듬은?</div>
-          ${pick('rhythm', [['morning', '아침형 (일찍 일어나고 일찍 잠'], ['noon', '낮형 (해 있을 때 활동이 편하다)'], ['night', '밤형 (밤늦게까지 깨어 있다)'], ['unk', '잘 모르겠다']])}
+        <div class="grid grid-cols-1 gap-2 mt-1">
+          <button type="button" id="hourFinderRun" class="w-full min-h-[58px] py-3 rounded-2xl bg-[#102a2e] text-[#fbe7a1] font-black text-[17px] sm:text-[18px] shadow-sm" onclick="computeHourCandidates()">🕰️ 내 태어난 시간 후보 찾기</button>
+          ${prevBtn(2, '← 2단계 나로')}
         </div>
-        <button type="button" id="hourFinderRun" class="w-full min-h-12 py-2.5 mt-1 rounded-2xl bg-[#102a2e] text-[#fbe7a1] font-black text-[15px] sm:text-base" onclick="computeHourCandidates()">🕰️ 내 태어난 시간 후보 찾기</button>
-        <p class="text-[11px] sm:text-xs font-bold text-[#57534e] mt-2 leading-relaxed">※ 이 도우미는 원국·대운과 답하신 내용을 맞춰 보는 참고용입니다. 정확한 출생기록을 대신하지는 않으며, 후보가 나오면 버튼 한 번으로 그 시진으로 바로 다시 풀립니다.</p>
+      `;
+      host.innerHTML = `
+        <p class="mb-2 font-bold text-[15px] sm:text-[16px] leading-relaxed">아래에서 골라 주시면 12시진을 하나씩 계산해 가장 잘 맞는 후보를 1~3순위로 찾아 드립니다. 모르는 항목은 ‘잘 모르겠다’를 누르시면 됩니다.</p>
+        ${stepBar}
+        ${hourFinderStep === 1 ? step1 : (hourFinderStep === 2 ? step2 : step3)}
+        <p class="text-[13px] sm:text-[14px] font-bold text-[#57534e] mt-2.5 leading-relaxed">※ 고르신 답과 원국 계산값을 맞춰 보는 참고용입니다. 정확한 출생기록을 대신하지는 않으며, 후보가 나오면 버튼 한 번으로 그 시진으로 바로 다시 풀립니다.</p>
         <div id="hourFinderResult" class="mt-2"></div>
       `;
     }
@@ -5445,89 +5632,192 @@
     function computeHourCandidates() {
       const resBox = document.getElementById('hourFinderResult');
       if (!resBox) return;
-      resBox.innerHTML = '<p class="font-bold text-[#7c2d12]">12시진을 하나씩 계산해 보는 중입니다… 잠시만 기다려 주세요.</p>';
+      resBox.innerHTML = '<p class="font-bold text-[#7c2d12] text-[16px] leading-relaxed">12시진을 하나씩 계산해 보는 중입니다… 잠시만 기다려 주세요.</p>';
       const run = () => {
         const ans = Object.assign({}, hourFinderAns);
         const evSel = document.getElementById('hourFinderEventYear');
         ans.event = evSel ? evSel.value : '';
-        const CHILD_MAP = {
-          many: { '자식성이 뚜렷한': 2, '정이 겉으로': 2, '자녀에 기운이 쏠리는': 1.5, '진로 걱정': 1, '각자 자립': 0.5, '거리 두고': 0, '대신 돌보는': -0.5, '인연이 엳어': -1.5 },
-          normal: { '각자 자립': 2, '거리 두고': 2, '자식성이 뚜렷한': 1, '정이 겉으로': 1, '인연이 엳어': 0.5, '대신 돌보는': 0.5, '자녀에 기운이 쏠리는': 0.5, '진로 걱정': 0 },
-          few: { '인연이 엳어': 2, '대신 돌보는': 1.5, '거리 두고': 0.5, '각자 자립': 0.5, '자식성이 뚜렷한': -1.5, '정이 겉으로': -1, '자녀에 기운이 쏠리는': -1, '진로 걱정': -0.5 },
-          none: { '인연이 엳어': 2, '대신 돌보는': 1, '각자 자립': 0.5, '거리 두고': 0.5, '자식성이 뚜렷한': -2, '정이 겉으로': -1.5, '자녀에 기운이 쏠리는': -1.5, '진로 걱정': -1 }
-        };
+        const hourSelectEl = document.getElementById('birthHour');
+        const baseHour = hourSelectEl ? parseInt(hourSelectEl.value, 10) : -1;
+        let baseCA = null;
+        try { runSajuDiagnosis({ quiet: true, hourSlot: baseHour }); baseCA = currentAnalysis; } catch (e) { baseCA = null; }
+        const baseStrength = baseCA ? baseCA.strengthScore100 : 0;
+        const baseChildStar = baseCA ? (baseCA.gender === 'M' ? baseCA.coldDiag.totalGwanseong : baseCA.coldDiag.totalSiksang) : 0;
+        const MAX = { child: 2.5, sib: 2.0, parent: 2.0, temper: 2.8, body: 2.4, money: 2.0, marry: 1.6, event: 3 };
+        let maxSum = 0;
+        ['child', 'sib', 'parent', 'temper', 'body', 'money', 'marry'].forEach(k => { if (ans[k] && ans[k] !== 'unk') maxSum += MAX[k]; });
+        if (ans.event) maxSum += MAX.event;
+        if (maxSum < 4) {
+          resBox.innerHTML = '<p class="font-bold text-[#7c2d12] text-[16px] leading-relaxed">가족·성격·몸·돈 가운데 두 가지 이상 골라 주시면 후보를 계산할 수 있습니다.</p>';
+          return;
+        }
         const out = [];
-        let maxScore = 0;
         HOUR_SLOTS.forEach(hs => {
           let ok = false;
           try { ok = runSajuDiagnosis({ quiet: true, hourSlot: hs }); } catch (e) { ok = false; }
           const ca = currentAnalysis;
           if (!ok || !ca || ca.hBranch < 0) return;
+          const cd = ca.coldDiag;
+          const hSipS = getSipsung(ca.dStem, ca.hStem);
+          const hSipB = getSipsung(ca.dStem, getBranchMainStem(ca.hBranch));
+          const hUns = getUnseong(ca.dStem, ca.hBranch);
+          const iljiUns = ca.dBranch >= 0 ? getUnseong(ca.dStem, ca.dBranch) : '';
+          const hElS = STEMS_EL[ca.hStem], hElB = BRANCHES_EL[ca.hBranch];
+          const hourEls = [hElS, hElB];
+          const hourSips = [hSipS, hSipB];
+          const sonStar = ca.gender === 'M' ? '편관' : '식신';
+          const dauStar = ca.gender === 'M' ? '정관' : '상관';
+          const totalSon = ca.gender === 'M' ? (cd.sipCounts['편관'] || 0) : (cd.sipCounts['식신'] || 0);
+          const totalDau = ca.gender === 'M' ? (cd.sipCounts['정관'] || 0) : (cd.sipCounts['상관'] || 0);
+          const hourSon = hourSips.indexOf(sonStar) >= 0;
+          const hourDau = hourSips.indexOf(dauStar) >= 0;
+          const childStarN = ca.gender === 'M' ? cd.totalGwanseong : cd.totalSiksang;
+          const spouseStarN = ca.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong;
+          const hourDamagedRels = (ca.interactions || []).filter(x => String(x.pair || '').indexOf('시') >= 0 && ['충', '형', '파', '해', '원진'].indexOf(x.type) >= 0);
+          const hourGm = !!cd.isHourGm;
+          const hourInseong = hourSips.indexOf('정인') >= 0 || hourSips.indexOf('편인') >= 0;
+          const hourBigeop = hourSips.indexOf('비견') >= 0 || hourSips.indexOf('겁재') >= 0;
+          const organList = cd.organMatrix ? cd.organMatrix.list : [];
+          const organTopEl = organList[0] ? organList[0].el : '';
+          const organ2El = organList[1] ? organList[1].el : '';
+          const organExtra = organList.length ? organList[organList.length - 1].el : '';
+          const palaceNote = hourGm ? '시지 공망' : (hourDamagedRels.length ? `시주 ${hourDamagedRels.map(x => x.label).join('·')}` : '시주 흠 없음');
           let score = 0; const why = [];
-          /* ① 자녀 인연 */
+
+          /* ① 자녀 구성 — 시주의 자식성(관살/식상)과 음양(편관·식신=아들, 정관·상관=딸)으로 대조 */
           if (ans.child && ans.child !== 'unk') {
-            const map = CHILD_MAP[ans.child] || {};
-            const badge = String(ca.coldDiag.childVerdictBadge || '');
-            let best = null;
-            Object.keys(map).forEach(k => { if (badge.indexOf(k) >= 0) best = k; });
-            if (best) { score += map[best]; if (map[best] > 0) why.push(`자녀운이 ‘${badge.split('·').pop().trim().split(' (')[0]}’ 쪽이라 답하신 자녀 인연과 방향이 맞습니다`); }
+            let s1 = 0;
+            if (ans.child === 'none') s1 = childStarN === 0 ? 2.5 : (childStarN <= 1 && (hourGm || hourDamagedRels.length) ? 2.0 : 0.2);
+            else if (ans.child === 'son1') s1 = (hourSon && !hourDau) ? 2.3 : ((totalSon >= 1 && totalDau === 0) ? 1.8 : (childStarN <= 1 ? 0.8 : 0.2));
+            else if (ans.child === 'dau1') s1 = (hourDau && !hourSon) ? 2.3 : ((totalDau >= 1 && totalSon === 0) ? 1.8 : (childStarN <= 1 ? 0.8 : 0.2));
+            else if (ans.child === 'pair') s1 = (hourSon && hourDau) ? 2.5 : ((totalSon >= 1 && totalDau >= 1) ? 1.8 : 0.3);
+            else if (ans.child === 'sons') s1 = totalSon >= 2 ? 2.3 : (hourSon ? 1.5 : (childStarN >= 2 ? 0.8 : 0));
+            else if (ans.child === 'many') s1 = childStarN >= 3 ? 2.3 : (childStarN >= 2 ? 1.8 : (hourSon || hourDau ? 0.8 : 0));
+            score += s1;
+            if (s1 >= 1) why.push(`자녀성 ${childStarN}자(${sonStar} ${totalSon}·${dauStar} ${totalDau}) · ${palaceNote}`);
           }
-          /* ② 힘이 실렸던 시기 — 대운이 용신·희신을 실어 오는 때를 센다 */
-          if (ans.period && ans.period !== 'unk' && ans.period !== 'even') {
-            const fav = (d) => {
-              let v = 0;
-              [STEMS_EL[d.stem], BRANCHES_EL[d.branch]].forEach(el => {
-                if (el === ca.yongsinEl || el === ca.huisinEl) v += 1;
-                if (el === ca.gisinEl) v -= 1;
-              });
-              return v;
-            };
-            const band = { early: 0, mid: 0, late: 0 };
-            (ca.daeunList || []).forEach(d => {
-              const part = (d.endAge < 30) ? 'early' : (d.startAge >= 60 ? 'late' : 'mid');
-              band[part] += fav(d) * (d.endAge - d.startAge + 1);
-            });
-            const bestBand = Object.keys(band).sort((x, y2) => band[y2] - band[x])[0];
-            if (bestBand === ans.period) { score += 2; why.push('대운이 ‘' + (ans.period === 'early' ? '초년' : (ans.period === 'mid' ? '청·장년' : '말년')) + '’에 기운을 실어 오는 흐름과 맞습니다'); }
-            else if (band[bestBand] - band[ans.period] <= 2) score += 0.5;
+          /* ② 형제·자매 — 비겁 세력과 시주의 비겁으로 대조 */
+          if (ans.sib && ans.sib !== 'unk') {
+            const b = cd.totalBigeop;
+            let s2 = 0;
+            if (ans.sib === 'only') s2 = b === 0 ? 2.0 : (b === 1 ? 1.2 : 0.3);
+            else if (ans.sib === 'two') s2 = b === 1 ? 2.0 : (b === 0 ? 1.0 : (b === 2 ? 0.8 : 0.2));
+            else if (ans.sib === 'three') s2 = b === 2 ? 2.0 : (b >= 3 ? 1.2 : (b === 1 ? 0.6 : 0.2));
+            else if (ans.sib === 'many') s2 = b >= 3 ? 2.0 : (b === 2 ? 1.2 : 0.3);
+            if (hourBigeop) s2 += 0.2;
+            s2 = Math.min(MAX.sib, s2);
+            score += s2;
+            if (s2 >= 0.8) why.push(`비겁(형제·동료) ${b}자${hourBigeop ? ` + 시주 ${hSipS === '비견' || hSipS === '겁재' ? hSipS : hSipB}` : ''}`);
           }
-          /* ③ 크게 워청인 해 */
+          /* ③ 부모님 — 인성(보호·후원) 세력과 시주의 인성·충형으로 대조 */
+          if (ans.parent && ans.parent !== 'unk') {
+            const n = cd.totalInseong;
+            let s3 = 0;
+            if (ans.parent === 'both') s3 = n >= 2 ? 2.0 : (n === 1 ? 1.2 : 0.4);
+            else if (ans.parent === 'onedec') s3 = n === 1 ? 1.6 : (n === 2 ? 0.8 : 1.0);
+            else if (ans.parent === 'early') s3 = n === 0 ? 2.0 : (n === 1 && (hourDamagedRels.length || hourGm) ? 1.4 : 0.8);
+            if (hourInseong) s3 += 0.2;
+            s3 = Math.min(MAX.parent, s3);
+            score += s3;
+            if (s3 >= 0.8) why.push(`인성(보호·후원) ${n}자${hourInseong ? ' + 시주 인성' : ''}`);
+          }
+          /* ④ 성격·일 처리 — 시주의 십성과 12운성으로 대조 */
+          if (ans.temper && ans.temper !== 'unk') {
+            let s4 = 0;
+            if (ans.temper === 'push') {
+              if (['비견', '겁재', '편관', '정관'].indexOf(hSipS) >= 0) s4 += 1.2;
+              if (HOUR_ACTIVE_UNS.indexOf(hUns) >= 0) s4 += 1.0;
+              if (ca.strengthScore100 > baseStrength) s4 += 0.4;
+              if (hSipS === '비견' || hSipS === '겁재') s4 += 0.2;
+            } else if (ans.temper === 'plan') {
+              if (['정인', '편인', '정재', '편재'].indexOf(hSipS) >= 0) s4 += 1.2;
+              if (['관대', '목욕', '태', '양', '쇠'].indexOf(hUns) >= 0) s4 += 0.8;
+              if (['정인', '편인', '정재', '편재'].indexOf(hSipB) >= 0) s4 += 0.4;
+            } else if (ans.temper === 'talk') {
+              if (['식신', '상관'].indexOf(hSipS) >= 0) s4 += 1.6;
+              if (['식신', '상관'].indexOf(hSipB) >= 0) s4 += 0.6;
+              if (HOUR_ACTIVE_UNS.indexOf(hUns) >= 0) s4 += 0.4;
+            } else if (ans.temper === 'quiet') {
+              if (['정인', '편인', '정관'].indexOf(hSipS) >= 0) s4 += 1.1;
+              if (['묘', '절', '사', '병', '쇠'].indexOf(hUns) >= 0) s4 += 1.1;
+              if (ca.strengthScore100 < baseStrength) s4 += 0.4;
+            }
+            s4 = Math.min(MAX.temper, s4);
+            score += s4;
+            if (s4 >= 1) why.push(`시주 십성 ${hSipS}·${hSipB}, 12운성 ${hUns}`);
+          }
+          /* ⑤ 몸의 약한 곳 — 이 시진에서 5장부 1·2순위가 어디로 바뀌는지로 대조 */
+          if (ans.body && ans.body !== 'unk') {
+            const el = HOUR_BODY_EL[ans.body];
+            let s5 = 0;
+            if (organTopEl === el) s5 = 2.2;
+            else if (organ2El === el) s5 = 1.4;
+            else if (hourEls.indexOf(el) >= 0) s5 = 1.0;
+            else if (organExtra === el) s5 = 0;
+            else s5 = 0.3;
+            score += s5;
+            if (s5 >= 1) why.push(`5장부 ${organTopEl === el ? '1순위' : '2순위'}가 ${ORGAN_MAP[el] ? ORGAN_MAP[el].short : ''} 쪽으로 바뀜`);
+          }
+          /* ⑥ 돈 버는 방식 — 시주에 들어오는 십성으로 대조 */
+          if (ans.money && ans.money !== 'unk') {
+            const want = { org: ['정관', '편관'], own: ['정재', '편재'], skill: ['식신', '상관', '정인', '편인'], body: ['비견', '겁재'] }[ans.money] || [];
+            let s6 = 0;
+            if (want.indexOf(hSipS) >= 0) s6 += 1.4;
+            if (want.indexOf(hSipB) >= 0) s6 += 0.6;
+            s6 = Math.min(MAX.money, s6);
+            score += s6;
+            if (s6 >= 0.6) why.push(`시주에 ${(want.indexOf(hSipS) >= 0 ? hSipS : hSipB)}${josaKo((want.indexOf(hSipS) >= 0 ? hSipS : hSipB), 'subj')} 들어옴`);
+          }
+          /* ⑦ 결혼 시기 — 배우자성 수·일지 12운성·시지 충형으로 가볍게 대조 */
+          if (ans.marry && ans.marry !== 'unk') {
+            let s7 = 0;
+            if (ans.marry === 'early') s7 = (spouseStarN >= 1 && !hourDamagedRels.length && !hourGm) ? 1.6 : 0.6;
+            else if (ans.marry === 'mid') s7 = spouseStarN >= 1 ? 1.2 : 0.8;
+            else if (ans.marry === 'late') s7 = (hourDamagedRels.length || hourGm || ['절', '묘', '사'].indexOf(iljiUns) >= 0) ? 1.6 : 0.8;
+            else if (ans.marry === 'nomarry') s7 = spouseStarN === 0 ? 1.6 : (hourDamagedRels.length || hourGm ? 1.0 : 0.4);
+            score += s7;
+            if (s7 >= 1) why.push(`배우자성 ${spouseStarN}자 · 일지 ${iljiUns} · ${palaceNote}`);
+          }
+          /* ⑧ 크게 앓은 해 — 그 시진의 급소·위험 연도와 대조 */
           if (ans.event) {
             const y2 = parseInt(ans.event, 10);
-            const keys = ca.coldDiag.keyDangerYears || [];
-            const all = ca.coldDiag.lifeDangerYears || [];
-            if (keys.some(d => Math.abs(d.year - y2) <= 1)) { score += 3; why.push(`${y2}년이 이 시진의 급소 연도와 맞아떨어집니다`); }
-            else if (all.some(d => Math.abs(d.year - y2) <= 1 && d.major)) { score += 1.5; why.push(`${y2}년 전후가 이 시진의 주요 위험 연도와 겹칩니다`); }
-            else if (all.some(d => d.year === y2)) { score += 0.8; why.push(`${y2}년이 이 시진의 주의 연도에 들어 있습니다`); }
+            const keys = cd.keyDangerYears || [];
+            const all = cd.lifeDangerYears || [];
+            let s8 = 0;
+            const near = keys.filter(x => Math.abs(x.year - y2) <= 1)[0];
+            if (near) { s8 = 3; why.push(`${y2}년이 이 시진의 급소 ${near.year}년과 겹침`); }
+            else if (all.some(x => Math.abs(x.year - y2) <= 1 && x.major)) { s8 = 1.5; why.push(`${y2}년 전후가 이 시진의 주요 위험 연도와 겹침`); }
+            else if (all.some(x => x.year === y2)) { s8 = 0.8; why.push(`${y2}년이 이 시진의 주의 연도에 들어 있음`); }
+            score += s8;
           }
-          /* ④ 생활 리듬 */
-          if (ans.rhythm && ans.rhythm !== 'unk') {
-            const hb = Math.floor(((hs + 1) % 24) / 2);
-            const bands = { morning: [2, 3, 4, 5], noon: [6, 7, 8], night: [9, 10, 11, 0, 1] };
-            const myBand = Object.keys(bands).find(k => bands[k].indexOf(hb) >= 0);
-            if (myBand === ans.rhythm) { score += 1.2; why.push('생활 리듬 답과 시진대가 맞습니다'); }
-          }
-          maxScore = Math.max(maxScore, score);
-          out.push({ hs, score, why, ca });
+          out.push({
+            hs, score, why: why.slice(0, 4), ca, cd, hSipS, hSipB, hUns, organTopEl, childStarN, hourGm,
+            organTop: organList[0] ? organList[0].organ : ''
+          });
         });
-        out.sort((x, y2) => y2.score - x.score);
-        const top = out.filter(o => o.score > 0).slice(0, 2);
-        try { runSajuDiagnosis({ quiet: true, hourSlot: -1 }); } catch (e) {}
+        out.sort((x, y2) => (y2.score - x.score) || (x.hs - y2.hs));
+        try { runSajuDiagnosis({ quiet: true, hourSlot: baseHour }); } catch (e) {}
+        const top = out.filter(o => o.score > 0).slice(0, 3);
         if (!top.length) {
-          resBox.innerHTML = '<p class="font-bold text-[#7c2d12]">고르신 답만으로는 시진을 가늠하기 어렵습니다. ③ 크게 앓은 해를 하나 골라 주시면 훨씬 정확해집니다.</p>';
+          resBox.innerHTML = '<p class="font-bold text-[#7c2d12] text-[16px] leading-relaxed">고르신 답만으로는 시진을 가늠하기 어렵습니다. 성격·일 처리와 돈 버는 방식을 함께 골라 주시면 후보가 나옵니다.</p>';
           return;
         }
-        const pct = o => Math.max(20, Math.min(98, Math.round(o.score / Math.max(3, maxScore) * 100)));
-        resBox.innerHTML = top.map((o, i) => `
-          <div class="p-3 rounded-2xl ${i === 0 ? 'bg-[#fff5f4] border-2 border-[#b71c1c]' : 'bg-[#f7f2e7] border border-[#d9c8a4]'} mb-2">
+        const capPct = maxSum >= 14 ? 95 : (maxSum >= 10 ? 88 : (maxSum >= 6 ? 78 : 68));
+        const pct = o => Math.max(8, Math.min(capPct, Math.round(o.score / maxSum * 100)));
+        resBox.innerHTML = top.map((o, i) => {
+          const dStr = o.ca.strengthScore100 - baseStrength;
+          const cStr = o.childStarN - baseChildStar;
+          return `
+          <div class="p-3.5 rounded-2xl ${i === 0 ? 'bg-[#fff5f4] border-2 border-[#b71c1c]' : 'bg-[#f7f2e7] border border-[#d9c8a4]'} mb-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="text-[16px] sm:text-[18px] font-black ${i === 0 ? 'text-[#b71c1c]' : 'text-[#7c2d12]'}">${i + 1}순위 · ${HOUR_SLOT_LABEL[o.hs]}</div>
-              <span class="text-[11px] font-black px-2 py-0.5 rounded-full ${i === 0 ? 'bg-[#b71c1c] text-white' : 'bg-[#7c2d12] text-white'}">일치도 ${pct(o)}%</span>
+              <div class="text-[17px] sm:text-[19px] font-black ${i === 0 ? 'text-[#b71c1c]' : 'text-[#7c2d12]'}">${i + 1}순위 · ${HOUR_SLOT_LABEL[o.hs]}</div>
+              <span class="text-[12px] font-black px-2 py-0.5 rounded-full ${i === 0 ? 'bg-[#b71c1c] text-white' : 'bg-[#7c2d12] text-white'}">일치도 ${pct(o)}%</span>
             </div>
-            <div class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] mt-1">${o.why.length ? o.why.join(' · ') : '특징이 분명하지 않아 다른 답과 함께 보시기 바랍니다'}</div>
-            <div class="text-[11.5px] text-[#57534e] font-bold mt-1">이 시진이면 원국 ${o.ca.fullGanjiKor} · ${o.ca.gyeokgukName} · ${o.ca.strengthType} ${o.ca.strengthScore100}점으로 풀이됩니다.</div>
-            <button type="button" class="w-full min-h-11 mt-2 rounded-xl bg-[#102a2e] text-[#fbe7a1] font-black text-[13px] sm:text-sm" onclick="applyHourSlot(${o.hs})">이 시진으로 다시 풀기</button>
-          </div>`).join('') + '<p class="text-[11px] sm:text-xs font-bold text-[#57534e]">※ 후보는 원국·대운이 답과 가장 잘 맞는 순서입니다. 두 후보가 비슷하면 두 풀이를 모두 읽어 보시고 더 맞는 쪽을 택하십시오.</p>';
+            <div class="text-[14px] sm:text-[15px] font-bold text-[#1c1917] mt-1.5 leading-relaxed">${o.why.length ? o.why.map(w => '· ' + w).join('<br>') : '특징이 분명하지 않아 다른 답과 함께 보시기 바랍니다'}</div>
+            <div class="text-[13px] sm:text-[14px] text-[#57534e] font-bold mt-1.5 leading-relaxed">이 시진이면 원국 <strong>${o.ca.fullGanjiKor}</strong> · ${o.ca.gyeokgukName} · ${o.ca.strengthType} ${o.ca.strengthScore100}점${dStr ? ` (지금보다 ${dStr > 0 ? '+' : ''}${dStr}점)` : ''} · 자녀성 ${o.childStarN}자${cStr ? ` (${cStr > 0 ? '+' : ''}${cStr})` : ''} · 5장부 1순위 ${o.organTop}</div>
+            <button type="button" class="w-full min-h-[54px] mt-2.5 rounded-xl bg-[#102a2e] text-[#fbe7a1] font-black text-[16px] sm:text-[17px]" onclick="applyHourSlot(${o.hs})">이 시진으로 다시 풀기</button>
+          </div>`;
+        }).join('') + '<p class="text-[13px] sm:text-[14px] font-bold text-[#57534e] leading-relaxed">※ 후보는 고르신 답과 원국 계산값이 가장 잘 맞는 순서입니다. 1·2순위가 비슷하면 두 풀이를 모두 읽어 보시고 더 맞는 쪽을 택하십시오. 정확한 출생기록이 있다면 그것이 언제나 우선입니다.</p>';
       };
       if (typeof setTimeout === 'function') setTimeout(run, 30); else run();
     }
@@ -5763,11 +6053,11 @@
       const sinsalWork = sinsalUse.slice(0, 2).map(k => PERSONA_SINSAL[k].w).filter(Boolean);
       const gyekField = (PERSONA_GYEOK_FIELD.find(g => g[0].test(a.gyeokgukName || '')) || [])[1] || '';
 
-      const surface = `${(prof.title || '').split(' · ')[0]}의 결이 ${band.label}(${a.strengthScore100}점) 바탕 위에서 드러나, ${band.s}. ${BRANCHES_KOR[a.mBranch]}월에 태어나 ${season.s}`;
+      const surface = `${(prof.title || '').split(' · ')[0]}의 결이 ${band.label}(${a.strengthScore100}점) 바탕 위에서 드러나, ${band.s}. ${BRANCHES_KOR[a.mBranch]}월에 태어나 ${season.s}.`;
       const iljuUns = a.dBranch >= 0 ? getUnseong(a.dStem, a.dBranch) : '';
       const comboKey = [top.key, second.key].sort((x, y) => ['비겁', '식상', '재성', '관성', '인성'].indexOf(x) - ['비겁', '식상', '재성', '관성', '인성'].indexOf(y)).join('|');
       const comboDef = PERSONA_COMBO[comboKey] || '';
-      const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${comboDef ? ` 두 기운을 겸한 결은 ${comboDef}입니다.` : ''} 일주 ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주는 ${iljuUns} 자리입니다. ${UNSEONG_TRAIT[iljuUns] || ''}. ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''} ${band.caution}.`;
+      const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${comboDef ? ` 두 기운을 겸한 결은 ${comboDef}입니다.` : ''} ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''}`;
       const careerRank = buildCareerRank(a, top.key, second.key, sinsalUse);
       const cTop = careerRank.slice(0, 3);
       const calling = `1순위는 <strong>${cTop[0].job}</strong>입니다${careerWhyText(cTop[0])}. 2순위는 <strong>${cTop[1].job}</strong>${careerWhyText(cTop[1])}, 3순위는 <strong>${cTop[2].job}</strong>${careerWhyText(cTop[2])}입니다. 이 중 ${topDef.w}이 실제 수단이 되고${sinsalWork.length ? `, 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다` : ''}. 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.`;
@@ -5874,6 +6164,15 @@
       if (nOf('wood') === 0) add('earth', 1.8, '목(木) 없음 — 토(土)를 소통시키지 못해 위장·췌장이 정체');
       if (nOf('metal') === 0) add('metal', 1.5, '금(金) 없음 — 폐·대장·림프(면역)의 결이 약함');
       if (nOf('earth') === 0) add('earth', 1.5, '토(土) 없음 — 위장·췌장의 중화 기능이 약함');
+      /* v46: 병증 제목(한난조습)이 지목한 장부를 같은 방향으로 가중해,
+         '제목은 폐·기관지인데 1순위는 심장' 같은 앞뒤 어긋남을 없앤다. */
+      const hh = String(ctx.hanhanTitle || '');
+      if (/금왕목/.test(hh)) { add('metal', 2.6, '금왕목절·금왕목무 — 숙살지기가 폐·기관지와 근골을 조임'); add('wood', 2.2, '금(金)이 목(木)을 치는 구조 — 간·담·힘줄이 눌림'); }
+      if (/목왕토허|간비불화/.test(hh)) { add('earth', 2.6, '목왕토허 — 목(木)이 토(土)를 극해 비위가 약해짐'); add('wood', 1.6, '목기 과성 — 간·담·신경이 예민해짐'); }
+      if (/화다목분/.test(hh)) { add('fire', 2.4, '화다목분 — 화(火)가 목(木)을 태워 심혈관·신경이 소모'); add('wood', 1.8, '목(木)이 화(火)로 설기 — 간·담이 지침'); }
+      if (/화염토조|진액 고갈/.test(hh)) { add('fire', 2.6, '화염토조 — 열이 머리와 혈관으로 치솟음'); add('water', 2.2, '진액 고갈 — 수(水)가 마르면 신장·방광이 먼저 지침'); }
+      if (/한습|수토혼탁/.test(hh)) { add('earth', 2.2, '한습 — 비위(脾胃)가 냉해 소화·복부가 먼저 흔들림'); add('water', 1.6, '한기 — 하체·신장 순환이 막힘'); }
+      if (/한난교착/.test(hh)) { add('earth', 1.8, '한난교착 — 위장이 냉하면서 심혈관은 달아오름'); add('fire', 1.4, '속의 열 — 심장·혈압이 쉽게 오름'); }
       if (nOf('fire') === 0) add('fire', 1.3, '화(火) 없음 — 심장·혈압의 양기가 약함');
       if (nOf('water') === 0) add('water', 1.4, '수(水) 없음 — 신장·방광·생식기 진액이 마름');
       if (ctx.myEl) add(ctx.myEl, ctx.strengthScore100 <= 44 ? 1.8 : 0.4,
@@ -5909,7 +6208,22 @@
       });
       const brief = arr.map((o, i) => `${i + 1}순위 ${o.organ}${o.level === '★★★' ? '(최우선)' : ''}`).join(' → ');
       const detail = arr.map(o => `${o.name} ${o.organ} ${o.level} — ${(o.why.length ? o.why.slice(0, 2) : ['뚜렷한 구조 신호 없음(관리 유지)']).join(', ')}`).join(' / ');
-      return { list: arr, brief, detail, alerts, top: arr[0] };
+      /* v46: 화면에서 읽기 쉽도록 '한 줄에 한 장부'로 끊어 준다. 이유는 한 가지만 붙인다. */
+      const rows = arr.map(o => ({
+        rank: o.rank, name: o.name, organ: o.organ, level: o.level,
+        why: (o.why.length ? o.why[0] : '뚜렷한 구조 신호 없음(관리 유지)')
+      }));
+      /* v46: 오행 분포·계절·한난 구조에서 바로 나오는 '생활 수칙'만 만든다(사람별 임의 문장 없음). */
+      const care = [];
+      if (hot) care.push('한낮(12~15시) 야외 일과 사우나·목욕탕은 피하고, 물을 하루 6~8잔 나누어 드십시오');
+      if (nOf('water') <= 1) care.push('소변 색이 진하면 물이 모자란 신호입니다. 짠 국물과 젓갈을 줄여 혈압부터 낮추십시오');
+      if (nOf('metal') <= 1) care.push('환절기에는 마스크와 가습으로 코·기관지를 지키고, 기침이 2주를 넘으면 검사하십시오');
+      if (cold) care.push('아침 공복에 미지근한 물 한 잔과 반신욕으로 하체를 데우십시오');
+      if (nOf('wood') <= 1) care.push('눈이 뻑뻑하거나 옆구리가 결리면 간 기능·담도 검사를 함께 받으십시오');
+      if (nOf('earth') <= 1) care.push('기름진 음식과 늦은 야식을 줄이고, 식후 20분은 걸으십시오');
+      care.push('증상이 없어도 6개월~1년에 한 번, 위 1·2순위 장부는 영상·내시경으로 확인하십시오');
+      care.push('잠은 밤 11시 이전에 들고, 혈압약을 먹고 있다면 임의로 끊지 말고 아침저녁으로 재어 기록하십시오');
+      return { list: arr, brief, detail, alerts, rows, care, top: arr[0] };
     }
 
     /* v39 '급소' 점수 계산을 v43 개인 보정에서도 그대로 쓰기 위해 함수로 꺼낸다 */
@@ -6487,9 +6801,17 @@
         <div class="p-4 rounded-2xl bg-white border border-[#dcd0bc] space-y-2">
           <h3 class="font-black text-[#1c1917]">1. 『궁통보감 · 적천수』 한난조습 병증 및 중증 질환·사고수 직설 진단</h3>
           <p>${cd.hanhanDetail}</p>
-          <p class="text-[#7c2d12] font-medium">• <strong>장부 병증(적취·종양·순환):</strong> ${cd.organWarning}</p>
-          ${cd.organMatrix && cd.organMatrix.alerts.length ? `<p class="text-[#b71c1c] font-extrabold">• <strong>⚠ 핵심 경고(순위와 무관하게 먼저 볼 곳):</strong> ${cd.organMatrix.alerts.map(a => '· ' + a).join(' ')}</p>` : ''}
-          ${cd.organMatrix ? `<p class="text-[#7c2d12] font-medium">• <strong>5장부(五臟腑) 전수 점검 — 빠짐없이:</strong> ${cd.organMatrix.detail}. <span class="text-[#44403c] font-bold">(목=간·담·신경 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·림프 / 금=폐·대장·호흡기 / 수=신장·방광·생식기의 다섯 장부를 모두 점수화해, 가장 먼저 지킬 곳부터 순서를 매겼습니다.)</span></p>` : ''}
+          <p class="text-[#7c2d12] font-medium">• <strong>고질병 위험:</strong> ${cd.organWarning}</p>
+          ${cd.organMatrix && cd.organMatrix.alerts.length ? `<p class="text-[#b71c1c] font-extrabold">• <strong>⚠ 순위와 상관없이 먼저 볼 곳:</strong> ${cd.organMatrix.alerts.slice(0, 2).map(a => '· ' + a).join(' ')}</p>` : ''}
+          ${cd.organMatrix ? `<div id="organPriorityBox" class="rounded-xl bg-[#fff8f6] border border-[#f2c6c2] p-3">
+            <div class="font-extrabold text-[#b71c1c] mb-1.5">• 5장부(五臟腑) 전수 점검 — 지킬 순서</div>
+            <div class="space-y-1">${cd.organMatrix.rows.map(o => `<div><strong>${o.rank}순위 ${o.organ}</strong> <span class="text-[#b71c1c]">${o.level}</span> — <span class="text-[#44403c]">${o.why}</span></div>`).join('')}</div>
+            <div class="text-[11px] text-[#44403c] font-bold mt-1.5">(목=간·담·신경 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·림프 / 금=폐·대장·호흡기 / 수=신장·방광·생식기 — 다섯 장부를 모두 점수화해 순서를 매겼습니다.)</div>
+          </div>
+          <div id="organCareBox" class="rounded-xl bg-[#f2f7f4] border border-[#bcd8c7] p-3">
+            <div class="font-extrabold text-[#14532d] mb-1.5">• 생활 주의점 — 오늘부터 지킬 것</div>
+            <ol class="list-decimal pl-5 space-y-1">${cd.organMatrix.care.map(c => `<li>${c}</li>`).join('')}</ol>
+          </div>` : ''}
           <p class="text-[#7c2d12] font-medium">• <strong>사고수·수술수·관재 요인:</strong> ${cd.accidentSignals.length ? cd.accidentSignals.join(', ') + '이 작용하는 해에는 차량·금속 이동 충격, 관재구설, 외상·수술이 생기기 쉬우니 미리 살피십시오.' : '원국 내 직접적 백호·양인은 없으나 일지·월지 충살년에 이동 사고수를 경계해야 합니다.'}</p>
         </div>
 
@@ -6587,7 +6909,7 @@
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
           p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국에서 기운이 가장 센 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elPower[strongest] / a.totalPower * 100)}%)</strong>, 가장 약한 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elPower[weakest] / a.totalPower * 100)}%)</strong>입니다.${maxRawEl !== strongest ? ` (본기 개수만 보면 ${EL_SHORT[maxRawEl]} ${maxRawCount}자${josaKo(EL_SHORT[maxRawEl], 'subj')} 가장 많아, 계절의 힘을 얹은 ${EL_SHORT[strongest]}${josaKo(EL_SHORT[strongest], 'conj')} 원국의 숫자가 다릅니다.)` : ''} ${a.eokbuReason || ''}`,
-          p2: `<strong>[교차 성격 풀이]</strong> ${persona.surface} ${persona.inner} <strong>[한난조습 병증]</strong> ${cd.hanhanDetail} ${a.strengthScore100 <= 44
+          p2: `<strong>[교차 성격 풀이]</strong> ${persona.surface}${/\.$/.test(persona.surface) ? '' : '.'} ${persona.inner} <strong>[한난조습 병증]</strong> ${cd.hanhanDetail} ${a.strengthScore100 <= 44
             ? '평생 남의 덕을 보며 편히 가는 사주는 아니고, 기운이 약한 만큼 육친·건강의 풍파가 올 때 그 무게를 혼자 짊어지기 쉬운 구조입니다. 다만 신약(身弱)은 곧 나쁜 사주가 아니라 때를 타는 사주라, 희신이 들어오는 해에는 실속이 크게 붙고 일이 풀립니다.'
             : (a.strengthScore100 >= 55
               ? `기운이 두터워 스스로 밀고 나가는 힘이 강한 명식입니다. 그 힘을 사회적 결실(재성·관성)로 돌리면 큰일을 이루지만, 독단과 고집으로 흐르면 가까운 육친과 먼저 부딪힙니다.${wonHarshList.length ? ` 원국에 ${wonHarshList.join('·')}${josaKo(wonHarshList[wonHarshList.length-1], 'subj')} 잠복해 있어, 그 자리가 행운(대운·세운)에서 다시 건드려지는 해에 건강과 육친의 풍파가 함께 옵니다.` : ''}`
@@ -6612,16 +6934,48 @@
         daein: {
           badge: cd.hasInsaHyeong ? '인사형 · 인연 관리 신중형' : (cd.sipCounts['편관'] + cd.sipCounts['정관'] >= 2 ? '관살압박 · 말조심 필요형' : (cd.totalBigeop >= 2 ? '비겁경쟁 · 담백한 거리형' : '독립적 · 소수정예형')),
           p1: `비겁(<strong>${cd.totalBigeop}자</strong>) · 식상(<strong>${cd.totalSiksang}자</strong>) · 관성(<strong>${cd.totalGwanseong}자</strong>) · 인성(<strong>${cd.totalInseong}자</strong>). 원국 내 충·형·파·해·원진: <strong>${uniqueRelLabels(a.interactions.filter(i => ['충', '형', '파', '해', '원진'].includes(i.type))).join(', ') || '원국 내 직접 마찰 없음'}</strong>.`,
-          p2: `${cd.hasInsaHyeong ? '원국에 <strong>인사형(寅巳刑 · 배은지형)</strong>이 잠복해 있어, 은혜를 베푼 측근과 결정적인 순간에 서먹해지거나 조직 안에서 구설이 생기기 쉬운 구조입니다. 사람을 볼 때 말보다 오래된 행동을 살피면 한결 편안합니다.' : (cd.totalBigeop >= 2 ? '주변에 사람이 모여들어도 실속 있는 귀인보다 내 재물이나 에너지를 나누어 가려는 경쟁자·부탁하는 사람이 많은 구조입니다. 베푼 만큼의 고마움을 기대하기는 어려우니, 베풀 때는 되돌아올 것을 바라지 않는 편이 마음이 편합니다.' : '가볍게 어울리는 인맥은 많지 않으나, 사주 내 충·형이 발동할 때 가까운 지인과 잠시 서먹해지는 순간이 찾아옵니다. 깊은 인연 몇 사람을 오래 지키는 쪽이 귀합니다.')}`,
+          p2: `${cd.totalBigeop >= 3
+            ? `비겁이 <strong>${cd.totalBigeop}자</strong>로 많은 구조입니다. 사람은 끊이지 않지만, 그중에는 내 몫을 나눠 갖으려는 사람과 부탁하는 사람이 섞여 있습니다. 베푼 만큼의 고마움을 기대하기 어려우니, 베풀 때는 되돌아올 것을 바라지 않는 편이 마음이 편합니다.`
+            : (cd.hasInsaHyeong
+              ? '원국에 <strong>인사형(寅巳刑 · 배은지형)</strong>이 잠복해 있어, 은혜를 베푼 측근과 결정적인 순간에 서먹해지거나 조직 안에서 구설이 생기기 쉬운 구조입니다. 사람을 볼 때 말보다 오래된 행동을 살피면 한결 편안합니다.'
+              : (cd.totalGwanseong >= 2
+                ? `관성(책임·체면)이 <strong>${cd.totalGwanseong}자</strong>로 두터워 윗사람과 조직의 눈을 의식하며 말을 고릅니다. 그만큼 신뢰를 얻지만, 속마음을 못 꺼내 서운함이 안에 쌓이고, 공식 자리에서 한마디 잘못한 것이 오래 회자되기 쉽습니다.`
+                : (cd.totalInseong >= 2
+                  ? `인성(배움·보호)이 <strong>${cd.totalInseong}자</strong>로 두터워 사람을 가려 사귀고 한 번 정하면 오래 갑니다. 다만 먼저 다가가지 않아, 상대가 내 마음을 알기까지 시간이 걸립니다.`
+                  : (cd.totalSiksang >= 2
+                    ? `식상(말·표현)이 <strong>${cd.totalSiksang}자</strong>로 말이 앞서는 편입니다. 자리에서 분위기를 띄우는 힘은 있지만, 가벼운 말이 구설로 번지기 쉬워 아끼는 말이 곧 인덕이 됩니다.`
+                    : (cd.totalBigeop >= 2
+                      ? `비겁이 <strong>${cd.totalBigeop}자</strong>로 내 몫이 또렷한 편입니다. 여럿과 어울려도 손해 보는 자리에서는 한 발 물러서고, 내 사람 몇에게만 마음을 엽니다. 그래서 인맥은 넓지 않아도 오래갑니다.`
+                      : (cd.totalGwanseong === 0
+                        ? `원국에 관성(조직의 규율·윗사람)이 한 자도 없습니다. 위에서 시키는 대로보다 내 방식대로 하는 쪽이 편해, 직장의 인연보다 내 일로 맺은 인연이 오래갑니다. 윗사람과는 예의를 갖추되 거리를 두십시오.`
+                        : `비겁 ${cd.totalBigeop} · 식상 ${cd.totalSiksang} · 관성 ${cd.totalGwanseong} · 인성 ${cd.totalInseong}자가 고르게 섞여 있어, 사람을 가리는 기준이 뚜렷하지 않습니다. 그래서 누구와도 무난하지만, 끝까지 남는 사람은 몇 되지 않습니다.`))))))}`,
           p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)가 충·형을 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다.`,
-          p4: `남의 사정을 딱하게 여겨 대신 나서거나 금전·중재를 맡지 마십시오. 인간관계는 <strong>‘얕고 담백하게’</strong> 유지하며, <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 가진 차분한 성향의 사람만 곁에 두십시오.`
+          p4: (() => {
+            const rules = [];
+            if (cd.totalBigeop >= 2) rules.push('돈이 오가는 부탁(보증·동업·대여)은 정으로도 거절하십시오');
+            if (cd.hasSanggwanGyeongwan) rules.push('공식 자리에서 불만을 말할 때는 근거 자료를 갖추고, 사람이 아닌 일을 지적하십시오');
+            else if ((a.interactions || []).some(i => i.type === '원진' || i.type === '형')) rules.push('서운함이 생기면 그날 저녁 한 번은 말로 풀어 두십시오. 미루면 원진·형처럼 오래 남습니다');
+            if (cd.totalInseong <= 1) rules.push('도움은 받을 줄도 알아야 합니다. 아랫사람이나 지인에게 작은 부탁을 먼저 해 보십시오');
+            else if (cd.totalInseong >= 2) rules.push('사람을 가려 사귀는 편이니, 한 달에 한 번은 먼저 안부를 물어 인연을 이어 두십시오');
+            if (cd.totalGwanseong === 0) rules.push('윗사람·기관과의 일은 예의와 기록으로 남기십시오. 말로만 하면 나중에 책임이 나에게 옵니다');
+            if (rules.length < 3) rules.push('모임은 넓히기보다 세 사람과 오래 가는 쪽으로 줄이십시오');
+            const list = rules.slice(0, 3).map(r => r + '.');
+            list.push(`<strong>${EL_NAME[a.yongsinEl]}</strong> 기운의 사람 — 말수 적고 약속을 지키는 사람과 오래 가면 인덕이 됩니다.`);
+            return list.map((r, i) => `${['①', '②', '③', '④'][i]} ${r}`).join(' ');
+          })()
         },
         geongang: {
           badge: `${cd.hanhanTitle.split(' ')[0]} · 건강 관리 유의`,
           p1: `원국 오행 분포: <strong>목(${a.elRaw.wood}) · 화(${a.elRaw.fire}) · 토(${a.elRaw.earth}) · 금(${a.elRaw.metal}) · 수(${a.elRaw.water})</strong>. 최다 과잉 오행 <strong>${EL_NAME[strongest]}</strong> vs 최약 결핍 오행 <strong>${EL_NAME[weakest]}</strong>. 한난조습 병증: <strong>${cd.hanhanTitle}</strong>.`,
-          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong> 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다.`,
+          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong>${cd.organMatrix ? ` 5장부 우선순위는 <strong>${cd.organMatrix.brief}</strong>입니다.` : ''} 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다.`,
           p3: `건강 관리에 특히 마음을 써야 하는 해는 <strong>${fieldStr(pickField(d => /(일지|월지)/.test(d.reasons || ''), 3))}</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong>도 기혈 순환과 면역을 각별히 챙기면 좋은 시기입니다.`,
-          p4: `① 증상이 없어도 6개월~1년 단위로 <strong>정밀 영상·내시경 추적 검진</strong>을 반드시 받으십시오. ② ${a.yongsinEl === a.johuYongsinEl ? `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 용신·조후로 함께 보충하기 위해 ` : `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 보충하기 위해 `}${a.johuYongsinEl === 'fire' ? '따뜻한 음식과 아침 햇볕 20분, 몸을 데우는 반신욕' : '기상 직후 미지근한 물 섭취, 식후 20분 산책'}과 밤 11시 이전 취침을 엄수하십시오.`
+          p4: (() => {
+            const items = [];
+            items.push(`<strong>${cd.organMatrix ? cd.organMatrix.list[0].organ : '1순위 장부'}</strong>는 증상이 없어도 6개월~1년 단위로 영상·내시경 추적 검진을 받으십시오`);
+            (cd.organMatrix ? cd.organMatrix.care.slice(0, 3) : []).forEach(c => items.push(c));
+            items.push(`${a.yongsinEl === a.johuYongsinEl ? `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 용신·조후로 함께 보충하기 위해 ` : `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 보충하기 위해 `}${a.johuYongsinEl === 'fire' ? '따뜻한 음식과 아침 햇볕 20분' : '기상 직후 미지근한 물 한 잔과 식후 20분 산책'}을 습관으로 두십시오`);
+            return items.slice(0, 5).map((t, i) => `${['①', '②', '③', '④', '⑤'][i]} ${t}.`).join(' ');
+          })()
         },
         janyeo: {
           badge: cd.childVerdictBadge,
