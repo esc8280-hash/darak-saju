@@ -5946,8 +5946,10 @@
       calKeys.forEach(d => { calSet[d.year] = d; });
       const baseSet = {};
       (a.coldDiag.keyDangerYears || []).forEach(d => { baseSet[d.year] = d; });
-      const futureList = scored.filter(d => d.year >= a.baseNowYear && d.tone !== 'leap')
-        .slice().sort((x, y) => (y.calScore - x.calScore) || (x.year - y.year)).slice(0, 3);
+      const futureSorted = scored.filter(d => d.year >= a.baseNowYear && d.tone !== 'leap')
+        .slice().sort((x, y) => (y.calScore - x.calScore) || (x.year - y.year));
+      const futureTopScore = futureSorted.length ? futureSorted[0].calScore : 0;
+      const futureList = futureSorted.filter(d => d.calScore >= Math.max(6, futureTopScore * 0.8)).slice(0, 3);
       const futureTop = futureList[0] || null;
       const added = calKeys.filter(d => !baseSet[d.year]).map(d => d.year);
       const dropped = (a.coldDiag.keyDangerYears || []).filter(d => !calSet[d.year]).map(d => d.year);
@@ -6063,6 +6065,7 @@
             ? `<div class="text-[12.5px] mt-1"><strong>앞으로 이 순서로 챙기십시오:</strong> ${pc.futureList.map(d => `${d.year}년(${d.age}세·<strong>${d.calScore}점</strong>)`).join(' → ')}</div>`
             : `<div class="text-[12.5px] mt-1"><strong>앞으로 새로 올라오는 고비는 없습니다.</strong> 지금부터는 기본 판독의 주의 연도만 지키면 됩니다.</div>`}
         </div>
+        ${pc.rows.every(r => !r.credited.length) ? `<div class="p-3 rounded-2xl bg-[#fff8e1] border border-[#e0b752] mb-2.5 text-[12.5px] font-bold text-[#78350f]">※ 입력하신 해는 기본 위험연도 규칙(충·형·기신·교운기)에 걸리지 않던 해입니다. 그래서 그해의 <strong>오행만</strong> 반영되어 순서 변화가 작습니다. 이는 앱이 그 해를 놓쳤다는 뜻이니, 같은 오행이 다시 오는 해를 조금 더 살피는 정도로 읽으십시오.</div>` : ''}
         <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] mb-2.5 text-sm">
           <div class="font-black text-[#7c2d12] mb-1">🧭 대운 주의도 재조정</div>
           <div>${dwHtml}</div>
