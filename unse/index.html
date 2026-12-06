@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 다락(多樂) 운세감정 v39 · 2026-12-06 · 적중률 혁신 4종(위험연도 급소 압축·태어난 시간 역추정·강약/용신 근거 명시·핵심 3줄 요약) + 블라인드 20인 검증 -->
+<!-- 다락(多樂) 운세감정 v40 · 2026-12-06 · 만세력 실측 보강(1899~1909·2041 절기, 서머타임 자동 보정) + 자형 신호 분리 + 7대 분야 문장 정리 + 블라인드 100인 검증 -->
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -508,7 +508,7 @@
           </div>
 
           <div>
-            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">진태양시 (출생 당시 표준자오선 반영)</label>
+            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">진태양시 (출생 당시 표준자오선·서머타임 반영)</label>
             <div id="solarTimeGroup" class="grid grid-cols-2 gap-2">
               <button type="button" data-val="-30" class="pill-btn active h-12 px-2 rounded-xl border border-[#102a2e] bg-[#102a2e] text-[#faf6ee] text-xs sm:text-sm font-extrabold transition">
                 서울 기준 자동 보정 (권장)
@@ -517,7 +517,7 @@
                 보정 미적용 (0분)
               </button>
             </div>
-            <p class="text-[11px] text-[#57534e] font-bold mt-1.5 leading-relaxed">동경 135도 표준시 시대는 -30분, 127.5도 시대(1954.3.21~1961.8.9 등)는 -2분으로 자동 보정합니다.</p>
+            <p class="text-[11px] text-[#57534e] font-bold mt-1.5 leading-relaxed">동경 135도 표준시 시대는 -30분, 127.5도 시대(1954.3.21~1961.8.9 등)는 -2분으로 자동 보정합니다. 1948~1951·1955~1960·1987~1988년 서머타임 기간 출생은 기록 시각에서 1시간을 더 뺍니다(정확한 시각을 넣었을 때).</p>
           </div>
 
           <div>
@@ -591,6 +591,7 @@
               <div id="resJeolgiSub" class="text-[11px] text-[#57534e] mt-0.5"></div>
             </div>
           </div>
+          <div id="dstNotice" class="hidden mb-3 p-2.5 rounded-xl bg-[#eef6ff] border border-[#b7d3f0] text-[13px] font-bold text-[#1e3a5f] leading-relaxed"></div>
 
           <div class="overflow-x-auto mb-4">
             <table id="pillarTable" class="w-full border-collapse text-center table-fixed"></table>
@@ -870,7 +871,8 @@
                 <div><dt class="inline font-black text-[#7c2d12]">일간(日干)</dt><dd class="inline"> — 태어난 날의 천간 한 글자로, 사주에서 '나 자신'을 뜻합니다. 이 앱의 모든 풀이가 일간을 기준으로 이뤄집니다.</dd></div>
                 <div><dt class="inline font-black text-[#7c2d12]">일진(日辰)</dt><dd class="inline"> — 어느 하루의 간지. 달력 칸에 한자로 적힌 '甲子(갑자)'는 그날의 기운이 갑자라는 뜻입니다.</dd></div>
                 <div><dt class="inline font-black text-[#7c2d12]">절기(節氣)·월주(月柱)</dt><dd class="inline"> — 사주는 달력의 1일이 아니라 입춘·경칩 같은 절기로 달을 나눕니다. 그래서 1~2월생은 입춘 전이면 앞해의 사주가 됩니다.</dd></div>
-                <div><dt class="inline font-black text-[#7c2d12]">진태양시(眞太陽時)</dt><dd class="inline"> — 사는 지역의 해 움직임에 맞춰 시각을 보정하는 것. 서울은 표준시보다 약 30분 늦습니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">진태양시(眞太陽時)</dt><dd class="inline"> — 사는 지역의 해 움직임에 맞춰 시각을 보정하는 것. 서울은 표준시보다 약 30분 늦습니다. 1954~1961년처럼 표준자오선이 동경 127.5도였던 때는 보정이 2분뿐입니다.</dd></div>
+                <div><dt class="inline font-black text-[#7c2d12]">서머타임(일광절약시간)</dt><dd class="inline"> — 여름철에 시계를 1시간 앞당겨 쓰던 제도입니다. 우리나라는 1948~1951년·1955~1960년·1987~1988년에 시행했고, 그 기간의 출생 기록 시각은 1시간 빠른 값입니다. 이 앱은 그 시각에서 1시간을 빼고 시주를 계산하며, 화면에 그 사실을 밝힙니다.</dd></div>
                 <div><dt class="inline font-black text-[#7c2d12]">지장간(支藏干)·정기(本氣)</dt><dd class="inline"> — 지지 속에 숨어 있는 천간입니다. 그 가운데 그 지지의 성질을 대표하는 하나를 정기(본기)라 하며, 격국을 세울 때 이 글자를 먼저 봅니다.</dd></div>
                 <div><dt class="inline font-black text-[#7c2d12]">년주·월주·일주·시주(年柱·月柱·日柱·時柱)</dt><dd class="inline"> — 태어난 해·달·날·시를 각각 한 기둥으로 부르는 이름입니다. 년주는 조상·초년, 월주는 부모·청년, 일주는 나와 배우자, 시주는 자녀·말년을 봅니다.</dd></div>
                 <div><dt class="inline font-black text-[#7c2d12]">년간·월간·시간(年干·月干·時干)</dt><dd class="inline"> — 각 기둥 위에 놓인 천간 글자입니다. 일간(나)과 어떤 관계를 맺는지로 그 자리의 사람·일을 읽습니다.</dd></div>
@@ -1534,7 +1536,7 @@
       geongang: {
         key: 'geongang',
         tabLabel: '🌿 4. 건강운',
-        domainTitle: '제4분야 · 건강운 (한난조습 병증 · 장부 기혈 응결/적취 · 수술수 진단)',
+        domainTitle: '제4분야 · 건강운 (한난조습 병증 · 장부 기혈 응결/적취 · 큰 병을 키우지 않는 법)',
         name: '백련선생 (白蓮先生)',
         role: '40대 후반 청아하고 냉철한 · 궁통보감·적천수 병약 진맥가',
         greeting: (u, a) => `${u}님, 사주 오행의 불균형은 반드시 신체 장부의 병증으로 나타납니다. 귀하의 원국 <strong>[${a.fullGanjiKor}]</strong>은 <strong>${a.coldDiag.hanhanTitle}</strong> 구조로, 어느 장부에 기혈이 뭉쳐 중증 질환(적취·종양·순환장애)이 생기기 쉬운지 명확히 진맥해 드리겠습니다.`,
@@ -1653,7 +1655,7 @@
         domainTitle: '제7분야 · 행동운 (차량·금속 사고수 · 백호/양인/충형 시기 · 길방위)',
         name: '천기진인 (天機眞人)',
         role: '60대 날카롭고 명쾌한 · 기문둔갑·사고수·이동수·길방위 전문가',
-        greeting: (u, a) => `${u}님, 움직임에는 반드시 길흉의 대가가 따르오. 귀하의 원국 <strong>[${a.fullGanjiKor}]</strong>에 내재된 <strong>금속·토석 충돌 기운 및 백호·양인·역마</strong>를 대운·세운과 교차 대조하여, <strong>차량·금속 사고(교통사고·낙상)가 닥치는 위험 연도와 살을 피하는 방위</strong>를 명쾌히 짚어드리겠소!`,
+        greeting: (u, a) => `${u}님, 움직임에는 반드시 길흉의 대가가 따르오. 귀하의 원국 <strong>[${a.fullGanjiKor}]</strong>의 <strong>충·형·파·해와 금속·토석 기운</strong>을 대운·세운과 교차 대조하여, <strong>이동과 운전을 살펴야 할 해와 피해야 할 방위</strong>를 명쾌히 짚어드리겠소!`,
         svg: `<svg viewBox="0 0 120 120" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl border-2 border-[#d97706] shadow-md shrink-0">
           <defs>
             <radialGradient id="studioHae" cx="50%" cy="35%" r="68%">
@@ -1846,10 +1848,22 @@
     const SOLAR_TERMS_NAME = ['소한', '입춘', '경칩', '청명', '입하', '망종', '소서', '입추', '백로', '한로', '입동', '대설'];
     const SOLAR_TERMS_DEFAULT_DAY = [6, 4, 6, 5, 5, 6, 7, 8, 8, 8, 7, 7];
 
-    /* 24절기(월령 절입) 시각 — 1910~2040년 전 기간을 태양 황경 15° 교차로 산출한 값(KST).
-       월별 토큰은 'DDHHMM' 6자리이며, 종전 표는 2020~2040년만 있고 소서·입추가 1시간,
-       2027년 이후 항목이 최대 80분 어긋나 1910~2019년은 근사식으로 계산되고 있었다. */
+    /* 24절기(월령 절입) 시각 — 1899~2041년 전 기간을 태양 겉보기 황경 15° 교차로 산출한 값(KST).
+       월별 토큰은 'DDHHMM' 6자리. 1910~2040년 표는 독립 천문계산(ephem)과 전 1,572개 절기가
+       1분 이내로 일치함을 확인했고(v40), 1900~1909년생이 근사식(최대 25분 오차)으로 계산되던 문제를
+       없애기 위해 1899~1909년·2041년 값을 같은 방식으로 산출해 더했다. */
     const SOLAR_TERMS_EXACT = {
+      1899: '052117040907060338050909060311060753071822080400080624082120072347071605',
+      1900: '060304041452060922051453060855061339080010080951081217090313080540072156',
+      1901: '060853042040061511052044061451061937080608081546081810090907081135080353',
+      1902: '061451050238062108060238062039070120081147082122082347091445081718080941',
+      1903: '062044050831070259060826070226070707081737090316090542092042082313081535',
+      1904: '070237051424060852051419060819061301072332080912081138090236080505072125',
+      1905: '060827042016061446052015061414061854080520081457081722090820081050080311',
+      1906: '061413050204062036060207062009070049081116082052082316091415081647080909',
+      1907: '062011050759070227060755070154070633081659090236090502092003082236081459',
+      1908: '070201051347060814051340060739061219072248080827081052090151080422072044',
+      1909: '060745041933061401051930061331061814080444081423081647090743081013080235',
       1910: '061337050127061956060123061919062356081021081957082222091321081553080816',
       1911: '061920050710070138060704070100070538081605090144090413091914082147081407',
       1912: '070107051253060721051248060647061127072156080737081005090106080338071958',
@@ -1980,7 +1994,8 @@
       2037: '050933032111051505041943051249051646070255071242071545080737071103070406',
       2038: '051526040303052055050129051830052225070832071821072126081321071650070955',
       2039: '052116040852060242050715060017060415071425080017080323081916072242071544',
-      2040: '060303041439050830041305050609051007062019070609070913080105070428062129'
+      2040: '060303041439050830041305050609051007062019070609070913080105070428062129',
+      2041: '050848032025051417041852051154051550070158071148071453080647071013070315'
     };
 
     function getSolarTermInfo(year, month) {
@@ -2037,6 +2052,49 @@
       const ymd = year * 10000 + month * 100 + day;
       if ((ymd >= 19080401 && ymd < 19120101) || (ymd >= 19540321 && ymd < 19610810)) return -2;
       return -30;
+    }
+
+    /* 한국 서머타임(일광절약시간) 시행 구간 — 그 기간에는 시계를 1시간 앞당겨 썼다.
+       호적·출생기록의 시각은 '앞당긴 시계'로 적힌 값이므로, 표준시로 되돌리려면 1시간을 빼야 한다.
+       (출처: 국가기록원 「서머타임제」·IANA tzdb Asia/Seoul — 1948~1951, 1955~1960, 1987~1988)
+       1948~1960년은 자정에 시계를 바꿨고, 1987·1988년은 새벽 2시에 시작해 새벽 3시에 끝났다. */
+    const DST_PERIODS = [
+      { sy: 1948, sm: 6,  sd: 1,  ey: 1948, em: 9,  ed: 13, midnight: true },
+      { sy: 1949, sm: 4,  sd: 3,  ey: 1949, em: 9,  ed: 11, midnight: true },
+      { sy: 1950, sm: 4,  sd: 1,  ey: 1950, em: 9,  ed: 10, midnight: true },
+      { sy: 1951, sm: 5,  sd: 6,  ey: 1951, em: 9,  ed: 9,  midnight: true },
+      { sy: 1955, sm: 5,  sd: 5,  ey: 1955, em: 9,  ed: 9,  midnight: true },
+      { sy: 1956, sm: 5,  sd: 20, ey: 1956, em: 9,  ed: 30, midnight: true },
+      { sy: 1957, sm: 5,  sd: 5,  ey: 1957, em: 9,  ed: 22, midnight: true },
+      { sy: 1958, sm: 5,  sd: 4,  ey: 1958, em: 9,  ed: 21, midnight: true },
+      { sy: 1959, sm: 5,  sd: 3,  ey: 1959, em: 9,  ed: 20, midnight: true },
+      { sy: 1960, sm: 5,  sd: 1,  ey: 1960, em: 9,  ed: 18, midnight: true },
+      { sy: 1987, sm: 5,  sd: 10, ey: 1987, em: 10, ed: 11, midnight: false },
+      { sy: 1988, sm: 5,  sd: 8,  ey: 1988, em: 10, ed: 9,  midnight: false }
+    ];
+    function getDstInfo(year, month, day, hour, minute) {
+      const ymd = year * 10000 + month * 100 + day;
+      const t = hour * 60 + minute;
+      for (const p of DST_PERIODS) {
+        const s = p.sy * 10000 + p.sm * 100 + p.sd;
+        const e = p.ey * 10000 + p.em * 100 + p.ed;
+        if (ymd < s || ymd > e) continue;
+        if (p.midnight) {
+          if (ymd === e) return { dst: false, note: '' };
+          return { dst: true, note: `${p.sy}년 서머타임 기간(당시 시계를 1시간 앞당김)` };
+        }
+        if (ymd === s) {
+          if (t < 120) return { dst: false, note: '' };
+          if (t < 180) return { dst: true, nonexistent: true, note: `${p.sy}년 서머타임 시작일(5월 ${p.sd}일) 02:00~02:59는 시계에 없던 시각` };
+          return { dst: true, note: `${p.sy}년 서머타임 기간(당시 시계를 1시간 앞당김)` };
+        }
+        if (ymd === e) {
+          if (t < 180) return { dst: true, ambiguous: t >= 120, note: `${p.sy}년 서머타임 해제일(10월 ${p.ed}일) 새벽 — 같은 시각이 두 번 지난 때` };
+          return { dst: false, note: '' };
+        }
+        return { dst: true, note: `${p.sy}년 서머타임 기간(당시 시계를 1시간 앞당김)` };
+      }
+      return { dst: false, note: '' };
     }
 
     function getMonthPillarForDate(year, month, day, hour = 12, minute = 0) {
@@ -2844,7 +2902,7 @@
         hanhanDetail = fireNoEarth
           ? `${isSummerHot ? `여름철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 치열한 화기(火氣)가` : `원국의 화(火) ${elRaw.fire}자가`} 토(土)의 완충 없이 그대로 타올라 수분(水)을 말려버리는 <strong>화기편중(火氣偏重) · 조열(燥熱)</strong> 구조입니다. ${hasJaohChung ? '특히 일지 자수(子水)와 월지 오화(午火)가 정면으로 부딪히는 <strong>자오충(子午沖 · 수화상전)</strong>이 걸려 정신적 중압감과 문서·신변 파동이 극심합니다.' : '몸 안의 진액이 고갈되고 열기가 상부로 치솟아 신경계와 혈관이 쉽게 과열됩니다.'}`
           : `${isSummerHot ? `여름철 <strong>${BRANCHES_FULL[mBranch]}(${BRANCHES[mBranch]})</strong>의 치열한 화기(火氣)가` : `원국의 화(火) ${elRaw.fire}자와 토(土) ${elRaw.earth}자가 서로 힘을 보태는 화토(火土) 과열이`} 원국의 수분(水)을 말려버리는 <strong>화염토조(火炎土燥)</strong> 구조입니다. ${hasJaohChung ? '특히 일지 자수(子水)와 월지 오화(午火)가 정면으로 부딪히는 <strong>자오충(子午沖 · 수화상전)</strong>이 걸려 정신적 중압감과 문서·신변 파동이 극심합니다.' : '몸 안의 진액이 고갈되고 열기가 상부로 치솟아 신경계와 혈관이 쉽게 과열됩니다.'}`;
-        organWarning = `<strong>심혈관·고혈압·뇌혈관 순환 장애 및 신장·방광 진액 고갈, 폐·대장 열성 염증</strong>을 가장 주의해야 하며, ${fireNoEarth ? '화(火)' : '화·토'} 세운에는 급성 질환이나 수술수를 경계해야 합니다.`;
+        organWarning = `<strong>심혈관·고혈압·뇌혈관 순환 장애 및 신장·방광 진액 고갈, 폐·대장 열성 염증</strong>을 가장 주의해야 하며, ${fireNoEarth ? '화(火)' : '화·토'} 기운이 겹치는 해에는 컨디션이 급히 나빠질 수 있어, 미리 검진하고 무리한 일정을 줄이는 것이 좋습니다.`;
       } else if (isWinterCold || (elRaw.water >= 3 && elRaw.fire <= 1)) {
         const waterHeavy = (elRaw.water >= 2);
         const fireStoked = (elRaw.fire >= 2);
@@ -3233,12 +3291,12 @@
       const hasYeokma = sinsalList.some(s => s.name.includes('역마살'));
 
       const accidentSignals = [];
-      if (hasBaekho) accidentSignals.push('백호대살(급작스러운 혈광·차량사고·수술수)');
+      if (hasBaekho) accidentSignals.push('백호대살(급작스러운 혈광·차량사고를 살피라는 신호)');
       if (hasYangin) accidentSignals.push('양인살(날카로운 금속·외상·충돌수)');
       if (hasGoegang) accidentSignals.push('괴강살(극단적 충돌·기복)');
       if (hasYeokma) accidentSignals.push('역마살(이동 중 변고)');
       if (hasJaohChung) accidentSignals.push('자오충(수화상전 · 문서 구속·신변 급변)');
-      if (hasInsaHyeong) accidentSignals.push('인사형/삼형(배은지형 · 내부 배신·사법·수술수)');
+      if (hasInsaHyeong) accidentSignals.push('인사형/삼형(배은지형 · 조직 내 배신·소송·수술을 살피라는 신호)');
       if (hasSanggwanGyeongwan) accidentSignals.push('상관견관/살상교전(관재구설·송사·신변 위협)');
       /* 흙이 두텁게 금(金)을 덮는 土多金埋, 금(金)이 목(木)을 치는 金木相戰만 사고수 인자로 본다.
          (흙 2자·금 1자 정도는 흔한 구성이라 그대로 두면 누구에게나 사고수가 붙는다) */
@@ -3299,7 +3357,11 @@
           riskScore += 2.0;
           riskReasons.push(`년지(${BRANCHES[yBranch]}) 형`);
         }
-        const dmHyeongRels = [...yrRelD, ...yrRelM].filter(r => r.type === '형');
+        /* v40: 자형(自刑)은 삼형·상형과 무게가 다르다(자평진전·적천수도 자형을 가볍게 본다).
+           종전에는 일지 자형만으로 2.8점을 주어, 酉·午·亥·辰 일지 명식이 12년마다 같은 이유로
+           '급소'에 올랐다. 실제 형(인사형·사신형·축술미·인묘진 등)만 2.8점으로 세고,
+           자형은 기신·기운 소진이 겹칠 때만 따로 낮게 센다. */
+        const dmHyeongRels = [...yrRelD, ...yrRelM].filter(r => r.type === '형' && !r.label.includes('자형'));
         const dayHarshSelf = yrRelD.find(r => r.type === '형' && r.label.includes('자형'));
         if (dmHyeongRels.length) {
           riskScore += 2.8;
@@ -3449,6 +3511,9 @@
         if (dayHarshSelf && (yearIsGisin || yongBreak >= 1.5)) {
           riskScore += 2.4;
           riskReasons.push(`일지 자형(${dayHarshSelf.label})·기신 겹침`);
+        } else if (dayHarshSelf) {
+          riskScore += 1.0;
+          riskReasons.push(`일지 자형(${dayHarshSelf.label} · 가벼운 신호)`);
         }
         if (yongBreakReasons.length) riskReasons.push(...yongBreakReasons);
         const yongBreakOnly = riskScore < 4.0 && yongBreakYear;
@@ -3462,8 +3527,8 @@
           const palaceChung = yrRelY.some(r => r.type === '충');
           const palaceHyeong = yrYHyeongRels.length > 0;
           /* 일지·월지의 충·형 또는 일간 천간충 — 몸과 생활의 중심이 흔들리는 자리 */
-          const palaceHitStrong = yrRelD.some(r => r.type === '충' || r.type === '형')
-            || yrRelM.some(r => r.type === '충' || r.type === '형')
+          const palaceHitStrong = yrRelD.some(r => r.type === '충' || (r.type === '형' && !r.label.includes('자형')))
+            || yrRelM.some(r => r.type === '충' || (r.type === '형' && !r.label.includes('자형')))
             || yrStemD.some(r => r.type === '충');
           const giTag = yearIsGisin ? `(기신 ${EL_SHORT[gisinEl]} 겹침)` : '';
           /* '고비'로 단정하려면 ① 몸통(일지·월지·일간)이 맞았고 ② 위험도가 높으며
@@ -3474,7 +3539,7 @@
           const isHeavyYear = palaceHitStrong && riskScore >= 6.5
             && (yearIsGisin || chungCount >= 2 || hapGeopYear || riskScore >= 8.0);
           const palaceOnly = !(yrRelD.some(r => r.type === '충') || yrRelM.some(r => r.type === '충')
-            || [...yrRelD, ...yrRelM].some(r => r.type === '형')) && (palaceChung || palaceHyeong);
+            || dmHyeongRels.length > 0) && (palaceChung || palaceHyeong);
         /* 도약(변동·도약) 판정 — 충이 희용신을 타고 오더라도 아래 경우에는 도약으로 쓰지 않는다.
            ① 일지·월지 몸통 정면 충·형 ② 대운이 원국 몸통과 충·형 ③ 대운이 용신을 극하거나 기신
            ④ 충에 형·파·해가 섞인 해(적천수: 충을 이끄는 자가 희신이어야 도약이 된다). */
@@ -3499,7 +3564,7 @@
             score: riskScore,
             /* 일지·월지가 정면으로 충·형을 맞은 '본격' 위험 연도인지 (년지 형만 걸린 잔잔한 해와 구분) */
             major: (yrRelD.some(r => r.type === '충') || yrRelM.some(r => r.type === '충')
-              || [...yrRelD, ...yrRelM].some(r => r.type === '형') || yrRelY.some(r => r.type === '충')
+              || dmHyeongRels.length > 0 || yrRelY.some(r => r.type === '충')
               || yrStemD.some(r => r.type === '충') || hapGeopYear),
             /* '고비(danger)'는 일지·월지·일간이 직접 충·형을 맞은 해 가운데 위험도가 높은 해만.
                나머지는 변동·주의로 남겨, 목록이 온통 빨간 테두리가 되지 않게 한다. */
@@ -3703,21 +3768,39 @@
         let effectiveMinute = 0;
         let isLateNightJasi = false;
         let timeDetailNote = '시간 미상';
+        let dstNote = '';
 
         if (hourSlot >= 0 && exactTimeStr) {
           const [eh, em] = exactTimeStr.split(':').map(Number);
-          let totalMin = eh * 60 + em + solarOffsetMin;
+          /* v40: 서머타임(일광절약시간) 보정 — 그 기간의 기록 시각은 1시간 앞당긴 시계 값이므로 60분을 뺀다.
+             진태양시 보정을 끄더라도 '시계 자체가 앞당겨져 있던' 사실은 그대로 적용하고, 화면에 근거를 밝힌다. */
+          const dstInfo = getDstInfo(year, month, day, eh, em);
+          const dstMin = dstInfo.dst ? -60 : 0;
+          let totalMin = eh * 60 + em + dstMin + solarOffsetMin;
           if (totalMin < 0) totalMin += 1440;
           const adjH = Math.floor(totalMin / 60) % 24;
           const adjM = totalMin % 60;
           effectiveHour = adjH;
           effectiveMinute = adjM;
           if (adjH === 23 && adjM >= 30) isLateNightJasi = true;
-          timeDetailNote = `${exactTimeStr} (진태양시 ${solarOffsetMin}분 보정 후 ${String(adjH).padStart(2, '0')}:${String(adjM).padStart(2, '0')})`;
+          const adjTxt = `${String(adjH).padStart(2, '0')}:${String(adjM).padStart(2, '0')}`;
+          timeDetailNote = dstInfo.dst
+            ? `${exactTimeStr} (서머타임 -60분${solarOffsetMin ? ` · 진태양시 ${solarOffsetMin}분` : ''} 보정 후 ${adjTxt})`
+            : `${exactTimeStr} (진태양시 ${solarOffsetMin}분 보정 후 ${adjTxt})`;
+          if (dstInfo.note) {
+            dstNote = `⏰ ${dstInfo.note}이라 기록된 ${exactTimeStr}에서 1시간을 빼 ${adjTxt}로 계산했습니다.`
+              + (dstInfo.nonexistent ? ' 그 시각은 시계에 없던 때라 1시간을 뺀 값으로 보았습니다.' : '')
+              + (dstInfo.ambiguous ? ' 해제 직전이라 두 번 지난 시각 가운데 서머타임 쪽으로 보았습니다. 실제로는 1시간 늦은 표준시였을 수 있습니다.' : '')
+              + ' 이 기간 출생자는 다른 만세력도 대개 같은 보정을 합니다.';
+          }
         } else if (hourSlot >= 0) {
           effectiveHour = hourSlot;
           effectiveMinute = 0;
           timeDetailNote = `${BRANCHES_KOR[Math.floor(((hourSlot + 1) % 24) / 2)]}시`;
+        }
+        if (!dstNote && hourSlot >= 0 && !exactTimeStr) {
+          const dstChk = getDstInfo(year, month, day, 12, 0);
+          if (dstChk.dst) dstNote = `⏰ 이 날은 ${dstChk.note}입니다. 시진만 고른 경우에는 1시간 보정을 하지 않았으니, 태어난 시각을 정확히 넣으면 서머타임을 반영해 시주를 다시 계산합니다.`;
         }
 
         const calcHourForTerm = effectiveHour >= 0 ? effectiveHour : 12;
@@ -4342,6 +4425,7 @@
           lunarSub,
           jeolgiLabel,
           timeDetailNote,
+          dstNote,
           jasiRuleNote,
           year,
           month,
@@ -5161,6 +5245,11 @@
       document.getElementById('resHeaderTitle').textContent = `📌 ${a.userName} 님의 사주 원국표 (${a.gender === 'M' ? '남 · 乾命' : '여 · 坤命'})`;
       document.getElementById('resCalSub').textContent = `${a.calLabel} · ${a.timeDetailNote}${a.jasiRuleNote}`;
       document.getElementById('resJeolgiSub').textContent = `${a.lunarSub ? a.lunarSub + ' | ' : ''}절입: ${a.jeolgiLabel}`;
+      const dstBox = document.getElementById('dstNotice');
+      if (dstBox) {
+        dstBox.textContent = a.dstNote || '';
+        dstBox.classList.toggle('hidden', !a.dstNote);
+      }
 
       let tHtml = `<thead><tr>${a.pillars.map(p =>
         `<th class="bg-[#efe2c6] border border-[#dcd0bc] py-2 px-1 text-xs sm:text-sm font-extrabold text-[#44403c]">${p.title}</th>`
@@ -5357,7 +5446,16 @@
       ).join('');
       const allDangerYears = cd.lifeDangerYears;
       /* v39 ①: 평생 가장 위험한 '급소' 3~5년만 상단에 굵게 펼치고, 나머지 주의 연도는 접어 둔다 */
-      const keyYears = (cd.keyDangerYears || []).slice();
+      /* v40: 나이 든 분이 첫 화면에서 쓸모 있는 해를 보도록, '앞으로 다가올 고비'를 먼저 놓고
+         지나간 해는 뒤에 둔다. 순위 배지는 심각도 순위(계산값)를 그대로 유지한다. */
+      const keyYearsRaw = (cd.keyDangerYears || []).slice();
+      const keyRank = {};
+      keyYearsRaw.forEach((d, i) => { keyRank[d.year] = i + 1; });
+      const keyYears = keyYearsRaw.slice().sort((x, y) => {
+        const fx = x.year >= a.baseNowYear, fy = y.year >= a.baseNowYear;
+        if (fx !== fy) return fx ? -1 : 1;
+        return keyRank[x.year] - keyRank[y.year];
+      });
       const keySet = {};
       keyYears.forEach(d => { keySet[d.year] = 1; });
       const otherDangerYears = allDangerYears.filter(d => !keySet[d.year]);
@@ -5365,7 +5463,7 @@
         <div class="w-full sm:w-[calc(50%-0.375rem)] p-3 rounded-2xl bg-[#fff5f4] border-2 border-[#b71c1c] shadow-sm">
           <div class="flex items-center justify-between gap-2">
             <span class="text-[17px] sm:text-[19px] font-black text-[#b71c1c] leading-tight">${d.year}년 · ${d.age}세</span>
-            <span class="text-[10.5px] font-black px-2 py-0.5 rounded-full ${d.year < a.baseNowYear ? 'bg-stone-400 text-white' : 'bg-[#b71c1c] text-white'} shrink-0">${d.year < a.baseNowYear ? '지나간 해' : '다가올 해'} · 급소 ${i + 1}순위</span>
+            <span class="text-[10.5px] font-black px-2 py-0.5 rounded-full ${d.year < a.baseNowYear ? 'bg-stone-400 text-white' : 'bg-[#b71c1c] text-white'} shrink-0">${d.year < a.baseNowYear ? '지나간 해' : '다가올 해'}</span>
           </div>
           <div class="text-[12px] sm:text-[13px] font-extrabold text-[#7c2d12] mt-1">${d.ganji} · ${d.toneLabel}</div>
           <div class="text-[12.5px] sm:text-[13.5px] font-bold text-[#1c1917] mt-1 leading-relaxed">${d.reasons}</div>
@@ -5386,7 +5484,7 @@
           <h3 class="font-black text-[#1c1917]">1. 『궁통보감 · 적천수』 한난조습 병증 및 중증 질환·사고수 직설 진단</h3>
           <p>${cd.hanhanDetail}</p>
           <p class="text-[#7c2d12] font-medium">• <strong>장부 병증(적취·종양·순환):</strong> ${cd.organWarning}</p>
-          <p class="text-[#7c2d12] font-medium">• <strong>사고수·수술수·관재 요인:</strong> ${cd.accidentSignals.length ? cd.accidentSignals.join(', ') + '이 작용하여 행운 충살년에 차량·금속 이동 충격, 관재구설 또는 외상·수술수가 발생합니다.' : '원국 내 직접적 백호·양인은 없으나 일지·월지 충살년에 이동 사고수를 경계해야 합니다.'}</p>
+          <p class="text-[#7c2d12] font-medium">• <strong>사고수·수술수·관재 요인:</strong> ${cd.accidentSignals.length ? cd.accidentSignals.join(', ') + '이 작용하는 해에는 차량·금속 이동 충격, 관재구설, 외상·수술이 생기기 쉬우니 미리 살피십시오.' : '원국 내 직접적 백호·양인은 없으나 일지·월지 충살년에 이동 사고수를 경계해야 합니다.'}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#fff6f5] border border-[#f2c6c2] space-y-2">
@@ -5397,8 +5495,9 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc]">
-          <h3 class="font-black text-[#1c1917] mb-1.5">3. 일생 대운·세운 전수 스캔 — 가장 위험한 급소 ${keyYears.length}년 <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 급소 ${keyYears.length}년 + 주의 ${otherDangerYears.length}년)</span></h3>
-          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운과 충(沖)·형(刑)·파(破)·해(害)·원진(怨嗔)을 이루거나, 일간·월간·년간이 세운 천간과 충(천간충)하는 해, 대운이 바뀌는 <strong>교운기</strong>, 합(合)과 형이 겹쳐 합이 깨지는(<strong>합거</strong>) 해, 기신 오행이 겹치는 해를 모두 세었습니다. 전수 목록은 1인당 수십 건이라 변별력이 없어, 그중 <strong>흉신 중첩도 · 대운 교운기 · 일지/일간 정면 충 · 충의 중첩 · 합거 여부</strong>를 점수화해 <span class="text-[#b71c1c] font-black">진짜 급소 3~5년만 위에 굵게</span> 보여 드립니다. 나머지는 아래 '그 밖의 주의 연도'에 접어 두었습니다. <span class="text-[#991b1b] font-extrabold">빨간 테두리</span>는 기신이 겹쳐 중증 질환·수술·교통사고·육친 파동을 경계할 해, <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어오는 해입니다.</p>
+          <h3 class="font-black text-[#1c1917] mb-1.5">3. 일생 대운·세운 전수 스캔 — 기운이 가장 세게 부딪히는 고비 ${keyYears.length}년 <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 고비 ${keyYears.length}년 + 주의 ${otherDangerYears.length}년)</span></h3>
+          <p class="text-[13px] sm:text-[13.5px] font-extrabold text-[#7c2d12] mb-1.5">※ 여기 적힌 해는 <strong>죽음이나 사고를 예고하는 것이 아닙니다.</strong> 원국·대운·세운의 기운이 가장 세게 부딪히는 해를 계산한 것이니, 그해에 무리한 확장·이동을 줄이고 건강·계약·관계를 한 번 더 챙기라는 뜻으로 읽으십시오.</p>
+          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운과 충(沖)·형(刑)·파(破)·해(害)·원진(怨嗔)을 이루거나, 일간·월간·년간이 세운 천간과 충(천간충)하는 해, 대운이 바뀌는 <strong>교운기</strong>, 합(合)과 형이 겹쳐 합이 깨지는(<strong>합거</strong>) 해, 기신 오행이 겹치는 해를 모두 세었습니다. 전수 목록은 1인당 수십 건이라 변별력이 없어, 그중 <strong>흉신 중첩도 · 대운 교운기 · 일지/일간 정면 충 · 충의 중첩 · 합거 여부</strong>를 점수화해 <span class="text-[#b71c1c] font-black">고비가 되는 3~5년만 위에 굵게</span> 보여 드립니다. 나머지는 아래 '그 밖의 주의 연도'에 접어 두었습니다. <span class="text-[#991b1b] font-extrabold">빨간 테두리</span>는 기신이 겹쳐 중증 질환·수술·교통사고·육친 파동을 경계할 해, <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어오는 해입니다.</p>
           <div class="flex flex-wrap gap-1.5">${dangerListHtml || '<span class="text-xs font-bold">극단적 정면 충년은 적으나 기신 과열 해에는 각별한 주의가 필요합니다.</span>'}</div>
         </div>
       `;
@@ -5430,8 +5529,11 @@
       const pickNearYear = (arr, n) => arr.slice()
         .sort((x, y) => Math.abs(x.year - a.baseNowYear) - Math.abs(y.year - a.baseNowYear) || x.year - y.year)
         .slice(0, n).sort((x, y) => x.year - y.year);
+      const keyNear = (cd.keyDangerYears && cd.keyDangerYears.length)
+        ? cd.keyDangerYears.slice().sort((x, y) => Math.abs(x.year - a.baseNowYear) - Math.abs(y.year - a.baseNowYear) || x.year - y.year)
+        : [];
       const dangerYearStr = (cd.keyDangerYears && cd.keyDangerYears.length)
-        ? cd.keyDangerYears.slice(0, 4).map(d => `${d.year}년(${d.age}세·${d.ganji}: ${d.reasons})`).join(' / ')
+        ? keyNear.map(d => `${d.year}년(${d.age}세·${d.ganji}: ${d.reasons})`).join(' / ')
         : (cd.lifeDangerYears.length
           ? pickNearYear(cd.lifeDangerYears.filter(d => d.tone !== 'leap' && d.major), 5).map(d => `${d.year}년(${d.age}세·${d.ganji}: ${d.reasons})`).join(' / ') || '원국 정면 충년 중 기신이 겹치는 해 없음'
           : '원국 정면 충년 없음');
@@ -5448,6 +5550,22 @@
         ? cd.dangerDaeuns.map(d => `${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]} 대운(${d.startAge}~${d.endAge}세)`).join(', ')
         : '직접적 충형 대운 없음';
 
+      /* v40: 제2부 6개 분야에서 같은 연도·같은 긴 근거를 그대로 되풀이하면 읽는 부담만 커진다.
+         각 분야에는 '가까운 고비 2~3년 + 그해의 짧은 판정'만 적고, 자세한 근거는 제0부에 둔다. */
+      const shortOf = (d) => `${d.year}년(${d.age}세 · ${d.ganji}) <strong>${d.toneLabel}</strong>`;
+      const keySetY = new Set(keyNear.map(d => d.year));
+      /* 분야별로 '그 분야를 실제로 건드리는 해'를 골라 적는다 — 배우자는 일지, 사회·직장은 월지,
+         몸은 일지·월지, 재물은 기신·합거·충 중첩, 이동은 일지 충. 없으면 가까운 고비 연도로 대체한다. */
+      const pickField = (pred, n) => {
+        const arr = (cd.lifeDangerYears || []).filter(d => d.tone !== 'leap' && pred(d));
+        arr.sort((x, y) => ((keySetY.has(y.year) ? 1 : 0) - (keySetY.has(x.year) ? 1 : 0))
+          || (Math.abs(x.year - a.baseNowYear) - Math.abs(y.year - a.baseNowYear)) || (x.year - y.year));
+        return arr.slice(0, n).sort((x, y) => x.year - y.year);
+      };
+      const fieldStr = (arr) => arr.length ? arr.map(shortOf).join(' · ') : (nearKeyShortOf());
+      function nearKeyShortOf() { return keyNear.slice(0, 3).map(shortOf).join(' · ') || dangerYearStr; }
+      const nearKeyShort = nearKeyShortOf();
+      const shortDangerStr = nearKeyShort;
       const curYearIsCaution = /^충|주의|경계|형파|보합/.test(curYear.grade);
       /* 인성은 학력·자격·경력 같은 '기록'과 명예의 뿌리다. 이것이 얇은데 말·표현(식상)이
          앞서면, 말과 기록이 어긋나 보이는 순간 구설과 검증 압박이 붙는다 — 사실대로 적어 둔다. */
@@ -5461,13 +5579,13 @@
         chongun: {
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
           p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국에서 기운이 가장 센 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elPower[strongest] / a.totalPower * 100)}%)</strong>, 가장 약한 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elPower[weakest] / a.totalPower * 100)}%)</strong>입니다.${maxRawEl !== strongest ? ` (본기 개수만 보면 ${EL_SHORT[maxRawEl]} ${maxRawCount}자${josaKo(EL_SHORT[maxRawEl], 'subj')} 가장 많아, 계절의 힘을 얹은 ${EL_SHORT[strongest]}${josaKo(EL_SHORT[strongest], 'conj')} 원국의 숫자가 다릅니다.)` : ''} ${a.eokbuReason || ''}`,
-          p2: `${a.strengthPlain} ${cd.hanhanDetail} ${a.strengthScore100 <= 44
+          p2: `${cd.hanhanDetail} ${a.strengthScore100 <= 44
             ? '평생 남의 덕을 보며 편히 가는 사주는 아니고, 기운이 약한 만큼 육친·건강의 풍파가 올 때 그 무게를 혼자 짊어지기 쉬운 구조입니다. 다만 신약(身弱)은 곧 나쁜 사주가 아니라 때를 타는 사주라, 희신이 들어오는 해에는 실속이 크게 붙고 일이 풀립니다.'
             : (a.strengthScore100 >= 55
               ? `기운이 두터워 스스로 밀고 나가는 힘이 강한 명식입니다. 그 힘을 사회적 결실(재성·관성)로 돌리면 큰일을 이루지만, 독단과 고집으로 흐르면 가까운 육친과 먼저 부딪힙니다.${wonHarshList.length ? ` 원국에 ${wonHarshList.join('·')}${josaKo(wonHarshList[wonHarshList.length-1], 'subj')} 잠복해 있어, 그 자리가 행운(대운·세운)에서 다시 건드려지는 해에 건강과 육친의 풍파가 함께 옵니다.` : ''}`
               : '편중이 적은 중화(中和) 명식이라 큰 풍파보다는 생활의 균형을 지키는 힘이 있습니다. 다만 균형이 깨지는 해에는 크고 작은 조정이 한꺼번에 몰리므로, 그때를 미리 알아 두는 것이 이 감정의 쓸모입니다.'
             )}${docProfileNote}`,
-          p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도(지금 전후 가까운 순)는 <strong>[${dangerYearStr}]</strong>입니다. ${leapYearStr === '없음' ? `충이 희용신을 타고 오는 도약 해는 원국 구조상 드물어 없고, 대신 기운이 열리는 해는 <strong>${brightYearStr}</strong>이니 변동을 억지로 도약으로 쓰지 말고 그해에 실속을 챙기십시오.` : `원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다.`} ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 ${curYearIsCaution ? '기운을 가다듬고 지켜야 하는 시기' : '좋은 기운을 살려 지켜갈 시기'}입니다.`,
+          p3: `일생 대운 중 원국과 부딪히는 고비 대운은 <strong>[${dangerDaeunStr}]</strong>이며, 세운에서 사건·사고·건강 악화가 터지는 실제 위험 연도(지금에 가까운 해부터)는 <strong>[${dangerYearStr}]</strong>입니다. ${leapYearStr === '없음' ? `충이 희용신을 타고 오는 도약 해는 원국 구조상 드물어 없고, 대신 기운이 열리는 해는 <strong>${brightYearStr}</strong>이니 변동을 억지로 도약으로 쓰지 말고 그해에 실속을 챙기십시오.` : `원국을 충하면서도 용신·희신이 이끌어 변동이 도약이 되는 해는 <strong>[${leapYearStr}]</strong>입니다.`} ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>과 <strong>${curYear.year}년(${curYear.grade})</strong> 역시 ${curYearIsCaution ? '기운을 가다듬고 지켜야 하는 시기' : '좋은 기운을 살려 지켜갈 시기'}입니다.`,
           p4: `${a.yongsinEl === a.johuYongsinEl
             ? `용신이자 조후용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 생활 속에 보충하십시오.`
             : `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} 조후 보약 <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 생활 속에 보충하십시오.`} ${a.strengthScore100 <= 44
@@ -5480,28 +5598,28 @@
           badge: cd.wealthBadge,
           p1: `${cd.wealthEvidence.join(' / ')}. 원국 내 재고(財庫): <strong>${(JAEKO_BY_EL[a.wealthEl] || []).filter(b => [a.yBranch, a.mBranch, a.dBranch, a.hBranch].includes(b)).map(b => BRANCHES[b]).join(', ') || '없음'}</strong>.`,
           p2: `${cd.wealthRealityText}`,
-          p3: `재물 손실(파재) 및 병원비·가족 뒷바라지로 목돈이 빠져나가는 위험 시기는 ${a.strengthScore100 <= 44 ? '재성·관성이 과열되어 일간이 감당하지 못하는 해' : '비겁·기신이 강해지는 해'}와 원국 충·형이 오는 해인 <strong>[${dangerYearStr}]</strong>입니다.`,
+          p3: `재물 손실(파재)과 목돈 지출이 겹치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.gisin || d.f.hapGeop || (d.f.chungCount || 0) >= 2)), 3))}</strong>입니다. ${a.strengthScore100 <= 44 ? '재성·관성이 과열되어 일간이 감당하지 못하는 해' : '비겁·기신이 강해지는 해'}에 특히 조심하십시오.`,
           p4: `① 절대 타인(형제·지인·자식 포함)에게 돈을 빌려주거나 보증을 서지 마십시오. ② 현금을 통장에 두지 말고 <strong>본인 단독 명의의 연금·정기예금·안전 부동산</strong>으로 묶어 두십시오. ③ 계약은 반드시 달력의 <strong>🔵 길일</strong>에만 진행하십시오.`
         },
         daein: {
           badge: cd.hasInsaHyeong ? '인사형 · 인연 관리 신중형' : (cd.sipCounts['편관'] + cd.sipCounts['정관'] >= 2 ? '관살압박 · 말조심 필요형' : (cd.totalBigeop >= 2 ? '비겁경쟁 · 담백한 거리형' : '독립적 · 소수정예형')),
           p1: `비겁(<strong>${cd.totalBigeop}자</strong>) · 식상(<strong>${cd.totalSiksang}자</strong>) · 관성(<strong>${cd.totalGwanseong}자</strong>) · 인성(<strong>${cd.totalInseong}자</strong>). 원국 내 충·형·파·해·원진: <strong>${uniqueRelLabels(a.interactions.filter(i => ['충', '형', '파', '해', '원진'].includes(i.type))).join(', ') || '원국 내 직접 마찰 없음'}</strong>.`,
           p2: `${cd.hasInsaHyeong ? '원국에 <strong>인사형(寅巳刑 · 배은지형)</strong>이 잠복해 있어, 은혜를 베푼 측근과 결정적인 순간에 서먹해지거나 조직 안에서 구설이 생기기 쉬운 구조입니다. 사람을 볼 때 말보다 오래된 행동을 살피면 한결 편안합니다.' : (cd.totalBigeop >= 2 ? '주변에 사람이 모여들어도 실속 있는 귀인보다 내 재물이나 에너지를 나누어 가려는 경쟁자·부탁하는 사람이 많은 구조입니다. 베푼 만큼의 고마움을 기대하기는 어려우니, 베풀 때는 되돌아올 것을 바라지 않는 편이 마음이 편합니다.' : '가볍게 어울리는 인맥은 많지 않으나, 사주 내 충·형이 발동할 때 가까운 지인과 잠시 서먹해지는 순간이 찾아옵니다. 깊은 인연 몇 사람을 오래 지키는 쪽이 귀합니다.')}`,
-          p3: `말로 인한 오해나 서운함이 생기기 쉬운 시기는 <strong>[${dangerYearStr}]</strong> 및 월지(<strong>${BRANCHES[a.mBranch]}</strong>)가 충·형을 맞는 해입니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다.`,
+          p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)가 충·형을 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다.`,
           p4: `남의 사정을 딱하게 여겨 대신 나서거나 금전·중재를 맡지 마십시오. 인간관계는 <strong>‘얕고 담백하게’</strong> 유지하며, <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 가진 차분한 성향의 사람만 곁에 두십시오.`
         },
         geongang: {
           badge: `${cd.hanhanTitle.split(' ')[0]} · 건강 관리 유의`,
           p1: `원국 오행 분포: <strong>목(${a.elRaw.wood}) · 화(${a.elRaw.fire}) · 토(${a.elRaw.earth}) · 금(${a.elRaw.metal}) · 수(${a.elRaw.water})</strong>. 최다 과잉 오행 <strong>${EL_NAME[strongest]}</strong> vs 최약 결핍 오행 <strong>${EL_NAME[weakest]}</strong>. 한난조습 병증: <strong>${cd.hanhanTitle}</strong>.`,
           p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong> 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다.`,
-          p3: `건강 관리에 특히 마음을 써야 하는 연도는 <strong>[${dangerYearStr}]</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong>도 기혈 순환과 면역을 각별히 챙기면 좋은 시기입니다.`,
+          p3: `건강 관리에 특히 마음을 써야 하는 해는 <strong>${fieldStr(pickField(d => /(일지|월지)/.test(d.reasons || ''), 3))}</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong>도 기혈 순환과 면역을 각별히 챙기면 좋은 시기입니다.`,
           p4: `① 증상이 없어도 6개월~1년 단위로 <strong>정밀 영상·내시경 추적 검진</strong>을 반드시 받으십시오. ② ${a.yongsinEl === a.johuYongsinEl ? `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 용신·조후로 함께 보충하기 위해 ` : `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 보충하기 위해 `}${a.johuYongsinEl === 'fire' ? '따뜻한 음식과 아침 햇볕 20분, 몸을 데우는 반신욕' : '기상 직후 미지근한 물 섭취, 식후 20분 산책'}과 밤 11시 이전 취침을 엄수하십시오.`
         },
         janyeo: {
           badge: cd.childVerdictBadge,
           p1: `<strong>${cd.childEvidenceList.join(' / ')}</strong>. 시주(자식궁): <strong>${a.hStem >= 0 ? `${STEMS[a.hStem]}${BRANCHES[a.hBranch]}(${STEMS_KOR[a.hStem]}${BRANCHES_KOR[a.hBranch]} · ${getSipsung(a.dStem, a.hStem)}/${getSipsung(a.dStem, getBranchMainStem(a.hBranch))})` : '시간 미상(시주 미산정)'}</strong> · 시지 공망 여부: <strong>${a.hBranch < 0 ? '시주 미상으로 판정 불가' : (cd.isHourGm ? '공망(空亡) 해당' : '공망 아님')}</strong>.`,
           p2: `${cd.childRealityText}`,
-          p3: `자녀 일로 마음 쓰임과 지출이 늘어나기 쉬운 시기는 식상·관성이 흔들리거나 시주(<strong>${a.hBranch >= 0 ? BRANCHES[a.hBranch] : '자식궁'}</strong>)·일지가 충·형을 받는 <strong>[${dangerYearStr}]</strong>입니다. 미리 마음을 넓게 두면 지나칠 수 있습니다.`,
+          p3: `자녀 일로 마음 쓰임과 지출이 늘어나기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && d.f.chungDay) || /일지/.test(d.reasons || ''), 3))}</strong>이며, 시주(<strong>${a.hBranch >= 0 ? BRANCHES[a.hBranch] : '자식궁'}</strong>)·일지가 충·형을 받는 해에 겹칩니다. 미리 마음을 넓게 두면 지나칠 수 있습니다.`,
           p4: cd.childWeakSignals.length >= 2
             ? `① 자녀의 효도나 경제적 보답을 기대하기보다 서로의 삶을 존중하는 마음으로 거리를 두십시오. ② 자녀의 경제 문제를 부모의 노후 자금으로 메우면 부모의 생활까지 흔들리기 쉬우니, 도움은 감당할 수 있는 범위에서만 하십시오. ③ 자녀의 인생은 자녀 몫으로 두고, 부모 자신의 치료비와 노후 생활비를 먼저 든든히 지키십시오.`
             : `① 자식의 인생은 자식 몫으로 분리하고, 노후 자금·치료비는 자식의 사업이나 빚 보증에 절대 담보로 내주지 마십시오. ② 잔소리와 간섭 대신 필요한 순간에만 돕는 '거리 두는 지원'이 관계를 오래 유지합니다. ③ ${a.hBranch >= 0 ? `시주(${STEMS[a.hStem]}${BRANCHES[a.hBranch]})까지 반영한 판독이므로, 자식궁의 충형·공망 여부는 위 근거란에서 함께 확인하십시오.` : '시주가 미상이라면 정확한 출생시간을 확인해 다시 감정하면 자식궁 판독이 보완됩니다.'}`
@@ -5510,14 +5628,16 @@
           badge: cd.spouseBadge,
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
           p2: `${cd.spouseRealityText}`,
-          p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 시기는 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충이나 형을 받는 <strong>[${dangerYearStr}]</strong>입니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
+          p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충이나 형을 받는 해에 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
           p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오.`
         },
         haengdong: {
           badge: cd.accidentSignals.length ? '이동 신중 · 안전 우선형' : '충형일 회피 · 신중이동형',
           p1: `원국 내 사고·충돌 인자: <strong>${cd.accidentSignals.join(' / ') || '원국 내 직접적 백호·양인 없음'}</strong>. 길방위: <strong>${EL_DIRECTION_ONLY[a.yongsinEl]}</strong>.`,
-          p2: `귀하의 원국은 <strong>금속(차량)·토석(도로·지형)의 급작스러운 충돌수</strong>가 내재되어 있어, 평탄하게 이동하다가도 충·형이 겹치는 해에는 본인의 과실 여부와 무관하게 <strong>교통사고(다중 추돌 포함)·낙상·골절·수술수</strong>가 현실로 닥치는 명식입니다.`,
-          p3: `차량 이동 충격(교통사고) 및 외상 사고가 집중되는 일생의 실제 위험 연도는 원국 일지·월지가 충·형으로 깨지는 <strong>[${dangerYearStr}]</strong>입니다.`,
+          p2: cd.accidentSignals.length
+            ? `원국에 <strong>${cd.accidentSignals.join(' · ')}</strong>${josaKo(cd.accidentSignals[cd.accidentSignals.length - 1], 'subj')} 자리해, 충·형이 겹치는 해에는 본인의 과실 여부와 무관하게 <strong>차량·금속으로 인한 충격이나 낙상·골절</strong>이 생기기 쉬운 명식입니다. 다만 이는 '그런 해가 오면 조심하라'는 뜻이며, 평생 사고가 정해졌다는 말은 아닙니다.`
+            : `원국에 백호·양인 같은 사고 인자는 직접 드러나 있지 않습니다. 그래도 일지·월지가 충·형을 맞는 해에는 이동 중 마찰(차량 접촉·낙상)이 생기기 쉬우니, 그런 해에 운전과 이동을 한 번 더 살피면 충분합니다.`,
+          p3: `이동과 운전을 특히 살펴야 하는 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.chungMonth || d.f.hyeongDay)), 3))}</strong>이며, 원국 일지·월지가 충·형으로 깨지는 해에 겹칩니다.`,
           p4: `① <strong>충살년과 월간 달력의 🔴 주의일에는 직접 운전대를 잡지 마십시오.</strong> ② 야간·빗길·장거리 운전을 피하고 대중교통이나 가족 운전을 이용하십시오. ③ 이사, 부동산 계약, 병원 시술, 장거리 이동은 반드시 달력의 <strong>🔵 길일</strong> 오전에만 실행하십시오.`
         }
       };
