@@ -5315,7 +5315,7 @@
         </div>
         <div class="flex gap-2.5 items-start p-2.5 rounded-xl bg-white border border-[#f2c6c2]">
           <span class="shrink-0 w-7 h-7 rounded-full bg-[#b71c1c] text-white text-sm font-black flex items-center justify-center">2</span>
-          <div><span class="text-[#b71c1c]">가장 조심할 건강·고비</span> — <strong>${cd.hanhanTitle}</strong>. ${(cd.organBrief || '').split(' — ')[0] || cd.hanhanTitle} ${healthTail2}</div>
+          <div><span class="text-[#b71c1c]">가장 조심할 건강·고비</span> — <strong>${cd.hanhanTitle}</strong>. ${(cd.organBrief || '').split(' — ')[0] || cd.hanhanTitle}. ${healthTail2}</div>
         </div>
         <div class="flex gap-2.5 items-start p-2.5 rounded-xl bg-white border border-[#bdd9f7]">
           <span class="shrink-0 w-7 h-7 rounded-full bg-[#1e40af] text-white text-sm font-black flex items-center justify-center">3</span>
@@ -5653,13 +5653,13 @@
       };
       const pref = SINSAL_PREF[top.key] || SINSAL_PREF['관성'];
       const sinsalUse = sinsalKeys.slice().sort((x, y) => pref.indexOf(x) - pref.indexOf(y)).slice(0, 3);
-      const sinsalInner = sinsalUse.map(k => PERSONA_SINSAL[k].i);
+      const sinsalInner = sinsalUse.map(k => PERSONA_SINSAL[k].i).filter(Boolean);
       const sinsalWork = sinsalUse.slice(0, 2).map(k => PERSONA_SINSAL[k].w).filter(Boolean);
       const gyekField = (PERSONA_GYEOK_FIELD.find(g => g[0].test(a.gyeokgukName || '')) || [])[1] || '';
 
       const surface = `${(prof.title || '').split(' · ')[0]}의 결이 ${band.label}(${a.strengthScore100}점) 바탕 위에서 드러나, ${band.s}. ${BRANCHES_KOR[a.mBranch]}월에 태어나 ${season.s}`;
       const iljuUns = a.dBranch >= 0 ? getUnseong(a.dStem, a.dBranch) : '';
-      const inner = `${topDef.i} ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''} 일주 ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주는 ${iljuUns} 자리로, ${UNSEONG_TRAIT[iljuUns] || ''}. ${sinsalInner.join(' ')} ${band.caution}.`;
+      const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''} 일주 ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주는 ${iljuUns} 자리입니다. ${UNSEONG_TRAIT[iljuUns] || ''}. ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''} ${band.caution}.`;
       const calling = `${gyekField ? `격국(${a.gyeokgukName})이 가리키는 ${gyekField} 쪽이 첫 자리입니다. 그 안에서 ${topDef.w}이 실제 수단이 됩니다.` : `${topDef.w}이 1순위입니다.`}${sinsalWork.length ? ` 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다.` : ''} 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.`;
       const headline = `겉은 ${band.head}, 속은 ${top.key} 기운이 끌고, ${sinsalUse.length ? sinsalUse.join('·') + '의 재주가 얹힌 ' : ''}${(sinsalWork[0] || topDef.w.split('처럼')[0])}에서 빛납니다`;
 
