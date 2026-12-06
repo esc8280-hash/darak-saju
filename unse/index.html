@@ -531,8 +531,8 @@
     <main class="max-w-3xl mx-auto px-3.5 sm:px-5 pt-5">
 
       <!-- v42: 이용 안내 카드 바로 위 — 화면 확대 안내 -->
-      <p id="zoomGuideTop" class="text-[15px] sm:text-base font-black text-[#1e40af] bg-blue-50 border-2 border-blue-300 rounded-2xl px-3.5 py-3 mb-2.5 leading-relaxed text-center no-print">
-        🔍 두 손가락으로 화면을 확대해서 보시면 글자 인식이 편합니다.
+      <p id="zoomGuideTop" class="text-[19px] sm:text-[22px] font-black text-[#0b2a6b] bg-[#dbeafe] border-[2.5px] border-[#1d4ed8] rounded-2xl px-3.5 py-4 mb-3 leading-snug text-center no-print tracking-tight" style="word-break:keep-all;">
+        🔍 두 손가락으로 화면을 확대해서 보시면<br class="sm:hidden"> 글자 인식이 편합니다.
       </p>
 
       <!-- 상단부: 이용 방법 및 7대 분야별 직설 판독 기준 상세 안내 -->
@@ -3453,10 +3453,9 @@
         spouseBadge = '부부궁 · 양보와 소통이 필요한 형';
         spouseRealityText = `일지 배우자궁에 ${dayHarshRels.length ? `<strong>${[...new Set(dayHarshRels.map(r => r.label))].join('·')}</strong> 같은 부딪힘이` : '배우자성의 무게가'} 걸려 있어, 부부 사이에 성격과 생활 방식의 차이가 드러나기 쉬운 구조입니다. 특히 그 해에 일지가 발동하면 사소한 말이 오해로 번지거나 서로 지쳐 각자의 시간을 갖게 되기 쉽습니다. 다만 이는 관계의 끝을 뜻하는 것이 아니라 <strong>서로의 영역을 존중하고 말로 풀어 가는 노력이 필요한 구조</strong>이므로, 고집을 꺾으려 하기보다 대화의 때와 방식을 정해 두면 오히려 정이 깊어집니다.`;
       } else if (isDayChung) {
-        /* v36: 일지가 지지 충을 맞았는데도 위 분기 어디에도 걸리지 않아 '일지 안정 · 평탄 해로형'
-           배지로 떨어지던 238명을 바로잡는다. 일지 충은 배우자궁이 흔들리는 구조이므로
-           추가 악화가 없더라도 '안정'으로 표기하지 않는다. */
-        spouseTypeKey = 'change';
+        /* v44: 일지 충은 배우자궁의 '동요'이지 곧 이혼은 아니다. 배우자성 손상(혼잡·군겁·0자)이
+           함께 걸릴 때만 '인연이 갈리는 변동형'으로 읽고, 그렇지 않으면 '부딪히지만 이어지는 형'으로 둔다. */
+        spouseTypeKey = (isSpouseMuddy || isSpouseRobbed || isSpouseZero) ? 'change' : 'yield';
         spouseBadge = '부부궁 · 인연이 갈리는 변동형';
         spouseRealityText = `일지 배우자궁(<strong>${BRANCHES[dBranch]}</strong>)이 <strong>${[...new Set(dayChungRels.map(r => r.label))].join('·')}</strong>으로 정면 충을 맞은 구조입니다. 한 사람과 끝까지 가는 것보다 <strong>한 번 크게 갈렸다가 다시 잇는 흐름</strong>이 나타나기 쉬우며, 결혼 초반의 기대와 실제 생활이 어긋나면서 서로의 생활 방식 차이가 드러나기 쉽습니다. 다만 이는 정이 없다는 뜻이 아니라 <strong>가까워질수록 부딪히는 구조</strong>이므로, 재산·주거·생활비의 경계를 처음부터 문서로 정해 두면 갈등이 와도 관계를 다시 세울 수 있습니다. 늦게 만난 인연일수록 오히려 오래갑니다.`;
       } else {
@@ -5234,6 +5233,27 @@
       '양': '뱃속에서 자라는 자리로 보살핌을 받으며 천천히 자랍니다'
     };
 
+    /* ── v44: 인성(성격·성품) — 타고난 기질·대인 성품·장점·보완할 점을 독립 카드로 ── */
+    function renderInnateCharacterHTML(a) {
+      const p = a.persona || buildCrossPersona(a);
+      const prof = DAY_STEM_PROFILE[a.dStem] || { title: '', body: '' };
+      const band = PERSONA_BAND[p.bandKey] || PERSONA_BAND['중화'];
+      const season = PERSONA_SEASON[p.seasonKey] || PERSONA_SEASON.wetEarth;
+      const topDef = PERSONA_SIPSUNG[p.topGroup] || PERSONA_SIPSUNG['관성'];
+      const secondDef = PERSONA_SIPSUNG[p.secondGroup] || null;
+      const sinsalW = (p.sinsals || []).map(k => PERSONA_SINSAL[k]).filter(Boolean).map(x => x.w);
+      const profFirst = (prof.body || '').split('. ')[0];
+      return `
+        <div id="innateCharacterCard" class="p-4 rounded-2xl bg-[#fffaf0] border-2 border-[#b45309] mb-3">
+          <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 인성(성격·성품) — 타고난 기질 · 대인 성품 · 장점 · 보완할 점</div>
+          <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[0]}의 결에 <strong>${band.label} ${a.strengthScore100}점</strong>, <strong>${season.label}</strong>(${BRANCHES_KOR[a.mBranch]}월)의 계절기운이 겹쳤습니다. ${profFirst}.</p>
+          <p class="mb-1.5"><strong>② 대인 성품</strong> — ${topDef.i}${secondDef ? ` 여기에 두 번째 기운인 ${p.secondGroup}(${p.secondPct}%)이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${sinsalW.length ? ` ${sinsalW[0]}.` : ''}</p>
+          <p class="mb-1.5"><strong>③ 장점</strong> — ${band.w}. ${season.w}. ${topDef.w}에서 특히 강점이 드러납니다.</p>
+          <p class="mb-1.5"><strong>④ 보완할 점</strong> — ${band.caution}. ${season.risk}. ${topDef.avoid} 같은 자리는 힘이 새기 쉬우니 피하십시오.</p>
+          <p class="text-[11px] text-[#57534e] font-bold">※ 일간 십간론 · 강약 · 계절 · 십성 배치 · 원국 신살을 한 카드에 모아, 타고난 성품과 사람을 대하는 결을 정리한 것입니다.</p>
+        </div>`;
+    }
+
     function renderIlganTrait(a) {
       const host = document.getElementById('ilganTraitBox');
       if (!host) return;
@@ -5252,7 +5272,7 @@
       const hiddenSip = a.dBranch >= 0
         ? JIJANGGAN[a.dBranch].filter(x => x >= 0).map(x => `${STEMS[x]}(${getSipsung(a.dStem, x)})`).join('·')
         : '';
-      host.innerHTML = renderPersonaCrossHTML(a) + `
+      host.innerHTML = renderPersonaCrossHTML(a) + renderInnateCharacterHTML(a) + `
         <div class="p-3 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] mb-2">
           <div class="font-black text-[#7c2d12] mb-1">${prof.title}</div>
           <p>${prof.body}</p>
@@ -5604,6 +5624,18 @@
       '인성': { t: '배우고 근거를 세우는 쪽', i: '배우고 이해해야 직성이 풀려, 근거가 서지 않으면 쉽게 움직이지 않습니다', w: '교육·연구·자격직·상담·문서처럼 배운 것이 곧 밥이 되는 일', avoid: '준비 없이 뛰어드는 영업 전선' }
     };
 
+    const PERSONA_COMBO = {
+      '비겁|식상': '자기 뜻을 손과 입으로 밀어붙이는 독립 창작·자영의 결',
+      '비겁|재성': '내 이름으로 벌고 내가 쥐는 자영·영업의 결',
+      '비겁|관성': '조직 안에서 주도권을 다투며 앞자리로 나서는 결',
+      '비겁|인성': '배운 것을 내 것으로 만들어 홀로 서는 결',
+      '식상|재성': '솜씨와 표현으로 실제 돈을 만드는 상업적 재능',
+      '식상|관성': '표현에 규율이 붙어 교사·공무·방송처럼 틀 안에서 빛나는 결',
+      '식상|인성': '배운 것을 남에게 풀어내는 교육·저술·강의의 결',
+      '재성|관성': '돈과 조직을 함께 맡는 관리·경영의 결',
+      '재성|인성': '실리와 근거를 함께 세는 금융·연구·컨설팅의 결',
+      '관성|인성': '원칙과 학문이 맞물린 법·행정·교수의 결'
+    };
     const PERSONA_GYEOK_FIELD = [
       [/정관/, '조직·행정·공직'], [/편관/, '법·군경·전문기술'], [/정재|편재/, '사업·금융·유통'],
       [/식신|상관/, '기술·창작·교육'], [/정인|편인/, '학문·자격·연구'], [/비견|겁재|건록|양인/, '자립·전문직·기술'],
@@ -5618,6 +5650,44 @@
       if (mBranch === 5 || mBranch === 6 || mBranch === 7) return 'hot';
       if (mBranch === 8 || mBranch === 9) return 'metal';
       return 'dryEarth';
+    }
+
+    /* ── v44: 직업·적성 1·2·3순위 — 격국(1.0) + 최다 십성(1.5) + 차순 십성(0.5) + 신살(0.5) + 일간 오행(0.25) ── */
+    const CAREER_JOBS = ['공직·조직·행정', '법·군경·전문기술', '사업·금융·유통', '기술·창작·교육', '학문·자격·연구',
+      '자립·전문직·자영업', '방송·연예·서비스', '의료·보건', '종교·상담·수행', '체육·현장·기술'];
+    const CAREER_W = { gyeok: 1.0, top: 1.5, second: 0.25, sinsal: 0, el: 0 };
+    const CAREER_GYEOK = [
+      [/정관/, '공직·조직·행정'], [/편관/, '법·군경·전문기술'], [/정재|편재/, '사업·금융·유통'],
+      [/식신|상관/, '기술·창작·교육'], [/정인|편인/, '학문·자격·연구'],
+      [/건록|양인|비견|겁재/, '자립·전문직·자영업'], [/종격|화격|수격|목격|금격|토격/, '자립·전문직·자영업']
+    ];
+    const CAREER_SIPSUNG = {
+      '비겁': '자립·전문직·자영업', '식상': '기술·창작·교육', '재성': '사업·금융·유통',
+      '관성': '공직·조직·행정', '인성': '학문·자격·연구'
+    };
+    const CAREER_SINSAL = {
+      '화개': '학문·자격·연구', '역마': '체육·현장·기술', '도화': '방송·연예·서비스',
+      '문창': '기술·창작·교육', '학당': '기술·창작·교육', '건록': '자립·전문직·자영업',
+      '양인': '법·군경·전문기술', '천을': '공직·조직·행정', '천덕': '종교·상담·수행',
+      '월덕': '종교·상담·수행', '백호': '의료·보건', '괴강': '자립·전문직·자영업'
+    };
+    const CAREER_EL = { wood: '기술·창작·교육', fire: '방송·연예·서비스', earth: '사업·금융·유통',
+      metal: '법·군경·전문기술', water: '체육·현장·기술' };
+
+    function buildCareerRank(a, topGroup, secondGroup, sinsalUse) {
+      const sc = {};
+      const why = {};
+      CAREER_JOBS.forEach(j => { sc[j] = 0; why[j] = []; });
+      const add = (j, w, r) => { if (!(j in sc)) return; sc[j] += w; if (r && why[j].indexOf(r) < 0) why[j].push(r); };
+      const g = (CAREER_GYEOK.find(x => x[0].test(a.gyeokgukName || '')) || [])[1];
+      if (g) add(g, CAREER_W.gyeok, `격국 ${a.gyeokgukName}`);
+      if (CAREER_SIPSUNG[topGroup]) add(CAREER_SIPSUNG[topGroup], CAREER_W.top, `최다 ${topGroup} ${a.ipPct ? Math.round((topGroup === '비겁' ? a.ipPct.bigeop : topGroup === '식상' ? a.ipPct.siksang : topGroup === '재성' ? a.ipPct.jaeseong : topGroup === '관성' ? a.ipPct.gwanseong : a.ipPct.inseong) * 10) / 10 : ''}%`);
+      if (CAREER_SIPSUNG[secondGroup]) add(CAREER_SIPSUNG[secondGroup], CAREER_W.second, `차순 ${secondGroup}`);
+      (sinsalUse || []).forEach(s => { if (CAREER_SINSAL[s]) add(CAREER_SINSAL[s], CAREER_W.sinsal, `${s}의 기운`); });
+      const myEl = STEMS_EL[a.dStem];
+      if (CAREER_EL[myEl]) add(CAREER_EL[myEl], CAREER_W.el, `일간 ${EL_SHORT[myEl]}의 결`);
+      return CAREER_JOBS.map(j => ({ job: j, score: sc[j], why: why[j] }))
+        .sort((x, y) => y.score - x.score || CAREER_JOBS.indexOf(x.job) - CAREER_JOBS.indexOf(y.job));
     }
 
     function buildCrossPersona(a) {
@@ -5659,8 +5729,12 @@
 
       const surface = `${(prof.title || '').split(' · ')[0]}의 결이 ${band.label}(${a.strengthScore100}점) 바탕 위에서 드러나, ${band.s}. ${BRANCHES_KOR[a.mBranch]}월에 태어나 ${season.s}`;
       const iljuUns = a.dBranch >= 0 ? getUnseong(a.dStem, a.dBranch) : '';
-      const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''} 일주 ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주는 ${iljuUns} 자리입니다. ${UNSEONG_TRAIT[iljuUns] || ''}. ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''} ${band.caution}.`;
-      const calling = `${gyekField ? `격국(${a.gyeokgukName})이 가리키는 ${gyekField} 쪽이 첫 자리입니다. 그 안에서 ${topDef.w}이 실제 수단이 됩니다.` : `${topDef.w}이 1순위입니다.`}${sinsalWork.length ? ` 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다.` : ''} 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.`;
+      const comboKey = [top.key, second.key].sort((x, y) => ['비겁', '식상', '재성', '관성', '인성'].indexOf(x) - ['비겁', '식상', '재성', '관성', '인성'].indexOf(y)).join('|');
+      const comboDef = PERSONA_COMBO[comboKey] || '';
+      const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${comboDef ? ` 두 기운을 겸한 결은 ${comboDef}입니다.` : ''} 일주 ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주는 ${iljuUns} 자리입니다. ${UNSEONG_TRAIT[iljuUns] || ''}. ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''} ${band.caution}.`;
+      const careerRank = buildCareerRank(a, top.key, second.key, sinsalUse);
+      const cTop = careerRank.slice(0, 3);
+      const calling = `1순위는 <strong>${cTop[0].job}</strong>입니다(${cTop[0].why.join(' · ')}). 2순위는 <strong>${cTop[1].job}</strong>(${cTop[1].why.join(' · ')}), 3순위는 <strong>${cTop[2].job}</strong>(${cTop[2].why.join(' · ')})입니다. 이 중 ${topDef.w}이 실제 수단이 되고${sinsalWork.length ? `, 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다` : ''}. 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.`;
       const headline = `겉은 ${band.head}, 속은 ${top.key} 기운이 끌고, ${sinsalUse.length ? sinsalUse.join('·') + '의 재주가 얹힌 ' : ''}${(sinsalWork[0] || topDef.w.split('처럼')[0])}에서 빛납니다`;
 
       return {
@@ -5668,6 +5742,7 @@
         seasonKey: personaSeasonKey(a.mBranch), seasonLabel: season.label,
         topGroup: top.key, topPct: top.pct, secondGroup: second.key, secondPct: second.pct,
         sinsals: sinsalUse,
+        careerRank: careerRank.slice(0, 3).map(x => x.job),
         code: `${STEMS_KOR[a.dStem]}${STEMS[a.dStem]} · ${BRANCHES_KOR[a.dBranch]}일주 · ${band.label} ${a.strengthScore100}점 · ${season.label}(${BRANCHES_KOR[a.mBranch]}월) · ${top.key} ${top.pct}%${sinsalUse.length ? ' · ' + sinsalUse.join('·') : ''}`,
         surface, inner, calling, headline,
         evidence: [
