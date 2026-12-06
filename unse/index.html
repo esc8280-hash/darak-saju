@@ -5241,13 +5241,13 @@
       const season = PERSONA_SEASON[p.seasonKey] || PERSONA_SEASON.wetEarth;
       const topDef = PERSONA_SIPSUNG[p.topGroup] || PERSONA_SIPSUNG['관성'];
       const secondDef = PERSONA_SIPSUNG[p.secondGroup] || null;
-      const sinsalW = (p.sinsals || []).map(k => PERSONA_SINSAL[k]).filter(Boolean).map(x => x.w);
+      const sinsalI = (p.sinsals || []).map(k => PERSONA_SINSAL[k]).filter(Boolean).map(x => x.i);
       const profFirst = (prof.body || '').split('. ')[0];
       return `
         <div id="innateCharacterCard" class="p-4 rounded-2xl bg-[#fffaf0] border-2 border-[#b45309] mb-3">
           <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 인성(성격·성품) — 타고난 기질 · 대인 성품 · 장점 · 보완할 점</div>
           <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[0]}의 결에 <strong>${band.label} ${a.strengthScore100}점</strong>, <strong>${season.label}</strong>(${BRANCHES_KOR[a.mBranch]}월)의 계절기운이 겹쳤습니다. ${profFirst}.</p>
-          <p class="mb-1.5"><strong>② 대인 성품</strong> — ${topDef.i}${secondDef ? ` 여기에 두 번째 기운인 ${p.secondGroup}(${p.secondPct}%)이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${sinsalW.length ? ` ${sinsalW[0]}.` : ''}</p>
+          <p class="mb-1.5"><strong>② 대인 성품</strong> — ${topDef.i}.${secondDef ? ` 여기에 두 번째 기운인 ${p.secondGroup}(${p.secondPct}%)이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${sinsalI.length ? ` ${sinsalI[0]}.` : ''}</p>
           <p class="mb-1.5"><strong>③ 장점</strong> — ${band.w}. ${season.w}. ${topDef.w}에서 특히 강점이 드러납니다.</p>
           <p class="mb-1.5"><strong>④ 보완할 점</strong> — ${band.caution}. ${season.risk}. ${topDef.avoid} 같은 자리는 힘이 새기 쉬우니 피하십시오.</p>
           <p class="text-[11px] text-[#57534e] font-bold">※ 일간 십간론 · 강약 · 계절 · 십성 배치 · 원국 신살을 한 카드에 모아, 타고난 성품과 사람을 대하는 결을 정리한 것입니다.</p>
