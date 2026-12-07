@@ -685,7 +685,7 @@
           </div>
 
           <div>
-            <label for="exactTimeInput" class="block text-sm font-extrabold text-[#44403c] mb-1.5">정밀 출생 시각 (선택 · 30분 단위)</label>
+            <label for="exactTimeInput" class="block text-sm font-extrabold text-[#44403c] mb-1.5">정밀 출생 시각 (선택 · 5분 단위)</label>
             <select id="exactTimeInput" class="w-full h-12 px-3 rounded-xl border border-[#c8b99e] bg-white text-sm sm:text-base font-bold text-[#1c1917]">
               <option value="">시진 대표 시각 사용</option>
             </select>
@@ -2545,7 +2545,7 @@
 
       const exactSel = document.getElementById('exactTimeInput');
       for (let h = 0; h < 24; h++) {
-        for (let m of [0, 30]) {
+        for (let m of [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]) {
           const hh = String(h).padStart(2, '0');
           const mm = String(m).padStart(2, '0');
           const opt = document.createElement('option');
