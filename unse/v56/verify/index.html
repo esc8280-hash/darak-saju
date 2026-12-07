@@ -36,6 +36,11 @@
   .big { font-size:19px; font-weight:900; color:var(--red); }
   .toc a { color:var(--navy); font-weight:800; text-decoration:none; }
   .toc li { margin:3px 0; }
+  .bgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0; }
+  .bcard { background:#fbf4e4; border:1px solid #e4cfa2; border-radius:12px; padding:8px 10px; }
+  .bcard b { display:block; font-size:14px; color:#57534e; }
+  .bcard span { font-size:20px; font-weight:900; color:var(--brown); }
+  .bcard small { display:block; font-size:12px; color:#57534e; line-height:1.5; }
 </style>
 </head>
 <body>
@@ -173,7 +178,7 @@
 <section id="s6">
   <h2>11개 영역 성적 · 신규 봉인 블라인드 150기</h2>
   <p>표본: 《滴天髓闡微》(任鐵樵 疏) 위키문원 원문의 명조 150기. 개발 표본(자평진전 91기)·v55 봉인 6기와 간지 중복 0. SHA-256 <code>3262a88e…58a3e49</code>. 규칙 확정 후 1회 평가했고, 결과를 보고 규칙을 고치지 않았습니다. (결합 모델 상수 변경 뒤 같은 결과가 재현되는지 재실행해 동일함을 확인 — 재평가가 아니라 재현 확인)</p>
-  <div class="scroll"><table><tr><th>영역</th><th>시험</th><th>일치</th><th>불일치</th><th>유보</th><th>일치율</th></tr><tr><td>① 격국</td><td>10건</td><td>5건</td><td>5건</td><td>140건</td><td><b>50%</b></td></tr><tr><td>② 신강·신약</td><td>25건</td><td>11건</td><td>14건</td><td>125건</td><td><b>44%</b></td></tr><tr><td>③ 통근·투간</td><td>96건</td><td>54건</td><td>42건</td><td>54건</td><td><b>56.3%</b></td></tr><tr><td>④ 용신</td><td>15건</td><td>1건</td><td>14건</td><td>135건</td><td><b>6.7%</b></td></tr><tr><td>⑤ 희신·기신</td><td>0건</td><td>0건</td><td>0건</td><td>0건</td><td><b>-</b></td></tr><tr><td>⑥ 상신·구응</td><td>0건</td><td>0건</td><td>0건</td><td>0건</td><td><b>-</b></td></tr><tr><td>⑦ 조후</td><td>0건</td><td>0건</td><td>0건</td><td>150건</td><td><b>-</b></td></tr><tr><td>⑧ 특수격</td><td>18건</td><td>1건</td><td>17건</td><td>132건</td><td><b>5.6%</b></td></tr><tr><td>⑨ 합화 성불성</td><td>26건</td><td>7건</td><td>19건</td><td>124건</td><td><b>26.9%</b></td></tr><tr><td>⑩ 대운·세운</td><td>0건</td><td>0건</td><td>0건</td><td>0건</td><td><b>-</b></td></tr><tr><td>⑪ 월운·일운</td><td>0건</td><td>0건</td><td>0건</td><td>0건</td><td><b>-</b></td></tr></table></div>
+  <div class="bgrid"><div class="bcard"><b>① 격국</b><span>50%</span><small>시험 10 · 일치 5 · 불일치 5 · 유보 140</small></div><div class="bcard"><b>② 신강·신약</b><span>44%</span><small>시험 25 · 일치 11 · 불일치 14 · 유보 125</small></div><div class="bcard"><b>③ 통근·투간</b><span>56.3%</span><small>시험 96 · 일치 54 · 불일치 42 · 유보 54</small></div><div class="bcard"><b>④ 용신</b><span>6.7%</span><small>시험 15 · 일치 1 · 불일치 14 · 유보 135</small></div><div class="bcard"><b>⑤ 희신·기신</b><span>-</span><small>시험 0 · 일치 0 · 불일치 0 · 유보 0</small></div><div class="bcard"><b>⑥ 상신·구응</b><span>-</span><small>시험 0 · 일치 0 · 불일치 0 · 유보 0</small></div><div class="bcard"><b>⑦ 조후</b><span>-</span><small>시험 0 · 일치 0 · 불일치 0 · 유보 150</small></div><div class="bcard"><b>⑧ 특수격</b><span>5.6%</span><small>시험 18 · 일치 1 · 불일치 17 · 유보 132</small></div><div class="bcard"><b>⑨ 합화 성불성</b><span>26.9%</span><small>시험 26 · 일치 7 · 불일치 19 · 유보 124</small></div><div class="bcard"><b>⑩ 대운·세운</b><span>-</span><small>시험 0 · 일치 0 · 불일치 0 · 유보 0</small></div><div class="bcard"><b>⑪ 월운·일운</b><span>-</span><small>시험 0 · 일치 0 · 불일치 0 · 유보 0</small></div></div>
   <p class="warn"><b>낮은 수치를 그대로 적습니다.</b> ① 원문 라벨을 자동 추출했으므로 잡음이 섞입니다(예: '通根'이 일간이 아닌 다른 천간을 가리키는 문장). ② 《적천수》 계열은 用神 기준으로 격·용신을 부르는데 앱은 월령 본기·격국 상신 기준이라 이름과 선택이 다릅니다. ③ 특히 <b>용신 1/15(6.7%)</b>는 앱의 채택 규칙(조후 긴급 → 상신 → 격국용신)이 원전의 병약·통관 우선과 어긋난다는 신호로 읽습니다. ④ 조후·희기신·상신·대운·월운은 원문에서 자동 라벨을 얻지 못해 전부 '유보'입니다.</p>
   <p>라벨 표본 검증: 원문의 '以水為用'·'用火敵寒'·'用金制殺' 같은 문장은 실제 용신 진술로 확인했습니다(15건 중 육안 확인 8건). 즉 불일치는 라벨 잡음만이 아니라 <b>원리 차이</b>를 포함합니다.</p>
 </section>

@@ -11,7 +11,8 @@ sp_ok = sum(t3['byCat'].get(k, {}).get('ok', 0) for k in SPECIAL)
 ns_n, ns_ok = t3['evaluated'] - sp_n, t3['ok'] - sp_ok
 ns_rate = round(ns_ok / ns_n * 1000) / 10
 blind_rows = ''.join(
-    f"<tr><td>{name}</td><td>{t11['summary'][key]['tested']}건</td><td>{t11['summary'][key]['match']}건</td><td>{t11['summary'][key]['miss']}건</td><td>{t11['summary'][key]['reserved']}건</td><td><b>{'-' if t11['summary'][key]['rate'] is None else str(t11['summary'][key]['rate'])+'%'}</b></td></tr>"
+    f'<div class="bcard"><b>{name}</b><span>{'-' if t11["summary"][key]["rate"] is None else str(t11["summary"][key]["rate"])+"%"}</span>'
+    f'<small>시험 {t11["summary"][key]["tested"]} · 일치 {t11["summary"][key]["match"]} · 불일치 {t11["summary"][key]["miss"]} · 유보 {t11["summary"][key]["reserved"]}</small></div>'
     for key, name in [('gyeokguk','① 격국'),('strength','② 신강·신약'),('tonggeun','③ 통근·투간'),('yongsin','④ 용신'),('huigi','⑤ 희신·기신'),('sangsin','⑥ 상신·구응'),('johu','⑦ 조후'),('special','⑧ 특수격'),('haphwa','⑨ 합화 성불성'),('daeun','⑩ 대운·세운'),('ilun','⑪ 월운·일운')])
 
 model_rows = ''
@@ -60,6 +61,11 @@ html = f"""<!DOCTYPE html>
   .big {{ font-size:19px; font-weight:900; color:var(--red); }}
   .toc a {{ color:var(--navy); font-weight:800; text-decoration:none; }}
   .toc li {{ margin:3px 0; }}
+  .bgrid {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0; }}
+  .bcard {{ background:#fbf4e4; border:1px solid #e4cfa2; border-radius:12px; padding:8px 10px; }}
+  .bcard b {{ display:block; font-size:14px; color:#57534e; }}
+  .bcard span {{ font-size:20px; font-weight:900; color:var(--brown); }}
+  .bcard small {{ display:block; font-size:12px; color:#57534e; line-height:1.5; }}
 </style>
 </head>
 <body>
@@ -197,7 +203,7 @@ html = f"""<!DOCTYPE html>
 <section id="s6">
   <h2>11개 영역 성적 · 신규 봉인 블라인드 150기</h2>
   <p>표본: 《滴天髓闡微》(任鐵樵 疏) 위키문원 원문의 명조 150기. 개발 표본(자평진전 91기)·v55 봉인 6기와 간지 중복 0. SHA-256 <code>3262a88e…58a3e49</code>. 규칙 확정 후 1회 평가했고, 결과를 보고 규칙을 고치지 않았습니다. (결합 모델 상수 변경 뒤 같은 결과가 재현되는지 재실행해 동일함을 확인 — 재평가가 아니라 재현 확인)</p>
-  <div class="scroll"><table><tr><th>영역</th><th>시험</th><th>일치</th><th>불일치</th><th>유보</th><th>일치율</th></tr>{blind_rows}</table></div>
+  <div class="bgrid">{blind_rows}</div>
   <p class="warn"><b>낮은 수치를 그대로 적습니다.</b> ① 원문 라벨을 자동 추출했으므로 잡음이 섞입니다(예: '通根'이 일간이 아닌 다른 천간을 가리키는 문장). ② 《적천수》 계열은 用神 기준으로 격·용신을 부르는데 앱은 월령 본기·격국 상신 기준이라 이름과 선택이 다릅니다. ③ 특히 <b>용신 1/15(6.7%)</b>는 앱의 채택 규칙(조후 긴급 → 상신 → 격국용신)이 원전의 병약·통관 우선과 어긋난다는 신호로 읽습니다. ④ 조후·희기신·상신·대운·월운은 원문에서 자동 라벨을 얻지 못해 전부 '유보'입니다.</p>
   <p>라벨 표본 검증: 원문의 '以水為用'·'用火敵寒'·'用金制殺' 같은 문장은 실제 용신 진술로 확인했습니다(15건 중 육안 확인 8건). 즉 불일치는 라벨 잡음만이 아니라 <b>원리 차이</b>를 포함합니다.</p>
 </section>
