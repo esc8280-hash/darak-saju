@@ -13,7 +13,7 @@ JS = r"""() => {
     document.querySelectorAll('#calGroup .pill-btn').forEach(b=>{ if(b.dataset.val==='solar') b.click(); });
     return runSajuDiagnosis({quiet:true});
   }
-  const out={n:0,sum:0,good:0,warn:0,neutral:0,min:100,max:0,sigSum:0,days:0};
+  const out={n:0,sum:0,good:0,warn:0,neutral:0,boundary:0,min:100,max:0,sigSum:0,days:0};
   let x=424242;
   const rnd=()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296;};
   for(let i=0;i<120;i++){
@@ -28,6 +28,7 @@ JS = r"""() => {
         if(ev.score>out.max) out.max=ev.score;
         if(ev.score<out.min) out.min=ev.score;
         if(ev.status==='good') out.good++; else if(ev.status==='warn') out.warn++; else out.neutral++;
+        if(ev.boundary) out.boundary++;
       }
     }
   }
@@ -35,13 +36,14 @@ JS = r"""() => {
   out.goodPct=Math.round(out.good/out.days*1000)/10;
   out.warnPct=Math.round(out.warn/out.days*1000)/10;
   out.neutralPct=Math.round(out.neutral/out.days*1000)/10;
+  out.boundaryPct=Math.round(out.boundary/out.days*1000)/10;
   return out;
 }"""
 
 results = {}
 with sync_playwright() as p:
     b = p.chromium.launch()
-    for name, path in [('v52', '/workspace/darak-saju/unse/v52/index.html'), ('v53', '/workspace/work/v53/v53.html')]:
+    for name, path in [('v53', '/workspace/darak-saju/unse/v53/index.html'), ('v54', '/workspace/darak-saju/unse/v54/index.html')]:
         pg = b.new_page()
         errs = []
         pg.on('pageerror', lambda e: errs.append(str(e)))
@@ -55,4 +57,4 @@ with sync_playwright() as p:
         print(name, json.dumps(r, ensure_ascii=False))
         pg.close()
     b.close()
-pathlib.Path('/workspace/work/v53/results/compare-v52-v53.json').write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding='utf-8')
+(pathlib.Path(__file__).resolve().parent / 'results/compare-v53-v54.json').write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding='utf-8')

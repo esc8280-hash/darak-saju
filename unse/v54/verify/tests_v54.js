@@ -83,7 +83,7 @@
       '1910-01-01': solarToLunarDate(1910, 1, 1)
     };
     /* 존재하지 않는 윤달·작은달 30일 */
-    [['leap', 2025, 6, 1], ['leap', 2026, 1, 1], ['lunar', 2025, 2, 30]].forEach(([cal, y, m, d]) => {
+    [['leap', 2025, 5, 1], ['leap', 2026, 1, 1], ['lunar', 2025, 2, 30]].forEach(([cal, y, m, d]) => {
       const v = validateInputDate(cal, y, m, d);
       out.invalid.push({ input: `${cal} ${y}-${m}-${d}`, ok: v.ok, msg: v.msg || '' });
     });

@@ -1,0 +1,40 @@
+{
+ "v53": {
+  "n": 120,
+  "sum": 217092,
+  "good": 1225,
+  "warn": 1078,
+  "neutral": 2017,
+  "boundary": 0,
+  "min": 0,
+  "max": 94,
+  "sigSum": 0,
+  "days": 4320,
+  "mean": 50.25,
+  "goodPct": 28.4,
+  "warnPct": 25,
+  "neutralPct": 46.7,
+  "boundaryPct": 0,
+  "sec": 0.3,
+  "errors": []
+ },
+ "v54": {
+  "n": 120,
+  "sum": 217092,
+  "good": 1308,
+  "warn": 1144,
+  "neutral": 1868,
+  "boundary": 920,
+  "min": 0,
+  "max": 94,
+  "sigSum": 0,
+  "days": 4320,
+  "mean": 50.25,
+  "goodPct": 30.3,
+  "warnPct": 26.5,
+  "neutralPct": 43.2,
+  "boundaryPct": 21.3,
+  "sec": 0.4,
+  "errors": []
+ }
+}

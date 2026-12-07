@@ -5405,7 +5405,7 @@
       /* 결정층은 점수가 중간대(42~58점)에 있을 때만 판정을 뒤집는다. 점수가 이미 뚜렷이
          높거나 낮으면 점수 판정을 그대로 두어, 조건 몇 개로 40·60 문턱을 건너뛰지 않게 한다. */
       if (Math.abs(score - 50) <= 8) {
-        if (net >= 2) { status = 'good'; rule = `결정 조건 우세(긍정 ${pos.length} : 부정 ${neg.length})`; }
+        if (net >= 3) { status = 'good'; rule = `결정 조건 우세(긍정 ${pos.length} : 부정 ${neg.length})`; }
         else if (net <= -2) { status = 'warn'; rule = `결정 조건 우세(부정 ${neg.length} : 긍정 ${pos.length})`; }
       }
       let boundary = false, reason = '';

@@ -1,0 +1,79 @@
+{
+ "t1": {
+  "case1910": {
+   "year": 1909,
+   "month": 12,
+   "day": 17,
+   "leap": false
+  },
+  "reverse1910": {
+   "year": 1910,
+   "month": 1,
+   "day": 27
+  },
+  "roundTrip": {
+   "checked": 786,
+   "mismatch": 0,
+   "samples": []
+  },
+  "leap": {
+   "checked": 48,
+   "mismatch": 0,
+   "samples": []
+  },
+  "edge": {
+   "1910-02-09": {
+    "year": 1909,
+    "month": 12,
+    "day": 30,
+    "leap": false
+   },
+   "1910-02-10": {
+    "year": 1910,
+    "month": 1,
+    "day": 1,
+    "leap": false
+   },
+   "2040-12-31": {
+    "year": 2040,
+    "month": 11,
+    "day": 28,
+    "leap": false
+   },
+   "1910-01-01": {
+    "year": 1909,
+    "month": 11,
+    "day": 20,
+    "leap": false
+   }
+  },
+  "invalid": [
+   {
+    "input": "leap 2025-5-1",
+    "ok": false,
+    "msg": "음력 2025년에는 윤5월이 존재하지 않습니다. [음력(평달)]로 선택해 주세요."
+   },
+   {
+    "input": "leap 2026-1-1",
+    "ok": false,
+    "msg": "음력 2026년에는 윤1월이 존재하지 않습니다. [음력(평달)]로 선택해 주세요."
+   },
+   {
+    "input": "lunar 2025-2-30",
+    "ok": false,
+    "msg": "음력 2025년 2월은 작은달(29일까지)입니다. 29일로 선택해 주세요."
+   }
+  ],
+  "outOfRange": {
+   "y1909": {
+    "year": 1909,
+    "month": 3,
+    "day": 16,
+    "leap": false
+   },
+   "y2041": null
+  },
+  "pageErrors": []
+ },
+ "pageErrors": []
+}
