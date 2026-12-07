@@ -7947,7 +7947,7 @@
         cell.innerHTML = `
           <div class="text-xs sm:text-sm font-black leading-none">${d}</div>
           <div class="font-serif-kr text-[11px] sm:text-xs font-black opacity-90 mt-0.5 whitespace-nowrap leading-none">${STEMS[ev.dp.stem]}${BRANCHES[ev.dp.branch]}</div>
-          <div class="text-xs mt-0.5 leading-none">${ev.marker}</div>
+          <div class="text-xs mt-0.5 leading-none">${ev.status === 'neutral' ? '<span class="inline-block w-2.5 h-2.5 rounded-full bg-[#a8a29e] align-middle" aria-label="중립일"></span>' : ev.marker}</div>
         `;
         cell.addEventListener('click', () => {
           grid.querySelectorAll('.cal-day-btn').forEach(b => b.classList.remove('ring-2', 'ring-[#102a2e]'));
