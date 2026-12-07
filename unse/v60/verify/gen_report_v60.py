@@ -122,8 +122,8 @@ a{{color:#9a3412}} code{{background:#f1f0ec;padding:1px 4px;border-radius:4px;fo
 
 <div class="card"><div class="big">① 새 독립 표본 결과 (t24)</div>
 <table><tr><th>분야</th><th>일치</th><th>95% 신뢰구간(참고)</th></tr>
-<tr><td>용신</td><td class="v">{pct(g(t24,'summary','yongsin','match'),28)}</td><td class="small">v59 같은 표본 {pct(BASE59['yongsin']['match'],28)} · 약 9~41% (n=28)</td></tr>
-<tr><td>신강약 5단계</td><td class="v">{pct(g(t24,'summary','strength','match'),12)}</td><td class="small">약 39~88% (n=12, 표본 작음)</td></tr></table>
+<tr><td>용신</td><td class="v">{pct(g(t24,'summary','yongsin','match'),28)}</td><td class="small">v59 같은 표본 {pct(BASE59['yongsin']['match'],28)} · 10.2~39.5% (Wilson 95%, n=28)</td></tr>
+<tr><td>신강약 5단계</td><td class="v">{pct(g(t24,'summary','strength','match'),12)}</td><td class="small">39.1~86.2% (Wilson 95%, n=12, 표본 작음)</td></tr></table>
 <p class="small">표본: {esc(g(t24,'n'))}기 · {esc((HERE/'blind-new-v60.json.sha256').read_text(encoding='utf-8').strip())}</p></div>
 
 <div class="card"><div class="big">② 일진 점수·판정 일관성 (t20b)</div>
