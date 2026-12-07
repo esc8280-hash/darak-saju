@@ -10851,7 +10851,7 @@
         return `<div class="p-3 rounded-2xl bg-[#faf5ff] border border-[#d8b4fe]">
           <div class="font-black text-[14px] text-[#5b21b6] mb-1">v60 용신 6대 방법 진단 — 억부·조후·병약·통관·격국·종격</div>
           <div class="mb-1">${rankRows}</div>
-          <p class="text-[12.5px] font-bold text-[#1c1917] mb-1">최종 표시: <strong>${EL_NAME[VY.adopted]}</strong> · <strong>${modeKo}</strong> (신뢰도 ${Math.round((VY.confidence || 0) * 100)}%)${VY.gap !== null ? ` · 1·2위 차 ${VY.gap}점` : ''}</p>
+          <p class="text-[12.5px] font-bold text-[#1c1917] mb-1">실험 후보: <strong>${EL_NAME[VY.adopted]}</strong> · <strong>${modeKo}</strong> (신뢰도 ${Math.round((VY.confidence || 0) * 100)}%)${VY.gap !== null ? ` · 1·2위 차 ${VY.gap}점` : ''} <span class="text-[#b91c1c]">— 점수·용신 확정에는 미반영</span></p>
           <p class="text-[11.5px] text-[#57534e] font-bold mb-1">※ 이 후보 진단은 실험 기능입니다. 개발 표본에서 기존 소거법·조건부(28/79)를 넘지 못해 점수·용신 확정에는 쓰지 않습니다.</p>
           <ul class="space-y-0.5">${candRows}</ul>
           ${(VY.diagnosis && VY.diagnosis.length) ? `<p class="mt-1 text-[11.5px] font-bold text-[#9a3412]">구조 진단: ${VY.diagnosis.join(' · ')}</p>` : ''}
