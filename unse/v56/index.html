@@ -7619,6 +7619,16 @@
         <div class="space-y-2.5">
           ${lawHtml}
           <div class="p-2.5 rounded-xl bg-white border border-[#cbd5e1]">
+            <div class="text-[12.5px] font-black text-[#1e3a5f] mb-1">A~E 5단 판정 (감사 지시 형식)</div>
+            <table class="w-full text-[12px]"><tbody>
+              <tr><td class="py-0.5 pr-2 font-black whitespace-nowrap align-top">A. 월령 격국</td><td class="py-0.5">${g.name} · ${g.basis.type}${g.basis.hiddenK ? ' · ' + g.basis.hiddenK : ''} · ${g.status}</td></tr>
+              <tr><td class="py-0.5 pr-2 font-black whitespace-nowrap align-top">B. 용신·작용 구조</td><td class="py-0.5">${L2.yongsin.why} (억부 ${EL_SHORT[L2.yongsin.eokbu.el]} · 조후 ${EL_SHORT[L2.yongsin.johu.el]}${L2.yongsin.johu.urgent ? ' 시급' : ''})</td></tr>
+              <tr><td class="py-0.5 pr-2 font-black whitespace-nowrap align-top">C. 성립·파격·구응</td><td class="py-0.5">${g.status} · 파격 ${(g.factors || []).filter(f => f.fatal).length}건 · 구응 ${(g.rescue || []).length}건 · 상신 ${EL_SHORT[g.sangshin.el]} ${g.sangshin.rooted ? '유근' : '무근'}</td></tr>
+              <tr><td class="py-0.5 pr-2 font-black whitespace-nowrap align-top">D. 오행·십성 작용</td><td class="py-0.5">목 ${Math.round(L2.share.wood * 100)}% · 화 ${Math.round(L2.share.fire * 100)}% · 토 ${Math.round(L2.share.earth * 100)}% · 금 ${Math.round(L2.share.metal * 100)}% · 수 ${Math.round(L2.share.water * 100)}% / 비겁 ${Math.round(L2.sipShare.bigeop * 100)}% · 식상 ${Math.round(L2.sipShare.siksang * 100)}% · 재성 ${Math.round(L2.sipShare.jaeseong * 100)}% · 관성 ${Math.round(L2.sipShare.gwanseong * 100)}% · 인성 ${Math.round(L2.sipShare.inseong * 100)}%</td></tr>
+              <tr><td class="py-0.5 pr-2 font-black whitespace-nowrap align-top">E. 학파별 결론</td><td class="py-0.5">${L2.schoolConclusion.conclusion} — ${L2.schoolConclusion.note}</td></tr>
+            </tbody></table>
+          </div>
+          <div class="p-2.5 rounded-xl bg-white border border-[#cbd5e1]">
             <div class="text-[12.5px] font-black text-[#1e3a5f] mb-1">격국 판정 사슬 (문자열 검색 없이 구조로 판정)</div>
             <div class="text-[12.5px]">
               ① 월지 <strong>${BRANCHES[L2.pillars[1].branch]}(${BRANCHES_KOR[L2.pillars[1].branch]})</strong> 정기 ${STEMS[getBranchMainStem(L2.pillars[1].branch)]} →
