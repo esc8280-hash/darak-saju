@@ -1,0 +1,402 @@
+{
+ "people": [
+  {
+   "label": "조을상(본인)",
+   "birth": "1952-5-15 23:59",
+   "events": 10,
+   "loo": {
+    "n": 10,
+    "models": {
+     "A": {
+      "hit": 1,
+      "tested": 10,
+      "rate": 10,
+      "ci": [
+       0.01787574951572113,
+       0.4041563854975721
+      ],
+      "ciPct": [
+       1.8,
+       40.4
+      ]
+     },
+     "B": {
+      "hit": 2,
+      "tested": 10,
+      "rate": 20,
+      "ci": [
+       0.05668094798069332,
+       0.5098431532792765
+      ],
+      "ciPct": [
+       5.7,
+       51
+      ]
+     },
+     "C": {
+      "hit": 2,
+      "tested": 10,
+      "rate": 20,
+      "ci": [
+       0.05668094798069332,
+       0.5098431532792765
+      ],
+      "ciPct": [
+       5.7,
+       51
+      ]
+     }
+    },
+    "detail": [
+     {
+      "year": 1958,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 1972,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 1984,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 1997,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 2001,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 2011,
+      "A": false,
+      "B": true,
+      "C": true
+     },
+     {
+      "year": 2016,
+      "A": true,
+      "B": true,
+      "C": true
+     },
+     {
+      "year": 2023,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 2025,
+      "A": false,
+      "B": false,
+      "C": false
+     },
+     {
+      "year": 2025,
+      "A": false,
+      "B": false,
+      "C": false
+     }
+    ],
+    "note": "사건 10건을 하나씩 빼고 검증: A(보정 없음) 10% · B(v53) 20% · C(v54) 20%. 표본이 작아 우연과 구분되지 않습니다.",
+    "improved": false
+   },
+   "hitInSample": {
+    "base": 1,
+    "b": 2,
+    "c": 2
+   },
+   "top5": [
+    1986,
+    1992,
+    1995,
+    2011,
+    2016
+   ],
+   "top5v54": [
+    1986,
+    1992,
+    1995,
+    2011,
+    2016
+   ]
+  },
+  {
+   "label": "지인 A",
+   "birth": "1952-10-29 12:0",
+   "events": 1,
+   "loo": {
+    "n": 1,
+    "models": {
+     "A": {
+      "hit": 0,
+      "tested": 1,
+      "rate": 0,
+      "ci": [
+       0,
+       0.7934567085261071
+      ],
+      "ciPct": [
+       0,
+       79.3
+      ]
+     },
+     "B": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     },
+     "C": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     }
+    },
+    "detail": [
+     {
+      "year": 2024,
+      "A": false,
+      "B": null,
+      "C": null
+     }
+    ],
+    "note": "사건이 1건뿐이라 학습 제외 검증(B·C)을 할 수 없습니다.",
+    "improved": false
+   },
+   "hitInSample": {
+    "base": 0,
+    "b": 1,
+    "c": 1
+   },
+   "top5": [
+    1976,
+    1988,
+    2024,
+    2036,
+    2039
+   ],
+   "top5v54": [
+    1976,
+    1986,
+    2024,
+    2036,
+    2039
+   ]
+  },
+  {
+   "label": "지인 B",
+   "birth": "1952-9-3 21:30",
+   "events": 1,
+   "loo": {
+    "n": 1,
+    "models": {
+     "A": {
+      "hit": 0,
+      "tested": 1,
+      "rate": 0,
+      "ci": [
+       0,
+       0.7934567085261071
+      ],
+      "ciPct": [
+       0,
+       79.3
+      ]
+     },
+     "B": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     },
+     "C": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     }
+    },
+    "detail": [
+     {
+      "year": 2025,
+      "A": false,
+      "B": null,
+      "C": null
+     }
+    ],
+    "note": "사건이 1건뿐이라 학습 제외 검증(B·C)을 할 수 없습니다.",
+    "improved": false
+   },
+   "hitInSample": {
+    "base": 0,
+    "b": 1,
+    "c": 0
+   },
+   "top5": [
+    1986,
+    2010,
+    2022,
+    2025,
+    2037
+   ],
+   "top5v54": [
+    1986,
+    2010,
+    2022,
+    2026,
+    2037
+   ]
+  },
+  {
+   "label": "지인 C",
+   "birth": "1948-12-3 10:0",
+   "events": 1,
+   "loo": {
+    "n": 1,
+    "models": {
+     "A": {
+      "hit": 0,
+      "tested": 1,
+      "rate": 0,
+      "ci": [
+       0,
+       0.7934567085261071
+      ],
+      "ciPct": [
+       0,
+       79.3
+      ]
+     },
+     "B": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     },
+     "C": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     }
+    },
+    "detail": [
+     {
+      "year": 2025,
+      "A": false,
+      "B": null,
+      "C": null
+     }
+    ],
+    "note": "사건이 1건뿐이라 학습 제외 검증(B·C)을 할 수 없습니다.",
+    "improved": false
+   },
+   "hitInSample": {
+    "base": 0,
+    "b": 0,
+    "c": 0
+   },
+   "top5": [
+    1976,
+    2000,
+    2009,
+    2021,
+    2036
+   ],
+   "top5v54": [
+    1976,
+    2000,
+    2009,
+    2021,
+    2036
+   ]
+  },
+  {
+   "label": "지인 D",
+   "birth": "1952-7-11 12:0",
+   "events": 1,
+   "loo": {
+    "n": 1,
+    "models": {
+     "A": {
+      "hit": 0,
+      "tested": 1,
+      "rate": 0,
+      "ci": [
+       0,
+       0.7934567085261071
+      ],
+      "ciPct": [
+       0,
+       79.3
+      ]
+     },
+     "B": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     },
+     "C": {
+      "hit": 0,
+      "tested": 0,
+      "rate": null,
+      "ci": null,
+      "ciPct": null
+     }
+    },
+    "detail": [
+     {
+      "year": 1983,
+      "A": false,
+      "B": null,
+      "C": null
+     }
+    ],
+    "note": "사건이 1건뿐이라 학습 제외 검증(B·C)을 할 수 없습니다.",
+    "improved": false
+   },
+   "hitInSample": {
+    "base": 0,
+    "b": 0,
+    "c": 0
+   },
+   "top5": [
+    1973,
+    1982,
+    2006,
+    2009,
+    2018
+   ],
+   "top5v54": [
+    1973,
+    1982,
+    2006,
+    2009,
+    2018
+   ]
+  }
+ ],
+ "note": "사건 단위 LOO. 인물 단위 LOO는 각 인물의 학습 사건을 모두 빼면 A(보정 미적용)와 같아져 별도 값이 없다.",
+ "pageErrors": []
+}

@@ -1,0 +1,12 @@
+{
+ "t8": {
+  "n": 70000,
+  "setFail": 0,
+  "err": 0,
+  "badPillar": 0,
+  "badEl": 0,
+  "blocked": 7236,
+  "errSamples": []
+ },
+ "pageErrors": []
+}
