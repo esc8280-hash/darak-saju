@@ -17,40 +17,37 @@
   var q = location.search;
   if (q.indexOf('noauto') >= 0) { document.title = 'v51 390 entrance'; return; }
   var target = q.indexOf('to=daeun') >= 0 ? 'daeunStrip' : (q.indexOf('to=ilun') >= 0 ? 'ilunDetailBox' : 'auspiciousCalendarGrid');
-  function step() {
-    var d = f.contentDocument, w = f.contentWindow;
-    if (!d) return;
-    var p = d.getElementById('passcodeInput');
-    if (p && d.getElementById('unlockBtn')) {
-      p.value = '2465';
-      d.getElementById('unlockBtn').click();
-      setTimeout(fill, 500);
-    } else if (d.getElementById('analyzeBtn')) {
-      fill();
-    } else {
-      setTimeout(step, 300);
-    }
+  var clicked = false, finished = false, tries = 0;
+  function scrollTarget(d) {
+    var el = d.getElementById(target);
+    if (el) el.scrollIntoView({ block: 'center' });
+    document.title = 'v51 390 OK ' + target;
   }
-  function fill() {
+  function tick() {
+    if (finished) return;
+    tries++;
     var d = f.contentDocument;
-    try {
-      d.getElementById('userName').value = '조을상';
-      d.getElementById('birthYear').value = '1952';
-      d.getElementById('birthMonth').value = '5';
-      d.getElementById('birthDay').value = '15';
-      d.getElementById('birthHour').value = '0';
-      d.getElementById('exactTimeInput').value = '23:55';
-      var m = d.querySelector('#genderGroup .pill-btn[data-val="M"]');
-      if (m) m.click();
-      d.getElementById('analyzeBtn').click();
-      setTimeout(function () {
-        var el = d.getElementById(target);
-        if (el) el.scrollIntoView({ block: 'center' });
-        document.title = 'v51 390 OK';
-      }, 900);
-    } catch (e) { document.title = 'ERR ' + e; }
+    if (!d) { setTimeout(tick, 300); return; }
+    var analyzed = !!d.getElementById('auspiciousCalendarGrid');
+    if (analyzed) { finished = true; scrollTarget(d); return; }
+    if (!clicked && d.getElementById('analyzeBtn') && d.getElementById('birthYear')) {
+      try {
+        d.getElementById('userName').value = '조을상';
+        d.getElementById('birthYear').value = '1952';
+        d.getElementById('birthMonth').value = '5';
+        d.getElementById('birthDay').value = '15';
+        d.getElementById('birthHour').value = '0';
+        d.getElementById('exactTimeInput').value = '23:55';
+        var m = d.querySelector('#genderGroup .pill-btn[data-val="M"]');
+        if (m) m.click();
+        d.getElementById('analyzeBtn').click();
+        clicked = true;
+      } catch (e) { document.title = 'ERR ' + e; }
+    }
+    if (tries > 40) { document.title = 'TIMEOUT ' + (d.getElementById('analyzeBtn') ? 'hasBtn' : 'noBtn'); return; }
+    setTimeout(tick, 400);
   }
-  f.addEventListener('load', function () { setTimeout(step, 700); });
+  f.addEventListener('load', function () { clicked = false; setTimeout(tick, 600); });
 })();
 </script>
 </body>
