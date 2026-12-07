@@ -1166,8 +1166,8 @@
           </p>
 
           <div class="grid grid-cols-2 gap-2.5 no-print">
-            <button type="button" id="recSavePredBtn" class="h-12 rounded-xl bg-[#102a2e] text-[#faf6ee] font-extrabold text-sm">📌 오늘 예측 저장</button>
-            <button type="button" id="recToggleFormBtn" class="h-12 rounded-xl bg-[#efe2c6] text-[#1c1917] border border-[#d4c6b0] font-extrabold text-sm">✅ 경험 기록하기</button>
+            <button type="button" id="recSavePredBtn" onclick="recSaveTodayPrediction(currentAnalysis)" class="h-12 rounded-xl bg-[#102a2e] text-[#faf6ee] font-extrabold text-sm">📌 오늘 예측 저장</button>
+            <button type="button" id="recToggleFormBtn" onclick="recToggleForm()" class="h-12 rounded-xl bg-[#efe2c6] text-[#1c1917] border border-[#d4c6b0] font-extrabold text-sm">✅ 경험 기록하기</button>
           </div>
 
           <div id="recFormBody" class="hidden mt-3 p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] space-y-2.5">
@@ -1196,7 +1196,7 @@
                 <input id="recNote" type="text" maxlength="80" placeholder="예: 병원 예약이 잘 풀림" class="mt-1 w-full h-11 px-2 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold" />
               </label>
             </div>
-            <button type="button" id="recSubmitBtn" class="w-full h-11 rounded-xl bg-[#7c2d12] text-white font-extrabold text-sm">기록 저장</button>
+            <button type="button" id="recSubmitBtn" onclick="recAddLog()" class="w-full h-11 rounded-xl bg-[#7c2d12] text-white font-extrabold text-sm">기록 저장</button>
             <p id="recMsg" class="text-xs font-bold text-[#166534]"></p>
           </div>
 
@@ -1205,8 +1205,8 @@
           <div id="recLogList" class="mt-3"></div>
 
           <div class="grid grid-cols-2 gap-2.5 mt-3 no-print">
-            <button type="button" id="recExportBtn" class="h-11 rounded-xl bg-[#efe2c6] text-[#1c1917] border border-[#d4c6b0] font-extrabold text-xs sm:text-sm">⬇️ 기록 내보내기(JSON)</button>
-            <button type="button" id="recClearBtn" class="h-11 rounded-xl bg-red-50 text-[#991b1b] border border-red-200 font-extrabold text-xs sm:text-sm">🗑️ 기록 전체 삭제</button>
+            <button type="button" id="recExportBtn" onclick="recExport()" class="h-11 rounded-xl bg-[#efe2c6] text-[#1c1917] border border-[#d4c6b0] font-extrabold text-xs sm:text-sm">⬇️ 기록 내보내기(JSON)</button>
+            <button type="button" id="recClearBtn" onclick="recClear()" class="h-11 rounded-xl bg-red-50 text-[#991b1b] border border-red-200 font-extrabold text-xs sm:text-sm">🗑️ 기록 전체 삭제</button>
           </div>
         </section>
 
@@ -7374,21 +7374,20 @@
       recMsg('🗑️ 기록을 모두 지웠습니다.');
       renderRecordSection(currentAnalysis);
     }
+    function recToggleForm() {
+      const b = document.getElementById('recFormBody');
+      if (b) b.classList.toggle('hidden');
+    }
+    /* 버튼은 HTML의 onclick으로 직접 연결한다(로드 순서와 무관하게 항상 동작) */
     function recBind() {
       const on = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
       on('recSavePredBtn', () => recSaveTodayPrediction(currentAnalysis));
       on('recSubmitBtn', recAddLog);
       on('recExportBtn', recExport);
       on('recClearBtn', recClear);
-      on('recToggleFormBtn', () => {
-        const b = document.getElementById('recFormBody');
-        if (b) b.classList.toggle('hidden');
-      });
+      on('recToggleFormBtn', () => recToggleForm());
     }
-    if (typeof document !== 'undefined') {
-      if (document.readyState === 'loading' && document.addEventListener) document.addEventListener('DOMContentLoaded', recBind);
-      else recBind();
-    }
+    /* (이중 저장을 막기 위해 자동 바인딩은 쓰지 않는다. 위 onclick이 유일한 연결이다.) */
 
     /* ── 개인 보정 UI ──────────────────────────────────────────────────────── */
     let calYearFilledFor = null;
