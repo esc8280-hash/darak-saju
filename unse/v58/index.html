@@ -3211,9 +3211,9 @@
         const jong = specialTree.jong || null;
         const specialAdopted = (function () {
           if (hwagi && hwagi.grade === '성립') return { type: '화기', name: hwagi.name, el: hwagi.el, grade: hwagi.grade };
-          const jw = specialRows.find(r => r.type.indexOf('전왕') >= 0 && r.grade === '성립');
+          const jw = specialRows.find(r => r.key === 'jeonwang' && r.grade === '성립');
           if (jw) return { type: '전왕', name: jw.name, el: myEl, grade: jw.grade };
-          const yg = specialRows.find(r => r.type.indexOf('양기') >= 0 && r.grade === '성립');
+          const yg = specialRows.find(r => r.key === 'yanggi' && r.grade === '성립');
           if (yg && specialTree.yanggi) {
             const y = specialTree.yanggi;
             const dom = shareOf(y.a) >= shareOf(y.b) ? y.a : y.b;
@@ -6456,7 +6456,7 @@
         why.push('화기 판정 ' + (Math.round(pts * 10) / 10) + '점 → ' + grade);
         return { grade: grade, el: el, name: '화기격(化氣格·' + EN[el] + '化)', pts: pts, pair: pr.label, partner: pr.partner, why: why };
       })();
-      rows.push({ type: '화기(化氣格)', name: hwagi.name, grade: hwagi.grade, why: hwagi.why, el: hwagi.el, pts: hwagi.pts });
+      rows.push({ type: '화기(化氣格)', key: 'hwagi', name: hwagi.name, grade: hwagi.grade, why: hwagi.why, el: hwagi.el, pts: hwagi.pts });
 
       /* ② 종격(從格) — 종아·종재·종관·종살 */
       const jong = (function () {
@@ -6492,7 +6492,7 @@
         why.push('판정 → ' + grade);
         return { key: c.key, el: c.el, name: c.name, pct: pct(c.s), grade: grade, why: why };
       })();
-      rows.push({ type: '종격(從格)', name: jong ? jong.name : '종격 불성립', grade: jong ? jong.grade : '불성립', why: jong ? jong.why : ['압도하는 십성이 38~45%에 이르지 않음'] });
+      rows.push({ type: '종격(從格)', key: 'jong', name: jong ? jong.name : '종격 불성립', grade: jong ? jong.grade : '불성립', why: jong ? jong.why : ['압도하는 십성이 38~45%에 이르지 않음'] });
 
       /* ③ 전왕(專旺) */
       let samName = '';
@@ -6512,7 +6512,7 @@
       const jwStruct = !!samName || myShare >= 0.50 || (myShare >= 0.45 && resShare >= 0.25) || (myShare >= 0.40 && myShare + resShare >= 0.75);
       const jwGrade = (jwStruct && !officerEff && jwPts >= 3) ? '성립' : ((jwStruct && jwPts >= 2) ? '유보' : '불성립');
       jwWhy.push('판정 → ' + jwGrade);
-      rows.push({ type: '전왕(專旺)', name: jeonwangName, grade: jwGrade, why: jwWhy });
+      rows.push({ type: '전왕(專旺)', key: 'jeonwang', name: jeonwangName, grade: jwGrade, why: jwWhy });
 
       /* ④ 양기성상(兩氣成象) — 서로 생하는 두 오행이 66% 이상 */
       let yanggi = null;
@@ -6524,26 +6524,26 @@
         }
       });
       const yanggiName = yanggi ? '양기성상격(兩氣成象格·' + EL_SHORT[yanggi.a] + EL_SHORT[yanggi.b] + ')' : '양기성상격(兩氣成象格)';
-      rows.push({ type: '양기(兩氣成象)', name: yanggiName, grade: yanggi ? '성립' : '불성립',
+      rows.push({ type: '양기(兩氣成象)', key: 'yanggi', name: yanggiName, grade: yanggi ? '성립' : '불성립',
         why: yanggi ? [EL_SHORT[yanggi.a] + ' ' + pct(shareOf(yanggi.a)) + '% + ' + EL_SHORT[yanggi.b] + ' ' + pct(shareOf(yanggi.b)) + '% = ' + pct(yanggi.sum) + '%', '두 오행이 서로 생하는 관계', '관성이 뿌리를 두지 않음', '판정 → 성립'] : ['서로 생하는 두 오행이 66%에 이르지 않거나 관성이 살아 있음'] });
 
       /* ⑤ 월겁격 — 陰干의 帝旺月 */
       const unseong = getUnseong(x.dStem, x.mBranch);
       const monthMainSipX = getSipsung(x.dStem, getBranchMainStem(x.mBranch));
       const isBigeopMonth = (monthMainSipX === '비견' || monthMainSipX === '겁재');
-      rows.push({ type: '월겁(月劫)', name: '월겁격(月劫格)', grade: (unseong === '제왕' && x.dStem % 2 === 1 && isBigeopMonth) ? '성립' : '불성립',
+      rows.push({ type: '월겁(月劫)', key: 'wolgeop', name: '월겁격(月劫格)', grade: (unseong === '제왕' && x.dStem % 2 === 1 && isBigeopMonth) ? '성립' : '불성립',
         why: ['월지 12운성 ' + unseong, x.dStem % 2 === 0 ? '陽干(羊刃 가능)' : '陰干(羊刃 없음)', '월령 본기 십성 ' + monthMainSipX] });
 
       /* ⑥ 朝陽格(참고) */
       const noFire = !stems.some(s => s === 2 || s === 3) && !brs.some(b => b === 5 || b === 6);
       const jaCount = brs.filter(b => b === 0).length;
       const johyangBase = (x.dStem === 7 && x.hStem === 4 && x.hBranch === 0 && noFire);
-      rows.push({ type: '朝陽格(참고)', name: '조양격(朝陽格·참고)', grade: '유보'.repeat(0) + (johyangBase && jaCount >= 2 ? '유보' : (johyangBase ? '유보' : '불성립')),
+      rows.push({ type: '朝陽格(참고)', key: 'johyang', name: '조양격(朝陽格·참고)', grade: '유보'.repeat(0) + (johyangBase && jaCount >= 2 ? '유보' : (johyangBase ? '유보' : '불성립')),
         why: ['일주 ' + STEMS_KOR[x.dStem] + '·시주 ' + (x.hStem >= 0 ? STEMS_KOR[x.hStem] + BRANCHES_KOR[x.hBranch] : '미상'), noFire ? '丙·丁·巳·午 없음' : '火가 있어 朝陽이 아님', '子 ' + jaCount + '자'] });
 
       /* ⑦ 倒沖格(참고) */
       const ohCount = brs.filter(b => b === 6).length;
-      rows.push({ type: '倒沖格(참고)', name: '도충격(倒沖格·참고)', grade: ((x.dStem === 2 || x.dStem === 4) && x.dBranch === 6 && ohCount >= 3 && !hasEl(officerEl)) ? '유보' : '불성립',
+      rows.push({ type: '倒沖格(참고)', key: 'dochung', name: '도충격(倒沖格·참고)', grade: ((x.dStem === 2 || x.dStem === 4) && x.dBranch === 6 && ohCount >= 3 && !hasEl(officerEl)) ? '유보' : '불성립',
         why: ['일지 ' + BRANCHES_KOR[x.dBranch] + ' · 午 ' + ohCount + '자', hasEl(officerEl) ? '관성 있음' : '관성 없음'] });
 
       return { rows: rows, hwagi: hwagi, jong: jong, jeonwang: { name: jeonwangName, grade: jwGrade, why: jwWhy }, yanggi: yanggi };
