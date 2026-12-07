@@ -9,7 +9,7 @@ R = HERE / 'results'
 
 
 def load(name, default=None):
-    p = R / name
+    p = R / (name if name.endswith('.json') else name + '.json')
     if not p.exists():
         return default
     return json.loads(p.read_text(encoding='utf-8'))
