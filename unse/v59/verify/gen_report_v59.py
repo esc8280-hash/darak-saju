@@ -75,7 +75,7 @@ for k, ko in [('strength', '신강·신약'), ('yongsin', '용신'), ('special',
     blind_rows.append(f"<tr><td>{ko}</td><td>{v['match']}/{v['tested']}</td><td><strong>{v['rate']}%</strong></td></tr>")
 
 miss_html = []
-for k, ko in [('strength', '신강·신약'), ('yongsin', '용신'), ('special', '특수격'), ('jihaphwa', '지지 융합화')]:
+for k, ko in [('strength', '신강·신약'), ('yongsin', '용신'), ('special', '특수격'), ('jihaphwa', '지지 육합화')]:
     d = t21.get('detail', {}).get(k)
     if not d or not d.get('misses'): continue
     lis = ''.join(f"<li><code>{m.get('key','')}</code> 원문 {m.get('want')} → 앱 {m.get('got')}</li>" for m in d['misses'][:6])
@@ -180,7 +180,7 @@ html_out = f"""<!DOCTYPE html>
 
 <h2>Ⅳ. 특수격 경계 완충 — 정직한 결과</h2>
 <div class="card">
-  <p>특수격(化氣格·從格·專王)·전왕 판정에서 문턱을 여유 있게 두고, 유보의 화신 반영을 점수 비례(연속 가중)로 바꿨습니다. 같은 300명에서 세력 추정값을 ±4% 흔들어(결정적 사인) 등급·용신이 바뀌는 비율을 쟀습니다(t19).</p>
+  <p>특수격(化氣格·從格·專旺)·전왕 판정에서 문턱을 여유 있게 두고, 유보의 화신 반영을 점수 비례(연속 가중)로 바꿨습니다. 같은 300명에서 세력 추정값을 ±4% 흔들어(결정적 사인) 등급·용신이 바뀌는 비율을 쟀습니다(t19).</p>
   {table([
     row('특수격 등급 전환', f"{t19.get('off',{}).get('gradeFlipPct','—')}%", f"{t19.get('on',{}).get('gradeFlipPct','—')}%", '완충 전/후 — 차이 없음'),
     row('용신 교체율', f"{t19.get('off',{}).get('yongsinFlipPct','—')}%", f"{t19.get('on',{}).get('yongsinFlipPct','—')}%", '완충이 안정성을 높이지 못함'),
