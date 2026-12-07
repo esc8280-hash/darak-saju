@@ -1,0 +1,176 @@
+{
+ "n": 23,
+ "typeMatch": 11,
+ "typeRate": 47.8,
+ "gradeMatch": 9,
+ "gradeRate": 39.1,
+ "negative": {
+  "n": 1,
+  "ok": 0
+ },
+ "positiveN": 22,
+ "rows": [
+  {
+   "pillars": "戊戌 丙辰 乙未 丙戌",
+   "want": "종재격/성립",
+   "app": "종재격(從財格)/유보",
+   "typeOk": true,
+   "gradeOk": false
+  },
+  {
+   "pillars": "壬寅 壬寅 庚寅 戊寅",
+   "want": "종재격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "丙寅 庚寅 壬午 乙巳",
+   "want": "종재격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "辛巳 辛丑 乙酉 乙酉",
+   "want": "종살격/성립",
+   "app": "종살격(從殺格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "丙午 甲午 丙午 甲午",
+   "want": "전왕격/성립",
+   "app": "염상격(炎上格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "丙戌 壬辰 癸巳 甲寅",
+   "want": "종관격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "癸酉 乙丑 丙申 丙申",
+   "want": "종재격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "乙丑 甲申 甲辰 己巳",
+   "want": "화기격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "丙戌 戊戌 癸巳 壬戌",
+   "want": "화기격/성립",
+   "app": "화기격(化氣格·화(火)化)/유보",
+   "typeOk": true,
+   "gradeOk": false
+  },
+  {
+   "pillars": "甲子 丙子 甲申 己巳",
+   "want": "화기격/유보",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "甲寅 辛未 癸亥 戊午",
+   "want": "화기격/불성립",
+   "app": "화기격(化氣格·화(火)化)/유보",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "甲辰 丁卯 壬辰 辛亥",
+   "want": "화기격/성립",
+   "app": "화기격(化氣格·목(木)化)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "癸巳 乙卯 己亥 癸酉",
+   "want": "종살격/유보",
+   "app": "종살격(從殺格)/성립",
+   "typeOk": true,
+   "gradeOk": false
+  },
+  {
+   "pillars": "丁丑 壬寅 丙申 壬辰",
+   "want": "종살격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "丁卯 壬寅 癸卯 丙辰",
+   "want": "종아격/성립",
+   "app": "종아격(從兒格)/유보",
+   "typeOk": true,
+   "gradeOk": false
+  },
+  {
+   "pillars": "丁巳 癸卯 癸卯 丙辰",
+   "want": "종아격/성립",
+   "app": "양기성상격(兩氣成象格·수(水)목(木))/성립",
+   "typeOk": false,
+   "gradeOk": true
+  },
+  {
+   "pillars": "己未 丁丑 丙戌 戊戌",
+   "want": "종아격/성립",
+   "app": "종아격(從兒格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "己未 辛未 丙戌 戊戌",
+   "want": "종아격/성립",
+   "app": "종아격(從兒格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "甲午 丁丑 甲午 丙寅",
+   "want": "종아격/성립",
+   "app": "양기성상격(兩氣成象格·목(木)화(火))/성립",
+   "typeOk": false,
+   "gradeOk": true
+  },
+  {
+   "pillars": "庚子 庚辰 戊申 辛酉",
+   "want": "종아격/성립",
+   "app": "종아격(從兒格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  },
+  {
+   "pillars": "壬寅 辛亥 辛亥 壬辰",
+   "want": "종아격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "壬子 辛亥 辛卯 辛卯",
+   "want": "종아격/성립",
+   "app": "없음/불성립",
+   "typeOk": false,
+   "gradeOk": false
+  },
+  {
+   "pillars": "壬午 癸丑 己丑 戊辰",
+   "want": "전왕격/성립",
+   "app": "가색격(稼穡格)/성립",
+   "typeOk": true,
+   "gradeOk": true
+  }
+ ],
+ "pageErrors": []
+}

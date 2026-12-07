@@ -1,0 +1,1254 @@
+{
+ "t1": {
+  "elem": {
+   "total": 20,
+   "pass": 20,
+   "roundTripPass": 5,
+   "rows": [
+    {
+     "el": "wood",
+     "dir": "생(→)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "생(←)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "극(→)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "극(←)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "생(→)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "생(←)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "극(→)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "극(←)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "생(→)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "생(←)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "극(→)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "극(←)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "생(→)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "생(←)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "극(→)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "극(←)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "생(→)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "생(←)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "극(→)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "극(←)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    }
+   ]
+  },
+  "direction": {
+   "total": 9,
+   "pass": 9,
+   "fails": []
+  },
+  "pageErrors": []
+ },
+ "t3": {
+  "total": 91,
+  "lawOk": 89,
+  "lawBad": 2,
+  "evaluated": 91,
+  "ok": 85,
+  "miss": 6,
+  "byCat": {
+   "正官格": {
+    "n": 1,
+    "ok": 1
+   },
+   "雜氣正官": {
+    "n": 5,
+    "ok": 4
+   },
+   "財格": {
+    "n": 12,
+    "ok": 11
+   },
+   "印格": {
+    "n": 14,
+    "ok": 14
+   },
+   "食神格": {
+    "n": 10,
+    "ok": 10
+   },
+   "偏官格": {
+    "n": 8,
+    "ok": 6
+   },
+   "傷官格": {
+    "n": 10,
+    "ok": 10
+   },
+   "陽刃格": {
+    "n": 5,
+    "ok": 5
+   },
+   "建祿格": {
+    "n": 13,
+    "ok": 12
+   },
+   "雜格": {
+    "n": 2,
+    "ok": 2
+   },
+   "倒沖格": {
+    "n": 2,
+    "ok": 2
+   },
+   "朝陽格": {
+    "n": 1,
+    "ok": 1
+   },
+   "合祿格": {
+    "n": 4,
+    "ok": 3
+   },
+   "井欄格": {
+    "n": 1,
+    "ok": 1
+   },
+   "遙合格": {
+    "n": 2,
+    "ok": 2
+   },
+   "刑合格": {
+    "n": 1,
+    "ok": 1
+   }
+  },
+  "misses": [
+   {
+    "name": "壬戌",
+    "cat": "雜氣正官",
+    "app": "정인격(正印格)",
+    "pillars": "壬戌 丁未 戊申 乙卯",
+    "special": "",
+    "basis": "잡기투출",
+    "strength": 52
+   },
+   {
+    "name": "汪學士命（財用傷以化劫）",
+    "cat": "財格",
+    "app": "편인격(偏印格)",
+    "pillars": "甲子 辛未 辛酉 壬辰",
+    "special": "",
+    "basis": "월지본기미투간",
+    "strength": 61
+   },
+   {
+    "name": "脫脫丞相命（食重透印）",
+    "cat": "偏官格",
+    "app": "식신격(食神格)",
+    "pillars": "壬辰 甲辰 丙戌 戊戌",
+    "special": "종아격(從兒格)",
+    "basis": "잡기투출",
+    "strength": 34
+   },
+   {
+    "name": "何參政命（煞印有情）",
+    "cat": "偏官格",
+    "app": "정인격(正印格)",
+    "pillars": "丙寅 戊戌 壬戌 辛丑",
+    "special": "종살격(從殺格)",
+    "basis": "잡기투출",
+    "strength": 26
+   },
+   {
+    "name": "大貴之命（化劫爲財）",
+    "cat": "建祿格",
+    "app": "식신격(食神格)",
+    "pillars": "己未 己巳 丁未 辛丑",
+    "special": "양기성상격(兩氣成象格·화(火)토(土))",
+    "basis": "천간투출",
+    "strength": 36
+   },
+   {
+    "name": "趙丞相命",
+    "cat": "合祿格",
+    "app": "편관격(偏官格)",
+    "pillars": "己酉 辛未 癸未 庚申",
+    "special": "",
+    "basis": "잡기투출",
+    "strength": 50
+   }
+  ],
+  "lawIssues": [
+   {
+    "name": "李狀元命（印用傷食）",
+    "pillars": "戊戌 乙卯 丙午 乙亥",
+    "law": "오서둔 기대 己 실제 乙"
+   },
+   {
+    "name": "節度使命",
+    "pillars": "乙未 癸卯 癸卯 甲寅",
+    "law": "오호둔 기대 己 실제 癸"
+   }
+  ],
+  "special": {
+   "rows": 637,
+   "adopted": 21,
+   "byType": {
+    "화기격(化氣格·목(木)化)": 2,
+    "양기성상격(兩氣成象格·목(木)화(火))": 1,
+    "양기성상격(兩氣成象格·금(金)수(水))": 3,
+    "염상격(炎上格)": 3,
+    "양기성상격(兩氣成象格·수(水)목(木))": 4,
+    "양기성상격(兩氣成象格·토(土)금(金))": 1,
+    "양기성상격(兩氣成象格·화(火)토(土))": 1,
+    "곡직격(曲直格)": 1,
+    "가색격(稼穡格)": 2,
+    "종혁격(從革格)": 3
+   }
+  },
+  "categories": {
+   "유효 원국": 89,
+   "간지 불성립(오호둔·오서둔 위반)": 2,
+   "원전 전사 오류 의심": 2,
+   "역법 차이": 0,
+   "정보 부족": 0
+  },
+  "lawRejectCase": "오호둔",
+  "rate": 93.4,
+  "pageErrors": []
+ },
+ "t4": {
+  "days": 320,
+  "sameYong": 0,
+  "agree": {
+   "부분 불일치": 204,
+   "일치": 105,
+   "불일치": 11
+  },
+  "causes": {
+   "격국-억부 충돌": 281,
+   "억부-조후 충돌": 281,
+   "용신-희기신 상충": 281,
+   "판정 경계 차": 147
+  },
+  "maxDelta": 3,
+  "blendUsesD": false,
+  "sameYongPct": 0
+ },
+ "t5": {
+  "cm": {
+   "TP": 1,
+   "FP": 1,
+   "FN": 1,
+   "TN": 2,
+   "unknown": 1,
+   "noPred": 0,
+   "total": 9,
+   "legacy": 1,
+   "sameDay": 1,
+   "postHoc": 1,
+   "dedup": 1,
+   "strictPre": 7,
+   "N": 5,
+   "accuracy": 60,
+   "precision": 50,
+   "recall": 50,
+   "specificity": 66.7,
+   "balanced": 58.4,
+   "fpr": 33.3,
+   "ciAcc": [
+    0.23071993220883702,
+    0.8823817688407467
+   ],
+   "ciPrec": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "ciRec": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "judgedPct": 55.6,
+   "noPredPct": 0,
+   "perField": {
+    "all": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 1,
+     "TN": 2,
+     "unknown": 1,
+     "noPred": 0,
+     "total": 9,
+     "legacy": 1,
+     "sameDay": 1,
+     "strictPre": 7
+    }
+   }
+  },
+  "abcd": {
+   "pos": {
+    "n": 2,
+    "good": 1,
+    "warn": 1,
+    "neutral": 0
+   },
+   "neg": {
+    "n": 1,
+    "good": 0,
+    "warn": 1,
+    "neutral": 0
+   },
+   "none": {
+    "n": 2,
+    "good": 1,
+    "warn": 1,
+    "neutral": 0
+   },
+   "mixed": {
+    "n": 0
+   },
+   "meta": {
+    "total": 9,
+    "noPred": 0,
+    "sameDay": 1,
+    "postHoc": 1,
+    "legacy": 1,
+    "dedup": 1,
+    "unknown": 1
+   },
+   "recallPos": 50,
+   "recallNeg": 100,
+   "fpr": 50,
+   "fnrNeg": 0,
+   "accuracy3": 40,
+   "N3": 5,
+   "ciPos": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "ciNeg": [
+    0.20654329147389294,
+    1
+   ],
+   "ciAcc3": [
+    0.11761823115925325,
+    0.769280067791163
+   ],
+   "balancedAB": 75
+  },
+  "checks": {
+   "tp1fp1fn1tn2": true,
+   "unknown1": true,
+   "dedup1": true,
+   "sameDayExcluded": true,
+   "postHocExcluded": true,
+   "legacyExcluded": true,
+   "strictPre7": true,
+   "accuracy60": true,
+   "posSplit": true,
+   "negSplit": true,
+   "noneSplit": true,
+   "balancedAB75": true,
+   "accuracy3_40": true
+  }
+ },
+ "t6": {
+  "signal": {
+   "x0.9": {
+    "flipped": 72,
+    "pct": 10
+   },
+   "x1.1": {
+    "flipped": 32,
+    "pct": 4.4
+   },
+   "x0.8": {
+    "flipped": 112,
+    "pct": 15.6
+   },
+   "x1.2": {
+    "flipped": 40,
+    "pct": 5.6
+   },
+   "x0.7": {
+    "flipped": 131,
+    "pct": 18.2
+   },
+   "x1.3": {
+    "flipped": 47,
+    "pct": 6.5
+   }
+  },
+  "all": {
+   "x0.9": {
+    "flipped": 159,
+    "pct": 22.1
+   },
+   "x1.1": {
+    "flipped": 154,
+    "pct": 21.4
+   },
+   "x0.8": {
+    "flipped": 276,
+    "pct": 38.3
+   },
+   "x1.2": {
+    "flipped": 201,
+    "pct": 27.9
+   },
+   "x0.7": {
+    "flipped": 430,
+    "pct": 59.7
+   },
+   "x1.3": {
+    "flipped": 293,
+    "pct": 40.7
+   }
+  },
+  "boundaryPct": 25.1
+ },
+ "t9": {
+  "frozenCalendar": [
+   "getMonthPillarForDate",
+   "getDayPillar",
+   "getSolarTermInfo",
+   "lunarToSolarDate",
+   "solarToLunarDate",
+   "getSolarOffsetFor",
+   "getDstInfo"
+  ],
+  "calendarCalls": 0,
+  "l2EvaluationsWithoutCalendar": 205,
+  "failed": 0,
+  "layer3RecomputesNatal": 0,
+  "layer3Calls": 0,
+  "pass": true
+ },
+ "t10": {
+  "charts": 30,
+  "days": 720,
+  "sec": 1.7,
+  "rows": [
+   {
+    "model": "A",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.67,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 20.4,
+    "maxAbsDelta": 2,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "2": 5,
+     "0.8": 36,
+     "1.5": 122,
+     "-1.5": 97,
+     "-0.7": 41,
+     "-2": 1
+    },
+    "pass": true,
+    "stability": 25.8
+   },
+   {
+    "model": "A",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.68,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 20.7,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "0.8": 36,
+     "1.5": 122,
+     "-1.5": 97,
+     "-0.7": 41,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.1
+   },
+   {
+    "model": "A",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.68,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 20.7,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "0.8": 36,
+     "1.5": 122,
+     "-1.5": 97,
+     "-0.7": 41,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.1
+   },
+   {
+    "model": "A",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.68,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 20.7,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "0.8": 36,
+     "1.5": 122,
+     "-1.5": 97,
+     "-0.7": 41,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.1
+   },
+   {
+    "model": "D",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.5,
+    "downPct": 20,
+    "dist": {
+     "0": 407,
+     "1.5": 169,
+     "-1.5": 144
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "D",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.5,
+    "downPct": 20,
+    "dist": {
+     "0": 407,
+     "1.5": 169,
+     "-1.5": 144
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "D",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.5,
+    "downPct": 20,
+    "dist": {
+     "0": 407,
+     "1.5": 169,
+     "-1.5": 144
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "D",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.5,
+    "downPct": 20,
+    "dist": {
+     "0": 407,
+     "1.5": 169,
+     "-1.5": 144
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "E",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.72,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 21,
+    "maxAbsDelta": 2,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "2": 5,
+     "1.5": 158,
+     "-1.5": 138,
+     "-2": 1
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "F",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.3,
+    "downPct": 20.1,
+    "dist": {
+     "0": 407,
+     "1.5": 168,
+     "-1.5": 145
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "F",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.3,
+    "downPct": 20.1,
+    "dist": {
+     "0": 407,
+     "1.5": 168,
+     "-1.5": 145
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "F",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.3,
+    "downPct": 20.1,
+    "dist": {
+     "0": 407,
+     "1.5": 168,
+     "-1.5": 145
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "F",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 43.3,
+    "boundaryPct": 21,
+    "maxAbsDelta": 1.5,
+    "upPct": 23.3,
+    "downPct": 20.1,
+    "dist": {
+     "0": 407,
+     "1.5": 168,
+     "-1.5": 145
+    },
+    "pass": true,
+    "stability": 26.4
+   },
+   {
+    "model": "E",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "1.5": 158,
+     "-1.5": 138,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.7
+   },
+   {
+    "model": "E",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "1.5": 158,
+     "-1.5": 138,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.7
+   },
+   {
+    "model": "E",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.73,
+    "changedPct": 2.6,
+    "scoreChangedPct": 41.8,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 3,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "3": 5,
+     "1.5": 158,
+     "-1.5": 138,
+     "-3": 1
+    },
+    "pass": true,
+    "stability": 26.7
+   },
+   {
+    "model": "B",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.69,
+    "changedPct": 1.8,
+    "scoreChangedPct": 35.1,
+    "boundaryPct": 21.1,
+    "maxAbsDelta": 1.5,
+    "upPct": 19.3,
+    "downPct": 16,
+    "dist": {
+     "0": 466,
+     "1.5": 139,
+     "-1.5": 115
+    },
+    "pass": false,
+    "stability": 27.3
+   },
+   {
+    "model": "B",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.69,
+    "changedPct": 1.8,
+    "scoreChangedPct": 35.1,
+    "boundaryPct": 21.1,
+    "maxAbsDelta": 1.5,
+    "upPct": 19.3,
+    "downPct": 16,
+    "dist": {
+     "0": 466,
+     "1.5": 139,
+     "-1.5": 115
+    },
+    "pass": false,
+    "stability": 27.3
+   },
+   {
+    "model": "B",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.69,
+    "changedPct": 1.8,
+    "scoreChangedPct": 35.1,
+    "boundaryPct": 21.1,
+    "maxAbsDelta": 1.5,
+    "upPct": 19.3,
+    "downPct": 16,
+    "dist": {
+     "0": 466,
+     "1.5": 139,
+     "-1.5": 115
+    },
+    "pass": false,
+    "stability": 27.3
+   },
+   {
+    "model": "B",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.69,
+    "changedPct": 1.8,
+    "scoreChangedPct": 35.1,
+    "boundaryPct": 21.1,
+    "maxAbsDelta": 1.5,
+    "upPct": 19.3,
+    "downPct": 16,
+    "dist": {
+     "0": 466,
+     "1.5": 139,
+     "-1.5": 115
+    },
+    "pass": false,
+    "stability": 27.3
+   },
+   {
+    "model": "G",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.5,
+    "changedPct": 1.1,
+    "scoreChangedPct": 33.6,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 1,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "1": 5,
+     "0.7": 129,
+     "-0.7": 108,
+     "-0.3": 30,
+     "0.3": 29,
+     "-1": 1
+    },
+    "pass": false,
+    "stability": 28.2
+   },
+   {
+    "model": "G",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.5,
+    "changedPct": 1.1,
+    "scoreChangedPct": 33.6,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 1,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "1": 5,
+     "0.7": 129,
+     "-0.7": 108,
+     "-0.3": 30,
+     "0.3": 29,
+     "-1": 1
+    },
+    "pass": false,
+    "stability": 28.2
+   },
+   {
+    "model": "G",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.5,
+    "changedPct": 1.1,
+    "scoreChangedPct": 33.6,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 1,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "1": 5,
+     "0.7": 129,
+     "-0.7": 108,
+     "-0.3": 30,
+     "0.3": 29,
+     "-1": 1
+    },
+    "pass": false,
+    "stability": 28.2
+   },
+   {
+    "model": "G",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.5,
+    "changedPct": 1.1,
+    "scoreChangedPct": 33.6,
+    "boundaryPct": 21.3,
+    "maxAbsDelta": 1,
+    "upPct": 22.6,
+    "downPct": 19.3,
+    "dist": {
+     "0": 418,
+     "1": 5,
+     "0.7": 129,
+     "-0.7": 108,
+     "-0.3": 30,
+     "0.3": 29,
+     "-1": 1
+    },
+    "pass": false,
+    "stability": 28.2
+   },
+   {
+    "model": "C",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.46,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 22.4,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 30.4
+   },
+   {
+    "model": "C",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.46,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 22.4,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 30.4
+   },
+   {
+    "model": "C",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.46,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 22.4,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 30.4
+   },
+   {
+    "model": "C",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.46,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 22.4,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 30.4
+   }
+  ],
+  "best": {
+   "model": "A",
+   "cap": 2,
+   "n": 720,
+   "meanScore": 49.67,
+   "changedPct": 2.6,
+   "scoreChangedPct": 41.8,
+   "boundaryPct": 20.4,
+   "maxAbsDelta": 2,
+   "upPct": 22.6,
+   "downPct": 19.3,
+   "dist": {
+    "0": 418,
+    "2": 5,
+    "0.8": 36,
+    "1.5": 122,
+    "-1.5": 97,
+    "-0.7": 41,
+    "-2": 1
+   },
+   "pass": true,
+   "stability": 25.8
+  },
+  "adopted": {
+   "model": "E",
+   "cap": 4,
+   "chosenBy": "개발 표본 실험(results/t10.json) — 35개 조합 중 판정 전환·경계일 안정성 최소"
+  }
+ },
+ "t12": {
+  "clicked": {
+   "today": true,
+   "next": true,
+   "nextAgain": true,
+   "week": true,
+   "month": true,
+   "specific": true
+  },
+  "errors": [],
+  "days": 25,
+  "posthoc": 10,
+  "firstAllImmutable": true,
+  "tomorrowFirstExists": true,
+  "specificExists": true,
+  "tomorrowStable": true,
+  "msg": "📅 1일 예측 저장 — 최초 원본 0일 · 이미 예측 있음(사후 보관) 1일. 최초 예측은 덮어쓰지 않습니다."
+ },
+ "t14": {
+  "total": 241,
+  "unique": 241,
+  "badPillars": 0,
+  "noSource": 0,
+  "privateHits": 0,
+  "samples": [
+   {
+    "chars": "庚申庚辰戊辰戊午",
+    "matches": [
+     {
+      "id": "JP084",
+      "score": 72,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "오행 분포가 닮음(81%)"
+      ]
+     },
+     {
+      "id": "DT022",
+      "score": 54,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(71%)"
+      ]
+     },
+     {
+      "id": "JP056",
+      "score": 41,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "격국 계열이 같음(傷官格)",
+       "오행 분포가 닮음(75%)"
+      ]
+     }
+    ]
+   },
+   {
+    "chars": "甲子戊辰庚申壬午",
+    "matches": [
+     {
+      "id": "DT029",
+      "score": 55,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(76%)"
+      ]
+     },
+     {
+      "id": "DT121",
+      "score": 54,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(72%)"
+      ]
+     },
+     {
+      "id": "JP088",
+      "score": 53,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(67%)"
+      ]
+     }
+    ]
+   },
+   {
+    "chars": "癸酉甲子癸亥辛酉",
+    "matches": [
+     {
+      "id": "DT050",
+      "score": 70,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "오행 분포가 닮음(70%)"
+      ]
+     },
+     {
+      "id": "JP066",
+      "score": 58,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "격국 계열이 같음(建祿格)",
+       "오행 분포가 닮음(78%)"
+      ]
+     },
+     {
+      "id": "JP072",
+      "score": 56,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "격국 계열이 같음(建祿格)",
+       "오행 분포가 닮음(68%)"
+      ]
+     }
+    ]
+   }
+  ],
+  "deterministic": true
+ },
+ "_pageErrors": []
+}
