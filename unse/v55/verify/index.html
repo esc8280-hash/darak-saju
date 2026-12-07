@@ -62,7 +62,7 @@
     <tbody>
       <tr><td>1</td><td>오행 생극 4방향 상수 분리</td><td><code>ELEM_GENERATES / ELEM_GENERATED_BY / ELEM_CONTROLS / ELEM_CONTROLLED_BY</code>로 나눔</td><td class="ok">통과</td></tr>
       <tr><td>2</td><td>상신·희신·기신 방향 오류</td><td>상신=용신을 <b>생하는</b> 오행, 기신=용신을 <b>극하는</b> 오행. 식상 오행이 재성으로 나오던 <code>sipsungElOf</code>도 수정</td><td class="ok">20/20 + 회귀 9/9</td></tr>
-      <tr><td>3</td><td>단일 감정 엔진(SSOT)</td><td>총운·대운·년운·월운·일운·4대 분야·달력·개인 보정·기록·공유·인쇄가 모두 <code>evaluateDayFortune()</code> 하나를 거침</td><td class="ok">화면 렌더 시 엔진 호출 36회 · 구형 함수 0회</td></tr>
+      <tr><td>3</td><td>단일 감정 엔진(SSOT)</td><td>총운·대운·년운·월운·일운·4대 분야·달력·개인 보정·기록·공유·인쇄가 모두 <code>evaluateDayFortune()</code> 하나를 거침</td><td class="ok">화면 렌더 시 엔진 호출 37회 · 구형 함수 0회</td></tr>
       <tr><td>4</td><td>v53=v54 총합 동일 결함</td><td>모델 조건층 결합(E안, 최대 ±8점). D는 메타 판단이라 별도 가점 없음</td><td class="ok">217,092 → 218,152</td></tr>
       <tr><td>5</td><td>간지 8글자(Path B)</td><td>여덟 글자 → 성립 날짜 역산 → 원국. 시두법 불일치는 거부. 대운수는 '미확정' 표시</td><td class="ok">91기 중 73기 복원</td></tr>
       <tr><td>6</td><td>고전 명조 91건 평가</td><td>전 91기 도전, 18기는 사유를 적고 미복원</td><td class="ok">18기 사유 기록</td></tr>
@@ -90,7 +90,7 @@
       <tr><td>2</td><td>왕복 시험(생→생←)</td><td class="ok">5/5</td><td>x가 생하는 y를 되돌리면 x</td></tr>
       <tr><td>3</td><td>십성 오행 산출</td><td class="ok">5/5</td><td>식신→화, 재→토, 관→금, 인→수</td></tr>
       <tr><td>4</td><td>상신·기신 방향</td><td class="ok">2/2</td><td>木 용신 → 상신 水, 기신 金</td></tr>
-      <tr><td>5</td><td>화면 전체가 단일 엔진 사용</td><td class="ok">통과</td><td>렌더 중 엔진 36회 · 구형 0회</td></tr>
+      <tr><td>5</td><td>화면 전체가 단일 엔진 사용</td><td class="ok">통과</td><td>렌더 중 엔진 37회 · 구형 0회</td></tr>
       <tr><td>6</td><td>같은 날짜 두 번 계산 = 같은 값</td><td class="ok">통과</td><td>결정성 시험</td></tr>
       <tr><td>7</td><td>모델 보정 상·하한 ±8점</td><td class="ok">통과</td><td>320일 최대 |Δ| 3점</td></tr>
       <tr><td>8</td><td>D 모델 중복 계산 금지</td><td class="ok">통과</td><td>결합식에 D 항 없음</td></tr>
