@@ -1,0 +1,52 @@
+{
+ "t2": {
+  "hasL1": true,
+  "hasL2": true,
+  "l2Gyeok": "정관격(正官格)",
+  "legacyGyeok": "정관격(정관格)",
+  "statusObj": true,
+  "rendered": true,
+  "callsDuringRender": 37,
+  "legacyCallsDuringRender": 0,
+  "l2RecalcDuringRender": 0,
+  "deterministic": true,
+  "engineAttached": true,
+  "blendModel": "E",
+  "blendCap": 4,
+  "deltaBounded": true,
+  "todayScore": 19,
+  "baseScore": 17,
+  "delta": 1.5
+ },
+ "t7": {
+  "count": 70000,
+  "cls": {
+   "ok": 69300,
+   "intendedBlock": 700,
+   "wrongBlock": 0,
+   "calendarError": 0,
+   "engineError": 0,
+   "uiError": 0,
+   "layerError": 0,
+   "other": 0
+  },
+  "sec": 83.7,
+  "samples": {
+   "intendedBlock": [],
+   "wrongBlock": [],
+   "calendarError": [],
+   "engineError": [],
+   "uiError": [],
+   "layerError": []
+  },
+  "pageErrors": []
+ },
+ "t8": {
+  "render": 200,
+  "uiError": 0,
+  "samples": [],
+  "layerPanelFilled": 200,
+  "pageErrors": []
+ },
+ "_pageErrors": []
+}

@@ -1,0 +1,54 @@
+{
+ "n": 1200,
+ "judged": 1200,
+ "modes": {
+  "신강": 311,
+  "중화": 289,
+  "신약": 521,
+  "극신강": 9,
+  "전왕": 44,
+  "종격": 7,
+  "극신약": 19
+ },
+ "issues": [],
+ "issueCount": 0,
+ "deterministic": true,
+ "examples": [
+  {
+   "chars": "己子壬亥乙卯壬巳",
+   "mode": "신강",
+   "B": "earth",
+   "D": "earth",
+   "steps": 4
+  },
+  {
+   "chars": "戊子壬辰辛丑丁戌",
+   "mode": "중화",
+   "B": "water",
+   "D": "water",
+   "steps": 3
+  },
+  {
+   "chars": "癸午癸丑辛未己丑",
+   "mode": "신강",
+   "B": "fire",
+   "D": "fire",
+   "steps": 4
+  },
+  {
+   "chars": "己辰丁戌丙申丁巳",
+   "mode": "신약",
+   "B": "fire",
+   "D": "fire",
+   "steps": 5
+  },
+  {
+   "chars": "己戌戊寅庚辰甲午",
+   "mode": "중화",
+   "B": "wood",
+   "D": "wood",
+   "steps": 3
+  }
+ ],
+ "pageErrors": []
+}
