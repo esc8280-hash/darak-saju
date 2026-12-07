@@ -1,0 +1,23 @@
+{
+ "rendered": true,
+ "callsDuringRender": 36,
+ "legacyCallsDuringRender": 0,
+ "deterministic": true,
+ "engineAttached": true,
+ "uiCallsLegacy": false,
+ "deltaBounded": true,
+ "paths": {
+  "total": true,
+  "calendar": true,
+  "record": true,
+  "share": true,
+  "print": true
+ },
+ "todayScore": 12,
+ "baseScore": 10,
+ "delta": 1.5,
+ "rules": [
+  "일진이 격을 살림(+5) → +1.5",
+  "D(조건부 메타)는 A·B·C 통합 판단 — 별도 가점 없음"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "generatedAt": "2026-12-07",
+ "files": [
+  {
+   "label": "v49(운영)",
+   "path": "/unse/",
+   "file": "unse/index.html",
+   "md5": "98893dcc2ef5b59999775e253d90e9aa",
+   "bytes": 728662,
+   "gitHeadMd5": "98893dcc2ef5b59999775e253d90e9aa",
+   "unchangedVsGitHead": true
+  },
+  {
+   "label": "v50(beta)",
+   "path": "/unse/beta/",
+   "file": "unse/beta/index.html",
+   "md5": "5db71cfa21c8da71be12d966f9ed1745",
+   "bytes": 750289,
+   "gitHeadMd5": "5db71cfa21c8da71be12d966f9ed1745",
+   "unchangedVsGitHead": true
+  },
+  {
+   "label": "v51",
+   "path": "/unse/v51/",
+   "file": "unse/v51/index.html",
+   "md5": "483685a41549d4c25988415ac314b206",
+   "bytes": 770333,
+   "gitHeadMd5": "483685a41549d4c25988415ac314b206",
+   "unchangedVsGitHead": true
+  },
+  {
+   "label": "v52",
+   "path": "/unse/v52/",
+   "file": "unse/v52/index.html",
+   "md5": "be29a6d8f100cb6959b6425eb4e915e1",
+   "bytes": 810535,
+   "gitHeadMd5": "be29a6d8f100cb6959b6425eb4e915e1",
+   "unchangedVsGitHead": true
+  },
+  {
+   "label": "v53",
+   "path": "/unse/v53/",
+   "file": "unse/v53/index.html",
+   "md5": "ed1e3fb7700551bbcc20b82c27838f77",
+   "bytes": 838973,
+   "gitHeadMd5": "ed1e3fb7700551bbcc20b82c27838f77",
+   "unchangedVsGitHead": true
+  },
+  {
+   "label": "v54",
+   "path": "/unse/v54/",
+   "file": "unse/v54/index.html",
+   "md5": "df022698df9b73ba0ebe72e1f4e34fa4",
+   "bytes": 879629,
+   "gitHeadMd5": "df022698df9b73ba0ebe72e1f4e34fa4",
+   "unchangedVsGitHead": true
+  }
+ ],
+ "v55Md5": "62c723e16dcc6d2478cf3b0fca3def01",
+ "v55Bytes": 915696,
+ "note": "v49~v54는 이전 판 그대로이며 git HEAD와 MD5가 같습니다. v55는 새 경로에만 있습니다."
+}

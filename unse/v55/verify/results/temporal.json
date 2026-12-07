@@ -1,0 +1,186 @@
+{
+ "protocol": "대상 연도 T 이전 사건만 학습(시간순 절단) · 사건 2건 미만은 검증 불가",
+ "models": {
+  "none": "원국 기본 위험연도",
+  "v53": "v53 보정",
+  "v54": "v54 보정(오늘 기준 최근가중)",
+  "v55": "v55 보정(기준연도=대상연도, 미래정보 차단)"
+ },
+ "people": [
+  {
+   "id": "3f64db",
+   "n": 10,
+   "unverifiable": [
+    1958,
+    1972
+   ],
+   "note": "사건이 2건 미만이라 시간순 검증을 할 수 없는 해: 1958, 1972",
+   "models": {
+    "none": {
+     "hit": 1,
+     "tested": 8,
+     "rate": 12.5
+    },
+    "v53": {
+     "hit": 2,
+     "tested": 8,
+     "rate": 25
+    },
+    "v54": {
+     "hit": 2,
+     "tested": 8,
+     "rate": 25
+    },
+    "v55": {
+     "hit": 2,
+     "tested": 8,
+     "rate": 25
+    }
+   }
+  },
+  {
+   "id": "9d4623",
+   "n": 1,
+   "unverifiable": [
+    2024
+   ],
+   "note": "사건이 2건 미만이라 시간순 검증을 할 수 없는 해: 2024",
+   "models": {
+    "none": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v53": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v54": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v55": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    }
+   }
+  },
+  {
+   "id": "6d4ee9",
+   "n": 1,
+   "unverifiable": [
+    2025
+   ],
+   "note": "사건이 2건 미만이라 시간순 검증을 할 수 없는 해: 2025",
+   "models": {
+    "none": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v53": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v54": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v55": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    }
+   }
+  },
+  {
+   "id": "910796",
+   "n": 1,
+   "unverifiable": [
+    2025
+   ],
+   "note": "사건이 2건 미만이라 시간순 검증을 할 수 없는 해: 2025",
+   "models": {
+    "none": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v53": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v54": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v55": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    }
+   }
+  },
+  {
+   "id": "4d9a07",
+   "n": 1,
+   "unverifiable": [
+    1983
+   ],
+   "note": "사건이 2건 미만이라 시간순 검증을 할 수 없는 해: 1983",
+   "models": {
+    "none": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v53": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v54": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    },
+    "v55": {
+     "hit": 0,
+     "tested": 0,
+     "rate": null
+    }
+   }
+  }
+ ],
+ "aggregate": {
+  "none": {
+   "hit": 1,
+   "tested": 8,
+   "rate": 12.5
+  },
+  "v53": {
+   "hit": 2,
+   "tested": 8,
+   "rate": 25.0
+  },
+  "v54": {
+   "hit": 2,
+   "tested": 8,
+   "rate": 25.0
+  },
+  "v55": {
+   "hit": 2,
+   "tested": 8,
+   "rate": 25.0
+  }
+ },
+ "note": "표본이 4명·사건 10여 건뿐이라 우연과 구분되지 않습니다. 이 결과로 보정 기능의 우수성을 주장하지 않습니다.",
+ "pageErrors": []
+}

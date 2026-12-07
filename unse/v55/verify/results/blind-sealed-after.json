@@ -1,0 +1,77 @@
+{
+ "source": "《滴天髓闡微》通神論 十二·八格 (第009篇), 웹 원문 https://yuanhai.org/shuji/ditiansui-chanwei/009-ba-ge/",
+ "sealed": 6,
+ "tested": 6,
+ "hit": 2,
+ "rate": 33.3,
+ "overlapWithDevSet": [],
+ "rows": [
+  {
+   "name": "庚辰 癸未 乙未 癸未 (八格篇 例1)",
+   "cat": "正官格",
+   "app": "편재격(편재格)",
+   "ok": false,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 48,
+   "note": "월령 본기 기준 격"
+  },
+  {
+   "name": "己丑 壬申 丁未 丙午 (八格篇 例2)",
+   "cat": "正官格",
+   "app": "정재격(정재格)",
+   "ok": false,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 35,
+   "note": "월령 본기 기준 격"
+  },
+  {
+   "name": "癸未 乙卯 丙午 辛卯 (八格篇 例3)",
+   "cat": "正官格",
+   "app": "정인격(정인格)",
+   "ok": false,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 69,
+   "note": "월령 본기 기준 격"
+  },
+  {
+   "name": "辛卯 丙申 癸卯 壬戌 (八格篇 例4)",
+   "cat": "印格",
+   "app": "정인격(정인格)",
+   "ok": true,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 51,
+   "note": "월령 본기 기준 격"
+  },
+  {
+   "name": "辛卯 丙申 癸卯 甲寅 (八格篇 例5)",
+   "cat": "印格",
+   "app": "정인격(정인格)",
+   "ok": true,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 39,
+   "note": "월령 본기 기준 격"
+  },
+  {
+   "name": "己巳 庚午 丙午 甲午 (八格篇 例6)",
+   "cat": "傷官格",
+   "app": "양인격(羊刃格)",
+   "ok": false,
+   "special": "",
+   "gyeokPos": "정기",
+   "strength": 63,
+   "note": "월령 본기 기준 격"
+  }
+ ],
+ "caveats": [
+  "6기뿐이라 통계적 결론을 낼 수 없다.",
+  "웹 원문에서 옮겨 적어 인쇄본 판본·권·쪽수는 확인하지 못했다(원문 URL만 확인).",
+  "원전이 用神 기준으로 격을 부른 경우(예: 己巳庚午丙午甲午를 傷官生財格)와 월령 본기 기준(양인격)이 달라 불일치가 생긴다 — 이는 엔진 오류가 아니라 명명 기준 차이다.",
+  "이 결과를 본 뒤 규칙을 고치지 않았다(봉인 1회 평가)."
+ ],
+ "pageErrors": []
+}

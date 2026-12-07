@@ -1,0 +1,55 @@
+{
+ "signal": {
+  "x0.9": {
+   "flipped": 10,
+   "pct": 1.4
+  },
+  "x1.1": {
+   "flipped": 9,
+   "pct": 1.3
+  },
+  "x0.8": {
+   "flipped": 26,
+   "pct": 3.6
+  },
+  "x1.2": {
+   "flipped": 27,
+   "pct": 3.8
+  },
+  "x0.7": {
+   "flipped": 60,
+   "pct": 8.3
+  },
+  "x1.3": {
+   "flipped": 41,
+   "pct": 5.7
+  }
+ },
+ "all": {
+  "x0.9": {
+   "flipped": 155,
+   "pct": 21.5
+  },
+  "x1.1": {
+   "flipped": 109,
+   "pct": 15.1
+  },
+  "x0.8": {
+   "flipped": 330,
+   "pct": 45.8
+  },
+  "x1.2": {
+   "flipped": 173,
+   "pct": 24
+  },
+  "x0.7": {
+   "flipped": 476,
+   "pct": 66.1
+  },
+  "x1.3": {
+   "flipped": 218,
+   "pct": 30.3
+  }
+ },
+ "boundaryPct": 13.2
+}

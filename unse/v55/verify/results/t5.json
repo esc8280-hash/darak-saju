@@ -1,0 +1,63 @@
+{
+ "cm": {
+  "TP": 1,
+  "FP": 1,
+  "FN": 1,
+  "TN": 1,
+  "unknown": 1,
+  "noPred": 0,
+  "total": 8,
+  "legacy": 1,
+  "sameDay": 1,
+  "postHoc": 1,
+  "dedup": 1,
+  "strictPre": 6,
+  "N": 4,
+  "accuracy": 50,
+  "precision": 50,
+  "recall": 50,
+  "specificity": 50,
+  "balanced": 50,
+  "fpr": 50,
+  "ciAcc": [
+   0.15003570882017145,
+   0.8499642911798285
+  ],
+  "ciPrec": [
+   0.09452865480086611,
+   0.905471345199134
+  ],
+  "ciRec": [
+   0.09452865480086611,
+   0.905471345199134
+  ],
+  "judgedPct": 50,
+  "noPredPct": 0,
+  "perField": {
+   "contract": {
+    "TP": 1,
+    "FP": 1,
+    "FN": 1,
+    "TN": 1,
+    "unknown": 1,
+    "noPred": 0,
+    "total": 8,
+    "legacy": 1,
+    "sameDay": 1,
+    "strictPre": 6
+   }
+  }
+ },
+ "checks": {
+  "tp1fp1fn1tn1": true,
+  "unknown1": true,
+  "dedup1": true,
+  "sameDayExcluded": true,
+  "postHocExcluded": true,
+  "legacyExcluded": true,
+  "strictPreCounted": true,
+  "accuracy50": true,
+  "balanced50": true
+ },
+ "circularRemoved": true
+}

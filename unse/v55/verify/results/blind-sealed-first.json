@@ -1,0 +1,41 @@
+{
+ "source": "《滴天髓闡微》通神論 十二·八格 (第009篇), 웹 원문 https://yuanhai.org/shuji/ditiansui-chanwei/009-ba-ge/",
+ "sealed": 6,
+ "tested": 6,
+ "hit": 2,
+ "rate": 33.3,
+ "overlapWithDevSet": [],
+ "rows": [
+  {
+   "cat": "正官格",
+   "app": "편재격",
+   "ok": false
+  },
+  {
+   "cat": "正官格",
+   "app": "정재격",
+   "ok": false
+  },
+  {
+   "cat": "正官格",
+   "app": "정인격",
+   "ok": false
+  },
+  {
+   "cat": "印格",
+   "app": "정인격",
+   "ok": true
+  },
+  {
+   "cat": "印格",
+   "app": "정인격",
+   "ok": true
+  },
+  {
+   "cat": "傷官格",
+   "app": "도충격(倒沖格)",
+   "ok": false
+  }
+ ],
+ "note": "규칙 확정 후 1회 실시한 봉인 결과. 이 결과를 본 뒤 외격(朝陽·倒沖) 채택 규칙을 고쳤다(재평가는 blind-sealed-after.json, 더 이상 블라인드 아님)."
+}

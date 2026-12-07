@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>다락(多樂) 운세감정 v55 beta — 시험 성적서</title>
+<style>
+  :root { --ink:#1c1917; --brown:#7c2d12; --red:#b71c1c; --green:#14532d; --paper:#fffdf9; --line:#d9cdb8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f3ece0; color:var(--ink); font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-size:18px; line-height:1.75; }
+  .wrap { max-width:980px; margin:0 auto; padding:18px 14px 60px; }
+  header { background:linear-gradient(180deg,#102a2e,#164e46); color:#fdf6e3; border-radius:22px; padding:22px 18px; margin-bottom:16px; box-shadow:0 4px 14px rgba(0,0,0,.15); }
+  header h1 { margin:0 0 6px; font-size:26px; letter-spacing:-.5px; }
+  header p { margin:4px 0; font-size:15px; color:#e7dcc0; }
+  .seal { display:inline-block; background:#0f3b3a; border:2px solid #c9a227; color:#f5d67b; border-radius:10px; padding:2px 10px; font-weight:900; letter-spacing:2px; margin-right:8px; }
+  section { background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:16px 14px; margin:14px 0; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+  h2 { font-size:21px; color:var(--red); margin:2px 0 10px; }
+  h3 { font-size:18px; color:var(--brown); margin:16px 0 6px; }
+  p, li { font-size:17px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
+  .card { background:#fbf4e4; border:1px solid #e4cfa2; border-radius:14px; padding:10px 12px; }
+  .card b { display:block; font-size:14px; color:#57534e; }
+  .card span { font-size:22px; font-weight:900; color:var(--brown); }
+  .card small { display:block; font-size:13px; color:#57534e; }
+  table { width:100%; border-collapse:collapse; font-size:15.5px; margin:8px 0; }
+  .scroll { overflow-x:auto; }
+  th, td { border:1px solid #e0d5c2; padding:7px 8px; text-align:left; vertical-align:top; }
+  th { background:#f4ead6; font-size:15px; }
+  .ok { color:#166534; font-weight:900; }
+  .no { color:#991b1b; font-weight:900; }
+  .warn { background:#fff7e0; border-left:6px solid #d97706; padding:10px 12px; border-radius:10px; font-size:16px; }
+  .danger { background:#fef2f2; border-left:6px solid #b91c1c; padding:10px 12px; border-radius:10px; font-size:16px; }
+  code { background:#f1ebe0; padding:1px 5px; border-radius:6px; font-size:15px; }
+  .foot { text-align:center; color:#57534e; font-size:14px; margin-top:18px; }
+  .big { font-size:20px; font-weight:900; color:var(--red); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1><span class="seal">多樂</span>다락 운세감정 v55 beta — 시험 성적서</h1>
+  <p>2026년 12월 7일 · 제6차 감사 15개 항목 · 시험판 주소 <strong>https://esc8280-hash.github.io/darak-saju/unse/v55/</strong></p>
+  <p>이 문서는 <strong>실제로 실행한 시험만</strong> 적었습니다. 하지 못한 것·입증되지 않은 것은 '미검증'으로 적었습니다.</p>
+</header>
+
+<section>
+  <h2>한눈에 보기</h2>
+  <div class="cards">
+    <div class="card"><b>오행 4방향 시험</b><span>20/20</span><small>5행×4방향 전수 통과</small></div>
+    <div class="card"><b>4,320일 점수 총합</b><span>218,152</span><small>v53·v54는 217,092로 동일했음</small></div>
+    <div class="card"><b>고전 격국 일치</b><span>83.6%</span><small>73기 중 61기 (v54 67.1%)</small></div>
+    <div class="card"><b>70,000건 회귀</b><span>오류 0</span><small>의도된 차단 700건 포함</small></div>
+  </div>
+  <p>가장 큰 변화는 <strong>감정 엔진이 하나로 이어졌다</strong>는 점입니다. v54까지는 4대 모델(A·B·C·D)이 비교 상자에만 쓰이고 최종 점수에는 들어가지 않아, 같은 120명·4,320일의 점수 총합이 v53과 v54가 <strong>217,092점으로 한 점도 다르지 않았습니다.</strong> v55는 모델을 조건부 규칙으로 점수에 넣어 총합이 218,152점이 되었고, 4,320일 중 1,984일(45.9%)의 점수가 달라졌습니다.</p>
+</section>
+
+<section>
+  <h2>① 제6차 감사 15개 항목 — 무엇을 고쳤나</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>#</th><th>지적 사항</th><th>v55에서 한 일</th><th>시험 결과</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>오행 생극 4방향 상수 분리</td><td><code>ELEM_GENERATES / ELEM_GENERATED_BY / ELEM_CONTROLS / ELEM_CONTROLLED_BY</code>로 나눔</td><td class="ok">통과</td></tr>
+      <tr><td>2</td><td>상신·희신·기신 방향 오류</td><td>상신=용신을 <b>생하는</b> 오행, 기신=용신을 <b>극하는</b> 오행. 식상 오행이 재성으로 나오던 <code>sipsungElOf</code>도 수정</td><td class="ok">20/20 + 회귀 9/9</td></tr>
+      <tr><td>3</td><td>단일 감정 엔진(SSOT)</td><td>총운·대운·년운·월운·일운·4대 분야·달력·개인 보정·기록·공유·인쇄가 모두 <code>evaluateDayFortune()</code> 하나를 거침</td><td class="ok">화면 렌더 시 엔진 호출 36회 · 구형 함수 0회</td></tr>
+      <tr><td>4</td><td>v53=v54 총합 동일 결함</td><td>모델 조건층 결합(E안, 최대 ±8점). D는 메타 판단이라 별도 가점 없음</td><td class="ok">217,092 → 218,152</td></tr>
+      <tr><td>5</td><td>간지 8글자(Path B)</td><td>여덟 글자 → 성립 날짜 역산 → 원국. 시두법 불일치는 거부. 대운수는 '미확정' 표시</td><td class="ok">91기 중 73기 복원</td></tr>
+      <tr><td>6</td><td>고전 명조 91건 평가</td><td>전 91기 도전, 18기는 사유를 적고 미복원</td><td class="ok">18기 사유 기록</td></tr>
+      <tr><td>7</td><td>격국 24건 불일치 분석</td><td>원인은 ① 中氣·餘氣 透出을 本氣보다 먼저 취한 것 ② 陰干을 羊刃으로 본 것 ③ 雜氣月 순서 ④ 원전의 用神 기준 명명</td><td class="ok">일치 67.1% → 83.6%</td></tr>
+      <tr><td>8</td><td>특수격 판별 트리</td><td>전왕·월겁·종격(기존)·외격(朝陽·倒沖)을 성립/유보/불성립으로. 외격은 이름으로 채택하지 않고 근거만 표시</td><td class="ok">트리 292행 기록</td></tr>
+      <tr><td>9</td><td>4대 모델 독립성</td><td>A 격국·B 억부·C 조후 독립 트리, D는 조건부 메타</td><td class="ok">320일 중 용신 동일 0일</td></tr>
+      <tr><td>10</td><td>불일치 원인·판단 유보 표시</td><td>격국-억부·억부-조후·용신-희기신·판정 경계·합충 해석 차 5종 자동 분류. 모델 충돌 시 경계일</td><td class="ok">4종 집계(합충 0)</td></tr>
+      <tr><td>11</td><td>순환 논리 삭제·중복 차단</td><td>'적중' 고르면 정답이 되던 <code>actualPos = outcome==='hit'</code> 삭제. 사용자+날짜+분야+사건ID 복합 키</td><td class="ok">구 스키마 채점 제외</td></tr>
+      <tr><td>12</td><td>정밀 혼동행렬</td><td>TP·FP·FN·TN(무사건 포함)·판단불가·정확도·정밀도·재현율·특이도·균형·오탐률·95% 구간·기록률</td><td class="ok">설계값 1/1/1/1과 일치</td></tr>
+      <tr><td>13</td><td>시간순 검증·과적합 격리</td><td>대상 연도 이후 사건을 학습에서 완전 배제, 사건 2건 미만 '검증 불가'</td><td class="no">보정 우수성 미입증 → Opt-in 유지</td></tr>
+      <tr><td>14</td><td>민감도·70,000건 분류</td><td>같은 명식·날짜·시드·변동폭으로 3판 재시험, 회귀 결과 6분류</td><td class="ok">70,000건 오류 0</td></tr>
+      <tr><td>15</td><td>신규 봉인 블라인드</td><td>《적천수천미》 八格篇 6기(개발 표본과 중복 0)로 1회 실시</td><td class="no">2/6 일치 — 명명 기준 차이</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>② 20개 검증 항목 성적표</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>#</th><th>검증 항목</th><th>결과</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>5행×4방향 20개 상수</td><td class="ok">20/20</td><td>기대값 표와 직접 대조</td></tr>
+      <tr><td>2</td><td>왕복 시험(생→생←)</td><td class="ok">5/5</td><td>x가 생하는 y를 되돌리면 x</td></tr>
+      <tr><td>3</td><td>십성 오행 산출</td><td class="ok">5/5</td><td>식신→화, 재→토, 관→금, 인→수</td></tr>
+      <tr><td>4</td><td>상신·기신 방향</td><td class="ok">2/2</td><td>木 용신 → 상신 水, 기신 金</td></tr>
+      <tr><td>5</td><td>화면 전체가 단일 엔진 사용</td><td class="ok">통과</td><td>렌더 중 엔진 36회 · 구형 0회</td></tr>
+      <tr><td>6</td><td>같은 날짜 두 번 계산 = 같은 값</td><td class="ok">통과</td><td>결정성 시험</td></tr>
+      <tr><td>7</td><td>모델 보정 상·하한 ±8점</td><td class="ok">통과</td><td>320일 최대 |Δ| 3점</td></tr>
+      <tr><td>8</td><td>D 모델 중복 계산 금지</td><td class="ok">통과</td><td>결합식에 D 항 없음</td></tr>
+      <tr><td>9</td><td>Path B 시두법 거부</td><td class="ok">통과</td><td>甲子日 乙丑時 → 불성립</td></tr>
+      <tr><td>10</td><td>고전 91기 복원</td><td>73기</td><td>18기 사유 기록</td></tr>
+      <tr><td>11</td><td>격국 일치율</td><td class="ok">83.6%</td><td>61/73 (정격 계열 57/65=87.7%)</td></tr>
+      <tr><td>12</td><td>4대 모델 독립</td><td class="ok">용신 동일 0%</td><td>320일</td></tr>
+      <tr><td>13</td><td>불일치 원인 분류</td><td class="ok">4종</td><td>격국-억부·억부-조후·용신-희기신·경계</td></tr>
+      <tr><td>14</td><td>기록 복합 키 중복 차단</td><td class="ok">1건 차단</td><td>같은 사건 두 번 → 1건</td></tr>
+      <tr><td>15</td><td>구 스키마(순환) 제외</td><td class="ok">통과</td><td>legacy 1건 분리</td></tr>
+      <tr><td>16</td><td>엄격 사전 예측만 채점</td><td class="ok">통과</td><td>당일 1·사후 1 제외</td></tr>
+      <tr><td>17</td><td>민감도(신호만 ±10%)</td><td class="ok">1.3~1.4%</td><td>720일</td></tr>
+      <tr><td>18</td><td>70,000건 회귀</td><td class="ok">오류 0</td><td>정상 69,300·의도차단 700</td></tr>
+      <tr><td>19</td><td>200명 화면 렌더</td><td class="ok">UI 오류 0</td><td>핵심 요약 비어 있음 0</td></tr>
+      <tr><td>20</td><td>v49~v54 파일 무변경</td><td class="ok">MD5 동일</td><td>아래 ⑦</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>③ v53 · v54 · v55 — 같은 120명 4,320일</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>항목</th><th>v53</th><th>v54</th><th>v55</th></tr></thead>
+    <tbody>
+      <tr><td>점수 총합</td><td>217,092</td><td><b>217,092 (동일)</b></td><td><b>218,152</b></td></tr>
+      <tr><td>평균</td><td>50.25</td><td>50.25</td><td>50.50 (결합 전 50.25)</td></tr>
+      <tr><td>🔵 / 🔴 / ⚪ (%)</td><td>28.4 / 25.0 / 46.7</td><td>30.3 / 26.5 / 43.2</td><td>31.1 / 26.2 / 42.7</td></tr>
+      <tr><td>⚠️ 경계일</td><td>없음</td><td>21.3%</td><td>23.8%</td></tr>
+      <tr><td>점수가 달라진 날</td><td colspan="2">—</td><td>1,984일 (45.9%)</td></tr>
+      <tr><td>판정이 달라진 날</td><td colspan="2">—</td><td>137일 (3.2%)</td></tr>
+      <tr><td>4대 모델 판정</td><td colspan="2">—</td><td>일치 1,250 · 부분 2,667 · 불일치 403</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>날짜별 대응표(점수·차이·판정 변화)는 <code>verify/results/compare-table-4320.json</code>에 4,320행으로 들어 있습니다.</p>
+</section>
+
+<section>
+  <h2>④ 국내 사이트 비교 — 무엇을 실제로 쟀나</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>사이트</th><th>이번에 확인한 것</th><th>정확도 실측</th></tr></thead>
+    <tbody>
+      <tr><td>사주몽서</td><td>접속·공개 기능 확인, 합성 명식 1건 대조(일간·강약·오행·격국 용신 일치)</td><td>블라인드 6명 <b>70.8%</b> (2026-12-06, v42 비교)</td></tr>
+      <tr><td>운세의신</td><td>공개 화면 확인</td><td>블라인드 6명 <b>44.4%</b> (같은 날)</td></tr>
+      <tr><td>아시아경제 정통사주</td><td>공개 화면 확인</td><td>블라인드 6명 <b>43.3%</b></td></tr>
+      <tr><td>신한라이프 무료운세</td><td>공개 화면 확인</td><td>블라인드 6명 <b>26.7%</b></td></tr>
+      <tr><td>포스텔러</td><td>서머타임·지역 시차 보정 명시 확인</td><td>미검증</td></tr>
+      <tr><td>플러스만세력</td><td>만세력·신강·용신 표시 확인</td><td>미검증</td></tr>
+      <tr><td><b>다락 v55</b></td><td>이번 판의 시험은 <b>격국 분류·오류율·민감도</b></td><td>같은 6명 실측은 v42에서 <b>45.8%</b>. v55로 <b>재측정하지 않았음</b></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="warn">위 6명은 다락 개발에도 쓰인 표본이라 <b>독립 검증이 아닙니다.</b> v55가 그 사이트들보다 낫다고 이 표로 주장할 수 없습니다.</div>
+</section>
+
+<section>
+  <h2>⑤ 봉인 블라인드 — 정직하게 적은 실패</h2>
+  <p>《적천수천미》 通神論 十二·八格篇의 명조 6기를 개발 표본과 겹치지 않게 뽑아, 규칙을 확정한 뒤 <b>한 번만</b> 평가했습니다. 결과는 <b>2/6(33.3%)</b>였습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>원전 격명</th><th>앱 판정</th><th>일치</th></tr></thead>
+    <tbody>
+      <tr><td>正官格 (庚辰 癸未 乙未 癸未)</td><td>편재격</td><td class="no">✗</td></tr>
+      <tr><td>正官格 (己丑 壬申 丁未 丙午)</td><td>정재격</td><td class="no">✗</td></tr>
+      <tr><td>正官格 (癸未 乙卯 丙午 辛卯)</td><td>정인격</td><td class="no">✗</td></tr>
+      <tr><td>印格 (辛卯 丙申 癸卯 壬戌)</td><td>정인격</td><td class="ok">✓</td></tr>
+      <tr><td>印格 (辛卯 丙申 癸卯 甲寅)</td><td>정인격</td><td class="ok">✓</td></tr>
+      <tr><td>傷官格 (己巳 庚午 丙午 甲午)</td><td>양인격</td><td class="no">✗</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>원인은 대부분 <b>격을 부르는 기준의 차이</b>입니다. 《적천수》 계열은 用神을 기준으로 격명을 붙이고, 이 앱은 <b>월령 본기</b>(자평진전) 기준입니다. 예를 들어 丙午日 午月은 월령으로는 羊刃이지만 원전은 己土·庚金의 흐름을 보아 傷官生財格이라 불렀습니다.</p>
+  <p>이 6기 중 한 건은 <b>앱의 잘못된 채택</b>도 드러났습니다. 처음에는 丙午日 3午를 倒沖格으로 채택했는데, 같은 원전이 倒沖·朝陽 같은 외격을 "정격이 아니다"라고 비판합니다. 그래서 외격은 이름으로 채택하지 않고 근거만 남기도록 고쳤습니다. <b>봉인 1회 결과는 그대로 보존</b>했고, 수정 뒤 재평가는 더 이상 블라인드가 아니므로 참고로만 적었습니다.</p>
+</section>
+
+<section>
+  <h2>⑥ 시간순 검증 — 보정 기능은 아직 입증되지 않았습니다</h2>
+  <p>대상 연도 이후 사건을 학습에서 완전히 빼는 방식(엄격 시간순)으로 다시 셌습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>모델</th><th>적중/시험</th><th>비율</th></tr></thead>
+    <tbody>
+      <tr><td>보정 없음(원국 위험연도)</td><td>1/8</td><td>12.5%</td></tr>
+      <tr><td>v53 보정</td><td>2/8</td><td>25.0%</td></tr>
+      <tr><td>v54 보정</td><td>2/8</td><td>25.0%</td></tr>
+      <tr><td>v55 보정(기준연도=대상연도)</td><td>2/8</td><td>25.0%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="warn">표본이 4명·8건뿐이고, 보정을 켜도 2건밖에 맞히지 못했습니다. <b>v55가 v54보다 낫다고 입증되지 않았습니다.</b> 그래서 개인 보정은 화면에서 기본으로 꺼 둔 실험 기능(Opt-in) 그대로입니다. 개인정보 보호를 위해 공개 자료에는 해시·건수만 실었습니다.</div>
+</section>
+
+<section>
+  <h2>⑦ 파일 무변경 증빙 (v49~v54)</h2>
+  <p>지시대로 운영판과 이전 시험판은 <b>한 바이트도 고치지 않았습니다.</b> v55는 새 폴더에만 있습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>판</th><th>경로</th><th>MD5</th></tr></thead>
+    <tbody id="hashBody">
+      <tr><td>v49(운영)</td><td>/unse/</td><td colspan="2">…</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p id="hashNote">전체 해시 목록은 <code>verify/results/hashes.json</code>에 있습니다.</p>
+</section>
+
+<section>
+  <h2>⑧ 개인정보 — 보고 사항</h2>
+  <div class="danger">
+    <b>v54 공개 파일에 개인정보가 남아 있습니다(지시에 따라 v54는 고치지 않았습니다).</b><br/>
+    · <code>unse/v54/verify/results/loocv.json</code> — "조을상(본인)" 이름과 생년월일 1952-5-15 23:59, 지인 4명의 생년월일, 사건 메모(늑막암 판정·방광암 수술·남편 사별 등)<br/>
+    · <code>unse/v54/verify/loocv.py</code> — 같은 내용이 소스에 그대로<br/>
+    · <code>unse/v53/verify/REPORT.md</code> — 생년월일 1952-05-15가 시험 설명에 등장(이름·사건은 없음)<br/>
+    모두 GitHub Pages로 <b>공개</b>되어 있습니다. 지우거나 가릴지는 운영자(사용자)가 정하실 일입니다.
+  </div>
+  <p>v55의 공개 자료에는 실제 개인의 이름·생년월일·사건 기록을 넣지 않았습니다. 시간순 검증 입력은 저장소 밖에 두고 해시·건수만 실었습니다.</p>
+</section>
+
+<section>
+  <h2>⑨ 다시 실행하는 방법</h2>
+  <p>이 폴더에서:</p>
+  <pre style="background:#f1ebe0;padding:12px;border-radius:10px;overflow-x:auto;font-size:15px;">pip install playwright ephem korean_lunar_calendar
+python -m playwright install chromium
+python run_tests.py all      # 약 85초
+python compare.py            # 4,320일 3판 비교
+python sensitivity.py        # 민감도 3판
+python blind_sealed.py       # 봉인 6기</pre>
+  <p>결과 JSON은 모두 <code>results/</code>에 다시 쓰입니다. 자세한 설명은 <code>README.md</code>에 있습니다.</p>
+</section>
+
+<p class="foot">다락(多樂) 운세감정 v55 beta · 2026-12-07 · 제작 표시 乙相<br/>이 앱의 점수는 명리학적 내부 평가값이며 실제 사건 발생 확률이 아닙니다. 의료·투자 판단의 근거로 쓰지 마십시오.</p>
+</div>
+<script>
+fetch('results/hashes.json').then(r => r.ok ? r.json() : null).then(d => {
+  if (!d) return;
+  const tb = document.getElementById('hashBody');
+  tb.innerHTML = d.files.map(f => `<tr><td>${f.label}</td><td>${f.path}</td><td><code>${f.md5}</code></td></tr>`).join('')
+    + `<tr><td><b>v55(이번 판)</b></td><td>/unse/v55/</td><td><code>${d.v55Md5 || ''}</code></td></tr>`;
+}).catch(() => {});
+</script>
+</body>
+</html>

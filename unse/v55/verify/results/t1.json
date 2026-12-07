@@ -1,0 +1,155 @@
+{
+ "elem": {
+  "total": 20,
+  "pass": 20,
+  "roundTripPass": 5,
+  "rows": [
+   {
+    "el": "wood",
+    "dir": "생(→)",
+    "got": "fire",
+    "want": "fire",
+    "ok": true
+   },
+   {
+    "el": "wood",
+    "dir": "생(←)",
+    "got": "water",
+    "want": "water",
+    "ok": true
+   },
+   {
+    "el": "wood",
+    "dir": "극(→)",
+    "got": "earth",
+    "want": "earth",
+    "ok": true
+   },
+   {
+    "el": "wood",
+    "dir": "극(←)",
+    "got": "metal",
+    "want": "metal",
+    "ok": true
+   },
+   {
+    "el": "fire",
+    "dir": "생(→)",
+    "got": "earth",
+    "want": "earth",
+    "ok": true
+   },
+   {
+    "el": "fire",
+    "dir": "생(←)",
+    "got": "wood",
+    "want": "wood",
+    "ok": true
+   },
+   {
+    "el": "fire",
+    "dir": "극(→)",
+    "got": "metal",
+    "want": "metal",
+    "ok": true
+   },
+   {
+    "el": "fire",
+    "dir": "극(←)",
+    "got": "water",
+    "want": "water",
+    "ok": true
+   },
+   {
+    "el": "earth",
+    "dir": "생(→)",
+    "got": "metal",
+    "want": "metal",
+    "ok": true
+   },
+   {
+    "el": "earth",
+    "dir": "생(←)",
+    "got": "fire",
+    "want": "fire",
+    "ok": true
+   },
+   {
+    "el": "earth",
+    "dir": "극(→)",
+    "got": "water",
+    "want": "water",
+    "ok": true
+   },
+   {
+    "el": "earth",
+    "dir": "극(←)",
+    "got": "wood",
+    "want": "wood",
+    "ok": true
+   },
+   {
+    "el": "metal",
+    "dir": "생(→)",
+    "got": "water",
+    "want": "water",
+    "ok": true
+   },
+   {
+    "el": "metal",
+    "dir": "생(←)",
+    "got": "earth",
+    "want": "earth",
+    "ok": true
+   },
+   {
+    "el": "metal",
+    "dir": "극(→)",
+    "got": "wood",
+    "want": "wood",
+    "ok": true
+   },
+   {
+    "el": "metal",
+    "dir": "극(←)",
+    "got": "fire",
+    "want": "fire",
+    "ok": true
+   },
+   {
+    "el": "water",
+    "dir": "생(→)",
+    "got": "wood",
+    "want": "wood",
+    "ok": true
+   },
+   {
+    "el": "water",
+    "dir": "생(←)",
+    "got": "metal",
+    "want": "metal",
+    "ok": true
+   },
+   {
+    "el": "water",
+    "dir": "극(→)",
+    "got": "fire",
+    "want": "fire",
+    "ok": true
+   },
+   {
+    "el": "water",
+    "dir": "극(←)",
+    "got": "earth",
+    "want": "earth",
+    "ok": true
+   }
+  ]
+ },
+ "direction": {
+  "total": 9,
+  "pass": 9,
+  "fails": []
+ },
+ "pageErrors": []
+}
