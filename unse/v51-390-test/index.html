@@ -15,6 +15,7 @@
 (function () {
   var f = document.getElementById('f');
   var q = location.search;
+  if (q.indexOf('pc=1') >= 0) { f.style.width = '1200px'; f.style.height = '900px'; }
   if (q.indexOf('noauto') >= 0) { document.title = 'v51 390 entrance'; return; }
   var target = q.indexOf('to=daeun') >= 0 ? 'daeunStrip' : (q.indexOf('to=ilun') >= 0 ? 'ilunDetailBox' : 'auspiciousCalendarGrid');
   var clicked = false, finished = false, tries = 0;
