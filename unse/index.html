@@ -16,15 +16,15 @@
   <meta property="og:title" content="[다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트" />
   <meta property="og:description" content="정통 만세력(자평진전·궁통보감·적천수) 원국·대운·세운·월운·일운과 7대 인생 분야·길일 달력을 한 번에 보는 다락(多樂) 운세감정입니다." />
   <meta property="og:url" content="https://esc8280-hash.github.io/darak-saju/unse/" />
-  <meta property="og:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-logo.jpg" />
+  <meta property="og:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-darak.png" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="658" />
-  <meta property="og:image:alt" content="다락(多樂) 을상(乙相) 금빛 월계관 로고" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="다락(多樂) 운세감정 — 정통 만세력 자가 감정" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="[다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트" />
   <meta name="twitter:description" content="정통 만세력 원국·대운·세운과 7대 인생 분야·길일 달력까지 한 번에." />
-  <meta name="twitter:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-logo.jpg" />
+  <meta name="twitter:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-darak.png" />
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='38,8 82,8 112,38 112,82 82,112 38,112 8,82 8,38' fill='%2312383b' stroke='%23d4a84f' stroke-width='5'/%3E%3Ctext x='60' y='69' text-anchor='middle' fill='%23fbe7a1' font-family='serif' font-weight='bold' font-size='32'%3E%E5%A4%9A%E6%A8%82%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='38,8 82,8 112,38 112,82 82,112 38,112 8,82 8,38' fill='%2312383b' stroke='%23d4a84f' stroke-width='5'/%3E%3Ctext x='60' y='69' text-anchor='middle' fill='%23fbe7a1' font-family='serif' font-weight='bold' font-size='32'%3E%E5%A4%9A%E6%A8%82%3C/text%3E%3C/svg%3E" />
@@ -7673,8 +7673,18 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       const authState = checkAuthStatus();
+      /* v47: 잠금 화면은 언제나 자물쇠(입장) 버튼을 직접 눌러야 열린다.
+         종전에는 저장된 인증이 유효하면 새로 열 때 자동으로 통과됐고,
+         입장코드 4자리를 치는 순간(input)과 Enter 키로도 버튼 없이 열렸다.
+         이제 저장 상태는 '유효기간'만 확인해 안내하고, 해제는 버튼 클릭으로만 한다. */
       if (authState.valid) {
-        unlockMainApp(true, authState.stage, authState.daysLeft);
+        const hint = document.getElementById('expiredNoticeBox');
+        if (hint) {
+          hint.textContent = `인증 유효기간이 D-${authState.daysLeft}일 남아 있습니다. 입장코드를 입력하신 뒤 [입장] 버튼을 눌러 주세요.`;
+          hint.classList.remove('hidden');
+          hint.classList.remove('bg-amber-100', 'border-amber-400', 'text-[#78350f]');
+          hint.classList.add('bg-emerald-50', 'border-emerald-400', 'text-emerald-900');
+        }
       } else if (authState.stage1Expired) {
         lockMainApp('⏰ 기존 입장코드의 3주 유효기간이 만료되었습니다. 운영자에게 새 입장코드를 문의해 주세요.');
       } else if (authState.stage2Expired) {
@@ -7695,14 +7705,11 @@
         if (box) box.classList.add('hidden');
       });
       document.getElementById('relockScreenBtn').addEventListener('click', () => lockMainApp(''));
-      document.getElementById('passcodeInput').addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') verifyGatePasscode();
-      });
-      document.getElementById('passcodeInput').addEventListener('input', (e) => {
-        const v = e.target.value.trim();
-        if (v === CODE_STAGE_1 || v === CODE_STAGE_2) {
-          verifyGatePasscode();
-        }
+      /* v47: 4자리 입력·Enter 키만으로는 열리지 않는다. 반드시 [입장] 버튼을 눌러야 한다.
+         입력 중에는 오류 문구만 지우고, 해제는 버튼 클릭에서만 일어난다. */
+      document.getElementById('passcodeInput').addEventListener('input', () => {
+        const errEl = document.getElementById('passcodeError');
+        if (errEl) errEl.classList.add('hidden');
       });
 
       // 7대 분야 전체 한눈에 보기 토글
