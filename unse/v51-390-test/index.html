@@ -14,6 +14,9 @@
 <script>
 (function () {
   var f = document.getElementById('f');
+  var q = location.search;
+  if (q.indexOf('noauto') >= 0) { document.title = 'v51 390 entrance'; return; }
+  var target = q.indexOf('to=daeun') >= 0 ? 'daeunStrip' : (q.indexOf('to=ilun') >= 0 ? 'ilunDetailBox' : 'auspiciousCalendarGrid');
   function step() {
     var d = f.contentDocument, w = f.contentWindow;
     if (!d) return;
@@ -39,7 +42,7 @@
       if (m) m.click();
       d.getElementById('analyzeBtn').click();
       setTimeout(function () {
-        var el = d.getElementById('auspiciousCalendarGrid');
+        var el = d.getElementById(target);
         if (el) el.scrollIntoView({ block: 'center' });
         document.title = 'v51 390 OK';
       }, 900);
