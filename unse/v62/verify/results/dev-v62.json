@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-08",
+ "engine_sha256": "measured at sealed eval time",
+ "sets": {
+  "dev119": {
+   "n": 119,
+   "yongsin_n": 79,
+   "v62_top1": 31,
+   "v62_top2": 48,
+   "v61_top1": 31,
+   "v61_top2": 45,
+   "strength_n": 118,
+   "strength_exact": 74,
+   "strength_partial": 78
+  },
+  "set150": {
+   "n": 150,
+   "yongsin_n": 15,
+   "v62_top1": 5,
+   "v62_top2": 9,
+   "v61_top1": 6,
+   "v61_top2": 11,
+   "strength_n": 25,
+   "strength_exact": 16,
+   "strength_partial": 19
+  },
+  "v60_30": {
+   "n": 30,
+   "yongsin_n": 28,
+   "v62_top1": 10,
+   "v62_top2": 18,
+   "v61_top1": 7,
+   "v61_top2": 18,
+   "strength_n": 12,
+   "strength_exact": 8,
+   "strength_partial": 8
+  },
+  "v61_19": {
+   "n": 19,
+   "yongsin_n": 19,
+   "v62_top1": 9,
+   "v62_top2": 11,
+   "v61_top1": 4,
+   "v61_top2": 12,
+   "strength_n": 7,
+   "strength_exact": 5,
+   "strength_partial": 5
+  },
+  "total": {
+   "yongsin_n": 141,
+   "v62_top1": 55,
+   "v62_top2": 86,
+   "v61_top1": 48,
+   "v61_top2": 86,
+   "strength_n": 162,
+   "strength_exact": 103,
+   "strength_partial": 110
+  }
+ },
+ "note": "개발 표본(엔진 조정에 쓴 표본). 봉인 표본과 달리 반복 채점이므로 독립 검증이 아니다."
+}

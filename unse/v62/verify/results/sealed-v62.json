@@ -1,0 +1,2109 @@
+{
+ "evaluated_at": "2026-12-08T08:44:09+09:00",
+ "engine_sha256_before": "9d12c5df529d2a03b781c12221ab440277d3c86a1c290a1b4e4244dc7d376985",
+ "engine_sha256_after": "9d12c5df529d2a03b781c12221ab440277d3c86a1c290a1b4e4244dc7d376985",
+ "blind_sha256": "b872bb637a2741ba4d8359639bd4abb6d8798d4c1b93d8c3fcddc3954e5a5802",
+ "blind_count": 106,
+ "top1": 30,
+ "top1_pct": 28.3,
+ "top2": 49,
+ "top2_pct": 46.2,
+ "v61_top1_same_set": 23,
+ "v61_top1_pct": 21.7,
+ "baseline_random": 20.0,
+ "baseline_majority": {
+  "el": "fire",
+  "n": 26,
+  "pct": 24.5
+ },
+ "label_dist": {
+  "earth": 21,
+  "wood": 24,
+  "metal": 19,
+  "fire": 26,
+  "water": 16
+ },
+ "by_element": {
+  "wood": {
+   "n": 24,
+   "top1": 7,
+   "top2": 10
+  },
+  "fire": {
+   "n": 26,
+   "top1": 8,
+   "top2": 13
+  },
+  "earth": {
+   "n": 21,
+   "top1": 8,
+   "top2": 11
+  },
+  "metal": {
+   "n": 19,
+   "top1": 1,
+   "top2": 5
+  },
+  "water": {
+   "n": 16,
+   "top1": 6,
+   "top2": 10
+  }
+ },
+ "by_tier": {
+  "A": {
+   "n": 9,
+   "top1": 3
+  },
+  "A'": {
+   "n": 9,
+   "top1": 5
+  },
+  "B": {
+   "n": 63,
+   "top1": 17
+  },
+  "C": {
+   "n": 25,
+   "top1": 5
+  }
+ },
+ "by_source": {
+  "《滴天髓闡微》(": {
+   "n": 58,
+   "top1": 23
+  },
+  "《神峰通考》(明": {
+   "n": 48,
+   "top1": 7
+  }
+ },
+ "by_rule": {
+  "억부/R7": {
+   "n": 10,
+   "top1": 1
+  },
+  "억부/R5": {
+   "n": 29,
+   "top1": 16
+  },
+  "억부/R4": {
+   "n": 53,
+   "top1": 9
+  },
+  "순세/R3": {
+   "n": 7,
+   "top1": 2
+  },
+  "종격/R2": {
+   "n": 5,
+   "top1": 2
+  },
+  "중화/R6": {
+   "n": 2,
+   "top1": 0
+  }
+ },
+ "regression": {
+  "tried": 5000,
+  "ok": 5000,
+  "skipped": 0,
+  "errors": 0
+ },
+ "determinism": {
+  "tested": 60,
+  "same": 60,
+  "diff": []
+ },
+ "page_errors": [],
+ "rows": [
+  {
+   "key": "戊寅乙丑丙寅庚寅",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "癸亥癸亥丙辰甲午",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "戊戌庚申癸亥乙卯",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "癸亥己未癸亥己未",
+   "want": "wood",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊寅乙卯甲辰辛未",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丙寅甲午丙戌乙未",
+   "want": "fire",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "전왕"
+  },
+  {
+   "key": "庚申乙酉庚戌庚辰",
+   "want": "metal",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "극신강",
+   "mode": "화기"
+  },
+  {
+   "key": "丁丑庚戌庚子甲申",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "壬子癸丑丙午壬辰",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己巳己巳乙酉丙戌",
+   "want": "earth",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "극신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊寅丁巳丙寅甲午",
+   "want": "earth",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "辛巳丁酉丁酉辛丑",
+   "want": "wood",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己卯庚午辛卯甲午",
+   "want": "earth",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己亥丁卯庚寅丙子",
+   "want": "wood",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "壬寅辛亥壬子辛丑",
+   "want": "earth",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "癸亥癸亥壬子庚子",
+   "want": "water",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "lvl": "종격",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "癸卯戊午壬寅丙午",
+   "want": "fire",
+   "tier": "A'",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R2 從格(棄命從)",
+   "lvl": "종격",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊辰乙卯辛丑丁酉",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "戊子甲寅戊午甲寅",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "戊辰庚申甲子甲子",
+   "want": "water",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "戊午丙辰庚寅丙戌",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "戊午己未壬申辛亥",
+   "want": "metal",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "庚申戊寅戊寅庚申",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "신약"
+  },
+  {
+   "key": "壬戌壬子庚辰己卯",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "甲子丙寅己亥辛未",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "癸亥己未丙午己丑",
+   "want": "wood",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "壬申壬寅丙子乙未",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "신약"
+  },
+  {
+   "key": "辛酉丁酉乙未丁丑",
+   "want": "wood",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R2 從格(棄命從)",
+   "lvl": "종격",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊辰己酉乙亥甲申",
+   "want": "water",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "壬子辛亥乙亥丙子",
+   "want": "water",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "fire",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丁未壬子庚戌丙戌",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊子癸亥壬戌甲辰",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丁酉丁未戊戌丁巳",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "양기"
+  },
+  {
+   "key": "乙卯乙酉庚寅壬午",
+   "want": "metal",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己酉辛未壬寅壬寅",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "癸丑庚申戊午己未",
+   "want": "water",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丙寅庚子己亥甲戌",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "丁酉乙巳丁丑丙午",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "癸亥乙卯己未丁卯",
+   "want": "wood",
+   "tier": "A",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "甲申丙子乙酉丙戌",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신약"
+  },
+  {
+   "key": "戊戌丙辰辛丑戊戌",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丙戌戊戌辛丑戊戌",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "壬子壬寅甲子壬申",
+   "want": "wood",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "乙亥辛巳丁巳庚戌",
+   "want": "wood",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "癸酉辛酉乙卯己卯",
+   "want": "fire",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "壬申壬寅壬午甲辰",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "lvl": "중화",
+   "v61": "wood",
+   "strength": "중화",
+   "mode": "신약"
+  },
+  {
+   "key": "乙亥辛巳戊申甲寅",
+   "want": "fire",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "戊午戊午戊午甲寅",
+   "want": "metal",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "metal",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "극신강"
+  },
+  {
+   "key": "壬寅壬子壬辰壬寅",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丁丑辛亥癸亥癸亥",
+   "want": "fire",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "庚午乙酉庚午壬午",
+   "want": "water",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "辛卯乙未甲子庚午",
+   "want": "wood",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "壬戌甲辰甲戌丙寅",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신약"
+  },
+  {
+   "key": "癸未己未庚子甲申",
+   "want": "water",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "己亥甲戌庚子丙子",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己亥丙子庚子辛巳",
+   "want": "earth",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "丁亥丙午戊寅甲寅",
+   "want": "water",
+   "tier": "C",
+   "src": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "壬午癸丑甲寅丁卯",
+   "want": "fire",
+   "tier": "B",
+   "src": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "庚辰甲申丁未丙午",
+   "want": "water",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "丙申癸巳辛卯壬辰",
+   "want": "water",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "壬寅丁未丙寅壬辰",
+   "want": "water",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "丙戌丁酉乙巳戊寅",
+   "want": "water",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己酉戊辰癸酉丙辰",
+   "want": "water",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "壬辰丁未辛丑甲午",
+   "want": "water",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "甲寅辛未辛未丁酉",
+   "want": "water",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "辛巳乙未乙酉壬午",
+   "want": "water",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "庚子己卯癸酉辛酉",
+   "want": "metal",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "乙酉丁亥丙午己丑",
+   "want": "metal",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "丁未己酉乙巳丁亥",
+   "want": "metal",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊寅乙丑丙申庚寅",
+   "want": "metal",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "earth",
+   "strength": "신강",
+   "mode": "신약"
+  },
+  {
+   "key": "丙寅甲午丁酉乙巳",
+   "want": "metal",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "양기"
+  },
+  {
+   "key": "乙酉己丑庚子壬午",
+   "want": "metal",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "양기"
+  },
+  {
+   "key": "丁酉丙午丁丑辛亥",
+   "want": "metal",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "乙巳癸未戊子癸丑",
+   "want": "metal",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "己巳丙寅甲寅乙亥",
+   "want": "metal",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "辛卯辛丑丁卯癸卯",
+   "want": "metal",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "庚辰甲申癸亥癸亥",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "丙子庚子丁丑辛亥",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "lvl": "종격",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "戊子乙卯丁巳丁未",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "양기"
+  },
+  {
+   "key": "壬子丙午乙亥丁亥",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "乙巳丁亥壬午庚戌",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "壬辰丁未辛丑壬辰",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "己亥乙亥乙丑丁亥",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "甲午丙寅乙丑癸未",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "lvl": "중화",
+   "v61": "water",
+   "strength": "중화",
+   "mode": "신약"
+  },
+  {
+   "key": "丁亥辛亥乙亥丁亥",
+   "want": "earth",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "신강"
+  },
+  {
+   "key": "丙戌戊戌辛未壬辰",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丙戌庚子丁卯丙午",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "water",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "庚午己丑壬辰甲辰",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "己未己巳庚子甲申",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "丁酉丙午戊寅丁巳",
+   "want": "wood",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "戊午己未丙戌己亥",
+   "want": "wood",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "庚子己丑壬寅辛亥",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "丙寅庚子壬子辛亥",
+   "want": "wood",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "lvl": "종격",
+   "v61": "water",
+   "strength": "극신강",
+   "mode": "종격"
+  },
+  {
+   "key": "壬寅辛亥丁巳辛亥",
+   "want": "wood",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R7 調候 우선(근소)",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "癸巳己未庚子甲申",
+   "want": "fire",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "乙丑乙酉辛巳甲午",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "丁亥壬子辛巳丁酉",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신약",
+   "mode": "종격"
+  },
+  {
+   "key": "辛巳丁酉丙寅己丑",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 財星",
+   "lvl": "억부",
+   "v61": "metal",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "丁丑庚戌乙巳壬午",
+   "want": "fire",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "wood",
+   "strength": "신약",
+   "mode": "극신약"
+  },
+  {
+   "key": "己巳辛未乙亥丁丑",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "己巳癸酉戊辰丙辰",
+   "want": "fire",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "종격"
+  },
+  {
+   "key": "甲戌庚午乙亥丁丑",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "lvl": "억부",
+   "v61": "water",
+   "strength": "신약",
+   "mode": "신약"
+  },
+  {
+   "key": "壬辰辛亥甲戌丙寅",
+   "want": "fire",
+   "tier": "C",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "lvl": "억부",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "중화"
+  },
+  {
+   "key": "辛亥癸巳戊午丙辰",
+   "want": "fire",
+   "tier": "A",
+   "src": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "water",
+   "strength": "신강",
+   "mode": "화기"
+  },
+  {
+   "key": "丙寅壬辰甲辰丁卯",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "fire",
+   "strength": "신강",
+   "mode": "전왕"
+  },
+  {
+   "key": "丙子丁酉壬申辛亥",
+   "want": "fire",
+   "tier": "B",
+   "src": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R3 專旺·兩氣 順勢",
+   "lvl": "순세",
+   "v61": "fire",
+   "strength": "극신강",
+   "mode": "양기"
+  }
+ ],
+ "misses": [
+  {
+   "key": "戊寅乙丑丙寅庚寅",
+   "want": "earth",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신강"
+  },
+  {
+   "key": "癸亥己未癸亥己未",
+   "want": "wood",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "戊寅乙卯甲辰辛未",
+   "want": "metal",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "庚申乙酉庚戌庚辰",
+   "want": "metal",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "strength": "극신강"
+  },
+  {
+   "key": "丁丑庚戌庚子甲申",
+   "want": "fire",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "己巳己巳乙酉丙戌",
+   "want": "earth",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "strength": "극신약"
+  },
+  {
+   "key": "己亥丁卯庚寅丙子",
+   "want": "wood",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "壬寅辛亥壬子辛丑",
+   "want": "earth",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "戊辰乙卯辛丑丁酉",
+   "want": "metal",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "戊子甲寅戊午甲寅",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "戊辰庚申甲子甲子",
+   "want": "water",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "戊午丙辰庚寅丙戌",
+   "want": "earth",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "庚申戊寅戊寅庚申",
+   "want": "earth",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "壬申壬寅丙子乙未",
+   "want": "wood",
+   "got": "water",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "辛酉丁酉乙未丁丑",
+   "want": "wood",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R2 從格(棄命從)",
+   "strength": "신약"
+  },
+  {
+   "key": "壬子辛亥乙亥丙子",
+   "want": "water",
+   "got": "metal",
+   "second": "fire",
+   "rule": "R4 身强 → 官殺",
+   "strength": "극신강"
+  },
+  {
+   "key": "戊子癸亥壬戌甲辰",
+   "want": "wood",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "丁酉丁未戊戌丁巳",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "strength": "극신강"
+  },
+  {
+   "key": "乙卯乙酉庚寅壬午",
+   "want": "metal",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "己酉辛未壬寅壬寅",
+   "want": "fire",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "癸丑庚申戊午己未",
+   "want": "water",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "癸亥乙卯己未丁卯",
+   "want": "wood",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "戊戌丙辰辛丑戊戌",
+   "want": "metal",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "丙戌戊戌辛丑戊戌",
+   "want": "metal",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "strength": "극신강"
+  },
+  {
+   "key": "壬子壬寅甲子壬申",
+   "want": "wood",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "극신강"
+  },
+  {
+   "key": "乙亥辛巳丁巳庚戌",
+   "want": "wood",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "癸酉辛酉乙卯己卯",
+   "want": "fire",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "壬申壬寅壬午甲辰",
+   "want": "fire",
+   "got": "earth",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "strength": "중화"
+  },
+  {
+   "key": "乙亥辛巳戊申甲寅",
+   "want": "fire",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신약"
+  },
+  {
+   "key": "戊午戊午戊午甲寅",
+   "want": "metal",
+   "got": "wood",
+   "second": "metal",
+   "rule": "R4 身强 → 官殺",
+   "strength": "극신강"
+  },
+  {
+   "key": "丁丑辛亥癸亥癸亥",
+   "want": "fire",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "庚午乙酉庚午壬午",
+   "want": "water",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "辛卯乙未甲子庚午",
+   "want": "wood",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "壬戌甲辰甲戌丙寅",
+   "want": "fire",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "丁亥丙午戊寅甲寅",
+   "want": "water",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "庚辰甲申丁未丙午",
+   "want": "water",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "壬寅丁未丙寅壬辰",
+   "want": "water",
+   "got": "earth",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "己酉戊辰癸酉丙辰",
+   "want": "water",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "壬辰丁未辛丑甲午",
+   "want": "water",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "strength": "신강"
+  },
+  {
+   "key": "甲寅辛未辛未丁酉",
+   "want": "water",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "庚子己卯癸酉辛酉",
+   "want": "metal",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "乙酉丁亥丙午己丑",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신강"
+  },
+  {
+   "key": "丁未己酉乙巳丁亥",
+   "want": "metal",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "戊寅乙丑丙申庚寅",
+   "want": "metal",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丙寅甲午丁酉乙巳",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "strength": "신강"
+  },
+  {
+   "key": "乙酉己丑庚子壬午",
+   "want": "metal",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丁酉丙午丁丑辛亥",
+   "want": "metal",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "乙巳癸未戊子癸丑",
+   "want": "metal",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "己巳丙寅甲寅乙亥",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "辛卯辛丑丁卯癸卯",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신강"
+  },
+  {
+   "key": "庚辰甲申癸亥癸亥",
+   "want": "earth",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丙子庚子丁丑辛亥",
+   "want": "earth",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "strength": "신약"
+  },
+  {
+   "key": "戊子乙卯丁巳丁未",
+   "want": "earth",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "strength": "신강"
+  },
+  {
+   "key": "壬子丙午乙亥丁亥",
+   "want": "earth",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신강"
+  },
+  {
+   "key": "乙巳丁亥壬午庚戌",
+   "want": "earth",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신약"
+  },
+  {
+   "key": "壬辰丁未辛丑壬辰",
+   "want": "earth",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "甲午丙寅乙丑癸未",
+   "want": "earth",
+   "got": "metal",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "strength": "중화"
+  },
+  {
+   "key": "丁亥辛亥乙亥丁亥",
+   "want": "earth",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丙戌戊戌辛未壬辰",
+   "want": "wood",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丙戌庚子丁卯丙午",
+   "want": "wood",
+   "got": "fire",
+   "second": "water",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신강"
+  },
+  {
+   "key": "庚午己丑壬辰甲辰",
+   "want": "wood",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신약"
+  },
+  {
+   "key": "己未己巳庚子甲申",
+   "want": "wood",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "丁酉丙午戊寅丁巳",
+   "want": "wood",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "극신강"
+  },
+  {
+   "key": "庚子己丑壬寅辛亥",
+   "want": "wood",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "丙寅庚子壬子辛亥",
+   "want": "wood",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "strength": "극신강"
+  },
+  {
+   "key": "壬寅辛亥丁巳辛亥",
+   "want": "wood",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R7 調候 우선(근소)",
+   "strength": "신약"
+  },
+  {
+   "key": "癸巳己未庚子甲申",
+   "want": "fire",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "乙丑乙酉辛巳甲午",
+   "want": "fire",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "丁亥壬子辛巳丁酉",
+   "want": "fire",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "辛巳丁酉丙寅己丑",
+   "want": "fire",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 財星",
+   "strength": "신강"
+  },
+  {
+   "key": "丁丑庚戌乙巳壬午",
+   "want": "fire",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "己巳辛未乙亥丁丑",
+   "want": "fire",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "己巳癸酉戊辰丙辰",
+   "want": "fire",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "strength": "신강"
+  },
+  {
+   "key": "甲戌庚午乙亥丁丑",
+   "want": "fire",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "strength": "신약"
+  },
+  {
+   "key": "丙寅壬辰甲辰丁卯",
+   "want": "fire",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "strength": "신강"
+  },
+  {
+   "key": "丙子丁酉壬申辛亥",
+   "want": "fire",
+   "got": "metal",
+   "second": "water",
+   "rule": "R3 專旺·兩氣 順勢",
+   "strength": "극신강"
+  }
+ ]
+}

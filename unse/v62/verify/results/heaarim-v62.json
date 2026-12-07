@@ -1,0 +1,129 @@
+{
+ "at": "2026-12-08",
+ "n": 10,
+ "pillars_match": 10,
+ "strength_match": 4,
+ "note": "헤아림 무료 화면(heaarim.co.kr/halmoni/saju)에 같은 생년월일을 넣고 여덟 글자·기운 세기를 읽어 대조했다. 기운 세기는 헤아림이 문장으로 서술한 것을(예: \"여린 편(신약)\", \"단단하게 뭉쳐\") 3단(여림·중화·셈)으로 옮겨 비교했다. 용신은 유료 봉서에만 있어 대조하지 못했다.",
+ "rows": [
+  {
+   "label": "A",
+   "birth": "1992-06-23 07:30",
+   "heaarim8": "壬申 丙午 庚午 己卯",
+   "daraq8": "壬申 丙午 庚午 己卯",
+   "pillars_match": true,
+   "heaarim_phrase": "여린 편",
+   "heaarim_level": "여림",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": true
+  },
+  {
+   "label": "B",
+   "birth": "1991-03-26 22:30",
+   "heaarim8": "辛未 辛卯 乙未 丁亥",
+   "daraq8": "辛未 辛卯 乙未 丁亥",
+   "pillars_match": true,
+   "heaarim_phrase": "고른 편(중화)",
+   "heaarim_level": "중화",
+   "daraq_level": "신강",
+   "daraq_level3": "셈",
+   "strength_match": false
+  },
+  {
+   "label": "C",
+   "birth": "1958-04-22 10:30",
+   "heaarim8": "戊戌 丙辰 己巳 己巳",
+   "daraq8": "戊戌 丙辰 己巳 己巳",
+   "pillars_match": true,
+   "heaarim_phrase": "단단하게 뭉쳐",
+   "heaarim_level": "셈",
+   "daraq_level": "극신강",
+   "daraq_level3": "셈",
+   "strength_match": true
+  },
+  {
+   "label": "D",
+   "birth": "1968-12-02 08:30",
+   "heaarim8": "戊申 癸亥 丙午 壬辰",
+   "daraq8": "戊申 癸亥 丙午 壬辰",
+   "pillars_match": true,
+   "heaarim_phrase": "부드럽게 퍼져",
+   "heaarim_level": "중화",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": false
+  },
+  {
+   "label": "E",
+   "birth": "1980-05-15 02:00",
+   "heaarim8": "庚申 辛巳 戊子 癸丑",
+   "daraq8": "庚申 辛巳 戊子 癸丑",
+   "pillars_match": true,
+   "heaarim_phrase": "강약이 묘하게 균형",
+   "heaarim_level": "중화",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": false
+  },
+  {
+   "label": "F",
+   "birth": "1975-11-08 14:20",
+   "heaarim8": "乙卯 丁亥 戊午 己未",
+   "daraq8": "乙卯 丁亥 戊午 己未",
+   "pillars_match": true,
+   "heaarim_phrase": "강약이 묘하게 균형",
+   "heaarim_level": "중화",
+   "daraq_level": "신강",
+   "daraq_level3": "셈",
+   "strength_match": false
+  },
+  {
+   "label": "G",
+   "birth": "2001-02-14 05:10",
+   "heaarim8": "辛巳 庚寅 戊申 甲寅",
+   "daraq8": "辛巳 庚寅 戊申 甲寅",
+   "pillars_match": true,
+   "heaarim_phrase": "부드럽게 퍼져",
+   "heaarim_level": "중화",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": false
+  },
+  {
+   "label": "H",
+   "birth": "1963-08-30 19:45",
+   "heaarim8": "癸卯 庚申 乙巳 丙戌",
+   "daraq8": "癸卯 庚申 乙巳 丙戌",
+   "pillars_match": true,
+   "heaarim_phrase": "여린 편(신약)",
+   "heaarim_level": "여림",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": true
+  },
+  {
+   "label": "I",
+   "birth": "1988-01-05 12:00",
+   "heaarim8": "丁卯 壬子 己未 庚午",
+   "daraq8": "丁卯 壬子 己未 庚午",
+   "pillars_match": true,
+   "heaarim_phrase": "고른 편(중화)",
+   "heaarim_level": "중화",
+   "daraq_level": "신약",
+   "daraq_level3": "여림",
+   "strength_match": false
+  },
+  {
+   "label": "J",
+   "birth": "1970-07-19 03:30",
+   "heaarim8": "庚戌 癸未 庚子 丁丑",
+   "daraq8": "庚戌 癸未 庚子 丁丑",
+   "pillars_match": true,
+   "heaarim_phrase": "단단하게 뭉쳐",
+   "heaarim_level": "셈",
+   "daraq_level": "신강",
+   "daraq_level3": "셈",
+   "strength_match": true
+  }
+ ]
+}

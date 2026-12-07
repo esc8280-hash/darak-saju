@@ -1,0 +1,38 @@
+{
+ "at": "2026-12-08",
+ "sample": "개발 표본 40기 × 20일 = 800일",
+ "result": {
+  "days": 800,
+  "good": 210,
+  "warn": 291,
+  "neu": 299,
+  "bnd": 64,
+  "boundaryPct": 8,
+  "dist": {
+   "good": 26.3,
+   "warn": 36.4,
+   "neutral": 37.4
+  },
+  "mismatch": 0,
+  "mismatchPct": 0,
+  "flipUniform": 33,
+  "flipUniformPct": 4.1,
+  "flipWeightsOnly": 33,
+  "flipWeightsOnlyPct": 4.1,
+  "flipIndependent": 54,
+  "flipIndependentPct": 6.8,
+  "scaleOnlyN": 48,
+  "scaleOnlyFlip": 0,
+  "scaleOnlyPct": 0
+ },
+ "determinism": {
+  "same": true,
+  "sample": {
+   "score": 66.2,
+   "status": "good",
+   "boundary": false,
+   "rule": "정규화 지수 R 문턱"
+  }
+ },
+ "note": "±10% 시험은 DAY_TUNE에 있는 가중치만 흔든다. 신호별 고정 가중치는 대상이 아니다. 판정은 정규화 지수 R로만 하고, 표시 점수는 R을 0~100으로 옮긴 값이다."
+}

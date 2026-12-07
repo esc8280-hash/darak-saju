@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>다락 운세감정 v62 beta — 시험 성적서</title>
+<style>
+:root{--b:#1e3a5f;--r:#9a3412;--g:#166534;--muted:#57534e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;background:#f7f3ea;color:#1c1917;font-size:15px;line-height:1.6}
+header{background:linear-gradient(135deg,#1e3a5f,#2b4d78);color:#fff;padding:18px 16px}
+header h1{margin:0;font-size:18px}
+header p{margin:6px 0 0;font-size:12.5px;opacity:.9}
+main{padding:14px 14px 40px}
+.grid{display:grid;grid-template-columns:1fr;gap:8px}
+.card{background:#fff;border:1px solid #e2d8c6;border-radius:12px;padding:10px 12px}
+.card .t{font-size:12.5px;color:var(--muted);font-weight:700}
+.card .v{font-size:19px;font-weight:900;color:var(--b);margin-top:2px}
+.card .n{font-size:11.5px;color:var(--muted);margin-top:4px}
+h2{font-size:15px;margin:20px 0 6px;color:var(--b);border-left:4px solid var(--b);padding-left:8px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:12.5px}
+th,td{padding:6px 7px;border-bottom:1px solid #efe7da;text-align:left}
+th{background:#f1ece1;font-size:12px}
+tr.sum td{font-weight:900;background:#fbf7ee}
+.warn{background:#fff4ed;border:1px solid #fdba74;border-radius:10px;padding:10px;font-size:12.5px;color:#7c2d12}
+.ok{background:#f0fdf4;border:1px solid #86efac;border-radius:10px;padding:10px;font-size:12.5px;color:#14532d}
+.small{font-size:11.5px;color:var(--muted)}
+footer{padding:14px;font-size:11.5px;color:var(--muted);text-align:center}
+</style></head>
+<body>
+<header>
+  <h1>다락(多樂) 운세감정 v62 beta — 시험 성적서</h1>
+  <p>2026-12-08 · 시험판: /unse/v62/ · 이 화면은 JSON 결과 파일에서 자동 생성됩니다. 개인정보 0건.</p>
+</header>
+<main>
+<div class="warn"><strong>먼저 적습니다 — 목표 미달입니다.</strong> 봉인 표본 106기에서 용신 Top-1은 <strong>28.3%</strong>로, 브리프의 목표(55~62%)에 크게 못 미칩니다. 무작위(20%)와 최빈 오행 찍기(24.5%)보다는 높고 v61(21.7%)보다도 높지만, “헤아림 50% 능가”에는 이르지 못했습니다. 아래 표에 실제 값을 그대로 적었습니다.</div>
+
+<h2>1. 핵심 수치</h2>
+<div class="grid"><div class="card"><div class="t">봉인 표본 용신 Top-1</div><div class="v">30/106 (28.3%)</div><div class="n">무작위 20% · 최빈 오행 24.5%보다 높지만 목표(55~62%)에 크게 못 미침</div></div><div class="card"><div class="t">봉인 표본 용신 Top-2</div><div class="v">49/106 (46.2%)</div><div class="n">후보군 안에는 정답이 절반 가까이 들어 있음</div></div><div class="card"><div class="t">같은 표본에서 v61</div><div class="v">23/106 (21.7%)</div><div class="n">v62 규칙표가 같은 봉인 표본에서 +6.6%p</div></div><div class="card"><div class="t">헤아림 만세력 일치</div><div class="v">10/10 (100.0%)</div><div class="n">같은 생년월일 10건의 여덟 글자</div></div><div class="card"><div class="t">헤아림 신강약 일치(3단)</div><div class="v">4/10 (40.0%)</div><div class="n">헤아림은 문장 서술, 다락은 5단계 → 3단으로 맞춰 비교</div></div><div class="card"><div class="t">일진 척도 단독 ±10%</div><div class="v">0% (0/48)</div><div class="n">판정이 척도 상수를 쓰지 않음(목표 0%)</div></div><div class="card"><div class="t">일진 동시 ±10%</div><div class="v">4.1%</div><div class="n">DAY_TUNE 가중치를 모두 ±10% 흔들었을 때 판정 전환율(목표 5% 이하)</div></div></div>
+<div class="small" style="margin-top:6px">봉인 표본 평가 시 엔진 SHA-256: <code>9d12c5df529d2a03…</code> · 평가 전후 동일(True) · 표본 SHA-256: <code>b872bb637a2741ba…</code></div>
+
+<h2>2. 봉인 표본 — 무엇으로 채점했나</h2>
+<table><tbody>
+<tr><th>항목</th><th>값</th></tr>
+<tr><td>표본 수</td><td>106기 (목표 100기 이상)</td></tr>
+<tr><td>오행(정답) 분포</td><td>토(土) 21 · 목(木) 24 · 금(金) 19 · 화(火) 26 · 수(水) 16</td></tr>
+<tr><td>출처</td><td>《적천수천미》 미사용 58기 + 《신봉통고》 48기 (v61까지 쓴 432기와 간지 중복 0건)</td></tr>
+<tr><td>라벨 등급</td><td>A(용신 직접 지목) 9 · A'(적천수 ‘極者似之’) 9 · B(희용 표명) 63 · C(운 길흉 역추론) 25</td></tr>
+<tr><td>기준 모델</td><td>무작위 20% · 최빈 오행(화) 고정 24.5%</td></tr>
+</tbody></table>
+
+<h2>3. 오행별·규칙별 성적 (분모 표기)</h2>
+<table><thead><tr><th>정답 오행</th><th>표본</th><th>Top-1</th><th>Top-2</th></tr></thead><tbody><tr><td>목(木)</td><td>24</td><td>7 (29%)</td><td>10 (42%)</td></tr><tr><td>화(火)</td><td>26</td><td>8 (31%)</td><td>13 (50%)</td></tr><tr><td>토(土)</td><td>21</td><td>8 (38%)</td><td>11 (52%)</td></tr><tr><td>금(金)</td><td>19</td><td>1 (5%)</td><td>5 (26%)</td></tr><tr><td>수(水)</td><td>16</td><td>6 (38%)</td><td>10 (62%)</td></tr></tbody></table>
+<div class="small" style="margin-top:4px">금(金) 정답이 19기 중 1기만 맞았습니다. 원문이 ‘似金’처럼 금을 지목한 명조에서 엔진이 다른 오행을 고르는 경향이 있습니다.</div>
+<table style="margin-top:8px"><thead><tr><th>결의 규칙</th><th>표본</th><th>Top-1</th></tr></thead><tbody><tr><td>억부/R4</td><td>53</td><td>9 (17%)</td></tr><tr><td>억부/R5</td><td>29</td><td>16 (55%)</td></tr><tr><td>억부/R7</td><td>10</td><td>1 (10%)</td></tr><tr><td>순세/R3</td><td>7</td><td>2 (29%)</td></tr><tr><td>종격/R2</td><td>5</td><td>2 (40%)</td></tr><tr><td>중화/R6</td><td>2</td><td>0 (0%)</td></tr></tbody></table>
+<div class="small" style="margin-top:4px">R5(신약 → 인성)가 55%로 가장 정확하고, R4(신강 → 식상·재성·관살)가 17%로 가장 약합니다. 남은 개선 여지의 대부분이 이 규칙에 있습니다.</div>
+<table style="margin-top:8px"><thead><tr><th>라벨 등급</th><th>표본</th><th>Top-1</th></tr></thead><tbody><tr><td>A</td><td>9</td><td>3 (33%)</td></tr><tr><td>A'</td><td>9</td><td>5 (56%)</td></tr><tr><td>B</td><td>63</td><td>17 (27%)</td></tr><tr><td>C</td><td>25</td><td>5 (20%)</td></tr></tbody></table>
+<table style="margin-top:8px"><thead><tr><th>출처</th><th>표본</th><th>Top-1</th></tr></thead><tbody><tr><td>《滴天髓闡微》(</td><td>58</td><td>23 (40%)</td></tr><tr><td>《神峰通考》(明</td><td>48</td><td>7 (15%)</td></tr></tbody></table>
+
+<h2>4. 개발 표본(엔진 조정용) — 봉인과 분리</h2>
+<table><thead><tr><th>표본</th><th>용신 라벨</th><th>v62 Top-1</th><th>v61 Top-1</th><th>v62 Top-2</th></tr></thead><tbody><tr><td>dev119</td><td>79</td><td>31</td><td>31</td><td>48</td></tr><tr><td>set150</td><td>15</td><td>5</td><td>6</td><td>9</td></tr><tr><td>v60_30</td><td>28</td><td>10</td><td>7</td><td>18</td></tr><tr><td>v61_19</td><td>19</td><td>9</td><td>4</td><td>11</td></tr><tr class='sum'><td>합계</td><td>141</td><td>55</td><td>48</td><td>86</td></tr></tbody></table>
+<div class="small" style="margin-top:4px">개발 표본 합계 v62 55/141 (39.0%) · v61 48/141 (34.0%). 개발 표본은 엔진을 고칠 때 이미 여러 번 채점했으므로 독립 검증이 아닙니다.</div>
+
+<h2>5. 신강약 5단계 — ‘71→75건 vs 78/118’ 정리</h2>
+<div class="ok">v61 성적서에서 “문턱 조정으로 71→75건”과 “78/118”이 함께 적혀 혼동을 드렸습니다. 두 수치는 <strong>같은 표본(119기 중 라벨 118기)을 서로 다른 기준으로 센 값</strong>입니다.
+<ul style="margin:6px 0 0 18px;padding:0">
+<li><strong>정확일치</strong> = 판정 단계 문자열이 라벨과 정확히 같음(예: 라벨 ‘신강’ = 판정 ‘신강’). v62 119기 <strong>74/118</strong>.</li>
+<li><strong>부분일치</strong> = 라벨이 판정 단계에 포함됨(예: 라벨 ‘신강’ ⊂ 판정 ‘신강(상)’). v62 119기 <strong>78/118</strong>.</li>
+</ul>
+v61의 ‘71→75’는 정확일치, ‘78/118’은 부분일치였습니다. v62 표는 두 값을 나눠 적었습니다. 4개 개발 표본 합계는 정확 103/162, 부분 110/162입니다.</div>
+
+<h2>6. 일진 안정성 — 척도 상수 분리</h2>
+<table><tbody>
+<tr><th>시험</th><th>결과</th></tr>
+<tr><td>점수·판정 불일치</td><td><strong>0/800</strong> (0건)</td></tr>
+<tr><td>척도 상수만 ±10% (scoreScale·scoreBase)</td><td><strong>0%</strong> (0/48)</td></tr>
+<tr><td>가중치 동시 ±10% (척도 포함)</td><td><strong>4.1%</strong> (33/800)</td></tr>
+<tr><td>가중치 개별 독립 ±10% (별도 지표)</td><td>6.8% (54/800)</td></tr>
+<tr><td>길일·중립·주의 분포</td><td>26.3% · 37.4% · 36.4%</td></tr>
+<tr><td>경계일 비율</td><td>8%</td></tr>
+<tr><td>같은 입력 반복</td><td>완전 동일 (3회)</td></tr>
+</tbody></table>
+<div class="small" style="margin-top:4px">판정은 정규화 지수 R = Σw·x / Σ|w| 로만 하고, 화면 점수는 R을 0~100으로 옮긴 값입니다(60·40 문턱 유지). 그래서 척도 상수를 바꿔도 판정이 바뀌지 않습니다. 개별 가중치를 따로 흔드는 시험(6.8%)은 목표(5%)를 넘으므로 별도 지표로 함께 적었습니다.</div>
+
+<h2>7. 헤아림(HEAARIM) 실측 대조 — 10건</h2>
+<table><thead><tr><th>생년월일(서울)</th><th>헤아림 8자</th><th>다락 8자</th><th>일치</th><th>헤아림 기운 서술</th><th>다락 단계</th><th>3단 일치</th></tr></thead><tbody><tr><td>1992-06-23 07:30</td><td>壬申 丙午 庚午 己卯</td><td>壬申 丙午 庚午 己卯</td><td>○</td><td>여린 편</td><td>신약</td><td>○</td></tr><tr><td>1991-03-26 22:30</td><td>辛未 辛卯 乙未 丁亥</td><td>辛未 辛卯 乙未 丁亥</td><td>○</td><td>고른 편(중화)</td><td>신강</td><td>×</td></tr><tr><td>1958-04-22 10:30</td><td>戊戌 丙辰 己巳 己巳</td><td>戊戌 丙辰 己巳 己巳</td><td>○</td><td>단단하게 뭉쳐</td><td>극신강</td><td>○</td></tr><tr><td>1968-12-02 08:30</td><td>戊申 癸亥 丙午 壬辰</td><td>戊申 癸亥 丙午 壬辰</td><td>○</td><td>부드럽게 퍼져</td><td>신약</td><td>×</td></tr><tr><td>1980-05-15 02:00</td><td>庚申 辛巳 戊子 癸丑</td><td>庚申 辛巳 戊子 癸丑</td><td>○</td><td>강약이 묘하게 균형</td><td>신약</td><td>×</td></tr><tr><td>1975-11-08 14:20</td><td>乙卯 丁亥 戊午 己未</td><td>乙卯 丁亥 戊午 己未</td><td>○</td><td>강약이 묘하게 균형</td><td>신강</td><td>×</td></tr><tr><td>2001-02-14 05:10</td><td>辛巳 庚寅 戊申 甲寅</td><td>辛巳 庚寅 戊申 甲寅</td><td>○</td><td>부드럽게 퍼져</td><td>신약</td><td>×</td></tr><tr><td>1963-08-30 19:45</td><td>癸卯 庚申 乙巳 丙戌</td><td>癸卯 庚申 乙巳 丙戌</td><td>○</td><td>여린 편(신약)</td><td>신약</td><td>○</td></tr><tr><td>1988-01-05 12:00</td><td>丁卯 壬子 己未 庚午</td><td>丁卯 壬子 己未 庚午</td><td>○</td><td>고른 편(중화)</td><td>신약</td><td>×</td></tr><tr><td>1970-07-19 03:30</td><td>庚戌 癸未 庚子 丁丑</td><td>庚戌 癸未 庚子 丁丑</td><td>○</td><td>단단하게 뭉쳐</td><td>신강</td><td>○</td></tr></tbody></table>
+<div class="small" style="margin-top:4px">만세력 10/10 일치. 기운 세기는 헤아림이 문장으로만 서술해(예: “여린 편(신약)”, “단단하게 뭉쳐”) 3단으로 옮겨 비교했고 4/10 일치했습니다. <strong>다락의 신강약 판정이 헤아림보다 신약 쪽으로 치우치는 경향</strong>이 이 10건에서 보입니다(다락 신약 6건 중 헤아림 신약 2건). 용신은 헤아림 유료 봉서(9,900원)에만 있어 대조하지 못했습니다.</div>
+
+<h2>8. 자동 시험</h2>
+<table><tbody>
+<tr><td>무작위 8글자 회귀</td><td>5000/5000 처리 · 오류 0건</td></tr>
+<tr><td>결정성(같은 입력 3회)</td><td>60/60 동일</td></tr>
+<tr><td>페이지 JS 오류</td><td>0건</td></tr>
+</tbody></table>
+
+<h2>9. 봉인 표본 오답 25건(전체 76건)</h2>
+<table><thead><tr><th>명조</th><th>정답</th><th>엔진</th><th>규칙</th></tr></thead><tbody><tr><td>戊寅乙丑丙寅庚寅</td><td>토(土)</td><td>화(火)</td><td>R7</td></tr><tr><td>癸亥己未癸亥己未</td><td>목(木)</td><td>금(金)</td><td>R5</td></tr><tr><td>戊寅乙卯甲辰辛未</td><td>금(金)</td><td>토(土)</td><td>R4</td></tr><tr><td>庚申乙酉庚戌庚辰</td><td>금(金)</td><td>목(木)</td><td>R4</td></tr><tr><td>丁丑庚戌庚子甲申</td><td>화(火)</td><td>수(水)</td><td>R4</td></tr><tr><td>己巳己巳乙酉丙戌</td><td>토(土)</td><td>수(水)</td><td>R5</td></tr><tr><td>己亥丁卯庚寅丙子</td><td>목(木)</td><td>토(土)</td><td>R5</td></tr><tr><td>壬寅辛亥壬子辛丑</td><td>토(土)</td><td>목(木)</td><td>R4</td></tr><tr><td>戊辰乙卯辛丑丁酉</td><td>금(金)</td><td>목(木)</td><td>R4</td></tr><tr><td>戊子甲寅戊午甲寅</td><td>화(火)</td><td>목(木)</td><td>R4</td></tr><tr><td>戊辰庚申甲子甲子</td><td>수(水)</td><td>금(金)</td><td>R4</td></tr><tr><td>戊午丙辰庚寅丙戌</td><td>토(土)</td><td>화(火)</td><td>R4</td></tr><tr><td>庚申戊寅戊寅庚申</td><td>토(土)</td><td>금(金)</td><td>R4</td></tr><tr><td>壬申壬寅丙子乙未</td><td>목(木)</td><td>수(水)</td><td>R4</td></tr><tr><td>辛酉丁酉乙未丁丑</td><td>목(木)</td><td>금(金)</td><td>R2</td></tr><tr><td>壬子辛亥乙亥丙子</td><td>수(水)</td><td>금(金)</td><td>R4</td></tr><tr><td>戊子癸亥壬戌甲辰</td><td>목(木)</td><td>토(土)</td><td>R4</td></tr><tr><td>丁酉丁未戊戌丁巳</td><td>금(金)</td><td>화(火)</td><td>R3</td></tr><tr><td>乙卯乙酉庚寅壬午</td><td>금(金)</td><td>토(土)</td><td>R5</td></tr><tr><td>己酉辛未壬寅壬寅</td><td>화(火)</td><td>금(金)</td><td>R5</td></tr><tr><td>癸丑庚申戊午己未</td><td>수(水)</td><td>금(金)</td><td>R4</td></tr><tr><td>癸亥乙卯己未丁卯</td><td>목(木)</td><td>화(火)</td><td>R5</td></tr><tr><td>戊戌丙辰辛丑戊戌</td><td>금(金)</td><td>화(火)</td><td>R4</td></tr><tr><td>丙戌戊戌辛丑戊戌</td><td>금(金)</td><td>화(火)</td><td>R4</td></tr><tr><td>壬子壬寅甲子壬申</td><td>목(木)</td><td>화(火)</td><td>R4</td></tr></tbody></table>
+
+<h2>10. 한계 — 그대로 적습니다</h2>
+<ul class="small" style="padding-left:18px">
+<li>봉인 표본 라벨은 <strong>AI 판독</strong>이며 명리 전문가의 독립 판독이 아닙니다. 등급 A~C로 근거의 강도를 나눠 적었습니다.</li>
+<li>표본을 만들면서 원문을 읽었으므로 <strong>완전 블라인드는 아닙니다</strong>. SHA-256 봉인은 ‘파일이 바뀌지 않았음’만 증명합니다.</li>
+<li>용신 Top-1 28.3%는 목표(55~62%)에 크게 못 미칩니다. 개발 표본(39.0%)보다 낮은 것은 표본 난이도·출처 차이(《신봉통고》 14.6% vs 《적천수천미》 39.7%)가 큽니다.</li>
+<li>오행 분포가 16~26기로 완전 균등하지 않습니다(원전이 水 용신을 드물게 씁니다). 억지로 맞추지 않았습니다.</li>
+<li>일진 민감도의 개별 독립 ±10% 시험은 6.8%로 목표(5%)를 넘습니다.</li>
+<li>사주명리학의 예측력은 과학적으로 확립되어 있지 않습니다. 이 수치는 ‘원전 재현율’이지 인생의 정확도가 아닙니다.</li>
+</ul>
+<div class="small" style="margin-top:10px">결과 원자료: results/sealed-v62.json · dev-v62.json · day-v62.json · heaarim-v62.json · blind-v62.json</div>
+</main>
+<footer>다락(多樂) 운세감정 v62 beta · 시험판 · 2026-12-08</footer>
+</body></html>
