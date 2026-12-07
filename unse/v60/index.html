@@ -10845,7 +10845,7 @@
       const VY = L2.yongsin && L2.yongsin.v60;
       const v60Panel = VY ? (() => {
         const mname = { eokbu: '억부', johu: '조후', byeongyak: '병약', tonggwan: '통관', gyeokguk: '격국', jong: '종격·전왕' };
-        const modeKo = VY.mode === 'adopted' ? '채택' : (VY.mode === 'multi' ? '복수 후보(잠정)' : '판단 유보(잠정)');
+        const modeKo = VY.mode === 'adopted' ? '채택 후보' : (VY.mode === 'multi' ? '복수 후보(잠정)' : '판단 유보(잠정)');
         const candRows = (VY.candidates || []).filter(c => c.ev > 0 || c.block).map(c => `<li class="text-[12px] text-[#44403c] leading-relaxed">· <strong>${mname[c.method] || c.method}</strong> → ${c.el ? EL_NAME[c.el] : '—'} <span class="font-black">${c.ev}점</span>${c.why ? ' — ' + c.why : ''}${c.block ? ` <span class="text-[#b91c1c] font-bold">(막힘: ${c.block})</span>` : ''}</li>`).join('');
         const rankRows = (VY.ranked || []).slice(0, 4).map((x, i) => `<span class="inline-block text-[12px] font-black px-2 py-0.5 mr-1 mb-1 rounded-full border ${i === 0 ? 'bg-[#fff7ed] border-[#fdba74] text-[#9a3412]' : 'bg-white border-[#e2e8f0] text-[#44403c]'}">${i + 1}. ${EL_NAME[x.el]} ${x.score}점</span>`).join('');
         return `<div class="p-3 rounded-2xl bg-[#faf5ff] border border-[#d8b4fe]">

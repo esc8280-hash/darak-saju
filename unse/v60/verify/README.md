@@ -2,7 +2,7 @@
 
 - 앱: https://esc8280-hash.github.io/darak-saju/unse/v60/
 - 성적서: https://esc8280-hash.github.io/darak-saju/unse/v60/verify/
-- 앱 SHA-256: `25406e2d851e7bfb6f081e54b840d8dd9a0d556b4101247995c0d556b76666ba`
+- 앱 SHA-256: `95933ace3beeb436195028d0fb5ae3bcec986f721368f7ce533a5621d81b3ef5`
 - 새 봉인 표본 SHA-256: `5344548cac1a8644bc5aa15a4695391945e62e2e10317f04a14e000ed8dd53fb`
 
 ## 결론
