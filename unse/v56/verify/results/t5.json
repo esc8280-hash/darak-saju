@@ -1,0 +1,117 @@
+{
+ "cm": {
+  "TP": 1,
+  "FP": 1,
+  "FN": 1,
+  "TN": 2,
+  "unknown": 1,
+  "noPred": 0,
+  "total": 9,
+  "legacy": 1,
+  "sameDay": 1,
+  "postHoc": 1,
+  "dedup": 1,
+  "strictPre": 7,
+  "N": 5,
+  "accuracy": 60,
+  "precision": 50,
+  "recall": 50,
+  "specificity": 66.7,
+  "balanced": 58.4,
+  "fpr": 33.3,
+  "ciAcc": [
+   0.23071993220883702,
+   0.8823817688407467
+  ],
+  "ciPrec": [
+   0.09452865480086611,
+   0.905471345199134
+  ],
+  "ciRec": [
+   0.09452865480086611,
+   0.905471345199134
+  ],
+  "judgedPct": 55.6,
+  "noPredPct": 0,
+  "perField": {
+   "all": {
+    "TP": 1,
+    "FP": 1,
+    "FN": 1,
+    "TN": 2,
+    "unknown": 1,
+    "noPred": 0,
+    "total": 9,
+    "legacy": 1,
+    "sameDay": 1,
+    "strictPre": 7
+   }
+  }
+ },
+ "abcd": {
+  "pos": {
+   "n": 2,
+   "good": 1,
+   "warn": 1,
+   "neutral": 0
+  },
+  "neg": {
+   "n": 1,
+   "good": 0,
+   "warn": 1,
+   "neutral": 0
+  },
+  "none": {
+   "n": 2,
+   "good": 1,
+   "warn": 1,
+   "neutral": 0
+  },
+  "mixed": {
+   "n": 0
+  },
+  "meta": {
+   "total": 9,
+   "noPred": 0,
+   "sameDay": 1,
+   "postHoc": 1,
+   "legacy": 1,
+   "dedup": 1,
+   "unknown": 1
+  },
+  "recallPos": 50,
+  "recallNeg": 100,
+  "fpr": 50,
+  "fnrNeg": 0,
+  "accuracy3": 40,
+  "N3": 5,
+  "ciPos": [
+   0.09452865480086611,
+   0.905471345199134
+  ],
+  "ciNeg": [
+   0.20654329147389294,
+   1
+  ],
+  "ciAcc3": [
+   0.11761823115925325,
+   0.769280067791163
+  ],
+  "balancedAB": 75
+ },
+ "checks": {
+  "tp1fp1fn1tn2": true,
+  "unknown1": true,
+  "dedup1": true,
+  "sameDayExcluded": true,
+  "postHocExcluded": true,
+  "legacyExcluded": true,
+  "strictPre7": true,
+  "accuracy60": true,
+  "posSplit": true,
+  "negSplit": true,
+  "noneSplit": true,
+  "balancedAB75": true,
+  "accuracy3_40": true
+ }
+}

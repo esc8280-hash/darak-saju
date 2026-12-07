@@ -1,0 +1,40 @@
+{
+ "v49": {
+  "path": "/unse/",
+  "sha256": "6fc16582e08235b96031e9e8480a65bdfd1b737afcb901884af49eaaddc21b0a"
+ },
+ "v50": {
+  "path": "/unse/beta/",
+  "sha256": "b4dd9c65bd3d2d527085189fc834dc03b43efd3af101274e85d83ae9edaee737"
+ },
+ "v51": {
+  "path": "/unse/v51/",
+  "sha256": "f78ae2de688e734a7fcdc71216d92b50029329ecc47f4cfb3662bc77257ae3ec"
+ },
+ "v52": {
+  "path": "/unse/v52/",
+  "sha256": "397e2b20e575c6a970c1d966ee94f71dfa6be8016dbeceba241d1a990a8f3b75"
+ },
+ "v53": {
+  "path": "/unse/v53/",
+  "sha256": "013763b0b3a5aa892f20e5085d6997ccb537eb0701a7186711c4b481b8f62487"
+ },
+ "v54": {
+  "path": "/unse/v54/",
+  "sha256": "06e13c6dd3d45902e20fa025a316b446751e1243c5e774d19a0a1c702ef0af86"
+ },
+ "v55": {
+  "path": "/unse/v55/",
+  "sha256": "1706312ab99ef4c99c0f8949d8e559fb77566970dacad12f924eae969b2c3353"
+ },
+ "v56": {
+  "path": "/unse/v56/",
+  "sha256": "adba1b85ae1a76c60167003800cc0cc65fee18b2b1f8db21008d6765a5708eaa",
+  "bytes": 971652
+ },
+ "backup": {
+  "path": "downloads/다락운세감정-2026-12-07-v55_백업.html",
+  "md5": "6eb6562bd485423dfb5be59b2d7cbccf",
+  "bytes": 916541
+ }
+}

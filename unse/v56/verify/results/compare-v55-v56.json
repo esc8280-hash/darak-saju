@@ -1,0 +1,45 @@
+{
+ "v55": {
+  "charts": 120,
+  "days": 4320,
+  "sum": 217902,
+  "good": 1347,
+  "warn": 1143,
+  "neutral": 1830,
+  "boundary": 998,
+  "mean": 50.44,
+  "goodPct": 31.2,
+  "warnPct": 26.5,
+  "boundaryPct": 23.1,
+  "pageErrors": []
+ },
+ "v56": {
+  "charts": 120,
+  "days": 4320,
+  "sum": 218096,
+  "good": 1349,
+  "warn": 1139,
+  "neutral": 1832,
+  "boundary": 998,
+  "mean": 50.49,
+  "goodPct": 31.2,
+  "warnPct": 26.4,
+  "boundaryPct": 23.1,
+  "pageErrors": []
+ },
+ "compare": {
+  "days": 4320,
+  "scoreChanged": 194,
+  "scoreChangedPct": 4.5,
+  "statusChanged": 10,
+  "statusChangedPct": 0.2,
+  "meanDelta": 0.04,
+  "minDelta": 0,
+  "maxDelta": 1,
+  "deltaDist": {
+   "0": 4126,
+   "1": 194
+  }
+ },
+ "note": "v56의 결합 모델 F(한도 ±2점)과 구조적 격국 성패 판정이 반영된 차이입니다. 같은 사람·같은 날짜 대조이며 개인 정보는 담지 않습니다."
+}

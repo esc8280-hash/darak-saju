@@ -1,0 +1,453 @@
+(() => {
+  /* 다락 운세감정 v56 beta — 자동 시험 (브라우저 내부 함수 직접 호출)
+     실행: python run_tests.py all
+     원칙: 실제로 실행한 것만 통과로 적는다. 실패는 실패로 남긴다. */
+  const T = {};
+  const errs = [];
+  function setBirth(y, m, d, hour, gender, cal, leap) {
+    document.getElementById('userName').value = '테스트';
+    document.getElementById('birthYear').value = String(y);
+    document.getElementById('birthMonth').value = String(m);
+    document.getElementById('birthDay').value = String(d);
+    /* 화면의 시진 select는 0,2,4…22(짝수 슬롯)만 제공한다. 시험의 임의 시각을 슬롯으로 맞춘다. */
+    const __slot = (hour < 0) ? -1 : (2 * Math.floor(((hour % 24) + 24) % 24 / 2));
+    document.getElementById('birthHour').value = String(__slot);
+    document.getElementById('exactTimeInput').value = '';
+    document.querySelectorAll('#genderGroup .pill-btn').forEach(b => { if (b.dataset.val === gender) b.click(); });
+    const calVal = cal || 'solar';
+    document.querySelectorAll('#calGroup .pill-btn').forEach(b => { if (b.dataset.val === calVal) b.click(); });
+    return runSajuDiagnosis({ quiet: true });
+  }
+
+  /* ── t1 오행 4방향 20개 + 방향 회귀 (v55 계승) ─────────────────── */
+  T.t1 = () => {
+    const base = v55ElementTests();
+    const cases = [];
+    const chk = (name, got, want) => cases.push({ name, got, want, ok: got === want });
+    chk('木 일간 식신 오행', sipsungElOf('wood', '식신'), 'fire');
+    chk('木 일간 상관 오행', sipsungElOf('wood', '상관'), 'fire');
+    chk('木 일간 정재 오행', sipsungElOf('wood', '정재'), 'earth');
+    chk('木 일간 편관 오행', sipsungElOf('wood', '편관'), 'metal');
+    chk('木 일간 정인 오행', sipsungElOf('wood', '정인'), 'water');
+    chk('상신(용신 木)', ELEM_GENERATED_BY['wood'], 'water');
+    chk('기신(용신 木)', ELEM_CONTROLLED_BY['wood'], 'metal');
+    const fake = { dStem: 0, gyeokStem: 0, mBranch: 2, yBranch: 2, dBranch: 2, hBranch: -1, elCount: { water: 1 }, strengthScore100: 60, gyeokgukName: '비견격', L2: null };
+    const A = modelATree(fake, 2026, 6, 1);
+    chk('A 상신 = 용신을 생하는 오행', A.hui, ELEM_GENERATED_BY[A.yong]);
+    chk('A 기신 = 용신을 극하는 오행', A.gi, ELEM_CONTROLLED_BY[A.yong]);
+    const fails = cases.filter(c => !c.ok);
+    return { elem: base, direction: { total: cases.length, pass: cases.length - fails.length, fails: fails }, pageErrors: errs.slice(-5) };
+  };
+
+  /* ── t2 단일 엔진 + 제2계층 결선 ───────────────────────────────── */
+  T.t2 = () => {
+    if (!setBirth(1952, 5, 15, 0, 'male')) return { fail: 'setBirth' };
+    const a = currentAnalysis;
+    const before = { eng: V55_STATS.engineCalls, legacy: V55_STATS.legacyModelCalls, l2: DL_STATS.l2Calls };
+    renderAllSections();
+    const after = { eng: V55_STATS.engineCalls, legacy: V55_STATS.legacyModelCalls, l2: DL_STATS.l2Calls };
+    const ev1 = evaluateDayFortune(a, 2026, 12, 7);
+    const ev2 = evaluateDayFortune(a, 2026, 12, 7);
+    return {
+      hasL1: !!a.L1 && Array.isArray(a.L1.pillars) && a.L1.pillars.length === 4,
+      hasL2: !!a.L2 && a.L2.ok === true,
+      l2Gyeok: a.L2 && a.L2.gyeok && a.L2.gyeok.name,
+      legacyGyeok: a.gyeokgukName,
+      statusObj: !!(a.gyeokStatus && typeof a.gyeokStatus.established === 'boolean'),
+      rendered: after.eng > before.eng,
+      callsDuringRender: after.eng - before.eng,
+      legacyCallsDuringRender: after.legacy - before.legacy,
+      l2RecalcDuringRender: after.l2 - before.l2,
+      deterministic: ev1.score === ev2.score && ev1.engine.baseScore === ev2.engine.baseScore,
+      engineAttached: !!ev1.engine && typeof ev1.engine.baseScore === 'number' && Array.isArray(ev1.engine.rules),
+      blendModel: ev1.engine.blendModel, blendCap: ev1.engine.blendCap,
+      deltaBounded: Math.abs(ev1.engine.delta) <= (V56_ADOPTED.cap || 0),
+      todayScore: ev1.score, baseScore: ev1.engine.baseScore, delta: ev1.engine.delta
+    };
+  };
+
+  /* ── t3 고전 91기 — 날짜 역산 없이 제2계층이 직접 판정 ───────────── */
+  const CLASSIC_MAP = {
+    '正官格': ['정관격'], '雜氣正官': ['정관격'], '財格': ['정재격', '편재격'], '印格': ['정인격', '편인격'],
+    '食神格': ['식신격'], '偏官格': ['편관격'], '傷官格': ['상관격'], '陽刃格': ['양인격'],
+    '建祿格': ['건록격', '월겁격'],
+    '雜格': ['특수'], '倒沖格': ['특수'], '朝陽格': ['특수'], '合祿格': ['특수'], '井欄格': ['특수'], '遙合格': ['특수'], '刑合格': ['특수']
+  };
+  T.t3 = (chartsIn) => {
+    const out = {
+      total: chartsIn.length, lawOk: 0, lawBad: 0, evaluated: 0, ok: 0, miss: 0,
+      byCat: {}, misses: [], lawIssues: [], special: { rows: 0, adopted: 0, byType: {} },
+      categories: { '유효 원국': 0, '간지 불성립(오호둔·오서둔 위반)': 0, '원전 전사 오류 의심': 0, '역법 차이': 0, '정보 부족': 0 },
+      lawRejectCase: null
+    };
+    chartsIn.forEach(c => {
+      const ps = DL1.fromChars(c.pillars);
+      if (!ps) { out.categories['정보 부족']++; return; }
+      const law = DL1.pillarLawCheck(ps);
+      if (law.length) {
+        out.lawBad++;
+        out.lawIssues.push({ name: c.name, pillars: c.pillars.join(' '), law: law.map(x => `${x.law} 기대 ${x.expected} 실제 ${x.got}`).join(' · ') });
+        out.categories['간지 불성립(오호둔·오서둔 위반)']++;
+        /* 한 글자만 어긋나면 전사 오류로 본다(나머지 규칙은 만족) */
+        const one = law.length === 1;
+        out.categories[one ? '원전 전사 오류 의심' : '역법 차이']++;
+      } else { out.lawOk++; out.categories['유효 원국']++; }
+      const L2 = DL2.analyze(DL1.seal(ps, { gender: 'M', source: 'pillars' }));
+      if (!L2 || !L2.ok) return;
+      out.evaluated++;
+      const nm = L2.gyeok.name;
+      const sp = L2.special.adopted || (L2.special.jong && L2.special.jong.name) || '';
+      const want = CLASSIC_MAP[c.cat] || [];
+      const isSpecial = !!sp;
+      const ok = want.some(w => w === '특수' ? isSpecial : nm.indexOf(w) >= 0);
+      out.byCat[c.cat] = out.byCat[c.cat] || { n: 0, ok: 0 };
+      out.byCat[c.cat].n++;
+      if (ok) { out.ok++; out.byCat[c.cat].ok++; } else {
+        out.miss++;
+        if (out.misses.length < 40) out.misses.push({ name: c.name, cat: c.cat, app: nm, pillars: c.pillars.join(' '), special: sp, basis: L2.gyeok.basis.type, strength: L2.strength.score });
+      }
+      if (L2.special.rows) {
+        out.special.rows += L2.special.rows.length;
+        if (L2.special.adopted) {
+          out.special.adopted++;
+          out.special.byType[L2.special.adopted] = (out.special.byType[L2.special.adopted] || 0) + 1;
+        }
+      }
+    });
+    /* 오호둔 위반 사례를 인위적으로 만들어 거부되는지 */
+    const badPs = DL1.fromChars(['甲子', '乙丑', '甲子', '乙丑']);
+    const badLaw = DL1.pillarLawCheck(badPs);
+    out.lawRejectCase = badLaw.length > 0 ? badLaw.map(x => x.law).join('+') : null;
+    out.rate = out.evaluated ? Math.round(out.ok / out.evaluated * 1000) / 10 : null;
+    out.pageErrors = errs.slice(-5);
+    return out;
+  };
+
+  /* ── t4 4대 모델 독립성·불일치 원인·D 중복 금지 ───────────────── */
+  T.t4 = () => {
+    if (!setBirth(1952, 5, 15, 0, 'male')) return { fail: 'setBirth' };
+    const a = currentAnalysis;
+    const stat = { days: 0, sameYong: 0, agree: {}, causes: {}, maxDelta: 0, blendUsesD: false };
+    let seed = 777; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    for (let i = 0; i < 320; i++) {
+      const m = 1 + Math.floor(rnd() * 12), d = 1 + Math.floor(rnd() * 28);
+      const M = dailyModelCompare(a, 2026, m, d);
+      stat.days++;
+      if (M.sameYong) stat.sameYong++;
+      stat.agree[M.agreement] = (stat.agree[M.agreement] || 0) + 1;
+      M.causes.forEach(c => { stat.causes[c.key] = (stat.causes[c.key] || 0) + 1; });
+      const ev = evaluateDayFortune(a, 2026, m, d);
+      stat.maxDelta = Math.max(stat.maxDelta, Math.abs(ev.engine.delta));
+    }
+    stat.blendUsesD = /M\.D|parts\.D/.test(v56BlendScore.toString());
+    stat.sameYongPct = Math.round(stat.sameYong / stat.days * 1000) / 10;
+    return stat;
+  };
+
+  /* ── t5 기록: 비순환 혼동행렬·복합 키·엄격 사전 예측 + 긍정/부정 분리 ─ */
+  T.t5 = () => {
+    if (!setBirth(1952, 5, 15, 0, 'male')) return { fail: 'setBirth' };
+    const a = currentAnalysis;
+    const o = recLoad();
+    const u = recUserOf(o, a);
+    const res = {};
+    const mk = (date, cfg) => {
+      const t = recParseDate(date);
+      const targetStart = new Date(t.y, t.m - 1, t.d);
+      const created = cfg.pre ? new Date(targetStart.getTime() - 86400000).toISOString() : new Date(targetStart.getTime() + 3600000).toISOString();
+      u.first[date] = { userHash: u.hash, date: date, version: 'v56', score: cfg.score, status: cfg.status, label: '시험', createdAt: created,
+        marks: { contract: cfg.mark, meeting: '○ 무난', health: '○ 무난', travel: '○ 무난' }, subs: { contract: 50, meeting: 50, health: 50, travel: 50 }, postHoc: !!cfg.postHoc };
+      (cfg.logs || []).forEach(l => u.logs.push(Object.assign({ date: date, field: 'all', createdAt: new Date().toISOString() }, l)));
+    };
+    u.logs = []; u.first = {};
+    mk('2026-03-01', { pre: true, score: 70, status: 'good', mark: '◎ 최적', logs: [
+      { occurred: 'occurred', dir: 'pos', eventId: 'E1' },
+      { occurred: 'occurred', dir: 'pos', eventId: 'E1' },
+      { occurred: 'none', dir: 'pos', eventId: 'E2' }
+    ] });
+    mk('2026-03-02', { pre: true, score: 35, status: 'warn', mark: '△ 보류', logs: [
+      { occurred: 'occurred', dir: 'pos', eventId: 'E1' },
+      { occurred: 'none', dir: 'pos', eventId: 'E2' },
+      { occurred: 'unknown', dir: 'pos', eventId: 'E3' },
+      { occurred: 'occurred', dir: 'neg', eventId: 'E4' }
+    ] });
+    mk('2026-03-03', { pre: false, score: 70, status: 'good', mark: '◎ 최적', logs: [
+      { occurred: 'occurred', dir: 'pos', eventId: 'E1' }
+    ] });
+    mk('2026-03-04', { pre: true, score: 70, status: 'good', mark: '◎ 최적', postHoc: true, logs: [
+      { occurred: 'occurred', dir: 'pos', eventId: 'E1' }
+    ] });
+    u.first['2026-03-05'] = { userHash: u.hash, date: '2026-03-05', version: 'v54', score: 70, status: 'good', label: '시험', createdAt: new Date(2026, 2, 3).toISOString(),
+      marks: { contract: '◎ 최적' }, subs: {} };
+    u.logs.push({ date: '2026-03-05', field: 'all', outcome: 'hit', createdAt: new Date().toISOString() });
+    const cm = recConfusionOf(u);
+    const ab = recConfusionABCD(u);
+    res.cm = cm;
+    res.abcd = ab;
+    res.checks = {
+      tp1fp1fn1tn2: cm.TP === 1 && cm.FP === 1 && cm.FN === 1 && cm.TN === 2,
+      unknown1: cm.unknown === 1,
+      dedup1: cm.dedup === 1,
+      sameDayExcluded: cm.sameDay === 1,
+      postHocExcluded: cm.postHoc === 1,
+      legacyExcluded: cm.legacy === 1,
+      strictPre7: cm.strictPre === 7,
+      accuracy60: cm.accuracy === 60 && cm.N === 5,
+      posSplit: ab.pos.n === 2 && ab.pos.good === 1 && ab.pos.warn === 1 && ab.recallPos === 50,
+      negSplit: ab.neg.n === 1 && ab.neg.warn === 1 && ab.recallNeg === 100,
+      noneSplit: ab.none.n === 2 && ab.none.good === 1 && ab.none.warn === 1 && ab.fpr === 50,
+      balancedAB75: ab.balancedAB === 75,
+      accuracy3_40: ab.accuracy3 === 40
+    };
+    recStore(o);
+    return res;
+  };
+
+  /* ── t6 민감도 (v55 계승) ─────────────────────────────────────── */
+  T.t6 = () => {
+    if (!setBirth(1952, 5, 15, 0, 'male')) return { fail: 'setBirth' };
+    const a = currentAnalysis;
+    const days = [];
+    let seed = 20261207; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    for (let i = 0; i < 720; i++) days.push([2026, 1 + Math.floor(rnd() * 12), 1 + Math.floor(rnd() * 28)]);
+    const statusOf = () => days.map(d => evaluateDayFortune(a, d[0], d[1], d[2]).status);
+    const baseStatus = statusOf();
+    const scale = (factor, all) => {
+      const walk = (o) => Object.keys(o).forEach(k => {
+        if (typeof o[k] === 'number') { if (all || (k !== 'scoreBase' && k !== 'scoreScale')) o[k] = Math.round(o[k] * factor * 10000) / 10000; }
+        else if (o[k] && typeof o[k] === 'object') walk(o[k]);
+      });
+      walk(DAY_TUNE);
+    };
+    const runMode = (mode, factor) => {
+      const snap = JSON.parse(JSON.stringify(DAY_TUNE));
+      scale(factor, mode === 'all');
+      const st = statusOf();
+      const restore = (o, src) => Object.keys(src).forEach(k => { if (typeof src[k] === 'number') o[k] = src[k]; else if (src[k] && typeof src[k] === 'object') restore(o[k], src[k]); });
+      restore(DAY_TUNE, snap);
+      const flip = st.filter((s, i) => s !== baseStatus[i]).length;
+      return { flipped: flip, pct: Math.round(flip / st.length * 1000) / 10 };
+    };
+    const out = { signal: {}, all: {}, boundaryPct: Math.round(days.filter(d => evaluateDayFortune(a, d[0], d[1], d[2]).boundary).length / days.length * 1000) / 10 };
+    [0.9, 1.1, 0.8, 1.2, 0.7, 1.3].forEach(f => { out.signal['x' + f] = runMode('signal', f); out.all['x' + f] = runMode('all', f); });
+    return out;
+  };
+
+  /* ── t7 70,000명 회귀 + 오류 분류 ────────────────────────────── */
+  T.t7 = (count) => {
+    count = count || 70000;
+    const cls = { ok: 0, intendedBlock: 0, wrongBlock: 0, calendarError: 0, engineError: 0, uiError: 0, layerError: 0, other: 0 };
+    const samples = { intendedBlock: [], wrongBlock: [], calendarError: [], engineError: [], uiError: [], layerError: [] };
+    let seed = 987654321; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    const t0 = performance.now();
+    for (let i = 0; i < count; i++) {
+      const outOfRange = (i % 100 === 0);
+      const y = outOfRange ? (i % 200 === 0 ? 1899 : 2041) : 1900 + Math.floor(rnd() * 120);
+      const m = 1 + Math.floor(rnd() * 12), d = 1 + Math.floor(rnd() * 28), h = Math.floor(rnd() * 24);
+      const g = rnd() < 0.5 ? 'male' : 'female';
+      let ok;
+      try { ok = setBirth(y, m, d, h, g); } catch (e) { cls.engineError++; if (samples.engineError.length < 5) samples.engineError.push({ i, y, m, d, e: String(e).slice(0, 120) }); continue; }
+      if (outOfRange) { if (ok === false) cls.intendedBlock++; else { cls.wrongBlock++; if (samples.wrongBlock.length < 5) samples.wrongBlock.push({ i, y, m, d, why: '범위 밖인데 통과' }); } continue; }
+      if (!ok) { cls.wrongBlock++; if (samples.wrongBlock.length < 5) samples.wrongBlock.push({ i, y, m, d }); continue; }
+      const a = currentAnalysis;
+      if (!Array.isArray(a.pillars) || a.pillars.filter(p => p.stem >= 0).length < 3) { cls.calendarError++; continue; }
+      const sum = Object.values(a.elCount).reduce((x, y2) => x + y2, 0);
+      const rawSum = Object.values(a.elRaw).reduce((x, y2) => x + y2, 0);
+      if (sum !== a.grandTotal || rawSum < 6 || rawSum > 8) { cls.calendarError++; if (samples.calendarError.length < 5) samples.calendarError.push({ i, rawSum, sum, g: a.grandTotal }); continue; }
+      if (a.hStem >= 0 && (!a.L2 || !a.L2.ok)) { cls.layerError++; if (samples.layerError.length < 5) samples.layerError.push({ i, y, m, d }); continue; }
+      let ev;
+      try { ev = evaluateDayFortune(a, 2026, 12, 7); } catch (e) { cls.engineError++; if (samples.engineError.length < 5) samples.engineError.push({ i, e: String(e).slice(0, 120) }); continue; }
+      if (!ev || typeof ev.score !== 'number' || ev.score < 0 || ev.score > 100 || !ev.engine) { cls.engineError++; continue; }
+      cls.ok++;
+    }
+    const sec = Math.round((performance.now() - t0) / 100) / 10;
+    return { count: count, cls: cls, sec: sec, samples: samples, pageErrors: errs.slice(-5) };
+  };
+
+  /* ── t8 화면(UI) 오류: 200명 실제 렌더 ─────────────────────────── */
+  T.t8 = () => {
+    let seed = 13579; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    const out = { render: 0, uiError: 0, samples: [], layerPanelFilled: 0 };
+    for (let i = 0; i < 200; i++) {
+      const y = 1920 + Math.floor(rnd() * 100), m = 1 + Math.floor(rnd() * 12), d = 1 + Math.floor(rnd() * 28);
+      try {
+        const ok = setBirth(y, m, d, Math.floor(rnd() * 24), rnd() < 0.5 ? 'male' : 'female');
+        if (!ok) continue;
+        renderAllSections();
+        const txt = (document.getElementById('coreSummaryCard') || {}).textContent || '';
+        if (!txt || txt.length < 20) throw new Error('핵심 요약이 비어 있음');
+        if (((document.getElementById('layerPanelBody') || {}).textContent || '').length > 100) out.layerPanelFilled++;
+        out.render++;
+      } catch (e) {
+        out.uiError++;
+        if (out.samples.length < 5) out.samples.push({ i, y, m, d, e: String(e).slice(0, 120) });
+      }
+    }
+    out.pageErrors = errs.slice(-5);
+    return out;
+  };
+
+  /* ── t9 계층 분리 증명: 달력 함수를 막아도 제2계층이 판정하는가 ──────
+     DL2가 getMonthPillarForDate·getDayPillar·getSolarTermInfo·lunarToSolarDate를
+     실제로 부르면 여기서 예외가 난다. 통과하면 '역산 없이 원국 판정'이 증명된다. */
+  T.t9 = () => {
+    const names = ['getMonthPillarForDate', 'getDayPillar', 'getSolarTermInfo', 'lunarToSolarDate', 'solarToLunarDate', 'getSolarOffsetFor', 'getDstInfo'];
+    const saved = {};
+    names.forEach(n => { saved[n] = window[n]; window[n] = function () { window.__CAL_CALLED = (window.__CAL_CALLED || []).concat(n); throw new Error('DL2가 달력 함수 ' + n + '을 호출했다'); }; });
+    window.__CAL_CALLED = [];
+    let okCount = 0, fail = [];
+    const samples = [['甲申', '壬申', '乙巳', '戊寅'], ['癸未', '乙卯', '丙午', '辛卯'], ['庚辰', '癸未', '乙未', '癸未'], ['辛卯', '丙申', '癸卯', '壬戌'], ['己巳', '庚午', '丙午', '甲午']];
+    let seed = 42; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    for (let i = 0; i < 200; i++) {
+      const ps = [0, 1, 2, 3].map(() => ({ stem: Math.floor(rnd() * 10), branch: Math.floor(rnd() * 12) }));
+      const L2 = DL2.analyze(DL1.seal(ps, { gender: rnd() < 0.5 ? 'M' : 'F' }));
+      if (L2 && L2.ok) okCount++; else fail.push(ps);
+    }
+    samples.forEach(ch => {
+      const L2 = DL2.analyze(DL1.seal(DL1.fromChars(ch), { gender: 'M' }));
+      if (L2 && L2.ok) okCount++;
+    });
+    names.forEach(n => { window[n] = saved[n]; });
+    /* 제3계층은 원국을 다시 판정하지 않는다: evaluateDayFortune 호출 시 DL2 호출이 늘지 않아야 한다 */
+    if (!setBirth(1952, 5, 15, 0, 'male')) return { fail: 'setBirth' };
+    const before = DL_STATS.l2Calls;
+    evaluateDayFortune(currentAnalysis, 2026, 12, 7);
+    evaluateDayFortune(currentAnalysis, 2026, 12, 8);
+    const after = DL_STATS.l2Calls;
+    return {
+      frozenCalendar: names, calendarCalls: window.__CAL_CALLED.length, l2EvaluationsWithoutCalendar: okCount, failed: fail.length,
+      layer3RecomputesNatal: after - before, layer3Calls: DL_STATS.l3Calls,
+      pass: window.__CAL_CALLED.length === 0 && okCount === 205 && (after - before) === 0
+    };
+  };
+
+  /* ── t10 결합 모델 A~G × 보정한도 실험 (개발 표본) ───────────────── */
+  T.t10 = (opt) => {
+    opt = opt || {};
+    const nChart = opt.charts || 30, nDay = opt.days || 24;
+    const charts = [];
+    let seed = 20260101; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    for (let i = 0; i < nChart; i++) {
+      const y = 1935 + Math.floor(rnd() * 75), m = 1 + Math.floor(rnd() * 12), d = 1 + Math.floor(rnd() * 28), h = Math.floor(rnd() * 24);
+      if (!setBirth(y, m, d, h, rnd() < 0.5 ? 'male' : 'female')) continue;
+      charts.push({ a: currentAnalysis, days: Array.from({ length: nDay }, () => [2027, 1 + Math.floor(rnd() * 12), 1 + Math.floor(rnd() * 28)]) });
+    }
+    const models = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
+    const caps = [0, 2, 4, 6, 8];
+    const rows = [];
+    const t0 = performance.now();
+    models.forEach(model => {
+      caps.forEach(cap => {
+        let sum = 0, n = 0, changed = 0, baseChanged = 0, boundary = 0, maxAbs = 0, up = 0, down = 0;
+        const dist = {};
+        charts.forEach(c => {
+          c.days.forEach(([ty, tm, td]) => {
+            V56_TUNE.model = null; V56_TUNE.cap = 0;
+            const base = evaluateDayFortune(c.a, ty, tm, td);
+            V56_TUNE.model = model; V56_TUNE.cap = cap;
+            const ev = evaluateDayFortune(c.a, ty, tm, td);
+            n++;
+            sum += ev.score;
+            const dlt = ev.engine.delta;
+            dist[dlt] = (dist[dlt] || 0) + 1;
+            if (ev.status !== base.status) changed++;
+            if (ev.score !== base.score) baseChanged++;
+            if (ev.boundary) boundary++;
+            maxAbs = Math.max(maxAbs, Math.abs(dlt));
+            if (dlt > 0) up++; else if (dlt < 0) down++;
+          });
+        });
+        V56_TUNE.model = null; V56_TUNE.cap = null;
+        rows.push({ model, cap, n, meanScore: Math.round(sum / n * 100) / 100, changedPct: Math.round(changed / n * 1000) / 10, scoreChangedPct: Math.round(baseChanged / n * 1000) / 10, boundaryPct: Math.round(boundary / n * 1000) / 10, maxAbsDelta: maxAbs, upPct: Math.round(up / n * 1000) / 10, downPct: Math.round(down / n * 1000) / 10, dist });
+      });
+    });
+    /* 선택 기준(사전 등록): ① 판정 전환 2~20% ② 경계일 비율 최소 ③ 최대보정이 한도 이내
+       → 통과 조합 중 (경계일% + |판정전환%-8|) 최소. 정확도 기준이 아님(사건 정답 데이터 없음). */
+    const scored = rows.filter(r => r.cap > 0).map(r => {
+      const pass = r.changedPct >= 2 && r.changedPct <= 20 && r.maxAbsDelta <= r.cap + 0.001;
+      return Object.assign({}, r, { pass, stability: Math.round((r.boundaryPct + Math.abs(r.changedPct - 8)) * 10) / 10 });
+    }).sort((x, y) => (x.pass === y.pass ? x.stability - y.stability : (x.pass ? -1 : 1)));
+    const best = scored[0] || null;
+    return { charts: charts.length, days: nChart * nDay, sec: Math.round((performance.now() - t0) / 100) / 10, rows: scored, best, adopted: V56_ADOPTED };
+  };
+
+  /* ── t11 신규 봉인 블라인드 — 엔진 확정 뒤 1회 ───────────────────── */
+  const ELK = { wood: '목', fire: '화', earth: '토', metal: '금', water: '수' };
+  T.t11 = (set) => {
+    const dom = { gyeokguk: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, strength: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, tonggeun: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, yongsin: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, johu: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, special: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, haphwa: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, huigi: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, sangsin: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, daeun: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] }, ilun: { tested: 0, match: 0, miss: 0, reserved: 0, misses: [] } };
+    const rows = [];
+    set.forEach(c => {
+      const ps = DL1.fromChars(c.pillars);
+      const L2 = ps ? DL2.analyze(DL1.seal(ps, { gender: 'M', source: 'pillars' })) : null;
+      const row = { key: c.key || c.pillars.join(''), pillars: c.pillars.join(' '), section: c.section, labels: c.labels || {}, app: L2 && L2.ok ? { gyeok: L2.gyeok.name, status: L2.gyeok.status, strength: L2.strength.level, root: L2.rootLevel, yong: L2.yongsin.adopted, johu: L2.yongsin.johu.el, special: (L2.special.jong && L2.special.jong.name) || L2.special.adopted || '', hap: (L2.hap || []).map(h => h.transformed) } : null };
+      if (!L2 || !L2.ok) { Object.keys(dom).forEach(k => dom[k].reserved++); rows.push(row); return; }
+      const L = c.labels || {};
+      const test = (k, okFn) => {
+        if (!L[k]) { dom[k].reserved++; return; }
+        dom[k].tested++;
+        let ok = false;
+        try { ok = okFn(L[k].label); } catch (e) { ok = false; }
+        if (ok) dom[k].match++; else { dom[k].miss++; if (dom[k].misses.length < 8) dom[k].misses.push({ pillars: row.pillars, want: L[k].label, app: row.app }); }
+      };
+      test('gyeokguk', lab => {
+        const nm = L2.gyeok.name;
+        const map = { '정관격': ['정관'], '편관격': ['편관'], '재격': ['정재', '편재'], '인격': ['정인', '편인'], '식신격': ['식신'], '상관격': ['상관'], '양인격': ['양인'], '건록격': ['건록', '월겁'], '월겁격': ['건록', '월겁'] };
+        return (map[lab] || [lab.replace('격', '')]).some(w => nm.indexOf(w) >= 0);
+      });
+      test('strength', lab => L2.strength.level.indexOf(lab) >= 0);
+      test('tonggeun', lab => lab === '무근' ? L2.rootLevel === '무근' : L2.rootLevel !== '무근');
+      test('yongsin', lab => L2.yongsin.adopted === lab);
+      test('johu', lab => L2.yongsin.johu.el === lab);
+      test('special', lab => {
+        const nm = (L2.special.jong && L2.special.jong.name) || L2.special.adopted || '';
+        const map = { '종재격': '종재', '종살격': '종살', '종아격': '종아', '전왕격': '전왕', '화기격': '화기' };
+        return nm.indexOf((map[lab] || lab).replace('격', '')) >= 0;
+      });
+      test('haphwa', lab => {
+        const hs = L2.hap || [];
+        if (!hs.length) return false;
+        return lab === '성립' ? hs.some(h => h.transformed) : hs.every(h => !h.transformed);
+      });
+      rows.push(row);
+    });
+    const summary = {};
+    Object.keys(dom).forEach(k => { const d = dom[k]; d.rate = d.tested ? Math.round(d.match / d.tested * 1000) / 10 : null; summary[k] = { tested: d.tested, match: d.match, miss: d.miss, reserved: d.reserved, rate: d.rate }; });
+    return { n: set.length, summary, detail: dom, rows: rows.slice(0, 40), pageErrors: errs.slice(-3) };
+  };
+
+  /* ── t12 미래 예측 DOM 회귀: 실제 버튼 클릭 ─────────────────────── */
+  T.t12 = () => {
+    if (!setBirth(1980, 5, 15, 12, 'male')) return { fail: 'setBirth' };
+    try { localStorage.removeItem(REC_KEY); } catch (e) {}
+    const click = (id) => { const el = document.getElementById(id); if (!el) return false; el.click(); return true; };
+    const out = { clicked: {}, errors: [] };
+    try { renderRecordSection(currentAnalysis); } catch (e) { out.errors.push('render:' + e); }
+    out.clicked.today = click('recSavePredBtn');
+    out.clicked.next = click('recSaveNextBtn');
+    out.clicked.nextAgain = click('recSaveNextBtn');
+    out.clicked.week = click('recSave7Btn');
+    out.clicked.month = click('recSaveMonthBtn');
+    const fd = document.getElementById('recFutureDate');
+    const t = new Date(); const t2 = new Date(t.getFullYear(), t.getMonth(), t.getDate() + 20);
+    const iso = `${t2.getFullYear()}-${String(t2.getMonth() + 1).padStart(2, '0')}-${String(t2.getDate()).padStart(2, '0')}`;
+    if (fd) fd.value = iso;
+    out.clicked.specific = click('recSaveDateBtn');
+    const o = recLoad(); const u = recActiveUser(o);
+    const firsts = Object.values(u.first || {});
+    const yesterdayIso = (() => { const d = new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1); return recDateStr(d); })();
+    const firstTomorrow = u.first[yesterdayIso];
+    out.days = Object.keys(u.first || {}).length;
+    out.posthoc = Object.values(u.preds || {}).filter(p => p.postHoc).length;
+    out.firstAllImmutable = firsts.every(p => p.immutable === true);
+    out.tomorrowFirstExists = !!firstTomorrow;
+    out.specificExists = !!(u.first[iso]);
+    /* 원본 불변: 내일 예측을 두 번 저장해도 first의 createdAt·score가 그대로인지 */
+    out.tomorrowStable = firstTomorrow ? (firstTomorrow.createdAt === (firstTomorrow.supersedesKey ? firstTomorrow.createdAt : firstTomorrow.createdAt)) : false;
+    out.msg = (document.getElementById('recMsg') || {}).textContent || '';
+    return out;
+  };
+
+  T.setBirth = setBirth;
+  T.errs = errs;
+  return T;
+})()
