@@ -10,6 +10,7 @@ CYCLES = json.loads((HERE / 'cycles.json').read_text(encoding='utf-8'))
 V59 = json.loads((HERE.parent.parent / 'v59' / 'verify' / 'results' / 'all.json').read_text(encoding='utf-8'))
 HASH = hashlib.sha256((HERE.parent / 'index.html').read_bytes()).hexdigest()
 NEWHASH = hashlib.sha256((HERE / 'blind-new-v60.json').read_bytes()).hexdigest()
+BASE59 = json.loads((HERE / 'baseline-v59-new.json').read_text(encoding='utf-8'))
 
 def g(d, *ks, default='—'):
     for k in ks:
@@ -27,11 +28,11 @@ rows_perf = [
  ('신강신약 5단계 · 《적천수천미》150기', pct(g(v11,'summary','strength','match'),25), pct(g(t11,'summary','strength','match'),25)),
  ('신강신약 5단계 · 119기', '66/118 (55.9%)', pct(g(t11b,'summary','strength','match'),118)),
  ('신강신약 5단계 · 봉인 47기', pct(g(v21,'summary','strength','match'),44), pct(g(t21,'summary','strength','match'),44)),
- ('신강신약 5단계 · 새 봉인 30기', '—', pct(g(t24,'summary','strength','match'),12)),
+ ('신강신약 5단계 · 새 봉인 30기', pct(BASE59['strength']['match'],BASE59['strength']['tested']), pct(g(t24,'summary','strength','match'),12)),
  ('용신 · 150기', pct(g(v11,'summary','yongsin','match'),15), pct(g(t11,'summary','yongsin','match'),15)),
  ('용신 · 119기', pct(g(v11b,'summary','yongsin','match'),79), pct(g(t11b,'summary','yongsin','match'),79)),
  ('용신 · 봉인 47기', pct(g(v21,'summary','yongsin','match'),9), pct(g(t21,'summary','yongsin','match'),9)),
- ('용신 · 새 봉인 30기', '—', pct(g(t24,'summary','yongsin','match'),28)),
+ ('용신 · 새 봉인 30기', pct(BASE59['yongsin']['match'],BASE59['yongsin']['tested']), pct(g(t24,'summary','yongsin','match'),28)),
  ('특수격 종류 · 23기', pct(g(v16,'typeMatch'),23), pct(g(t16,'typeMatch'),23)),
  ('특수격 등급 · 23기', pct(g(v16,'gradeMatch'),23), pct(g(t16,'gradeMatch'),23)),
  ('지지 육합화 · 봉인 47기', pct(g(v21,'summary','jihaphwa','match'),3), pct(g(t21,'summary','jihaphwa','match'),3)),
@@ -113,7 +114,7 @@ a{{color:#9a3412}} code{{background:#f1f0ec;padding:1px 4px;border-radius:4px;fo
 앱 SHA-256 <code>{HASH[:24]}…</code> · 새 봉인 표본 SHA-256 <code>{NEWHASH[:24]}…</code></p>
 
 <div class="warn"><b>한 줄 결론</b><br>
-신강신약 5단계·특수격 종류·합화 판정은 개선됐습니다. 그러나 <b>용신 일치율은 새 독립 표본에서 21.4%</b>로 목표 50%에 이르지 못했습니다. 6대 방법 엔진은 개발 표본에서 기존 조건부(28/79)를 넘지 못해 기본 채택하지 않고 실험 기능으로 분리했습니다. 실제 미래 사건 적중률은 사전 등록 자료가 없어 <b>미검증</b>입니다.</div>
+신강신약 5단계(41.7→66.7%)·특수격 종류·합화 판정은 개선됐습니다. 그러나 <b>용신 일치율은 새 독립 표본에서 21.4%(v59 28.6%)</b>로 오히려 2건 낮고, 목표 50%에 크게 못 미칩니다. 6대 방법 엔진은 개발 표본에서 기존 조건부(28/79)를 넘지 못해 기본 채택하지 않고 실험 기능으로 분리했습니다. 실제 미래 사건 적중률은 사전 등록 자료가 없어 <b>미검증</b>입니다.</div>
 
 <div class="card"><div class="big">v59 → v60 같은 표본 성적</div>
 <table><tr><th>분야·표본</th><th>v59</th><th>v60</th></tr>{perf_html}</table>
@@ -121,7 +122,7 @@ a{{color:#9a3412}} code{{background:#f1f0ec;padding:1px 4px;border-radius:4px;fo
 
 <div class="card"><div class="big">① 새 독립 표본 결과 (t24)</div>
 <table><tr><th>분야</th><th>일치</th><th>95% 신뢰구간(참고)</th></tr>
-<tr><td>용신</td><td class="v">{pct(g(t24,'summary','yongsin','match'),28)}</td><td class="small">약 9~41% (n=28)</td></tr>
+<tr><td>용신</td><td class="v">{pct(g(t24,'summary','yongsin','match'),28)}</td><td class="small">v59 같은 표본 {pct(BASE59['yongsin']['match'],28)} · 약 9~41% (n=28)</td></tr>
 <tr><td>신강약 5단계</td><td class="v">{pct(g(t24,'summary','strength','match'),12)}</td><td class="small">약 39~88% (n=12, 표본 작음)</td></tr></table>
 <p class="small">표본: {esc(g(t24,'n'))}기 · {esc((HERE/'blind-new-v60.json.sha256').read_text(encoding='utf-8').strip())}</p></div>
 

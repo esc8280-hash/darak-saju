@@ -1,0 +1,7 @@
+{
+ "sample": "blind-new-v60.json (30기)",
+ "evaluated": "2026-12-07, v59 엔진으로 같은 표본 평가(비교 기준)",
+ "yongsin": {"match": 8, "tested": 28, "rate": 28.6},
+ "strength": {"match": 5, "tested": 12, "rate": 41.7},
+ "note": "v59는 새 표본을 개발에 쓰지 않았다. 비교 기준으로만 평가했다."
+}
