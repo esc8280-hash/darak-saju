@@ -196,7 +196,7 @@ HTML = f"""<!DOCTYPE html>
     <tr><th>t7 70,000건</th><td>정상 {t7['cls']['ok']:,} · 의도 차단 {t7['cls']['intendedBlock']} · <strong>잘못된 차단 {t7['cls']['wrongBlock']}</strong> · 만세력 {t7['cls']['calendarError']} · 엔진 {t7['cls']['engineError']} · 화면 {t7['cls']['uiError']} · 계층 {t7['cls']['layerError']} ({round(t7['sec'],1)}초)</td></tr>
     <tr><th>t8 화면</th><td>200명 렌더 · UI 오류 {t8['uiError']} · 3계층 패널 {t8['layerPanelFilled']}/200</td></tr>
     <tr><th>t9 계층 분리</th><td>달력 함수 차단 후 DL2 {t9['l2EvaluationsWithoutCalendar']}회 전부 판정 · 달력 호출 {t9['calendarCalls']} · L3 원국 재계산 {t9['layer3RecomputesNatal']} · 통과 {t9['pass']}</td></tr>
-    <tr><th>t10 결합 모델</th><td>35조합 실험 · 사전 기준 충족 조합 없음 · 최소 안정 E안 ±{t10['adopted']['cap']}점 (판정 전환 {t10['best']['changedPct']}%)</td></tr>
+    <tr><th>t10 결합 모델</th><td>28조합 실험 · 사전 기준 충족 조합 없음 · 최소 안정 E안 ±{t10['adopted']['cap']}점 (판정 전환 {t10['best']['changedPct']}%)</td></tr>
     <tr><th>t12 미래 예측</th><td>버튼 클릭 · {t12['days']}일 저장 · 오류 {len(t12['errors'])}</td></tr>
     <tr><th>t13 소거법 구조</th><td>무작위 {t13['n']:,}명 판정 · 구조 위반 <strong>{t13['issueCount']}</strong> · 결정성 {t13['deterministic']} · 모드 분포 {mode_txt}</td></tr>
     <tr><th>t14 고전 DB</th><td>{t14['total']}기 · 형식 오류 {t14['badPillars']} · 개인정보 {t14['privateHits']} · 결정성 {t14['deterministic']}</td></tr>
