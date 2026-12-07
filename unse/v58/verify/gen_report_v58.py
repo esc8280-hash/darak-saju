@@ -22,8 +22,9 @@ def row(name, a, b, c=None):
 
 b150_57, b150_58 = bc['ditiansui-150']['v57']['summary'], bc['ditiansui-150']['v58']['summary']
 b119_57, b119_58 = bc['ditianshui-new-119']['v57']['summary'], bc['ditianshui-new-119']['v58']['summary']
-areas = [('gyeokguk','격국'),('strength','신강·신약'),('tonggeun','통근'),('yongsin','용신'),('special','특수격(엄격)'),('haphwa','합화')]
+areas = [('gyeokguk','격국'),('strength','신강·신약'),('tonggeun','통근'),('yongsin','용신'),('haphwa','합화')]
 blind_rows = ''.join(row(ko, b150_57[k], b150_58[k], b119_58[k]) for k, ko in areas)
+blind_rows = row('특수격(계열)', s(t11,'specialFam'), s(t11,'specialFam'), s(t11b,'specialFam')) + blind_rows
 # specialFam은 t11 결과 사용
 fam150, fam119 = s(t11,'specialFam'), s(t11b,'specialFam')
 sens_rows = ''.join(f"<tr><td>{k}</td><td>{v['0.9']}%</td><td>{v['0.8']}%</td><td>{v['0.7']}%</td></tr>" for k, v in t15['summary'].items())
