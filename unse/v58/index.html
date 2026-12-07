@@ -6500,7 +6500,7 @@
         if (g.el === myEl && g.b.every(b => brs.indexOf(b) >= 0)) samName = (g.b.length === 3 ? '삼합' : '방합');
       });
       const jeonwangName = { wood: '곡직격(曲直格)', fire: '염상격(炎上格)', earth: '가색격(稼穡格)', metal: '종혁격(從革格)', water: '윤하격(潤下格)' }[myEl];
-      let jwPts = 0; const jwWhy = [];
+      let jwPts = 0; const jwWhy = ['일간 오행 ' + pct(myShare) + '%' + (resShare >= 0.05 ? ' + 인성 ' + pct(resShare) + '%' : '')];
       if (samName) { jwPts += 2; jwWhy.push('일간 ' + EL_SHORT[myEl] + '이 ' + samName + '을 이룸'); }
       if (myShare >= 0.55) { jwPts += 2; jwWhy.push('일간 오행 ' + pct(myShare) + '%'); }
       else if (myShare >= 0.40) { jwPts += 1; jwWhy.push('일간 오행 ' + pct(myShare) + '%'); }
