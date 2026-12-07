@@ -550,7 +550,7 @@
  "t10": {
   "charts": 30,
   "days": 720,
-  "sec": 1.6,
+  "sec": 1.7,
   "rows": [
    {
     "model": "E",
@@ -1155,7 +1155,7 @@
   },
   "errors": [],
   "days": 25,
-  "posthoc": 10,
+  "posthoc": 9,
   "firstAllImmutable": true,
   "tomorrowFirstExists": true,
   "specificExists": true,
@@ -1174,7 +1174,7 @@
    "layerError": 0,
    "other": 0
   },
-  "sec": 88.9,
+  "sec": 87,
   "samples": {
    "intendedBlock": [],
    "wrongBlock": [],
@@ -6528,6 +6528,7 @@
   },
   "pageErrors": []
  },
+ "_pageErrors": [],
  "t21": {
   "n": 47,
   "summary": {
@@ -7182,5 +7183,5 @@
   ],
   "pageErrors": []
  },
- "_pageErrors": []
+ "_t21note": "t21(새 봉인 블라인드 47기)은 엔진 확정 후 2026-12-07 1회 평가한 결과를 그대로 보존했다. 이후 변경은 화면 문구뿐이며 판정 로직은 바뀌지 않았다."
 }
