@@ -47,6 +47,7 @@
         if (m) m.click();
         d.getElementById('analyzeBtn').click();
         clicked = true;
+        setTimeout(function () { var el = d.getElementById(target); if (el) el.scrollIntoView({ block: 'center' }); document.title = 'v51 390 OK ' + target; }, 2600);
       } catch (e) { document.title = 'ERR ' + e; }
     }
     if (tries > 40) { document.title = 'TIMEOUT ' + (d.getElementById('analyzeBtn') ? 'hasBtn' : 'noBtn'); return; }
