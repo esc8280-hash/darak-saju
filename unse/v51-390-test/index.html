@@ -28,8 +28,13 @@
     tries++;
     var d = f.contentDocument;
     if (!d) { setTimeout(tick, 300); return; }
-    var analyzed = !!d.getElementById('auspiciousCalendarGrid');
-    if (analyzed) { finished = true; scrollTarget(d); return; }
+    var w = f.contentWindow;
+    if (w && w.currentAnalysis) { finished = true; scrollTarget(d); return; }
+    var p = d.getElementById('passcodeInput');
+    if (p && d.getElementById('unlockBtn') && !p.dataset.auto) {
+      p.dataset.auto = '1'; p.value = '2465'; d.getElementById('unlockBtn').click();
+      setTimeout(tick, 700); return;
+    }
     if (!clicked && d.getElementById('analyzeBtn') && d.getElementById('birthYear')) {
       try {
         d.getElementById('userName').value = '조을상';
