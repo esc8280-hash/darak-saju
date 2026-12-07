@@ -56,7 +56,7 @@
    "unchangedVsGitHead": true
   }
  ],
- "v55Md5": "62c723e16dcc6d2478cf3b0fca3def01",
- "v55Bytes": 915696,
+ "v55Md5": "6eb6562bd485423dfb5be59b2d7cbccf",
+ "v55Bytes": 916541,
  "note": "v49~v54는 이전 판 그대로이며 git HEAD와 MD5가 같습니다. v55는 새 경로에만 있습니다."
 }

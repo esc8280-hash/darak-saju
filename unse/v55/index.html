@@ -6782,6 +6782,9 @@
       const causes = c.causes.length
         ? c.causes.map(x => `<li>• <strong>${x.key}</strong> — ${x.why}</li>`).join('')
         : '<li>• 네 모델 판정이 갈리지 않았습니다.</li>';
+      /* v55 ②④: 모델이 최종 점수에 어떻게 반영됐는지 숨기지 않고 적는다 */
+      const engEv = evaluateDayFortune(a, parts[0], parts[1], parts[2]);
+      const eng = engEv.engine || {};
       box.innerHTML = `<div class="p-3.5 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc]">
         <div class="text-sm font-black text-[#1c1917] mb-1.5">🧭 4대 감정 모델 독립 판별 (같은 날 · 각기 다른 판별 트리)</div>
         <div class="overflow-x-auto"><table class="w-full text-[12px] text-[#1c1917]">
@@ -6792,7 +6795,9 @@
         <ul class="mt-0.5 text-[11.5px] font-bold text-[#44403c] leading-relaxed list-disc pl-4">${trees}</ul>
         <div class="mt-1.5 text-[11.5px] font-black text-[#7c2d12]">▸ 불일치 원인 진단 (5종 분류)</div>
         <ul class="mt-0.5 text-[11.5px] font-bold text-[#44403c] leading-relaxed list-disc pl-4">${causes}</ul>
-        <p class="mt-1.5 text-[11px] font-bold text-[#57534e]">※ 학설이 갈리면 어느 하나를 정답으로 정하지 않고(다수결 금지), 위 원인과 함께 불확실성을 밝힙니다. 모델 점수는 실제 사건 확률이 아닙니다.</p>
+        <div class="mt-1.5 text-[11.5px] font-black text-[#7c2d12]">▸ v55 단일 엔진 — 신호 점수에 모델을 어떻게 반영했나</div>
+        <p class="mt-0.5 text-[11.5px] font-bold text-[#44403c] leading-relaxed">신호 엔진 ${eng.baseScore}점 → 모델 조건층 ${eng.delta >= 0 ? '+' : ''}${eng.delta}점 → <strong>최종 ${engEv.score}점</strong>${engEv.boundary ? ' · ⚠️ 경계일(판단 유보)' : ''}<br/><span class="text-[11px] text-[#57534e]">적용 규칙: ${(eng.rules || []).join(' / ')}</span></p>
+        <p class="mt-1.5 text-[11px] font-bold text-[#57534e]">※ 학설이 갈리면 어느 하나를 정답으로 정하지 않고(다수결 금지), 위 원인과 함께 불확실성을 밝힙니다. 모델 점수는 실제 사건 확률이 아닙니다. D 모델은 A·B·C의 통합 판단일 뿐 별도 가점으로 더하지 않습니다.</p>
       </div>`;
     }
 
