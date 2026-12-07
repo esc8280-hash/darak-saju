@@ -1,0 +1,17 @@
+{
+ "frozenCalendar": [
+  "getMonthPillarForDate",
+  "getDayPillar",
+  "getSolarTermInfo",
+  "lunarToSolarDate",
+  "solarToLunarDate",
+  "getSolarOffsetFor",
+  "getDstInfo"
+ ],
+ "calendarCalls": 0,
+ "l2EvaluationsWithoutCalendar": 205,
+ "failed": 0,
+ "layer3RecomputesNatal": 0,
+ "layer3Calls": 0,
+ "pass": true
+}

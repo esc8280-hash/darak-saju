@@ -1,0 +1,178 @@
+{
+ "charts": 200,
+ "runs": 4800,
+ "weights": [
+  "expose",
+  "root",
+  "johuUrgent",
+  "byak",
+  "tong",
+  "season",
+  "hap",
+  "eok"
+ ],
+ "scales": [
+  0.9,
+  0.8,
+  0.7
+ ],
+ "byWeight": {
+  "expose": {
+   "0.9": {
+    "adoptRate": 2,
+    "condRate": 2
+   },
+   "0.8": {
+    "adoptRate": 4,
+    "condRate": 4
+   },
+   "0.7": {
+    "adoptRate": 5,
+    "condRate": 5
+   }
+  },
+  "root": {
+   "0.9": {
+    "adoptRate": 2,
+    "condRate": 2
+   },
+   "0.8": {
+    "adoptRate": 3,
+    "condRate": 3
+   },
+   "0.7": {
+    "adoptRate": 3.5,
+    "condRate": 3.5
+   }
+  },
+  "johuUrgent": {
+   "0.9": {
+    "adoptRate": 0,
+    "condRate": 0
+   },
+   "0.8": {
+    "adoptRate": 0,
+    "condRate": 0
+   },
+   "0.7": {
+    "adoptRate": 0,
+    "condRate": 0
+   }
+  },
+  "byak": {
+   "0.9": {
+    "adoptRate": 3,
+    "condRate": 3
+   },
+   "0.8": {
+    "adoptRate": 4,
+    "condRate": 4
+   },
+   "0.7": {
+    "adoptRate": 6,
+    "condRate": 6
+   }
+  },
+  "tong": {
+   "0.9": {
+    "adoptRate": 0,
+    "condRate": 0
+   },
+   "0.8": {
+    "adoptRate": 0.5,
+    "condRate": 0.5
+   },
+   "0.7": {
+    "adoptRate": 0.5,
+    "condRate": 0.5
+   }
+  },
+  "season": {
+   "0.9": {
+    "adoptRate": 0.5,
+    "condRate": 0.5
+   },
+   "0.8": {
+    "adoptRate": 1.5,
+    "condRate": 1.5
+   },
+   "0.7": {
+    "adoptRate": 2.5,
+    "condRate": 2.5
+   }
+  },
+  "hap": {
+   "0.9": {
+    "adoptRate": 1,
+    "condRate": 1
+   },
+   "0.8": {
+    "adoptRate": 1.5,
+    "condRate": 1.5
+   },
+   "0.7": {
+    "adoptRate": 1.5,
+    "condRate": 1.5
+   }
+  },
+  "eok": {
+   "0.9": {
+    "adoptRate": 1,
+    "condRate": 1
+   },
+   "0.8": {
+    "adoptRate": 1,
+    "condRate": 1
+   },
+   "0.7": {
+    "adoptRate": 1.5,
+    "condRate": 1.5
+   }
+  }
+ },
+ "summary": {
+  "expose": {
+   "0.9": 2,
+   "0.8": 4,
+   "0.7": 5
+  },
+  "root": {
+   "0.9": 2,
+   "0.8": 3,
+   "0.7": 3.5
+  },
+  "johuUrgent": {
+   "0.9": 0,
+   "0.8": 0,
+   "0.7": 0
+  },
+  "byak": {
+   "0.9": 3,
+   "0.8": 4,
+   "0.7": 6
+  },
+  "tong": {
+   "0.9": 0,
+   "0.8": 0.5,
+   "0.7": 0.5
+  },
+  "season": {
+   "0.9": 0.5,
+   "0.8": 1.5,
+   "0.7": 2.5
+  },
+  "hap": {
+   "0.9": 1,
+   "0.8": 1.5,
+   "0.7": 1.5
+  },
+  "eok": {
+   "0.9": 1,
+   "0.8": 1,
+   "0.7": 1.5
+  }
+ },
+ "overallAdoptRate": 1.9,
+ "overallCondRate": 1.9,
+ "pageErrors": []
+}
