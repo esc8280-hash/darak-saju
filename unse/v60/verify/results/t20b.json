@@ -1,0 +1,202 @@
+{
+ "days": 186,
+ "mismatch": 0,
+ "mismatchSamples": [],
+ "adjDays": 7,
+ "boundaryDays": 38,
+ "gridBad": 0,
+ "edge39": [
+  {
+   "s": 39,
+   "dec": 0,
+   "status": "warn",
+   "final": 39,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 39,
+   "dec": 1,
+   "status": "warn",
+   "final": 39,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 39,
+   "dec": 2,
+   "status": "warn",
+   "final": 39,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 40,
+   "dec": 0,
+   "status": "warn",
+   "final": 40,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 40,
+   "dec": 1,
+   "status": "warn",
+   "final": 40,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 40,
+   "dec": 2,
+   "status": "warn",
+   "final": 40,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 41,
+   "dec": 0,
+   "status": "neutral",
+   "final": 41,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 41,
+   "dec": 1,
+   "status": "neutral",
+   "final": 41,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 41,
+   "dec": 2,
+   "status": "warn",
+   "final": 40,
+   "ok": true,
+   "boundary": true,
+   "adj": -1
+  }
+ ],
+ "edge59": [
+  {
+   "s": 59,
+   "dec": 0,
+   "status": "neutral",
+   "final": 59,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 59,
+   "dec": 1,
+   "status": "good",
+   "final": 60,
+   "ok": true,
+   "boundary": true,
+   "adj": 1
+  },
+  {
+   "s": 59,
+   "dec": 2,
+   "status": "neutral",
+   "final": 59,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 60,
+   "dec": 0,
+   "status": "good",
+   "final": 60,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 60,
+   "dec": 1,
+   "status": "good",
+   "final": 60,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 60,
+   "dec": 2,
+   "status": "good",
+   "final": 60,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 61,
+   "dec": 0,
+   "status": "good",
+   "final": 61,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 61,
+   "dec": 1,
+   "status": "good",
+   "final": 61,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  },
+  {
+   "s": 61,
+   "dec": 2,
+   "status": "good",
+   "final": 61,
+   "ok": true,
+   "boundary": true,
+   "adj": 0
+  }
+ ],
+ "weight": [
+  {
+   "k": "0.7",
+   "n": 48,
+   "flipPct": 62.5
+  },
+  {
+   "k": "0.9",
+   "n": 48,
+   "flipPct": 14.6
+  },
+  {
+   "k": "1.1",
+   "n": 48,
+   "flipPct": 18.8
+  },
+  {
+   "k": "1.3",
+   "n": 48,
+   "flipPct": 47.9
+  }
+ ],
+ "removeConditions": {
+  "n": 186,
+  "changed": 7,
+  "pct": 3.8
+ },
+ "note": "±30% 스트레스는 가중치 0.7·1.3으로 잰다. 점수는 그대로 두고 조건층만 finalScore를 ±2점 안에서 보정한다."
+}

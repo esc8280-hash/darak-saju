@@ -1,0 +1,65 @@
+{
+ "charts": 300,
+ "jitter": "오행 세력 ±4%(결정적 사인)",
+ "on": {
+  "runs": 900,
+  "gradeFlip": 27,
+  "gradeFlipPct": 3,
+  "yongsinFlip": 46,
+  "yongsinFlipPct": 5.1,
+  "examples": [
+   {
+    "key": "戊戌己卯甲子庚卯",
+    "base": "종:가성립",
+    "jit": "없음"
+   },
+   {
+    "key": "戊午甲未乙酉壬寅",
+    "base": "없음",
+    "jit": "종:가성립"
+   },
+   {
+    "key": "壬子壬亥辛辰癸未",
+    "base": "종:성립",
+    "jit": "종:가성립"
+   },
+   {
+    "key": "戊戌丙戌辛酉丙酉",
+    "base": "없음",
+    "jit": "종:가성립"
+   }
+  ]
+ },
+ "off": {
+  "runs": 900,
+  "gradeFlip": 27,
+  "gradeFlipPct": 3,
+  "yongsinFlip": 46,
+  "yongsinFlipPct": 5.1,
+  "examples": [
+   {
+    "key": "戊戌己卯甲子庚卯",
+    "base": "종:가성립",
+    "jit": "없음"
+   },
+   {
+    "key": "戊午甲未乙酉壬寅",
+    "base": "없음",
+    "jit": "종:가성립"
+   },
+   {
+    "key": "壬子壬亥辛辰癸未",
+    "base": "종:성립",
+    "jit": "종:가성립"
+   },
+   {
+    "key": "戊戌丙戌辛酉丙酉",
+    "base": "없음",
+    "jit": "종:가성립"
+   }
+  ]
+ },
+ "gradeImprovePct": 0,
+ "yongImprovePct": 0,
+ "pageErrors": []
+}

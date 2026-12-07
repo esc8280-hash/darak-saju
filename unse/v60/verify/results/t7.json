@@ -1,0 +1,23 @@
+{
+ "count": 70000,
+ "cls": {
+  "ok": 69300,
+  "intendedBlock": 700,
+  "wrongBlock": 0,
+  "calendarError": 0,
+  "engineError": 0,
+  "uiError": 0,
+  "layerError": 0,
+  "other": 0
+ },
+ "sec": 92.5,
+ "samples": {
+  "intendedBlock": [],
+  "wrongBlock": [],
+  "calendarError": [],
+  "engineError": [],
+  "uiError": [],
+  "layerError": []
+ },
+ "pageErrors": []
+}

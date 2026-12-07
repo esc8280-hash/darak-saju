@@ -1,0 +1,93 @@
+{
+ "charts": 119,
+ "models": {
+  "A": {
+   "name": "이동 없음",
+   "sumDev": 0,
+   "strengthChange": 0,
+   "yongChange": 0,
+   "specialChange": 0,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "B": {
+   "name": "15%",
+   "sumDev": 0,
+   "strengthChange": 2,
+   "yongChange": 2,
+   "specialChange": 0,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "C": {
+   "name": "30%",
+   "sumDev": 0,
+   "strengthChange": 2,
+   "yongChange": 6,
+   "specialChange": 4,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "D": {
+   "name": "45%(기존)",
+   "sumDev": 0,
+   "strengthChange": 0,
+   "yongChange": 0,
+   "specialChange": 0,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "E": {
+   "name": "60%",
+   "sumDev": 0,
+   "strengthChange": 6,
+   "yongChange": 7,
+   "specialChange": 7,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "F": {
+   "name": "75%",
+   "sumDev": 0,
+   "strengthChange": 7,
+   "yongChange": 8,
+   "specialChange": 9,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "G": {
+   "name": "가변",
+   "sumDev": 0,
+   "strengthChange": 7,
+   "yongChange": 8,
+   "specialChange": 8,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  },
+  "H": {
+   "name": "구조적 작용만",
+   "sumDev": 0,
+   "strengthChange": 0,
+   "yongChange": 0,
+   "specialChange": 0,
+   "hapGradeChange": 0,
+   "n": 119,
+   "hapLabelOk": 3,
+   "hapLabelN": 3
+  }
+ }
+}

@@ -1,0 +1,9000 @@
+{
+ "t1": {
+  "elem": {
+   "total": 20,
+   "pass": 20,
+   "roundTripPass": 5,
+   "rows": [
+    {
+     "el": "wood",
+     "dir": "생(→)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "생(←)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "극(→)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "wood",
+     "dir": "극(←)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "생(→)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "생(←)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "극(→)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "fire",
+     "dir": "극(←)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "생(→)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "생(←)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "극(→)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "earth",
+     "dir": "극(←)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "생(→)",
+     "got": "water",
+     "want": "water",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "생(←)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "극(→)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "metal",
+     "dir": "극(←)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "생(→)",
+     "got": "wood",
+     "want": "wood",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "생(←)",
+     "got": "metal",
+     "want": "metal",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "극(→)",
+     "got": "fire",
+     "want": "fire",
+     "ok": true
+    },
+    {
+     "el": "water",
+     "dir": "극(←)",
+     "got": "earth",
+     "want": "earth",
+     "ok": true
+    }
+   ]
+  },
+  "direction": {
+   "total": 9,
+   "pass": 7,
+   "fails": [
+    {
+     "name": "A 상신 = 용신을 생하는 오행",
+     "got": null,
+     "want": "earth",
+     "ok": false
+    },
+    {
+     "name": "A 기신 = 용신을 극하는 오행",
+     "got": null,
+     "want": "fire",
+     "ok": false
+    }
+   ]
+  },
+  "pageErrors": []
+ },
+ "t2": {
+  "hasL1": true,
+  "hasL2": true,
+  "l2Gyeok": "정관격(正官格)",
+  "legacyGyeok": "정관격(정관格)",
+  "statusObj": true,
+  "rendered": true,
+  "callsDuringRender": 37,
+  "legacyCallsDuringRender": 0,
+  "l2RecalcDuringRender": 0,
+  "deterministic": true,
+  "engineAttached": true,
+  "blendModel": "E",
+  "blendCap": 4,
+  "deltaBounded": true,
+  "todayScore": 17,
+  "baseScore": 17,
+  "delta": 0
+ },
+ "t2b": {
+  "charts": 10,
+  "pass": 10,
+  "rows": [
+   {
+    "key": "甲寅壬申癸巳癸亥",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "壬午己酉甲申甲子",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "甲辰丁卯甲子戊辰",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "壬戌戊申庚寅丙戌",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "癸未癸亥壬子戊申",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "己巳庚午丙午甲午",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "辛卯丙申癸卯壬戌",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "庚申壬午辛酉癸酉",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "戊戌丙辰乙未丙戌",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   },
+   {
+    "key": "丁卯壬寅庚寅丙戌",
+    "yongSame": true,
+    "sangSame": true,
+    "giSame": true,
+    "gyOk": true,
+    "sangNotGenerated": true,
+    "giNotController": true
+   }
+  ],
+  "unknownGyeok": {
+   "gyeokAlive": null,
+   "noGyeokPenalty": true,
+   "rule": "격국 · 상신 미판정"
+  }
+ },
+ "t4b": {
+  "patterns": [
+   {
+    "name": "modelATree 상신 = ELEM_GENERATED_BY[yong]",
+    "found": false
+   },
+   {
+    "name": "modelATree 기신 = ELEM_CONTROLLED_BY[yong]",
+    "found": false
+   },
+   {
+    "name": "격국 미판정 → true",
+    "found": false
+   }
+  ],
+  "pass": true,
+  "modelATreeMentions": 2,
+  "scriptChars": 686451
+ },
+ "t3": {
+  "total": 91,
+  "lawOk": 89,
+  "lawBad": 2,
+  "evaluated": 91,
+  "ok": 85,
+  "miss": 6,
+  "byCat": {
+   "正官格": {
+    "n": 1,
+    "ok": 1
+   },
+   "雜氣正官": {
+    "n": 5,
+    "ok": 4
+   },
+   "財格": {
+    "n": 12,
+    "ok": 11
+   },
+   "印格": {
+    "n": 14,
+    "ok": 14
+   },
+   "食神格": {
+    "n": 10,
+    "ok": 10
+   },
+   "偏官格": {
+    "n": 8,
+    "ok": 6
+   },
+   "傷官格": {
+    "n": 10,
+    "ok": 10
+   },
+   "陽刃格": {
+    "n": 5,
+    "ok": 5
+   },
+   "建祿格": {
+    "n": 13,
+    "ok": 12
+   },
+   "雜格": {
+    "n": 2,
+    "ok": 2
+   },
+   "倒沖格": {
+    "n": 2,
+    "ok": 2
+   },
+   "朝陽格": {
+    "n": 1,
+    "ok": 1
+   },
+   "合祿格": {
+    "n": 4,
+    "ok": 3
+   },
+   "井欄格": {
+    "n": 1,
+    "ok": 1
+   },
+   "遙合格": {
+    "n": 2,
+    "ok": 2
+   },
+   "刑合格": {
+    "n": 1,
+    "ok": 1
+   }
+  },
+  "misses": [
+   {
+    "name": "壬戌",
+    "cat": "雜氣正官",
+    "app": "정인격(正印格)",
+    "pillars": "壬戌 丁未 戊申 乙卯",
+    "special": "",
+    "basis": "잡기투출",
+    "strength": 52
+   },
+   {
+    "name": "汪學士命（財用傷以化劫）",
+    "cat": "財格",
+    "app": "편인격(偏印格)",
+    "pillars": "甲子 辛未 辛酉 壬辰",
+    "special": "",
+    "basis": "월지본기미투간",
+    "strength": 63
+   },
+   {
+    "name": "脫脫丞相命（食重透印）",
+    "cat": "偏官格",
+    "app": "식신격(食神格)",
+    "pillars": "壬辰 甲辰 丙戌 戊戌",
+    "special": "종아격(從兒格)",
+    "basis": "잡기투출",
+    "strength": 34
+   },
+   {
+    "name": "何參政命（煞印有情）",
+    "cat": "偏官格",
+    "app": "정인격(正印格)",
+    "pillars": "丙寅 戊戌 壬戌 辛丑",
+    "special": "종살격(從殺格)",
+    "basis": "잡기투출",
+    "strength": 26
+   },
+   {
+    "name": "大貴之命（化劫爲財）",
+    "cat": "建祿格",
+    "app": "식신격(食神格)",
+    "pillars": "己未 己巳 丁未 辛丑",
+    "special": "양기성상격(兩氣成象格·화(火)토(土))",
+    "basis": "천간투출",
+    "strength": 36
+   },
+   {
+    "name": "趙丞相命",
+    "cat": "合祿格",
+    "app": "편관격(偏官格)",
+    "pillars": "己酉 辛未 癸未 庚申",
+    "special": "",
+    "basis": "잡기투출",
+    "strength": 50
+   }
+  ],
+  "lawIssues": [
+   {
+    "name": "李狀元命（印用傷食）",
+    "pillars": "戊戌 乙卯 丙午 乙亥",
+    "law": "오서둔 기대 己 실제 乙"
+   },
+   {
+    "name": "節度使命",
+    "pillars": "乙未 癸卯 癸卯 甲寅",
+    "law": "오호둔 기대 己 실제 癸"
+   }
+  ],
+  "special": {
+   "rows": 637,
+   "adopted": 21,
+   "byType": {
+    "화기격(化氣格·목(木)化)": 2,
+    "염상격(炎上格)": 4,
+    "양기성상격(兩氣成象格·금(金)수(水))": 3,
+    "양기성상격(兩氣成象格·수(水)목(木))": 4,
+    "양기성상격(兩氣成象格·토(土)금(金))": 1,
+    "양기성상격(兩氣成象格·화(火)토(土))": 1,
+    "곡직격(曲直格)": 1,
+    "가색격(稼穡格)": 2,
+    "종혁격(從革格)": 3
+   }
+  },
+  "categories": {
+   "유효 원국": 89,
+   "간지 불성립(오호둔·오서둔 위반)": 2,
+   "원전 전사 오류 의심": 2,
+   "역법 차이": 0,
+   "정보 부족": 0
+  },
+  "lawRejectCase": "오호둔",
+  "rate": 93.4,
+  "pageErrors": []
+ },
+ "t4": {
+  "days": 320,
+  "sameYong": 0,
+  "agree": {
+   "일치": 141,
+   "불일치": 74,
+   "부분 불일치": 105
+  },
+  "causes": {
+   "격국-억부 충돌": 244,
+   "억부-조후 충돌": 244,
+   "용신-희기신 상충": 244,
+   "판정 경계 차": 99
+  },
+  "maxDelta": 1.5,
+  "blendUsesD": false,
+  "sameYongPct": 0
+ },
+ "t5": {
+  "cm": {
+   "TP": 1,
+   "FP": 1,
+   "FN": 1,
+   "TN": 2,
+   "unknown": 1,
+   "noPred": 0,
+   "total": 9,
+   "legacy": 1,
+   "sameDay": 1,
+   "postHoc": 1,
+   "dedup": 1,
+   "strictPre": 7,
+   "N": 5,
+   "accuracy": 60,
+   "precision": 50,
+   "recall": 50,
+   "specificity": 66.7,
+   "balanced": 58.4,
+   "fpr": 33.3,
+   "ciAcc": [
+    0.23071993220883702,
+    0.8823817688407467
+   ],
+   "ciPrec": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "ciRec": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "judgedPct": 55.6,
+   "noPredPct": 0,
+   "perField": {
+    "all": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 1,
+     "TN": 2,
+     "unknown": 1,
+     "noPred": 0,
+     "total": 9,
+     "legacy": 1,
+     "sameDay": 1,
+     "strictPre": 7
+    }
+   }
+  },
+  "abcd": {
+   "pos": {
+    "n": 2,
+    "good": 1,
+    "warn": 1,
+    "neutral": 0
+   },
+   "neg": {
+    "n": 1,
+    "good": 0,
+    "warn": 1,
+    "neutral": 0
+   },
+   "none": {
+    "n": 2,
+    "good": 1,
+    "warn": 1,
+    "neutral": 0
+   },
+   "mixed": {
+    "n": 0
+   },
+   "meta": {
+    "total": 9,
+    "noPred": 0,
+    "sameDay": 1,
+    "postHoc": 1,
+    "legacy": 1,
+    "dedup": 1,
+    "unknown": 1
+   },
+   "recallPos": 50,
+   "recallNeg": 100,
+   "fpr": 50,
+   "fnrNeg": 0,
+   "accuracy3": 40,
+   "N3": 5,
+   "ciPos": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "ciNeg": [
+    0.20654329147389294,
+    1
+   ],
+   "ciAcc3": [
+    0.11761823115925325,
+    0.769280067791163
+   ],
+   "balancedAB": 75
+  },
+  "checks": {
+   "tp1fp1fn1tn2": true,
+   "unknown1": true,
+   "dedup1": true,
+   "sameDayExcluded": true,
+   "postHocExcluded": true,
+   "legacyExcluded": true,
+   "strictPre7": true,
+   "accuracy60": true,
+   "posSplit": true,
+   "negSplit": true,
+   "noneSplit": true,
+   "balancedAB75": true,
+   "accuracy3_40": true
+  }
+ },
+ "t6": {
+  "signal": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   },
+   "x0.8": {
+    "flipped": 117,
+    "pct": 16.3
+   },
+   "x1.2": {
+    "flipped": 32,
+    "pct": 4.4
+   },
+   "x0.7": {
+    "flipped": 148,
+    "pct": 20.6
+   },
+   "x1.3": {
+    "flipped": 68,
+    "pct": 9.4
+   }
+  },
+  "all": {
+   "x0.9": {
+    "flipped": 177,
+    "pct": 24.6
+   },
+   "x1.1": {
+    "flipped": 173,
+    "pct": 24
+   },
+   "x0.8": {
+    "flipped": 316,
+    "pct": 43.9
+   },
+   "x1.2": {
+    "flipped": 241,
+    "pct": 33.5
+   },
+   "x0.7": {
+    "flipped": 474,
+    "pct": 65.8
+   },
+   "x1.3": {
+    "flipped": 346,
+    "pct": 48.1
+   }
+  },
+  "boundaryPct": 22.2
+ },
+ "t9": {
+  "frozenCalendar": [
+   "getMonthPillarForDate",
+   "getDayPillar",
+   "getSolarTermInfo",
+   "lunarToSolarDate",
+   "solarToLunarDate",
+   "getSolarOffsetFor",
+   "getDstInfo"
+  ],
+  "calendarCalls": 0,
+  "l2EvaluationsWithoutCalendar": 205,
+  "failed": 0,
+  "layer3RecomputesNatal": 0,
+  "layer3Calls": 0,
+  "pass": true
+ },
+ "t10": {
+  "charts": 30,
+  "days": 720,
+  "sec": 1.9,
+  "rows": [
+   {
+    "model": "E",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.9,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 2,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "2": 9,
+     "-1.5": 100,
+     "-2": 5,
+     "1.5": 144
+    },
+    "pass": false,
+    "stability": 20.7
+   },
+   {
+    "model": "E",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.9,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 9,
+     "-1.5": 100,
+     "-3": 5,
+     "1.5": 144
+    },
+    "pass": false,
+    "stability": 20.7
+   },
+   {
+    "model": "E",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.9,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 9,
+     "-1.5": 100,
+     "-3": 5,
+     "1.5": 144
+    },
+    "pass": false,
+    "stability": 20.7
+   },
+   {
+    "model": "E",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.9,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 9,
+     "-1.5": 100,
+     "-3": 5,
+     "1.5": 144
+    },
+    "pass": false,
+    "stability": 20.7
+   },
+   {
+    "model": "D",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.4,
+    "downPct": 15.3,
+    "dist": {
+     "0": 456,
+     "-1.5": 110,
+     "1.5": 154
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "D",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.4,
+    "downPct": 15.3,
+    "dist": {
+     "0": 456,
+     "-1.5": 110,
+     "1.5": 154
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "D",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.4,
+    "downPct": 15.3,
+    "dist": {
+     "0": 456,
+     "-1.5": 110,
+     "1.5": 154
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "D",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.23,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.4,
+    "downPct": 15.3,
+    "dist": {
+     "0": 456,
+     "-1.5": 110,
+     "1.5": 154
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "F",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.24,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.9,
+    "downPct": 14.7,
+    "dist": {
+     "0": 456,
+     "-1.5": 106,
+     "1.5": 158
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "F",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.24,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.9,
+    "downPct": 14.7,
+    "dist": {
+     "0": 456,
+     "-1.5": 106,
+     "1.5": 158
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "F",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.24,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.9,
+    "downPct": 14.7,
+    "dist": {
+     "0": 456,
+     "-1.5": 106,
+     "1.5": 158
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "F",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.24,
+    "changedPct": 1.8,
+    "scoreChangedPct": 36.5,
+    "boundaryPct": 14.6,
+    "maxAbsDelta": 1.5,
+    "upPct": 21.9,
+    "downPct": 14.7,
+    "dist": {
+     "0": 456,
+     "-1.5": 106,
+     "1.5": 158
+    },
+    "pass": false,
+    "stability": 20.8
+   },
+   {
+    "model": "A",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.18,
+    "changedPct": 1.5,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.4,
+    "maxAbsDelta": 2,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "2": 8,
+     "-1.5": 71,
+     "-0.7": 30,
+     "1.5": 111,
+     "0.8": 34,
+     "-2": 4
+    },
+    "pass": false,
+    "stability": 20.9
+   },
+   {
+    "model": "A",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.18,
+    "changedPct": 1.5,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.4,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 8,
+     "-1.5": 71,
+     "-0.7": 30,
+     "1.5": 111,
+     "0.8": 34,
+     "-3": 4
+    },
+    "pass": false,
+    "stability": 20.9
+   },
+   {
+    "model": "A",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.18,
+    "changedPct": 1.5,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.4,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 8,
+     "-1.5": 71,
+     "-0.7": 30,
+     "1.5": 111,
+     "0.8": 34,
+     "-3": 4
+    },
+    "pass": false,
+    "stability": 20.9
+   },
+   {
+    "model": "A",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.18,
+    "changedPct": 1.5,
+    "scoreChangedPct": 35.7,
+    "boundaryPct": 14.4,
+    "maxAbsDelta": 3,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "3": 8,
+     "-1.5": 71,
+     "-0.7": 30,
+     "1.5": 111,
+     "0.8": 34,
+     "-3": 4
+    },
+    "pass": false,
+    "stability": 20.9
+   },
+   {
+    "model": "B",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.21,
+    "changedPct": 1.4,
+    "scoreChangedPct": 31,
+    "boundaryPct": 14.7,
+    "maxAbsDelta": 1.5,
+    "upPct": 18.9,
+    "downPct": 12.2,
+    "dist": {
+     "0": 496,
+     "-1.5": 88,
+     "1.5": 136
+    },
+    "pass": false,
+    "stability": 21.3
+   },
+   {
+    "model": "B",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.21,
+    "changedPct": 1.4,
+    "scoreChangedPct": 31,
+    "boundaryPct": 14.7,
+    "maxAbsDelta": 1.5,
+    "upPct": 18.9,
+    "downPct": 12.2,
+    "dist": {
+     "0": 496,
+     "-1.5": 88,
+     "1.5": 136
+    },
+    "pass": false,
+    "stability": 21.3
+   },
+   {
+    "model": "B",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.21,
+    "changedPct": 1.4,
+    "scoreChangedPct": 31,
+    "boundaryPct": 14.7,
+    "maxAbsDelta": 1.5,
+    "upPct": 18.9,
+    "downPct": 12.2,
+    "dist": {
+     "0": 496,
+     "-1.5": 88,
+     "1.5": 136
+    },
+    "pass": false,
+    "stability": 21.3
+   },
+   {
+    "model": "B",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.21,
+    "changedPct": 1.4,
+    "scoreChangedPct": 31,
+    "boundaryPct": 14.7,
+    "maxAbsDelta": 1.5,
+    "upPct": 18.9,
+    "downPct": 12.2,
+    "dist": {
+     "0": 496,
+     "-1.5": 88,
+     "1.5": 136
+    },
+    "pass": false,
+    "stability": 21.3
+   },
+   {
+    "model": "G",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 50.01,
+    "changedPct": 1,
+    "scoreChangedPct": 30.1,
+    "boundaryPct": 15.1,
+    "maxAbsDelta": 1,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "1": 9,
+     "-0.7": 82,
+     "-0.3": 18,
+     "-1": 5,
+     "0.7": 122,
+     "0.3": 22
+    },
+    "pass": false,
+    "stability": 22.1
+   },
+   {
+    "model": "G",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 50.01,
+    "changedPct": 1,
+    "scoreChangedPct": 30.1,
+    "boundaryPct": 15.1,
+    "maxAbsDelta": 1,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "1": 9,
+     "-0.7": 82,
+     "-0.3": 18,
+     "-1": 5,
+     "0.7": 122,
+     "0.3": 22
+    },
+    "pass": false,
+    "stability": 22.1
+   },
+   {
+    "model": "G",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 50.01,
+    "changedPct": 1,
+    "scoreChangedPct": 30.1,
+    "boundaryPct": 15.1,
+    "maxAbsDelta": 1,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "1": 9,
+     "-0.7": 82,
+     "-0.3": 18,
+     "-1": 5,
+     "0.7": 122,
+     "0.3": 22
+    },
+    "pass": false,
+    "stability": 22.1
+   },
+   {
+    "model": "G",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 50.01,
+    "changedPct": 1,
+    "scoreChangedPct": 30.1,
+    "boundaryPct": 15.1,
+    "maxAbsDelta": 1,
+    "upPct": 21.3,
+    "downPct": 14.6,
+    "dist": {
+     "0": 462,
+     "1": 9,
+     "-0.7": 82,
+     "-0.3": 18,
+     "-1": 5,
+     "0.7": 122,
+     "0.3": 22
+    },
+    "pass": false,
+    "stability": 22.1
+   },
+   {
+    "model": "C",
+    "cap": 2,
+    "n": 720,
+    "meanScore": 49.95,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 15.3,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 23.3
+   },
+   {
+    "model": "C",
+    "cap": 4,
+    "n": 720,
+    "meanScore": 49.95,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 15.3,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 23.3
+   },
+   {
+    "model": "C",
+    "cap": 6,
+    "n": 720,
+    "meanScore": 49.95,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 15.3,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 23.3
+   },
+   {
+    "model": "C",
+    "cap": 8,
+    "n": 720,
+    "meanScore": 49.95,
+    "changedPct": 0,
+    "scoreChangedPct": 0,
+    "boundaryPct": 15.3,
+    "maxAbsDelta": 0,
+    "upPct": 0,
+    "downPct": 0,
+    "dist": {
+     "0": 720
+    },
+    "pass": false,
+    "stability": 23.3
+   }
+  ],
+  "best": {
+   "model": "E",
+   "cap": 2,
+   "n": 720,
+   "meanScore": 50.23,
+   "changedPct": 1.9,
+   "scoreChangedPct": 35.7,
+   "boundaryPct": 14.6,
+   "maxAbsDelta": 2,
+   "upPct": 21.3,
+   "downPct": 14.6,
+   "dist": {
+    "0": 462,
+    "2": 9,
+    "-1.5": 100,
+    "-2": 5,
+    "1.5": 144
+   },
+   "pass": false,
+   "stability": 20.7
+  },
+  "adopted": {
+   "model": "E",
+   "cap": 4,
+   "chosenBy": "개발 표본 실험(results/t10.json) — 35개 조합 중 판정 전환·경계일 안정성 최소"
+  }
+ },
+ "t12": {
+  "clicked": {
+   "today": true,
+   "next": true,
+   "nextAgain": true,
+   "week": true,
+   "month": true,
+   "specific": true
+  },
+  "errors": [],
+  "days": 25,
+  "posthoc": 10,
+  "firstAllImmutable": true,
+  "tomorrowFirstExists": true,
+  "specificExists": true,
+  "tomorrowStable": true,
+  "msg": "📅 1일 예측 저장 — 최초 원본 0일 · 이미 예측 있음(사후 보관) 1일. 최초 예측은 덮어쓰지 않습니다."
+ },
+ "t7": {
+  "count": 70000,
+  "cls": {
+   "ok": 69300,
+   "intendedBlock": 700,
+   "wrongBlock": 0,
+   "calendarError": 0,
+   "engineError": 0,
+   "uiError": 0,
+   "layerError": 0,
+   "other": 0
+  },
+  "sec": 92.5,
+  "samples": {
+   "intendedBlock": [],
+   "wrongBlock": [],
+   "calendarError": [],
+   "engineError": [],
+   "uiError": [],
+   "layerError": []
+  },
+  "pageErrors": []
+ },
+ "t8": {
+  "render": 200,
+  "uiError": 0,
+  "samples": [],
+  "layerPanelFilled": 200,
+  "pageErrors": []
+ },
+ "t11": {
+  "n": 150,
+  "summary": {
+   "gyeokguk": {
+    "tested": 10,
+    "match": 5,
+    "miss": 5,
+    "reserved": 140,
+    "rate": 50
+   },
+   "strength": {
+    "tested": 25,
+    "match": 19,
+    "miss": 6,
+    "reserved": 125,
+    "rate": 76
+   },
+   "tonggeun": {
+    "tested": 96,
+    "match": 54,
+    "miss": 42,
+    "reserved": 54,
+    "rate": 56.3
+   },
+   "yongsin": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "rate": 6.7
+   },
+   "yongsinB": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "rate": 6.7
+   },
+   "yongsinLegacy": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "rate": 6.7
+   },
+   "johu": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 150,
+    "rate": null
+   },
+   "special": {
+    "tested": 18,
+    "match": 7,
+    "miss": 11,
+    "reserved": 132,
+    "rate": 38.9
+   },
+   "specialFam": {
+    "tested": 18,
+    "match": 8,
+    "miss": 10,
+    "reserved": 132,
+    "rate": 44.4
+   },
+   "haphwa": {
+    "tested": 26,
+    "match": 7,
+    "miss": 19,
+    "reserved": 124,
+    "rate": 26.9
+   },
+   "haphwaJi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 26,
+    "rate": null
+   },
+   "huigi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "sangsin": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "daeun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "ilun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   }
+  },
+  "detail": {
+   "gyeokguk": {
+    "tested": 10,
+    "match": 5,
+    "miss": 5,
+    "reserved": 140,
+    "misses": [
+     {
+      "pillars": "丙寅 庚寅 壬午 乙巳",
+      "want": "재격",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "구응으로 구제",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종재격(從財格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丙子 乙未 丙辰 乙未",
+      "want": "상관격",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丙申 庚寅 庚申 辛巳",
+      "want": "인격",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "구응으로 구제",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "戊戌 辛酉 戊戌 辛酉",
+      "want": "인격",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "튼튼",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸亥 癸亥 丁卯 癸卯",
+      "want": "식신격",
+      "app": {
+       "gyeok": "정관격(正官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신강",
+       "root": "무근",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "metal",
+       "mode": "중화",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 50
+   },
+   "strength": {
+    "tested": 25,
+    "match": 19,
+    "miss": 6,
+    "reserved": 125,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "신약",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己巳 辛未 丙午 丁酉",
+      "want": "신강",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "癸丑 己未 丙寅 辛卯",
+      "want": "신약",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "fire",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丁未 癸丑 甲辰 甲戌",
+      "want": "신약",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "구응으로 구제",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "wood",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종재격(從財格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "甲戌 丙寅 戊寅 丙辰",
+      "want": "신약",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "신강",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸酉 甲子 丁卯 丙午",
+      "want": "신약",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "metal",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 76
+   },
+   "tonggeun": {
+    "tested": 96,
+    "match": 54,
+    "miss": 42,
+    "reserved": 54,
+    "misses": [
+     {
+      "pillars": "庚戌 壬午 丙寅 己亥",
+      "want": "무근",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁卯 丙午 丙午 庚寅",
+      "want": "무근",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "파격",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己丑 丙子 辛酉 壬辰",
+      "want": "무근",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "metal",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丙辰 辛丑 庚辰 丙子",
+      "want": "무근",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "fire",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "癸酉 己未 丙午 癸巳",
+      "want": "무근",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신약",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁未 壬寅 乙卯 己卯",
+      "want": "무근",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丙子 乙未 丙辰 乙未",
+      "want": "무근",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "戊午 壬戌 丁卯 癸卯",
+      "want": "무근",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     }
+    ],
+    "rate": 56.3
+   },
+   "yongsin": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "water",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "乙未 戊子 庚辰 丁丑",
+      "want": "wood",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "구응으로 구제",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "earth",
+       "mode": "중화",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丁亥 庚戌 甲辰 壬申",
+      "want": "fire",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "earth",
+       "mode": "신약",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "癸未 甲寅 戊戌 庚申",
+      "want": "metal",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        true
+       ]
+      }
+     },
+     {
+      "pillars": "丁丑 癸丑 庚子 乙酉",
+      "want": "fire",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "metal",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "庚戌 甲申 甲戌 乙丑",
+      "want": "earth",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "파격",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종관격(從官格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "庚戌 己卯 甲寅 丁卯",
+      "want": "earth",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "戊午 丁巳 己卯 庚午",
+      "want": "metal",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "신강",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 6.7
+   },
+   "yongsinB": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "water",
+      "got": "earth"
+     },
+     {
+      "pillars": "乙未 戊子 庚辰 丁丑",
+      "want": "wood",
+      "got": "water"
+     },
+     {
+      "pillars": "丁亥 庚戌 甲辰 壬申",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "pillars": "癸未 甲寅 戊戌 庚申",
+      "want": "metal",
+      "got": "wood"
+     },
+     {
+      "pillars": "丁丑 癸丑 庚子 乙酉",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "pillars": "庚戌 甲申 甲戌 乙丑",
+      "want": "earth",
+      "got": "metal"
+     },
+     {
+      "pillars": "庚戌 己卯 甲寅 丁卯",
+      "want": "earth",
+      "got": "wood"
+     },
+     {
+      "pillars": "戊午 丁巳 己卯 庚午",
+      "want": "metal",
+      "got": "water"
+     }
+    ],
+    "rate": 6.7
+   },
+   "yongsinLegacy": {
+    "tested": 15,
+    "match": 1,
+    "miss": 14,
+    "reserved": 135,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "water",
+      "got": "fire"
+     },
+     {
+      "pillars": "乙未 戊子 庚辰 丁丑",
+      "want": "wood",
+      "got": "earth"
+     },
+     {
+      "pillars": "丁亥 庚戌 甲辰 壬申",
+      "want": "fire",
+      "got": "earth"
+     },
+     {
+      "pillars": "癸未 甲寅 戊戌 庚申",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "pillars": "癸卯 乙丑 庚申 丁丑",
+      "want": "fire",
+      "got": "metal"
+     },
+     {
+      "pillars": "丁丑 癸丑 庚子 乙酉",
+      "want": "fire",
+      "got": "metal"
+     },
+     {
+      "pillars": "庚戌 己卯 甲寅 丁卯",
+      "want": "earth",
+      "got": "metal"
+     },
+     {
+      "pillars": "戊午 丁巳 己卯 庚午",
+      "want": "metal",
+      "got": "water"
+     }
+    ],
+    "rate": 6.7
+   },
+   "johu": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 150,
+    "misses": [],
+    "rate": null
+   },
+   "special": {
+    "tested": 18,
+    "match": 7,
+    "miss": 11,
+    "reserved": 132,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "종재격",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁卯 甲辰 甲寅 乙亥",
+      "want": "곡직격",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁卯 丙午 丙午 庚寅",
+      "want": "염상격",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "파격",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丙戌 乙未 乙巳 丁亥",
+      "want": "종아격",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "보통",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "earth",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "戊申 甲寅 壬寅 丁未",
+      "want": "종재격",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "극신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "화기",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "庚戌 甲申 甲戌 乙丑",
+      "want": "종살격",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "파격",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종관격(從官格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "癸亥 庚申 壬子 丙午",
+      "want": "염상격",
+      "app": {
+       "gyeok": "편인격(偏印格)",
+       "status": "성립",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丙戌 乙未 丙子 甲午",
+      "want": "염상격",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "신강",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 38.9
+   },
+   "specialFam": {
+    "tested": 18,
+    "match": 8,
+    "miss": 10,
+    "reserved": 132,
+    "misses": [
+     {
+      "pillars": "庚辰 己丑 己亥 壬申",
+      "want": "종재격",
+      "got": "종왕격(從旺格)"
+     },
+     {
+      "pillars": "丙戌 乙未 乙巳 丁亥",
+      "want": "종아격",
+      "got": ""
+     },
+     {
+      "pillars": "戊申 甲寅 壬寅 丁未",
+      "want": "종재격",
+      "got": "화기격(化氣格·목(木)化)"
+     },
+     {
+      "pillars": "甲午 丁丑 甲午 丙寅",
+      "want": "종아격",
+      "got": "양기성상격(兩氣成象格·목(木)화(火))"
+     },
+     {
+      "pillars": "己未 丁丑 丙戌 戊戌",
+      "want": "종아격",
+      "got": "양기성상격(兩氣成象格·화(火)토(土))"
+     },
+     {
+      "pillars": "癸亥 庚申 壬子 丙午",
+      "want": "염상격",
+      "got": "양기성상격(兩氣成象格·금(金)수(水))"
+     },
+     {
+      "pillars": "丙戌 乙未 丙子 甲午",
+      "want": "염상격",
+      "got": ""
+     },
+     {
+      "pillars": "己未 辛未 丙戌 戊戌",
+      "want": "종아격",
+      "got": "양기성상격(兩氣成象格·화(火)토(土))"
+     }
+    ],
+    "rate": 44.4
+   },
+   "haphwa": {
+    "tested": 26,
+    "match": 7,
+    "miss": 19,
+    "reserved": 124,
+    "misses": [
+     {
+      "pillars": "庚戌 壬午 丙寅 己亥",
+      "want": "성립",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "壬申 甲辰 丙寅 丙申",
+      "want": "불성",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "壬辰 己酉 甲申 甲子",
+      "want": "성립",
+      "app": {
+       "gyeok": "정관격(正官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신강",
+       "root": "무근",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종살격(從殺格)",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "庚寅 己丑 丙子 乙未",
+      "want": "성립",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종아격(從兒格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "乙未 戊子 庚辰 丁丑",
+      "want": "성립",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "구응으로 구제",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "earth",
+       "mode": "중화",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "癸巳 戊午 丙午 庚寅",
+      "want": "성립",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丙辰 辛丑 庚辰 丙子",
+      "want": "성립",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "fire",
+       "mode": "신강",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丁未 壬寅 乙卯 己卯",
+      "want": "성립",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     }
+    ],
+    "rate": 26.9
+   },
+   "haphwaJi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 26,
+    "misses": [],
+    "rate": null
+   },
+   "huigi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "sangsin": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "daeun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "ilun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   }
+  },
+  "rows": [
+   {
+    "key": "庚辰己丑己亥壬申",
+    "pillars": "庚辰 己丑 己亥 壬申",
+    "section": "二十五、疾病",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "yongsin": {
+      "label": "water"
+     },
+     "special": {
+      "label": "종재격"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚戌壬午丙寅己亥",
+    "pillars": "庚戌 壬午 丙寅 己亥",
+    "section": "七、小儿",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "壬申甲辰丙寅丙申",
+    "pillars": "壬申 甲辰 丙寅 丙申",
+    "section": "九、干支总论",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "불성"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "戊子己未辛亥戊子",
+    "pillars": "戊子 己未 辛亥 戊子",
+    "section": "二十六、出身",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "편인격(偏印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "무근",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "fire",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "癸巳戊午丙午壬辰",
+    "pillars": "癸巳 戊午 丙午 壬辰",
+    "section": "二十一、官杀",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "불성"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "丁卯甲辰甲寅乙亥",
+    "pillars": "丁卯 甲辰 甲寅 乙亥",
+    "section": "十一、方局",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "special": {
+      "label": "곡직격"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "壬辰己酉甲申甲子",
+    "pillars": "壬辰 己酉 甲申 甲子",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신강",
+     "root": "무근",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종살격(從殺格)",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "丁卯丙午丙午庚寅",
+    "pillars": "丁卯 丙午 丙午 庚寅",
+    "section": "二十四、性情",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "special": {
+      "label": "염상격"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "파격",
+     "strength": "극신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "丙戌乙未乙巳丁亥",
+    "pillars": "丙戌 乙未 乙巳 丁亥",
+    "section": "二十五、疾病",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "종아격"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "earth",
+     "mode": "신약",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "己丑丙子辛酉壬辰",
+    "pillars": "己丑 丙子 辛酉 壬辰",
+    "section": "二十五、疾病",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "metal",
+     "mode": "신강",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "庚寅己丑丙子乙未",
+    "pillars": "庚寅 己丑 丙子 乙未",
+    "section": "二十五、疾病",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "乙未戊子庚辰丁丑",
+    "pillars": "乙未 戊子 庚辰 丁丑",
+    "section": "二十八、岁运",
+    "labels": {
+     "yongsin": {
+      "label": "wood"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "구응으로 구제",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "earth",
+     "mode": "중화",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "丁亥庚戌甲辰壬申",
+    "pillars": "丁亥 庚戌 甲辰 壬申",
+    "section": "五、理气",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "yongsin": {
+      "label": "fire"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "earth",
+     "mode": "신약",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "丙寅庚寅壬午乙巳",
+    "pillars": "丙寅 庚寅 壬午 乙巳",
+    "section": "十二、从象",
+    "labels": {
+     "gyeokguk": {
+      "label": "재격",
+      "src": "临绝，丙火力能锻之，从财格真。水生木，"
+     },
+     "special": {
+      "label": "종재격"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "구응으로 구제",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종재격(從財格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "癸巳戊午丙午庚寅",
+    "pillars": "癸巳 戊午 丙午 庚寅",
+    "section": "四、兄弟",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "壬子甲辰戊戌丙辰",
+    "pillars": "壬子 甲辰 戊戌 丙辰",
+    "section": "二十六、出身",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "丙辰辛丑庚辰丙子",
+    "pillars": "丙辰 辛丑 庚辰 丙子",
+    "section": "三十、燥湿",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "fire",
+     "mode": "신강",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "辛丑辛丑戊戌癸丑",
+    "pillars": "辛丑 辛丑 戊戌 癸丑",
+    "section": "二、子女",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "癸未甲寅戊戌庚申",
+    "pillars": "癸未 甲寅 戊戌 庚申",
+    "section": "二十五、疾病",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "yongsin": {
+      "label": "metal"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "癸酉己未丙午癸巳",
+    "pillars": "癸酉 己未 丙午 癸巳",
+    "section": "二十二、伤官",
+    "labels": {
+     "gyeokguk": {
+      "label": "상관격",
+      "src": "六曰假伤官格"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "파격",
+     "strength": "신약",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종아격(從兒格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "丁未壬寅乙卯己卯",
+    "pillars": "丁未 壬寅 乙卯 己卯",
+    "section": "六、女命章",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "甲戌丙寅戊辰庚申",
+    "pillars": "甲戌 丙寅 戊辰 庚申",
+    "section": "十五、月令",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "丙子乙未丙辰乙未",
+    "pillars": "丙子 乙未 丙辰 乙未",
+    "section": "二十二、伤官",
+    "labels": {
+     "gyeokguk": {
+      "label": "상관격",
+      "src": "五曰伤官用官格"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "戊午壬戌丁卯癸卯",
+    "pillars": "戊午 壬戌 丁卯 癸卯",
+    "section": "三十二、众寡",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "신강",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "壬辰甲辰辛酉丁酉",
+    "pillars": "壬辰 甲辰 辛酉 丁酉",
+    "section": "二十六、出身",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "壬寅丁未丙申甲午",
+    "pillars": "壬寅 丁未 丙申 甲午",
+    "section": "二十五、疾病",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "metal",
+     "mode": "신강",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "癸酉乙丑丙申丙申",
+    "pillars": "癸酉 乙丑 丙申 丙申",
+    "section": "十二、从象",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종재격(從財格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "戊申甲寅壬寅丁未",
+    "pillars": "戊申 甲寅 壬寅 丁未",
+    "section": "六、女命章",
+    "labels": {
+     "tonggeun": {
+      "label": "무근"
+     },
+     "special": {
+      "label": "종재격"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "극신약",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "fire",
+     "mode": "화기",
+     "johu": "water",
+     "special": "종아격(從兒格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "癸卯乙丑庚申丁丑",
+    "pillars": "癸卯 乙丑 庚申 丁丑",
+    "section": "一、夫妻",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "yongsin": {
+      "label": "fire"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "metal",
+     "mode": "중화",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "丁丑癸丑庚子乙酉",
+    "pillars": "丁丑 癸丑 庚子 乙酉",
+    "section": "六、女命章",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "yongsin": {
+      "label": "fire"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "신강",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "甲午丁丑甲午丙寅",
+    "pillars": "甲午 丁丑 甲午 丙寅",
+    "section": "十六、顺局",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "종아격"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "己未丁丑丙戌戊戌",
+    "pillars": "己未 丁丑 丙戌 戊戌",
+    "section": "十六、顺局",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "종아격"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚戌甲申甲戌乙丑",
+    "pillars": "庚戌 甲申 甲戌 乙丑",
+    "section": "三十三、震兑",
+    "labels": {
+     "yongsin": {
+      "label": "earth"
+     },
+     "special": {
+      "label": "종살격"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "파격",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종관격(從官格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "庚戌己卯甲寅丁卯",
+    "pillars": "庚戌 己卯 甲寅 丁卯",
+    "section": "三十三、震兑",
+    "labels": {
+     "yongsin": {
+      "label": "earth"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "癸亥甲子丁酉癸卯",
+    "pillars": "癸亥 甲子 丁酉 癸卯",
+    "section": "二、子女",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "special": {
+      "label": "종살격"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종살격(從殺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "癸亥乙卯戊午甲寅",
+    "pillars": "癸亥 乙卯 戊午 甲寅",
+    "section": "二十六、出身",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "종살격"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종살격(從殺格)",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "乙亥庚辰丙申壬辰",
+    "pillars": "乙亥 庚辰 丙申 壬辰",
+    "section": "一、夫妻",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종살격(從殺格)",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "丙戌戊戌癸巳壬戌",
+    "pillars": "丙戌 戊戌 癸巳 壬戌",
+    "section": "十三、化象",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종관격(從官格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "己巳辛未丙午丁酉",
+    "pillars": "己巳 辛未 丙午 丁酉",
+    "section": "十、形象",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종아격(從兒格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "戊辰壬戌辛未己丑",
+    "pillars": "戊辰 壬戌 辛未 己丑",
+    "section": "八、地支",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종강격(從强格)",
+     "hap": []
+    }
+   }
+  ],
+  "pageErrors": []
+ },
+ "t11b": {
+  "n": 119,
+  "summary": {
+   "gyeokguk": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 119,
+    "rate": null
+   },
+   "strength": {
+    "tested": 118,
+    "match": 78,
+    "miss": 40,
+    "reserved": 1,
+    "rate": 66.1
+   },
+   "tonggeun": {
+    "tested": 116,
+    "match": 107,
+    "miss": 9,
+    "reserved": 3,
+    "rate": 92.2
+   },
+   "yongsin": {
+    "tested": 79,
+    "match": 27,
+    "miss": 52,
+    "reserved": 40,
+    "rate": 34.2
+   },
+   "yongsinB": {
+    "tested": 79,
+    "match": 27,
+    "miss": 52,
+    "reserved": 40,
+    "rate": 34.2
+   },
+   "yongsinLegacy": {
+    "tested": 79,
+    "match": 14,
+    "miss": 65,
+    "reserved": 40,
+    "rate": 17.7
+   },
+   "johu": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 119,
+    "rate": null
+   },
+   "special": {
+    "tested": 17,
+    "match": 2,
+    "miss": 15,
+    "reserved": 102,
+    "rate": 11.8
+   },
+   "specialFam": {
+    "tested": 17,
+    "match": 12,
+    "miss": 5,
+    "reserved": 102,
+    "rate": 70.6
+   },
+   "haphwa": {
+    "tested": 21,
+    "match": 4,
+    "miss": 17,
+    "reserved": 98,
+    "rate": 19
+   },
+   "haphwaJi": {
+    "tested": 6,
+    "match": 3,
+    "miss": 3,
+    "reserved": 15,
+    "rate": 50
+   },
+   "huigi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "sangsin": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "daeun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   },
+   "ilun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "rate": null
+   }
+  },
+  "detail": {
+   "gyeokguk": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 119,
+    "misses": [],
+    "rate": null
+   },
+   "strength": {
+    "tested": 118,
+    "match": 78,
+    "miss": 40,
+    "reserved": 1,
+    "misses": [
+     {
+      "pillars": "庚申 庚辰 戊辰 戊午",
+      "want": "중화",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己亥 丁卯 庚申 庚辰",
+      "want": "신강",
+      "app": {
+       "gyeok": "정재격(正財格)",
+       "status": "성립",
+       "strength": "중화",
+       "root": "보통",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "water",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己亥 丙子 乙丑 壬午",
+      "want": "신약",
+      "app": {
+       "gyeok": "편인격(偏印格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종재격(從財格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "庚辰 癸未 乙未 癸未",
+      "want": "중화",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        true
+       ]
+      }
+     },
+     {
+      "pillars": "辛卯 丙申 癸卯 甲寅",
+      "want": "신강",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종아격(從兒格)",
+       "hap": [
+        true
+       ]
+      }
+     },
+     {
+      "pillars": "己巳 庚午 丙午 甲午",
+      "want": "극신강",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "乙丑 甲申 甲申 辛未",
+      "want": "신약",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종관격(從官格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "乙丑 壬午 丙戌 甲午",
+      "want": "극신강",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 66.1
+   },
+   "tonggeun": {
+    "tested": 116,
+    "match": 107,
+    "miss": 9,
+    "reserved": 3,
+    "misses": [
+     {
+      "pillars": "乙丑 甲申 甲申 辛未",
+      "want": "무근",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종관격(從官格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丙辰 乙未 壬午 癸卯",
+      "want": "무근",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종관격(從官格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己巳 丁卯 辛卯 乙未",
+      "want": "무근",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종재격(從財格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁卯 甲辰 辛亥 癸巳",
+      "want": "무근",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "wood",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己丑 戊辰 辛亥 戊戌",
+      "want": "무근",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종강격(從强格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "丁未 癸丑 庚子 丁亥",
+      "want": "무근",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신강",
+       "root": "미약",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "metal",
+       "mode": "중화",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己卯 丁卯 壬午 甲辰",
+      "want": "무근",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "극신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "화기",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "壬辰 甲辰 庚午 丙戌",
+      "want": "유근",
+      "app": {
+       "gyeok": "편인격(偏印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "무근",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     }
+    ],
+    "rate": 92.2
+   },
+   "yongsin": {
+    "tested": 79,
+    "match": 27,
+    "miss": 52,
+    "reserved": 40,
+    "misses": [
+     {
+      "pillars": "庚申 庚辰 戊辰 戊午",
+      "want": "fire",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "甲子 戊辰 庚申 壬午",
+      "want": "wood",
+      "app": {
+       "gyeok": "편인격(偏印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "fire",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "庚寅 辛巳 丙寅 辛卯",
+      "want": "metal",
+      "app": {
+       "gyeok": "건록격(建祿格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "신강",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "己亥 丁卯 庚申 庚辰",
+      "want": "fire",
+      "app": {
+       "gyeok": "정재격(正財格)",
+       "status": "성립",
+       "strength": "중화",
+       "root": "보통",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "water",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸巳 丙辰 丙午 庚寅",
+      "want": "metal",
+      "app": {
+       "gyeok": "정관격(正官格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "metal",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己丑 丙子 丁亥 庚子",
+      "want": "water",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "metal",
+       "mode": "신약",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己巳 癸酉 丙寅 庚寅",
+      "want": "water",
+      "app": {
+       "gyeok": "정재격(正財格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "earth",
+       "mode": "신약",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "庚申 辛巳 丙辰 乙未",
+      "want": "wood",
+      "app": {
+       "gyeok": "건록격(建祿格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "보통",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     }
+    ],
+    "rate": 34.2
+   },
+   "yongsinB": {
+    "tested": 79,
+    "match": 27,
+    "miss": 52,
+    "reserved": 40,
+    "misses": [
+     {
+      "pillars": "庚申 庚辰 戊辰 戊午",
+      "want": "fire",
+      "got": "earth"
+     },
+     {
+      "pillars": "甲子 戊辰 庚申 壬午",
+      "want": "wood",
+      "got": "water"
+     },
+     {
+      "pillars": "庚寅 辛巳 丙寅 辛卯",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "pillars": "己亥 丁卯 庚申 庚辰",
+      "want": "fire",
+      "got": "metal"
+     },
+     {
+      "pillars": "癸巳 丙辰 丙午 庚寅",
+      "want": "metal",
+      "got": "fire"
+     },
+     {
+      "pillars": "己丑 丙子 丁亥 庚子",
+      "want": "water",
+      "got": "fire"
+     },
+     {
+      "pillars": "己巳 癸酉 丙寅 庚寅",
+      "want": "water",
+      "got": "fire"
+     },
+     {
+      "pillars": "庚申 辛巳 丙辰 乙未",
+      "want": "wood",
+      "got": "fire"
+     }
+    ],
+    "rate": 34.2
+   },
+   "yongsinLegacy": {
+    "tested": 79,
+    "match": 14,
+    "miss": 65,
+    "reserved": 40,
+    "misses": [
+     {
+      "pillars": "庚申 庚辰 戊辰 戊午",
+      "want": "fire",
+      "got": "water"
+     },
+     {
+      "pillars": "癸酉 甲子 癸亥 辛酉",
+      "want": "water",
+      "got": "fire"
+     },
+     {
+      "pillars": "甲子 戊辰 庚申 壬午",
+      "want": "wood",
+      "got": "fire"
+     },
+     {
+      "pillars": "辛卯 丁酉 戊子 戊午",
+      "want": "fire",
+      "got": "water"
+     },
+     {
+      "pillars": "庚寅 辛巳 丙寅 辛卯",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "pillars": "己亥 丁卯 庚申 庚辰",
+      "want": "fire",
+      "got": "water"
+     },
+     {
+      "pillars": "己丑 丙子 丁亥 庚子",
+      "want": "water",
+      "got": "metal"
+     },
+     {
+      "pillars": "己巳 癸酉 丙寅 庚寅",
+      "want": "water",
+      "got": "earth"
+     }
+    ],
+    "rate": 17.7
+   },
+   "johu": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 119,
+    "misses": [],
+    "rate": null
+   },
+   "special": {
+    "tested": 17,
+    "match": 2,
+    "miss": 15,
+    "reserved": 102,
+    "misses": [
+     {
+      "pillars": "癸酉 甲子 癸亥 辛酉",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "건록격(建祿格)",
+       "status": "성립(흠 있음)",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己丑 丙子 丁亥 庚子",
+      "want": "종관격",
+      "app": {
+       "gyeok": "편관격(偏官格)",
+       "status": "성립(흠 있음)",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "metal",
+       "mode": "신약",
+       "johu": "fire",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己未 丁丑 戊子 己未",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "wood",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸卯 乙卯 甲寅 乙亥",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "양인격(羊刃格)",
+       "status": "파격",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "庚辰 庚辰 庚申 庚辰",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "편인격(偏印格)",
+       "status": "성립",
+       "strength": "극신강",
+       "root": "보통",
+       "yong": "metal",
+       "yongB": "metal",
+       "yongLegacy": "fire",
+       "mode": "전왕",
+       "johu": "fire",
+       "special": "종혁격(從革格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸未 丁巳 丙午 癸巳",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "건록격(建祿格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸未 丁巳 甲午 庚午",
+      "want": "전왕격",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "극신약",
+       "root": "미약",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "earth",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "戊辰 壬戌 甲辰 己巳",
+      "want": "화기격",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "fire",
+       "mode": "화기",
+       "johu": "fire",
+       "special": "종재격(從財格)",
+       "hap": [
+        false
+       ]
+      }
+     }
+    ],
+    "rate": 11.8
+   },
+   "specialFam": {
+    "tested": 17,
+    "match": 12,
+    "miss": 5,
+    "reserved": 102,
+    "misses": [
+     {
+      "pillars": "己丑 丙子 丁亥 庚子",
+      "want": "종관격",
+      "got": ""
+     },
+     {
+      "pillars": "癸未 丁巳 甲午 庚午",
+      "want": "전왕격",
+      "got": "종아격(從兒格)"
+     },
+     {
+      "pillars": "丁卯 丙寅 辛亥 庚寅",
+      "want": "종살격",
+      "got": "종재격(從財格)"
+     },
+     {
+      "pillars": "甲寅 丁丑 甲戌 己巳",
+      "want": "화기격",
+      "got": "종재격(從財格)"
+     },
+     {
+      "pillars": "甲辰 丙寅 丙寅 壬辰",
+      "want": "전왕격",
+      "got": ""
+     }
+    ],
+    "rate": 70.6
+   },
+   "haphwa": {
+    "tested": 21,
+    "match": 4,
+    "miss": 17,
+    "reserved": 98,
+    "misses": [
+     {
+      "pillars": "己未 丁丑 戊子 己未",
+      "want": "성립",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "극신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "wood",
+       "mode": "종격",
+       "johu": "fire",
+       "special": "종왕격(從旺格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己巳 丁卯 辛卯 乙未",
+      "want": "성립",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "미약",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종재격(從財格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "癸亥 甲寅 癸亥 甲寅",
+      "want": "성립",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "성립",
+       "strength": "신약",
+       "root": "튼튼",
+       "yong": "wood",
+       "yongB": "wood",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종아격(從兒格)",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "己亥 丙寅 丁亥 庚戌",
+      "want": "성립",
+      "app": {
+       "gyeok": "정인격(正印格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "보통",
+       "yong": "water",
+       "yongB": "water",
+       "yongLegacy": "water",
+       "mode": "중화",
+       "johu": "water",
+       "special": "",
+       "hap": []
+      }
+     },
+     {
+      "pillars": "辛酉 壬辰 丁巳 甲辰",
+      "want": "성립",
+      "app": {
+       "gyeok": "상관격(傷官格)",
+       "status": "파격",
+       "strength": "신약",
+       "root": "보통",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "fire",
+       "mode": "신약",
+       "johu": "water",
+       "special": "",
+       "hap": [
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "丙戌 辛丑 己卯 甲子",
+      "want": "성립",
+      "app": {
+       "gyeok": "식신격(食神格)",
+       "status": "성립",
+       "strength": "중화",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "신약",
+       "johu": "fire",
+       "special": "",
+       "hap": [
+        false,
+        false
+       ]
+      }
+     },
+     {
+      "pillars": "乙未 庚辰 戊辰 丙辰",
+      "want": "불성",
+      "app": {
+       "gyeok": "정관격(正官格)",
+       "status": "성립",
+       "strength": "신강",
+       "root": "튼튼",
+       "yong": "earth",
+       "yongB": "earth",
+       "yongLegacy": "water",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종왕격(從旺格)",
+       "hap": [
+        true
+       ]
+      }
+     },
+     {
+      "pillars": "丁卯 壬寅 庚午 丙戌",
+      "want": "성립",
+      "app": {
+       "gyeok": "편재격(偏財格)",
+       "status": "구응으로 구제",
+       "strength": "신약",
+       "root": "무근",
+       "yong": "fire",
+       "yongB": "fire",
+       "yongLegacy": "fire",
+       "mode": "종격",
+       "johu": "water",
+       "special": "종살격(從殺格)",
+       "hap": [
+        false
+       ]
+      }
+     }
+    ],
+    "rate": 19
+   },
+   "haphwaJi": {
+    "tested": 6,
+    "match": 3,
+    "miss": 3,
+    "reserved": 15,
+    "misses": [
+     {
+      "pillars": "寅亥合木",
+      "want": "성립",
+      "got": "3.5점 합거·유보"
+     },
+     {
+      "pillars": "卯戌合火",
+      "want": "성립",
+      "got": "1.2점 합거·유보"
+     },
+     {
+      "pillars": "辰酉合金",
+      "want": "성립",
+      "got": "1.8점 합거·유보"
+     }
+    ],
+    "rate": 50
+   },
+   "huigi": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "sangsin": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "daeun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   },
+   "ilun": {
+    "tested": 0,
+    "match": 0,
+    "miss": 0,
+    "reserved": 0,
+    "misses": [],
+    "rate": null
+   }
+  },
+  "rows": [
+   {
+    "key": "庚申庚辰戊辰戊午",
+    "pillars": "庚申 庚辰 戊辰 戊午",
+    "section": "四、知命",
+    "labels": {
+     "strength": {
+      "label": "중화"
+     },
+     "yongsin": {
+      "label": "fire"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "癸酉甲子癸亥辛酉",
+    "pillars": "癸酉 甲子 癸亥 辛酉",
+    "section": "四、知命",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "water"
+     },
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "전왕격"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립(흠 있음)",
+     "strength": "극신강",
+     "root": "튼튼",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "甲子戊辰庚申壬午",
+    "pillars": "甲子 戊辰 庚申 壬午",
+    "section": "六、配合",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "wood"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편인격(偏印格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "fire",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "辛卯丁酉戊子戊午",
+    "pillars": "辛卯 丁酉 戊子 戊午",
+    "section": "八、地支",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "yongsin": {
+      "label": "fire"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "신약",
+     "johu": "fire",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚寅辛巳丙寅辛卯",
+    "pillars": "庚寅 辛巳 丙寅 辛卯",
+    "section": "八、地支",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "water",
+     "mode": "신강",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "戊午乙卯癸卯癸亥",
+    "pillars": "戊午 乙卯 癸卯 癸亥",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종아격(從兒格)",
+     "hap": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "key": "己亥丁卯庚申庚辰",
+    "pillars": "己亥 丁卯 庚申 庚辰",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "fire"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "중화",
+     "root": "보통",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "water",
+     "mode": "신약",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "戊子戊午戊戌戊午",
+    "pillars": "戊子 戊午 戊戌 戊午",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "극신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "극신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "wood",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚寅庚辰甲寅丁卯",
+    "pillars": "庚寅 庚辰 甲寅 丁卯",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "구응으로 구제",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "metal",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "癸巳丙辰丙午庚寅",
+    "pillars": "癸巳 丙辰 丙午 庚寅",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "己亥丙子乙丑壬午",
+    "pillars": "己亥 丙子 乙丑 壬午",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     }
+    },
+    "app": {
+     "gyeok": "편인격(偏印格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종재격(從財格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "己丑丙子丁亥庚子",
+    "pillars": "己丑 丙子 丁亥 庚子",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "yongsin": {
+      "label": "water"
+     },
+     "tonggeun": {
+      "label": "무근"
+     },
+     "special": {
+      "label": "종관격"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "metal",
+     "mode": "신약",
+     "johu": "fire",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "己巳癸酉丙寅庚寅",
+    "pillars": "己巳 癸酉 丙寅 庚寅",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "water"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "earth",
+     "mode": "신약",
+     "johu": "fire",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "甲寅庚午乙卯丙子",
+    "pillars": "甲寅 庚午 乙卯 丙子",
+    "section": "九、干支总论",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "earth",
+     "mode": "양기",
+     "johu": "water",
+     "special": "양기성상격(兩氣成象格·목(木)화(火))",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "戊戌癸亥戊戌癸亥",
+    "pillars": "戊戌 癸亥 戊戌 癸亥",
+    "section": "十、形象",
+    "labels": {
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "중화",
+     "johu": "fire",
+     "special": "",
+     "hap": [
+      false,
+      false,
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "己未丁丑戊子己未",
+    "pillars": "己未 丁丑 戊子 己未",
+    "section": "十、形象",
+    "labels": {
+     "strength": {
+      "label": "극신강"
+     },
+     "yongsin": {
+      "label": "earth"
+     },
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "전왕격"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "극신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "wood",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚申辛巳丙辰乙未",
+    "pillars": "庚申 辛巳 丙辰 乙未",
+    "section": "十、形象",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "yongsin": {
+      "label": "wood"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "신약",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "丙辰庚寅乙卯丁亥",
+    "pillars": "丙辰 庚寅 乙卯 丁亥",
+    "section": "十一、方局",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "fire"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "甲寅丁卯乙亥癸未",
+    "pillars": "甲寅 丁卯 乙亥 癸未",
+    "section": "十一、方局",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "fire"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립(흠 있음)",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚寅己卯乙亥癸未",
+    "pillars": "庚寅 己卯 乙亥 癸未",
+    "section": "十一、方局",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "earth"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "庚辰癸未乙未癸未",
+    "pillars": "庚辰 癸未 乙未 癸未",
+    "section": "十二、八格",
+    "labels": {
+     "strength": {
+      "label": "중화"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "보통",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "fire",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "辛卯丙申癸卯甲寅",
+    "pillars": "辛卯 丙申 癸卯 甲寅",
+    "section": "十二、八格",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정인격(正印格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": [
+      true
+     ]
+    }
+   },
+   {
+    "key": "己巳庚午丙午甲午",
+    "pillars": "己巳 庚午 丙午 甲午",
+    "section": "十二、八格",
+    "labels": {
+     "strength": {
+      "label": "극신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "癸卯乙卯甲寅乙亥",
+    "pillars": "癸卯 乙卯 甲寅 乙亥",
+    "section": "十七、衰旺",
+    "labels": {
+     "strength": {
+      "label": "극신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     },
+     "special": {
+      "label": "전왕격"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "파격",
+     "strength": "극신강",
+     "root": "튼튼",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "乙丑甲申甲申辛未",
+    "pillars": "乙丑 甲申 甲申 辛未",
+    "section": "十七、衰旺",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "편관격(偏官格)",
+     "status": "파격",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종관격(從官格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "乙丑壬午丙戌甲午",
+    "pillars": "乙丑 壬午 丙戌 甲午",
+    "section": "十七、衰旺",
+    "labels": {
+     "strength": {
+      "label": "극신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "water",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   },
+   {
+    "key": "癸酉甲子戊子戊午",
+    "pillars": "癸酉 甲子 戊子 戊午",
+    "section": "十七、衰旺",
+    "labels": {
+     "strength": {
+      "label": "극신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종재격(從財格)",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "丙辰乙未壬午癸卯",
+    "pillars": "丙辰 乙未 壬午 癸卯",
+    "section": "十七、衰旺",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "무근"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "파격",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종관격(從官格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "己酉丙子癸未戊午",
+    "pillars": "己酉 丙子 癸未 戊午",
+    "section": "十八、中和",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종살격(從殺格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "己巳丁卯辛卯乙未",
+    "pillars": "己巳 丁卯 辛卯 乙未",
+    "section": "二十、通关",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "무근"
+     },
+     "haphwa": {
+      "label": "성립"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종재격(從財格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "戊辰戊午壬辰甲辰",
+    "pillars": "戊辰 戊午 壬辰 甲辰",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "wood",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종살격(從殺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "庚申庚辰甲戌丙寅",
+    "pillars": "庚申 庚辰 甲戌 丙寅",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "편재격(偏財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "fire",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종살격(從殺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "壬子壬子丙戌戊戌",
+    "pillars": "壬子 壬子 丙戌 戊戌",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정관격(正官格)",
+     "status": "성립(흠 있음)",
+     "strength": "신약",
+     "root": "보통",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종살격(從殺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "壬申丁未丁未癸卯",
+    "pillars": "壬申 丁未 丁未 癸卯",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "metal"
+     },
+     "tonggeun": {
+      "label": "유근"
+     },
+     "haphwa": {
+      "label": "불성"
+     }
+    },
+    "app": {
+     "gyeok": "식신격(食神格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "metal",
+     "mode": "중화",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "丙辰辛卯乙亥庚辰",
+    "pillars": "丙辰 辛卯 乙亥 庚辰",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "yongsin": {
+      "label": "earth"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "건록격(建祿格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "metal",
+     "yongB": "metal",
+     "yongLegacy": "metal",
+     "mode": "신강",
+     "johu": "water",
+     "special": "",
+     "hap": [
+      false,
+      false
+     ]
+    }
+   },
+   {
+    "key": "甲子乙亥己巳丁卯",
+    "pillars": "甲子 乙亥 己巳 丁卯",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "wood",
+     "yongB": "wood",
+     "yongLegacy": "metal",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종관격(從官格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "辛卯戊戌丙辰己亥",
+    "pillars": "辛卯 戊戌 丙辰 己亥",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "辛卯戊戌丙辰壬辰",
+    "pillars": "辛卯 戊戌 丙辰 壬辰",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신약"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "정재격(正財格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "미약",
+     "yong": "earth",
+     "yongB": "earth",
+     "yongLegacy": "earth",
+     "mode": "종격",
+     "johu": "fire",
+     "special": "종아격(從兒格)",
+     "hap": [
+      false
+     ]
+    }
+   },
+   {
+    "key": "壬辰丙午丙午壬辰",
+    "pillars": "壬辰 丙午 丙午 壬辰",
+    "section": "二十一、官杀",
+    "labels": {
+     "strength": {
+      "label": "신강"
+     },
+     "tonggeun": {
+      "label": "유근"
+     }
+    },
+    "app": {
+     "gyeok": "양인격(羊刃格)",
+     "status": "성립",
+     "strength": "신강",
+     "root": "튼튼",
+     "yong": "fire",
+     "yongB": "fire",
+     "yongLegacy": "water",
+     "mode": "종격",
+     "johu": "water",
+     "special": "종왕격(從旺格)",
+     "hap": []
+    }
+   },
+   {
+    "key": "丙辰癸巳乙丑丙子",
+    "pillars": "丙辰 癸巳 乙丑 丙子",
+    "section": "二十二、伤官",
+    "labels": {
+     "strength": {
+      "label": "중화"
+     },
+     "yongsin": {
+      "label": "water"
+     }
+    },
+    "app": {
+     "gyeok": "상관격(傷官格)",
+     "status": "성립",
+     "strength": "신약",
+     "root": "무근",
+     "yong": "water",
+     "yongB": "water",
+     "yongLegacy": "earth",
+     "mode": "신약",
+     "johu": "water",
+     "special": "",
+     "hap": []
+    }
+   }
+  ],
+  "pageErrors": []
+ },
+ "t13": {
+  "n": 1200,
+  "judged": 1200,
+  "modes": {
+   "양기": 68,
+   "중화": 240,
+   "신강": 180,
+   "신약": 228,
+   "종격": 430,
+   "화기": 39,
+   "극신강": 1,
+   "전왕": 12,
+   "극신약": 2
+  },
+  "issues": [],
+  "issueCount": 0,
+  "deterministic": true,
+  "examples": [
+   {
+    "chars": "己子壬亥乙卯壬巳",
+    "mode": "양기",
+    "B": "water",
+    "D": "water",
+    "steps": 6
+   },
+   {
+    "chars": "戊子壬辰辛丑丁戌",
+    "mode": "중화",
+    "B": "water",
+    "D": "water",
+    "steps": 3
+   },
+   {
+    "chars": "癸午癸丑辛未己丑",
+    "mode": "신강",
+    "B": "fire",
+    "D": "fire",
+    "steps": 4
+   },
+   {
+    "chars": "己辰丁戌丙申丁巳",
+    "mode": "양기",
+    "B": "fire",
+    "D": "fire",
+    "steps": 6
+   },
+   {
+    "chars": "己戌戊寅庚辰甲午",
+    "mode": "중화",
+    "B": "wood",
+    "D": "wood",
+    "steps": 3
+   }
+  ],
+  "pageErrors": []
+ },
+ "t15": {
+  "charts": 200,
+  "runs": 4800,
+  "weights": [
+   "expose",
+   "root",
+   "johuUrgent",
+   "byak",
+   "tong",
+   "season",
+   "hap",
+   "eok"
+  ],
+  "scales": [
+   0.9,
+   0.8,
+   0.7
+  ],
+  "byWeight": {
+   "expose": {
+    "0.9": {
+     "adoptRate": 1.5,
+     "condRate": 1.5
+    },
+    "0.8": {
+     "adoptRate": 2.5,
+     "condRate": 2.5
+    },
+    "0.7": {
+     "adoptRate": 3.5,
+     "condRate": 3.5
+    }
+   },
+   "root": {
+    "0.9": {
+     "adoptRate": 2,
+     "condRate": 2
+    },
+    "0.8": {
+     "adoptRate": 2.5,
+     "condRate": 2.5
+    },
+    "0.7": {
+     "adoptRate": 2.5,
+     "condRate": 2.5
+    }
+   },
+   "johuUrgent": {
+    "0.9": {
+     "adoptRate": 0,
+     "condRate": 0
+    },
+    "0.8": {
+     "adoptRate": 0,
+     "condRate": 0
+    },
+    "0.7": {
+     "adoptRate": 0,
+     "condRate": 0
+    }
+   },
+   "byak": {
+    "0.9": {
+     "adoptRate": 1.5,
+     "condRate": 1.5
+    },
+    "0.8": {
+     "adoptRate": 2.5,
+     "condRate": 2.5
+    },
+    "0.7": {
+     "adoptRate": 4,
+     "condRate": 4
+    }
+   },
+   "tong": {
+    "0.9": {
+     "adoptRate": 0,
+     "condRate": 0
+    },
+    "0.8": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    },
+    "0.7": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    }
+   },
+   "season": {
+    "0.9": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    },
+    "0.8": {
+     "adoptRate": 1.5,
+     "condRate": 1.5
+    },
+    "0.7": {
+     "adoptRate": 2.5,
+     "condRate": 2.5
+    }
+   },
+   "hap": {
+    "0.9": {
+     "adoptRate": 1,
+     "condRate": 1
+    },
+    "0.8": {
+     "adoptRate": 1,
+     "condRate": 1
+    },
+    "0.7": {
+     "adoptRate": 1,
+     "condRate": 1
+    }
+   },
+   "eok": {
+    "0.9": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    },
+    "0.8": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    },
+    "0.7": {
+     "adoptRate": 0.5,
+     "condRate": 0.5
+    }
+   }
+  },
+  "summary": {
+   "expose": {
+    "0.9": 1.5,
+    "0.8": 2.5,
+    "0.7": 3.5
+   },
+   "root": {
+    "0.9": 2,
+    "0.8": 2.5,
+    "0.7": 2.5
+   },
+   "johuUrgent": {
+    "0.9": 0,
+    "0.8": 0,
+    "0.7": 0
+   },
+   "byak": {
+    "0.9": 1.5,
+    "0.8": 2.5,
+    "0.7": 4
+   },
+   "tong": {
+    "0.9": 0,
+    "0.8": 0.5,
+    "0.7": 0.5
+   },
+   "season": {
+    "0.9": 0.5,
+    "0.8": 1.5,
+    "0.7": 2.5
+   },
+   "hap": {
+    "0.9": 1,
+    "0.8": 1,
+    "0.7": 1
+   },
+   "eok": {
+    "0.9": 0.5,
+    "0.8": 0.5,
+    "0.7": 0.5
+   }
+  },
+  "overallAdoptRate": 1.4,
+  "overallCondRate": 1.4,
+  "pageErrors": []
+ },
+ "t16": {
+  "n": 23,
+  "typeMatch": 18,
+  "typeRate": 78.3,
+  "gradeMatch": 12,
+  "gradeRate": 52.2,
+  "negative": {
+   "n": 1,
+   "ok": 0
+  },
+  "positiveN": 22,
+  "rows": [
+   {
+    "pillars": "戊戌 丙辰 乙未 丙戌",
+    "want": "종재격/성립",
+    "app": "종재격(從財格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "壬寅 壬寅 庚寅 戊寅",
+    "want": "종재격/성립",
+    "app": "종재격(從財格)/가성립",
+    "typeOk": true,
+    "gradeOk": false
+   },
+   {
+    "pillars": "丙寅 庚寅 壬午 乙巳",
+    "want": "종재격/성립",
+    "app": "종재격(從財格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "辛巳 辛丑 乙酉 乙酉",
+    "want": "종살격/성립",
+    "app": "종살격(從殺格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "丙午 甲午 丙午 甲午",
+    "want": "전왕격/성립",
+    "app": "종왕격(從旺格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "丙戌 壬辰 癸巳 甲寅",
+    "want": "종관격/성립",
+    "app": "종관격(從官格)/가성립",
+    "typeOk": true,
+    "gradeOk": false
+   },
+   {
+    "pillars": "癸酉 乙丑 丙申 丙申",
+    "want": "종재격/성립",
+    "app": "종재격(從財格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "乙丑 甲申 甲辰 己巳",
+    "want": "화기격/성립",
+    "app": "없음/불성립",
+    "typeOk": false,
+    "gradeOk": false
+   },
+   {
+    "pillars": "丙戌 戊戌 癸巳 壬戌",
+    "want": "화기격/성립",
+    "app": "화기격(化氣格·화(火)化)/유보",
+    "typeOk": true,
+    "gradeOk": false
+   },
+   {
+    "pillars": "甲子 丙子 甲申 己巳",
+    "want": "화기격/유보",
+    "app": "종강격(從强格)/가성립",
+    "typeOk": false,
+    "gradeOk": false
+   },
+   {
+    "pillars": "甲寅 辛未 癸亥 戊午",
+    "want": "화기격/불성립",
+    "app": "화기격(化氣格·화(火)化)/유보",
+    "typeOk": false,
+    "gradeOk": false
+   },
+   {
+    "pillars": "甲辰 丁卯 壬辰 辛亥",
+    "want": "화기격/성립",
+    "app": "화기격(化氣格·목(木)化)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "癸巳 乙卯 己亥 癸酉",
+    "want": "종살격/유보",
+    "app": "종살격(從殺格)/성립",
+    "typeOk": true,
+    "gradeOk": false
+   },
+   {
+    "pillars": "丁丑 壬寅 丙申 壬辰",
+    "want": "종살격/성립",
+    "app": "없음/불성립",
+    "typeOk": false,
+    "gradeOk": false
+   },
+   {
+    "pillars": "丁卯 壬寅 癸卯 丙辰",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/가성립",
+    "typeOk": true,
+    "gradeOk": false
+   },
+   {
+    "pillars": "丁巳 癸卯 癸卯 丙辰",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "己未 丁丑 丙戌 戊戌",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "己未 辛未 丙戌 戊戌",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "甲午 丁丑 甲午 丙寅",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "庚子 庚辰 戊申 辛酉",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "壬寅 辛亥 辛亥 壬辰",
+    "want": "종아격/성립",
+    "app": "종아격(從兒格)/성립",
+    "typeOk": true,
+    "gradeOk": true
+   },
+   {
+    "pillars": "壬子 辛亥 辛卯 辛卯",
+    "want": "종아격/성립",
+    "app": "종재격(從財格)/가성립",
+    "typeOk": false,
+    "gradeOk": false
+   },
+   {
+    "pillars": "壬午 癸丑 己丑 戊辰",
+    "want": "전왕격/성립",
+    "app": "종왕격(從旺格)/가성립",
+    "typeOk": true,
+    "gradeOk": false
+   }
+  ],
+  "pageErrors": []
+ },
+ "t17": {
+  "hasHost": true,
+  "hasHwagi": true,
+  "hasIntegration": true,
+  "hasJeonwang": true,
+  "hasJong": true,
+  "rowsRendered": 8,
+  "l2Gyeok": "정관격(正官格)",
+  "l2Special": "",
+  "l2Mode": "중화",
+  "schoolConclusion": "원리 충돌",
+  "classicCards": 966,
+  "pageErrors": []
+ },
+ "t14": {
+  "total": 241,
+  "unique": 241,
+  "badPillars": 0,
+  "noSource": 0,
+  "privateHits": 0,
+  "samples": [
+   {
+    "chars": "庚申庚辰戊辰戊午",
+    "matches": [
+     {
+      "id": "JP084",
+      "score": 72,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "오행 분포가 닮음(81%)"
+      ]
+     },
+     {
+      "id": "DT022",
+      "score": 54,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(71%)"
+      ]
+     },
+     {
+      "id": "JP056",
+      "score": 41,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "격국 계열이 같음(傷官格)",
+       "오행 분포가 닮음(75%)"
+      ]
+     }
+    ]
+   },
+   {
+    "chars": "甲子戊辰庚申壬午",
+    "matches": [
+     {
+      "id": "DT029",
+      "score": 55,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(76%)"
+      ]
+     },
+     {
+      "id": "DT121",
+      "score": 54,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(72%)"
+      ]
+     },
+     {
+      "id": "JP088",
+      "score": 53,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "오행 분포가 닮음(67%)"
+      ]
+     }
+    ]
+   },
+   {
+    "chars": "癸酉甲子癸亥辛酉",
+    "matches": [
+     {
+      "id": "DT050",
+      "score": 70,
+      "why": [
+       "일주(태어난 날의 간지)가 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "오행 분포가 닮음(70%)"
+      ]
+     },
+     {
+      "id": "JP066",
+      "score": 58,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "격국 계열이 같음(建祿格)",
+       "오행 분포가 닮음(78%)"
+      ]
+     },
+     {
+      "id": "JP072",
+      "score": 56,
+      "why": [
+       "일간(나, 日干)이 같음",
+       "월령(태어난 달의 지지)이 같음",
+       "격국 계열이 같음(建祿格)",
+       "오행 분포가 닮음(68%)"
+      ]
+     }
+    ]
+   }
+  ],
+  "deterministic": true
+ },
+ "t18": {
+  "cases": [
+   {
+    "name": "子丑·丑월·계투출(인접)",
+    "want": "子丑합:성립"
+   },
+   {
+    "name": "子丑·인월(실령)",
+    "want": "子丑합:불성립"
+   },
+   {
+    "name": "卯戌·년-시(비인접)",
+    "want": "卯戌합:비성립"
+   },
+   {
+    "name": "子丑·자오근충",
+    "want": "子丑합:비성립"
+   },
+   {
+    "name": "子丑·축미동기지충",
+    "want": "子丑합:성립"
+   },
+   {
+    "name": "午未·화득령",
+    "want": "午未합:성립"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "pair": "子丑合土",
+     "pts": 5.3,
+     "grade": "성립",
+     "gap": 1,
+     "blocked": false
+    }
+   ],
+   "1": [
+    {
+     "pair": "子丑合土",
+     "pts": 0.3,
+     "grade": "불성립",
+     "gap": 1,
+     "blocked": false
+    }
+   ],
+   "2": [
+    {
+     "pair": "卯戌合火",
+     "pts": 2.9,
+     "grade": "합거·유보",
+     "gap": 3,
+     "blocked": false
+    }
+   ],
+   "3": [
+    {
+     "pair": "子丑合土",
+     "pts": 2.4,
+     "grade": "합거·유보",
+     "gap": 1,
+     "blocked": true
+    }
+   ],
+   "4": [
+    {
+     "pair": "子丑合土",
+     "pts": 7.3,
+     "grade": "성립",
+     "gap": 1,
+     "blocked": false
+    }
+   ],
+   "5": [
+    {
+     "pair": "午未合火",
+     "pts": 6.7,
+     "grade": "성립",
+     "gap": 1,
+     "blocked": false
+    }
+   ]
+  },
+  "checks": [
+   {
+    "name": "子丑·丑월·계투출(인접)",
+    "ok": true
+   },
+   {
+    "name": "子丑·인월(실령)",
+    "ok": true
+   },
+   {
+    "name": "卯戌·년-시(비인접)",
+    "ok": true
+   },
+   {
+    "name": "子丑·자오근충",
+    "ok": true
+   },
+   {
+    "name": "子丑·축미동기지충",
+    "ok": true
+   },
+   {
+    "name": "午未·화득령",
+    "ok": true
+   },
+   {
+    "name": "합화 성립 → 화신(토) 세력 존재·총합>0",
+    "ok": true
+   },
+   {
+    "name": "무작위 300명 구조 불변식(위반 0)",
+    "ok": true
+   },
+   {
+    "name": "결정성(같은 팔자 → 같은 판정)",
+    "ok": true
+   }
+  ],
+  "pass": 9,
+  "total": 9,
+  "random": {
+   "judged": 109,
+   "byGrade": {
+    "성립": 42,
+    "합거·유보": 38,
+    "불성립": 29
+   },
+   "violations": 0,
+   "examples": []
+  },
+  "pageErrors": []
+ },
+ "t19": {
+  "charts": 300,
+  "jitter": "오행 세력 ±4%(결정적 사인)",
+  "on": {
+   "runs": 900,
+   "gradeFlip": 27,
+   "gradeFlipPct": 3,
+   "yongsinFlip": 46,
+   "yongsinFlipPct": 5.1,
+   "examples": [
+    {
+     "key": "戊戌己卯甲子庚卯",
+     "base": "종:가성립",
+     "jit": "없음"
+    },
+    {
+     "key": "戊午甲未乙酉壬寅",
+     "base": "없음",
+     "jit": "종:가성립"
+    },
+    {
+     "key": "壬子壬亥辛辰癸未",
+     "base": "종:성립",
+     "jit": "종:가성립"
+    },
+    {
+     "key": "戊戌丙戌辛酉丙酉",
+     "base": "없음",
+     "jit": "종:가성립"
+    }
+   ]
+  },
+  "off": {
+   "runs": 900,
+   "gradeFlip": 27,
+   "gradeFlipPct": 3,
+   "yongsinFlip": 46,
+   "yongsinFlipPct": 5.1,
+   "examples": [
+    {
+     "key": "戊戌己卯甲子庚卯",
+     "base": "종:가성립",
+     "jit": "없음"
+    },
+    {
+     "key": "戊午甲未乙酉壬寅",
+     "base": "없음",
+     "jit": "종:가성립"
+    },
+    {
+     "key": "壬子壬亥辛辰癸未",
+     "base": "종:성립",
+     "jit": "종:가성립"
+    },
+    {
+     "key": "戊戌丙戌辛酉丙酉",
+     "base": "없음",
+     "jit": "종:가성립"
+    }
+   ]
+  },
+  "gradeImprovePct": 0,
+  "yongImprovePct": 0,
+  "pageErrors": []
+ },
+ "t20": {
+  "days": 720,
+  "scoreSame": true,
+  "on": {
+   "boundary": 160,
+   "boundaryPct": 22.2,
+   "status": {
+    "good": 160,
+    "neutral": 354,
+    "warn": 206
+   },
+   "sens": {
+    "x0.9": {
+     "flipped": 78,
+     "pct": 10.8
+    },
+    "x1.1": {
+     "flipped": 22,
+     "pct": 3.1
+    }
+   },
+   "meanScore": 47.9,
+   "nearThresholdPct": 26.3
+  },
+  "off": {
+   "boundary": 160,
+   "boundaryPct": 22.2,
+   "status": {
+    "good": 160,
+    "neutral": 354,
+    "warn": 206
+   },
+   "sens": {
+    "x0.9": {
+     "flipped": 78,
+     "pct": 10.8
+    },
+    "x1.1": {
+     "flipped": 22,
+     "pct": 3.1
+    }
+   },
+   "meanScore": 47.9,
+   "nearThresholdPct": 26.3
+  },
+  "A": {
+   "boundary": 160,
+   "boundaryPct": 22.2,
+   "status": {
+    "good": 160,
+    "neutral": 354,
+    "warn": 206
+   },
+   "sens": {
+    "x0.9": {
+     "flipped": 78,
+     "pct": 10.8
+    },
+    "x1.1": {
+     "flipped": 22,
+     "pct": 3.1
+    }
+   },
+   "meanScore": 47.9,
+   "nearThresholdPct": 26.3
+  },
+  "B": {
+   "boundary": 160,
+   "boundaryPct": 22.2,
+   "status": {
+    "good": 160,
+    "neutral": 354,
+    "warn": 206
+   },
+   "sens": {
+    "x0.9": {
+     "flipped": 78,
+     "pct": 10.8
+    },
+    "x1.1": {
+     "flipped": 22,
+     "pct": 3.1
+    }
+   },
+   "meanScore": 47.9,
+   "nearThresholdPct": 26.3
+  },
+  "C": {
+   "boundary": 160,
+   "boundaryPct": 22.2,
+   "status": {
+    "good": 160,
+    "neutral": 354,
+    "warn": 206
+   },
+   "sens": {
+    "x0.9": {
+     "flipped": 78,
+     "pct": 10.8
+    },
+    "x1.1": {
+     "flipped": 22,
+     "pct": 3.1
+    }
+   },
+   "meanScore": 47.9,
+   "nearThresholdPct": 26.3
+  },
+  "sensDrop": {
+   "x0_9": 0,
+   "x1_1": 0
+  },
+  "avgFlip": {
+   "A": 7,
+   "B": 7,
+   "C": 7
+  },
+  "pageErrors": []
+ },
+ "t20b": {
+  "days": 186,
+  "mismatch": 0,
+  "mismatchSamples": [],
+  "adjDays": 7,
+  "boundaryDays": 38,
+  "gridBad": 0,
+  "edge39": [
+   {
+    "s": 39,
+    "dec": 0,
+    "status": "warn",
+    "final": 39,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 39,
+    "dec": 1,
+    "status": "warn",
+    "final": 39,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 39,
+    "dec": 2,
+    "status": "warn",
+    "final": 39,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 40,
+    "dec": 0,
+    "status": "warn",
+    "final": 40,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 40,
+    "dec": 1,
+    "status": "warn",
+    "final": 40,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 40,
+    "dec": 2,
+    "status": "warn",
+    "final": 40,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 41,
+    "dec": 0,
+    "status": "neutral",
+    "final": 41,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 41,
+    "dec": 1,
+    "status": "neutral",
+    "final": 41,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 41,
+    "dec": 2,
+    "status": "warn",
+    "final": 40,
+    "ok": true,
+    "boundary": true,
+    "adj": -1
+   }
+  ],
+  "edge59": [
+   {
+    "s": 59,
+    "dec": 0,
+    "status": "neutral",
+    "final": 59,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 59,
+    "dec": 1,
+    "status": "good",
+    "final": 60,
+    "ok": true,
+    "boundary": true,
+    "adj": 1
+   },
+   {
+    "s": 59,
+    "dec": 2,
+    "status": "neutral",
+    "final": 59,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 60,
+    "dec": 0,
+    "status": "good",
+    "final": 60,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 60,
+    "dec": 1,
+    "status": "good",
+    "final": 60,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 60,
+    "dec": 2,
+    "status": "good",
+    "final": 60,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 61,
+    "dec": 0,
+    "status": "good",
+    "final": 61,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 61,
+    "dec": 1,
+    "status": "good",
+    "final": 61,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   },
+   {
+    "s": 61,
+    "dec": 2,
+    "status": "good",
+    "final": 61,
+    "ok": true,
+    "boundary": true,
+    "adj": 0
+   }
+  ],
+  "weight": [
+   {
+    "k": "0.7",
+    "n": 48,
+    "flipPct": 62.5
+   },
+   {
+    "k": "0.9",
+    "n": 48,
+    "flipPct": 14.6
+   },
+   {
+    "k": "1.1",
+    "n": 48,
+    "flipPct": 18.8
+   },
+   {
+    "k": "1.3",
+    "n": 48,
+    "flipPct": 47.9
+   }
+  ],
+  "removeConditions": {
+   "n": 186,
+   "changed": 7,
+   "pct": 3.8
+  },
+  "note": "±30% 스트레스는 가중치 0.7·1.3으로 잰다. 점수는 그대로 두고 조건층만 finalScore를 ±2점 안에서 보정한다."
+ },
+ "t21": {
+  "n": 47,
+  "summary": {
+   "strength": {
+    "tested": 44,
+    "match": 26,
+    "miss": 18,
+    "rate": 59.1
+   },
+   "yongsin": {
+    "tested": 9,
+    "match": 2,
+    "miss": 7,
+    "rate": 22.2
+   },
+   "special": {
+    "tested": 5,
+    "match": 5,
+    "miss": 0,
+    "rate": 100
+   },
+   "jihaphwa": {
+    "tested": 3,
+    "match": 3,
+    "miss": 0,
+    "rate": 100
+   }
+  },
+  "detail": {
+   "strength": {
+    "tested": 44,
+    "match": 26,
+    "miss": 18,
+    "misses": [
+     {
+      "key": "甲寅壬申癸巳癸亥",
+      "want": "신약",
+      "got": "신강"
+     },
+     {
+      "key": "丁亥癸丑甲子辛未",
+      "want": "중화",
+      "got": "신강"
+     },
+     {
+      "key": "辛巳甲午癸卯癸亥",
+      "want": "중화",
+      "got": "신약"
+     },
+     {
+      "key": "壬戌戊申庚寅丙戌",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "甲子丙寅戊寅己未",
+      "want": "신약",
+      "got": "신강"
+     },
+     {
+      "key": "戊子戊午癸酉戊午",
+      "want": "신약",
+      "got": "중화"
+     },
+     {
+      "key": "辛丑辛卯丙子癸巳",
+      "want": "중화",
+      "got": "신강"
+     },
+     {
+      "key": "甲午丙寅乙卯己卯",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "戊午甲寅乙卯己卯",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "癸卯丙辰甲寅乙亥",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "己丑丙寅甲子戊辰",
+      "want": "중화",
+      "got": "신강"
+     },
+     {
+      "key": "丙戌甲午丙午己丑",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "癸未癸亥壬子戊申",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "丙寅甲午丙午己丑",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "壬子辛亥甲寅甲子",
+      "want": "신강",
+      "got": "극신강"
+     },
+     {
+      "key": "戊戌丁巳甲寅己巳",
+      "want": "극신약",
+      "got": "신약"
+     },
+     {
+      "key": "癸未庚申甲申乙亥",
+      "want": "신약",
+      "got": "신강"
+     },
+     {
+      "key": "癸巳甲子壬子庚戌",
+      "want": "극신강",
+      "got": "신강"
+     }
+    ],
+    "rate": 59.1
+   },
+   "yongsin": {
+    "tested": 9,
+    "match": 2,
+    "miss": 7,
+    "misses": [
+     {
+      "key": "甲寅壬申癸巳癸亥",
+      "want": "fire",
+      "got": "earth"
+     },
+     {
+      "key": "壬午己酉甲申甲子",
+      "want": "water",
+      "got": "metal"
+     },
+     {
+      "key": "甲辰丁卯甲子戊辰",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "key": "壬戌戊申庚寅丙戌",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "key": "庚寅戊子甲寅丙寅",
+      "want": "fire",
+      "got": "metal"
+     },
+     {
+      "key": "戊子庚申壬寅辛丑",
+      "want": "wood",
+      "got": "fire"
+     },
+     {
+      "key": "癸卯乙卯甲寅辛未",
+      "want": "water",
+      "got": "wood"
+     }
+    ],
+    "rate": 22.2
+   },
+   "special": {
+    "tested": 5,
+    "match": 5,
+    "miss": 0,
+    "misses": [],
+    "rate": 100
+   },
+   "jihaphwa": {
+    "tested": 3,
+    "match": 3,
+    "miss": 0,
+    "misses": [],
+    "rate": 100
+   }
+  },
+  "rows": [
+   {
+    "key": "甲寅壬申癸巳癸亥",
+    "pillars": "甲寅 壬申 癸巳 癸亥",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": ""
+    }
+   },
+   {
+    "key": "壬午己酉甲申甲子",
+    "pillars": "壬午 己酉 甲申 甲子",
+    "app": {
+     "strength": "신약",
+     "yong": "metal",
+     "special": "종살격(從殺格)"
+    }
+   },
+   {
+    "key": "甲寅乙亥乙卯癸未",
+    "pillars": "甲寅 乙亥 乙卯 癸未",
+    "app": {
+     "strength": "극신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丁丑癸卯乙卯己卯",
+    "pillars": "丁丑 癸卯 乙卯 己卯",
+    "app": {
+     "strength": "극신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丁亥癸丑甲子辛未",
+    "pillars": "丁亥 癸丑 甲子 辛未",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "甲辰丁卯甲子戊辰",
+    "pillars": "甲辰 丁卯 甲子 戊辰",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "양기성상격(兩氣成象格·수(水)목(木))"
+    }
+   },
+   {
+    "key": "辛巳甲午癸卯癸亥",
+    "pillars": "辛巳 甲午 癸卯 癸亥",
+    "app": {
+     "strength": "신약",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "壬戌戊申庚寅丙戌",
+    "pillars": "壬戌 戊申 庚寅 丙戌",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": ""
+    }
+   },
+   {
+    "key": "癸巳壬戌壬午壬寅",
+    "pillars": "癸巳 壬戌 壬午 壬寅",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "甲子丙寅戊寅己未",
+    "pillars": "甲子 丙寅 戊寅 己未",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "戊戌己未丙辰戊戌",
+    "pillars": "戊戌 己未 丙辰 戊戌",
+    "app": {
+     "strength": "신약",
+     "yong": "earth",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "戊午乙丑戊戌丙辰",
+    "pillars": "戊午 乙丑 戊戌 丙辰",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丁丑壬子辛巳丙申",
+    "pillars": "丁丑 壬子 辛巳 丙申",
+    "app": {
+     "strength": "중화",
+     "yong": "water",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "戊子戊午癸酉戊午",
+    "pillars": "戊子 戊午 癸酉 戊午",
+    "app": {
+     "strength": "중화",
+     "yong": "earth",
+     "special": "종관격(從官格)"
+    }
+   },
+   {
+    "key": "丁巳戊申癸丑乙卯",
+    "pillars": "丁巳 戊申 癸丑 乙卯",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "己巳癸酉壬辰甲辰",
+    "pillars": "己巳 癸酉 壬辰 甲辰",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "庚辰戊寅乙酉壬午",
+    "pillars": "庚辰 戊寅 乙酉 壬午",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "辛丑辛卯丙子癸巳",
+    "pillars": "辛丑 辛卯 丙子 癸巳",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": "종관격(從官格)"
+    }
+   },
+   {
+    "key": "己酉辛未戊辰壬戌",
+    "pillars": "己酉 辛未 戊辰 壬戌",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "戊寅甲寅丁未辛丑",
+    "pillars": "戊寅 甲寅 丁未 辛丑",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "甲午丙寅乙卯己卯",
+    "pillars": "甲午 丙寅 乙卯 己卯",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "庚寅戊子甲寅丙寅",
+    "pillars": "庚寅 戊子 甲寅 丙寅",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "己亥戊辰甲寅辛未",
+    "pillars": "己亥 戊辰 甲寅 辛未",
+    "app": {
+     "strength": "중화",
+     "yong": "earth",
+     "special": "종재격(從財格)"
+    }
+   },
+   {
+    "key": "癸亥甲子戊戌癸丑",
+    "pillars": "癸亥 甲子 戊戌 癸丑",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종재격(從財格)"
+    }
+   },
+   {
+    "key": "戊子庚申壬寅辛丑",
+    "pillars": "戊子 庚申 壬寅 辛丑",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "癸卯乙卯甲寅辛未",
+    "pillars": "癸卯 乙卯 甲寅 辛未",
+    "app": {
+     "strength": "극신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "戊午甲寅乙卯己卯",
+    "pillars": "戊午 甲寅 乙卯 己卯",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "癸卯丙辰甲寅乙亥",
+    "pillars": "癸卯 丙辰 甲寅 乙亥",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "癸亥乙卯甲寅乙亥",
+    "pillars": "癸亥 乙卯 甲寅 乙亥",
+    "app": {
+     "strength": "극신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "己丑丙寅甲子戊辰",
+    "pillars": "己丑 丙寅 甲子 戊辰",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": ""
+    }
+   },
+   {
+    "key": "丙戌甲午丙午己丑",
+    "pillars": "丙戌 甲午 丙午 己丑",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "癸未癸亥壬子戊申",
+    "pillars": "癸未 癸亥 壬子 戊申",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丙戌甲午甲申丙寅",
+    "pillars": "丙戌 甲午 甲申 丙寅",
+    "app": {
+     "strength": "신약",
+     "yong": "fire",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "丙寅甲午丙午己丑",
+    "pillars": "丙寅 甲午 丙午 己丑",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "己亥丙寅甲寅壬申",
+    "pillars": "己亥 丙寅 甲寅 壬申",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "壬子辛亥甲寅甲子",
+    "pillars": "壬子 辛亥 甲寅 甲子",
+    "app": {
+     "strength": "극신강",
+     "yong": "wood",
+     "special": "곡직격(曲直格)"
+    }
+   },
+   {
+    "key": "壬寅辛亥甲寅己巳",
+    "pillars": "壬寅 辛亥 甲寅 己巳",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "戊戌丁巳甲寅己巳",
+    "pillars": "戊戌 丁巳 甲寅 己巳",
+    "app": {
+     "strength": "신약",
+     "yong": "earth",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "癸未庚申甲申乙亥",
+    "pillars": "癸未 庚申 甲申 乙亥",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": "종살격(從殺格)"
+    }
+   },
+   {
+    "key": "癸未乙卯丙午丁酉",
+    "pillars": "癸未 乙卯 丙午 丁酉",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "양기성상격(兩氣成象格·목(木)화(火))"
+    }
+   },
+   {
+    "key": "庚戌壬午丙子壬辰",
+    "pillars": "庚戌 壬午 丙子 壬辰",
+    "app": {
+     "strength": "신약",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "己巳戊辰甲子辛未",
+    "pillars": "己巳 戊辰 甲子 辛未",
+    "app": {
+     "strength": "중화",
+     "yong": "earth",
+     "special": "종재격(從財格)"
+    }
+   },
+   {
+    "key": "乙酉丙戌癸酉丁巳",
+    "pillars": "乙酉 丙戌 癸酉 丁巳",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "甲申戊辰戊子戊午",
+    "pillars": "甲申 戊辰 戊子 戊午",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "癸巳甲子壬子庚戌",
+    "pillars": "癸巳 甲子 壬子 庚戌",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "戊子乙卯丙寅丁酉",
+    "pillars": "戊子 乙卯 丙寅 丁酉",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종강격(從强格)"
+    }
+   },
+   {
+    "key": "己酉乙亥丙寅戊子",
+    "pillars": "己酉 乙亥 丙寅 戊子",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": ""
+    }
+   }
+  ],
+  "pageErrors": []
+ },
+ "t22": {
+  "n": 94,
+  "kg": 16,
+  "cond": 28,
+  "v60": 16,
+  "nodes": 8,
+  "rows": [
+   {
+    "key": "庚辰己丑己亥壬申",
+    "want": "water",
+    "kg": "fire",
+    "cond": "earth",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K2",
+     "K4",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "종격·전왕 순세(earth) ↔ 조후 시급(fire)",
+     "조후 시급(fire) ↔ 종격·전왕 순세(earth)",
+     "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+    ]
+   },
+   {
+    "key": "乙未戊子庚辰丁丑",
+    "want": "wood",
+    "kg": "metal",
+    "cond": "water",
+    "v60": "earth",
+    "fired": [
+     "K4",
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丁亥庚戌甲辰壬申",
+    "want": "fire",
+    "kg": "wood",
+    "cond": "wood",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸未甲寅戊戌庚申",
+    "want": "metal",
+    "kg": "fire",
+    "cond": "wood",
+    "v60": "fire",
+    "fired": [
+     "K3",
+     "K4",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸卯乙丑庚申丁丑",
+    "want": "fire",
+    "kg": "metal",
+    "cond": "fire",
+    "v60": "metal",
+    "fired": [
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丁丑癸丑庚子乙酉",
+    "want": "fire",
+    "kg": "wood",
+    "cond": "wood",
+    "v60": "wood",
+    "fired": [
+     "K3",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": [
+     "병약(病藥)(wood) ↔ 격국 성패·구응(metal)",
+     "격국 성패·구응(metal) ↔ 병약(病藥)(wood)"
+    ]
+   },
+   {
+    "key": "庚戌甲申甲戌乙丑",
+    "want": "earth",
+    "kg": "earth",
+    "cond": "metal",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K3",
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "병약(病藥)(wood) ↔ 격국 성패·구응(earth)",
+     "격국 성패·구응(earth) ↔ 병약(病藥)(wood)",
+     "억부 강약(water) ↔ 종격·전왕 순세(metal)"
+    ]
+   },
+   {
+    "key": "庚戌己卯甲寅丁卯",
+    "want": "earth",
+    "kg": "wood",
+    "cond": "wood",
+    "v60": "metal",
+    "fired": [
+     "K1",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+    ]
+   },
+   {
+    "key": "戊午丁巳己卯庚午",
+    "want": "metal",
+    "kg": "wood",
+    "cond": "water",
+    "v60": "wood",
+    "fired": [
+     "K2",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丙寅甲午丙午癸巳",
+    "want": "wood",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸未庚申戊戌己未",
+    "want": "metal",
+    "kg": "wood",
+    "cond": "earth",
+    "v60": "earth",
+    "fired": [
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸巳癸亥甲寅壬申",
+    "want": "fire",
+    "kg": "earth",
+    "cond": "water",
+    "v60": "earth",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "庚辰丁亥庚辰丁丑",
+    "want": "fire",
+    "kg": "metal",
+    "cond": "water",
+    "v60": "metal",
+    "fired": [
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丙寅庚寅甲申乙丑",
+    "want": "fire",
+    "kg": "water",
+    "cond": "wood",
+    "v60": "water",
+    "fired": [
+     "K4",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "戊申戊午戊戌戊午",
+    "want": "metal",
+    "kg": "earth",
+    "cond": "earth",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "庚申庚辰戊辰戊午",
+    "want": "fire",
+    "kg": "wood",
+    "cond": "earth",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+    ]
+   },
+   {
+    "key": "癸酉甲子癸亥辛酉",
+    "want": "water",
+    "kg": "earth",
+    "cond": "water",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K2",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "종격·전왕 순세(water) ↔ 조후 시급(fire)",
+     "조후 시급(fire) ↔ 종격·전왕 순세(water)",
+     "억부 강약(earth) ↔ 종격·전왕 순세(water)"
+    ]
+   },
+   {
+    "key": "甲子戊辰庚申壬午",
+    "want": "wood",
+    "kg": "metal",
+    "cond": "water",
+    "v60": "fire",
+    "fired": [
+     "K3",
+     "K4",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "통관(通關)(metal) ↔ 병약(病藥)(wood)"
+    ]
+   },
+   {
+    "key": "辛卯丁酉戊子戊午",
+    "want": "fire",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "庚寅辛巳丙寅辛卯",
+    "want": "metal",
+    "kg": "metal",
+    "cond": "water",
+    "v60": "water",
+    "fired": [
+     "K2",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "己亥丁卯庚申庚辰",
+    "want": "fire",
+    "kg": "metal",
+    "cond": "metal",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K4",
+     "K8"
+    ],
+    "conflicts": [
+     "통관(通關)(water) ↔ 병약(病藥)(metal)"
+    ]
+   },
+   {
+    "key": "庚寅庚辰甲寅丁卯",
+    "want": "metal",
+    "kg": "metal",
+    "cond": "metal",
+    "v60": "metal",
+    "fired": [
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸巳丙辰丙午庚寅",
+    "want": "metal",
+    "kg": "water",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "己丑丙子丁亥庚子",
+    "want": "water",
+    "kg": "wood",
+    "cond": "fire",
+    "v60": "metal",
+    "fired": [
+     "K3",
+     "K4",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": [
+     "통관(通關)(metal) ↔ 병약(病藥)(wood)"
+    ]
+   },
+   {
+    "key": "己巳癸酉丙寅庚寅",
+    "want": "water",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "己未丁丑戊子己未",
+    "want": "earth",
+    "kg": "wood",
+    "cond": "earth",
+    "v60": "wood",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+    ]
+   },
+   {
+    "key": "庚申辛巳丙辰乙未",
+    "want": "wood",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丙辰庚寅乙卯丁亥",
+    "want": "fire",
+    "kg": "metal",
+    "cond": "wood",
+    "v60": "metal",
+    "fired": [
+     "K1",
+     "K3",
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "병약(病藥)(metal) ↔ 격국 성패·구응(earth)",
+     "격국 성패·구응(earth) ↔ 병약(病藥)(metal)",
+     "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+    ]
+   },
+   {
+    "key": "甲寅丁卯乙亥癸未",
+    "want": "fire",
+    "kg": "fire",
+    "cond": "wood",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(fire) ↔ 종격·전왕 순세(wood)"
+    ]
+   },
+   {
+    "key": "庚寅己卯乙亥癸未",
+    "want": "earth",
+    "kg": "metal",
+    "cond": "wood",
+    "v60": "metal",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+    ]
+   },
+   {
+    "key": "庚辰癸未乙未癸未",
+    "want": "metal",
+    "kg": "wood",
+    "cond": "wood",
+    "v60": "wood",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "辛卯丙申癸卯甲寅",
+    "want": "metal",
+    "kg": "metal",
+    "cond": "wood",
+    "v60": "metal",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+    ]
+   },
+   {
+    "key": "己巳庚午丙午甲午",
+    "want": "metal",
+    "kg": "earth",
+    "cond": "fire",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K2",
+     "K3",
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "종격·전왕 순세(fire) ↔ 조후 시급(water)",
+     "조후 시급(water) ↔ 종격·전왕 순세(fire)",
+     "병약(病藥)(earth) ↔ 격국 성패·구응(wood)",
+     "격국 성패·구응(wood) ↔ 병약(病藥)(earth)",
+     "억부 강약(earth) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "壬申丁未丁未癸卯",
+    "want": "metal",
+    "kg": "wood",
+    "cond": "earth",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丙辰辛卯乙亥庚辰",
+    "want": "earth",
+    "kg": "metal",
+    "cond": "metal",
+    "v60": "metal",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丙辰癸巳乙丑丙子",
+    "want": "water",
+    "kg": "wood",
+    "cond": "water",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "己卯庚午甲寅丁卯",
+    "want": "fire",
+    "kg": "water",
+    "cond": "wood",
+    "v60": "wood",
+    "fired": [
+     "K2",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "壬戌己酉戊戌乙卯",
+    "want": "wood",
+    "kg": "earth",
+    "cond": "wood",
+    "v60": "earth",
+    "fired": [
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "戊申戊午丁巳乙巳",
+    "want": "metal",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "乙酉辛巳戊午丙辰",
+    "want": "metal",
+    "kg": "water",
+    "cond": "water",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K4",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "통관(通關)(earth) ↔ 병약(病藥)(water)"
+    ]
+   },
+   {
+    "key": "丁丑丙午己酉辛未",
+    "want": "metal",
+    "kg": "water",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "乙亥庚辰戊戌丁巳",
+    "want": "water",
+    "kg": "wood",
+    "cond": "wood",
+    "v60": "water",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "庚辰庚辰庚申庚辰",
+    "want": "metal",
+    "kg": "water",
+    "cond": "metal",
+    "v60": "metal",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(metal)"
+    ]
+   },
+   {
+    "key": "癸未丁巳丙午癸巳",
+    "want": "fire",
+    "kg": "water",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "癸未丁巳甲午庚午",
+    "want": "fire",
+    "kg": "water",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "庚辰壬午甲辰丁卯",
+    "want": "water",
+    "kg": "metal",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "辛酉庚子甲子丙寅",
+    "want": "fire",
+    "kg": "earth",
+    "cond": "metal",
+    "v60": "earth",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "壬午壬寅壬戌庚戌",
+    "want": "metal",
+    "kg": "water",
+    "cond": "water",
+    "v60": "water",
+    "fired": [
+     "K5",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "乙亥辛巳丙辰癸巳",
+    "want": "fire",
+    "kg": "wood",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "癸酉丁巳丙午壬辰",
+    "want": "water",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "water",
+    "fired": [
+     "K1",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "乙巳辛巳庚辰甲申",
+    "want": "fire",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "wood",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "辛丑丙申癸巳庚申",
+    "want": "fire",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "庚辰乙酉丁丑乙巳",
+    "want": "metal",
+    "kg": "metal",
+    "cond": "metal",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "conflicts": [
+     "억부 강약(wood) ↔ 종격·전왕 순세(metal)"
+    ]
+   },
+   {
+    "key": "丁卯甲辰辛亥癸巳",
+    "want": "earth",
+    "kg": "metal",
+    "cond": "earth",
+    "v60": "wood",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丁未庚戌庚辰丙子",
+    "want": "fire",
+    "kg": "wood",
+    "cond": "fire",
+    "v60": "wood",
+    "fired": [
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "戊辰庚申己卯戊辰",
+    "want": "wood",
+    "kg": "earth",
+    "cond": "earth",
+    "v60": "earth",
+    "fired": [
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "己丑戊辰辛亥戊戌",
+    "want": "wood",
+    "kg": "earth",
+    "cond": "earth",
+    "v60": "earth",
+    "fired": [
+     "K1",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "丁未乙巳甲午丁卯",
+    "want": "wood",
+    "kg": "fire",
+    "cond": "fire",
+    "v60": "fire",
+    "fired": [
+     "K1",
+     "K2",
+     "K3",
+     "K6",
+     "K8"
+    ],
+    "conflicts": [
+     "종격·전왕 순세(fire) ↔ 조후 시급(water)",
+     "조후 시급(water) ↔ 종격·전왕 순세(fire)"
+    ]
+   },
+   {
+    "key": "己亥丙寅丁亥庚戌",
+    "want": "water",
+    "kg": "water",
+    "cond": "water",
+    "v60": "water",
+    "fired": [
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   },
+   {
+    "key": "乙未辛巳乙亥丙戌",
+    "want": "water",
+    "kg": "water",
+    "cond": "wood",
+    "v60": "wood",
+    "fired": [
+     "K6",
+     "K8"
+    ],
+    "conflicts": []
+   }
+  ]
+ },
+ "t23": {
+  "charts": 119,
+  "models": {
+   "A": {
+    "name": "이동 없음",
+    "sumDev": 0,
+    "strengthChange": 0,
+    "yongChange": 0,
+    "specialChange": 0,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "B": {
+    "name": "15%",
+    "sumDev": 0,
+    "strengthChange": 2,
+    "yongChange": 2,
+    "specialChange": 0,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "C": {
+    "name": "30%",
+    "sumDev": 0,
+    "strengthChange": 2,
+    "yongChange": 6,
+    "specialChange": 4,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "D": {
+    "name": "45%(기존)",
+    "sumDev": 0,
+    "strengthChange": 0,
+    "yongChange": 0,
+    "specialChange": 0,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "E": {
+    "name": "60%",
+    "sumDev": 0,
+    "strengthChange": 6,
+    "yongChange": 7,
+    "specialChange": 7,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "F": {
+    "name": "75%",
+    "sumDev": 0,
+    "strengthChange": 7,
+    "yongChange": 8,
+    "specialChange": 9,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "G": {
+    "name": "가변",
+    "sumDev": 0,
+    "strengthChange": 7,
+    "yongChange": 8,
+    "specialChange": 8,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   },
+   "H": {
+    "name": "구조적 작용만",
+    "sumDev": 0,
+    "strengthChange": 0,
+    "yongChange": 0,
+    "specialChange": 0,
+    "hapGradeChange": 0,
+    "n": 119,
+    "hapLabelOk": 3,
+    "hapLabelN": 3
+   }
+  }
+ },
+ "t24": {
+  "n": 30,
+  "summary": {
+   "yongsin": {
+    "tested": 28,
+    "match": 6,
+    "miss": 22,
+    "rate": 21.4
+   },
+   "strength": {
+    "tested": 12,
+    "match": 8,
+    "miss": 4,
+    "rate": 66.7
+   }
+  },
+  "detail": {
+   "yongsin": {
+    "tested": 28,
+    "match": 6,
+    "miss": 22,
+    "misses": [
+     {
+      "key": "辛未辛丑戊辰壬戌",
+      "want": "metal",
+      "got": "earth"
+     },
+     {
+      "key": "丁巳癸丑丁卯丙午",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "key": "己酉丁卯庚辰甲申",
+      "want": "fire",
+      "got": "water"
+     },
+     {
+      "key": "甲寅丁卯乙未丁亥",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "key": "戊辰戊午戊申己未",
+      "want": "metal",
+      "got": "earth"
+     },
+     {
+      "key": "壬申己酉庚子庚辰",
+      "want": "water",
+      "got": "metal"
+     },
+     {
+      "key": "壬辰壬子丙寅癸巳",
+      "want": "wood",
+      "got": "water"
+     },
+     {
+      "key": "己丑辛未丙寅己丑",
+      "want": "wood",
+      "got": "earth"
+     },
+     {
+      "key": "丙申戊戌丁卯乙巳",
+      "want": "metal",
+      "got": "wood"
+     },
+     {
+      "key": "癸亥乙卯壬申乙巳",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "key": "己未癸酉戊戌庚申",
+      "want": "earth",
+      "got": "metal"
+     },
+     {
+      "key": "戊申己未丙戌己丑",
+      "want": "fire",
+      "got": "earth"
+     },
+     {
+      "key": "辛未辛卯壬辰己酉",
+      "want": "earth",
+      "got": "wood"
+     },
+     {
+      "key": "壬子辛亥壬子癸卯",
+      "want": "wood",
+      "got": "water"
+     },
+     {
+      "key": "丁酉乙巳戊午丙辰",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "key": "壬寅壬寅甲寅壬申",
+      "want": "fire",
+      "got": "wood"
+     },
+     {
+      "key": "甲申丙子癸亥癸亥",
+      "want": "wood",
+      "got": "water"
+     },
+     {
+      "key": "甲子丙子庚辰庚辰",
+      "want": "earth",
+      "got": "water"
+     },
+     {
+      "key": "丁巳壬子辛巳丁酉",
+      "want": "metal",
+      "got": "water"
+     },
+     {
+      "key": "丁亥壬子庚子辛巳",
+      "want": "earth",
+      "got": "water"
+     },
+     {
+      "key": "戊午壬戌壬子乙巳",
+      "want": "metal",
+      "got": "earth"
+     },
+     {
+      "key": "戊子壬戌庚寅癸未",
+      "want": "water",
+      "got": "earth"
+     }
+    ],
+    "rate": 21.4
+   },
+   "strength": {
+    "tested": 12,
+    "match": 8,
+    "miss": 4,
+    "misses": [
+     {
+      "key": "丙午戊戌丙午戊戌",
+      "want": "중화",
+      "got": "신강"
+     },
+     {
+      "key": "壬申己酉庚子庚辰",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "甲申丙子癸亥癸亥",
+      "want": "극신강",
+      "got": "신강"
+     },
+     {
+      "key": "己丑庚午戊申癸亥",
+      "want": "신약",
+      "got": "신강"
+     }
+    ],
+    "rate": 66.7
+   }
+  },
+  "rows": [
+   {
+    "key": "辛未辛丑戊辰壬戌",
+    "pillars": "辛未 辛丑 戊辰 壬戌",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丁巳癸丑丁卯丙午",
+    "pillars": "丁巳 癸丑 丁卯 丙午",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "己酉丁卯庚辰甲申",
+    "pillars": "己酉 丁卯 庚辰 甲申",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "庚申壬午辛酉癸巳",
+    "pillars": "庚申 壬午 辛酉 癸巳",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "庚申壬午辛酉甲午",
+    "pillars": "庚申 壬午 辛酉 甲午",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   },
+   {
+    "key": "丙午戊戌丙午戊戌",
+    "pillars": "丙午 戊戌 丙午 戊戌",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "甲寅丁卯乙未丁亥",
+    "pillars": "甲寅 丁卯 乙未 丁亥",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "辛卯丙申癸卯壬戌",
+    "pillars": "辛卯 丙申 癸卯 壬戌",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": ""
+    }
+   },
+   {
+    "key": "戊辰戊午戊申己未",
+    "pillars": "戊辰 戊午 戊申 己未",
+    "app": {
+     "strength": "극신강",
+     "yong": "earth",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "壬辰辛亥戊子癸丑",
+    "pillars": "壬辰 辛亥 戊子 癸丑",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종재격(從財格)"
+    }
+   },
+   {
+    "key": "壬申己酉庚子庚辰",
+    "pillars": "壬申 己酉 庚子 庚辰",
+    "app": {
+     "strength": "신강",
+     "yong": "metal",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "壬辰壬子丙寅癸巳",
+    "pillars": "壬辰 壬子 丙寅 癸巳",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종살격(從殺格)"
+    }
+   },
+   {
+    "key": "己丑辛未丙寅己丑",
+    "pillars": "己丑 辛未 丙寅 己丑",
+    "app": {
+     "strength": "신약",
+     "yong": "earth",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "丙申戊戌丁卯乙巳",
+    "pillars": "丙申 戊戌 丁卯 乙巳",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": ""
+    }
+   },
+   {
+    "key": "癸亥乙卯壬申乙巳",
+    "pillars": "癸亥 乙卯 壬申 乙巳",
+    "app": {
+     "strength": "중화",
+     "yong": "wood",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "己未癸酉戊戌庚申",
+    "pillars": "己未 癸酉 戊戌 庚申",
+    "app": {
+     "strength": "신약",
+     "yong": "metal",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "戊申己未丙戌己丑",
+    "pillars": "戊申 己未 丙戌 己丑",
+    "app": {
+     "strength": "신약",
+     "yong": "earth",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "乙酉戊寅癸酉癸丑",
+    "pillars": "乙酉 戊寅 癸酉 癸丑",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": ""
+    }
+   },
+   {
+    "key": "辛未辛卯壬辰己酉",
+    "pillars": "辛未 辛卯 壬辰 己酉",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": ""
+    }
+   },
+   {
+    "key": "壬子辛亥壬子癸卯",
+    "pillars": "壬子 辛亥 壬子 癸卯",
+    "app": {
+     "strength": "극신강",
+     "yong": "water",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "丁酉乙巳戊午丙辰",
+    "pillars": "丁酉 乙巳 戊午 丙辰",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "乙卯丁亥戊午丙辰",
+    "pillars": "乙卯 丁亥 戊午 丙辰",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": ""
+    }
+   },
+   {
+    "key": "壬寅壬寅甲寅壬申",
+    "pillars": "壬寅 壬寅 甲寅 壬申",
+    "app": {
+     "strength": "신강",
+     "yong": "wood",
+     "special": "양기성상격(兩氣成象格·수(水)목(木))"
+    }
+   },
+   {
+    "key": "甲申丙子癸亥癸亥",
+    "pillars": "甲申 丙子 癸亥 癸亥",
+    "app": {
+     "strength": "신강",
+     "yong": "water",
+     "special": "종왕격(從旺格)"
+    }
+   },
+   {
+    "key": "甲子丙子庚辰庚辰",
+    "pillars": "甲子 丙子 庚辰 庚辰",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "丁巳壬子辛巳丁酉",
+    "pillars": "丁巳 壬子 辛巳 丁酉",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "丁亥壬子庚子辛巳",
+    "pillars": "丁亥 壬子 庚子 辛巳",
+    "app": {
+     "strength": "신약",
+     "yong": "water",
+     "special": "종아격(從兒格)"
+    }
+   },
+   {
+    "key": "戊午壬戌壬子乙巳",
+    "pillars": "戊午 壬戌 壬子 乙巳",
+    "app": {
+     "strength": "신강",
+     "yong": "earth",
+     "special": ""
+    }
+   },
+   {
+    "key": "戊子壬戌庚寅癸未",
+    "pillars": "戊子 壬戌 庚寅 癸未",
+    "app": {
+     "strength": "중화",
+     "yong": "earth",
+     "special": ""
+    }
+   },
+   {
+    "key": "己丑庚午戊申癸亥",
+    "pillars": "己丑 庚午 戊申 癸亥",
+    "app": {
+     "strength": "신강",
+     "yong": "fire",
+     "special": ""
+    }
+   }
+  ],
+  "pageErrors": [],
+  "note": "봉인 SHA-256은 verify/blind-new-v60.json.sha256, 평가는 엔진 확정 후 1회."
+ },
+ "t26": {
+  "metrics": {
+   "all": {
+    "n": 94,
+    "hit": 28,
+    "accuracy": 29.8,
+    "ci95": [
+     21.5,
+     39.7
+    ],
+    "uniformBaseline": 20,
+    "mostFrequent": {
+     "el": "fire",
+     "rate": 9.6
+    },
+    "balancedAccuracy": 30.3,
+    "perElement": {
+     "wood": {
+      "precision": 24,
+      "recall": 37.5,
+      "support": 16
+     },
+     "fire": {
+      "precision": 37.5,
+      "recall": 34.6,
+      "support": 26
+     },
+     "earth": {
+      "precision": 31.3,
+      "recall": 38.5,
+      "support": 13
+     },
+     "metal": {
+      "precision": 38.5,
+      "recall": 20.8,
+      "support": 24
+     },
+     "water": {
+      "precision": 18.8,
+      "recall": 20,
+      "support": 15
+     }
+    }
+   },
+   "dt150": {
+    "n": 15,
+    "hit": 1,
+    "accuracy": 6.7,
+    "ci95": [
+     1.2,
+     29.8
+    ],
+    "uniformBaseline": 20,
+    "mostFrequent": {
+     "el": "fire",
+     "rate": 6.7
+    },
+    "balancedAccuracy": 3.3,
+    "perElement": {
+     "wood": {
+      "precision": 0,
+      "recall": 0,
+      "support": 2
+     },
+     "fire": {
+      "precision": 50,
+      "recall": 16.7,
+      "support": 6
+     },
+     "earth": {
+      "precision": 0,
+      "recall": 0,
+      "support": 2
+     },
+     "metal": {
+      "precision": 0,
+      "recall": 0,
+      "support": 4
+     },
+     "water": {
+      "precision": 0,
+      "recall": 0,
+      "support": 1
+     }
+    }
+   },
+   "dt119": {
+    "n": 79,
+    "hit": 27,
+    "accuracy": 34.2,
+    "ci95": [
+     24.7,
+     45.2
+    ],
+    "uniformBaseline": 20,
+    "mostFrequent": {
+     "el": "fire",
+     "rate": 10.1
+    },
+    "balancedAccuracy": 35,
+    "perElement": {
+     "wood": {
+      "precision": 30,
+      "recall": 42.9,
+      "support": 14
+     },
+     "fire": {
+      "precision": 36.4,
+      "recall": 40,
+      "support": 20
+     },
+     "earth": {
+      "precision": 38.5,
+      "recall": 45.5,
+      "support": 11
+     },
+     "metal": {
+      "precision": 41.7,
+      "recall": 25,
+      "support": 20
+     },
+     "water": {
+      "precision": 25,
+      "recall": 21.4,
+      "support": 14
+     }
+    }
+   }
+  },
+  "note": "서로 다른 지표를 평균해 종합 적중률이라 하지 않는다. 미래 사건 예측은 사전 등록 자료가 없어 미검증.",
+  "futurePrediction": "미검증(사전 저장 사건 0건)"
+ },
+ "_pageErrors": []
+}

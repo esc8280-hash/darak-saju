@@ -1,0 +1,56 @@
+{
+ "n": 1200,
+ "judged": 1200,
+ "modes": {
+  "양기": 68,
+  "중화": 240,
+  "신강": 180,
+  "신약": 228,
+  "종격": 430,
+  "화기": 39,
+  "극신강": 1,
+  "전왕": 12,
+  "극신약": 2
+ },
+ "issues": [],
+ "issueCount": 0,
+ "deterministic": true,
+ "examples": [
+  {
+   "chars": "己子壬亥乙卯壬巳",
+   "mode": "양기",
+   "B": "water",
+   "D": "water",
+   "steps": 6
+  },
+  {
+   "chars": "戊子壬辰辛丑丁戌",
+   "mode": "중화",
+   "B": "water",
+   "D": "water",
+   "steps": 3
+  },
+  {
+   "chars": "癸午癸丑辛未己丑",
+   "mode": "신강",
+   "B": "fire",
+   "D": "fire",
+   "steps": 4
+  },
+  {
+   "chars": "己辰丁戌丙申丁巳",
+   "mode": "양기",
+   "B": "fire",
+   "D": "fire",
+   "steps": 6
+  },
+  {
+   "chars": "己戌戊寅庚辰甲午",
+   "mode": "중화",
+   "B": "wood",
+   "D": "wood",
+   "steps": 3
+  }
+ ],
+ "pageErrors": []
+}

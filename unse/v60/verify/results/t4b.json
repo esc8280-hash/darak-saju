@@ -1,0 +1,19 @@
+{
+ "patterns": [
+  {
+   "name": "modelATree 상신 = ELEM_GENERATED_BY[yong]",
+   "found": false
+  },
+  {
+   "name": "modelATree 기신 = ELEM_CONTROLLED_BY[yong]",
+   "found": false
+  },
+  {
+   "name": "격국 미판정 → true",
+   "found": false
+  }
+ ],
+ "pass": true,
+ "modelATreeMentions": 2,
+ "scriptChars": 686451
+}

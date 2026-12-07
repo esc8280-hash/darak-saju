@@ -1,0 +1,898 @@
+[
+ {
+  "no": 1,
+  "key": "甲寅壬申癸巳癸亥",
+  "pillars": [
+   "甲寅",
+   "壬申",
+   "癸巳",
+   "癸亥"
+  ],
+  "section": "八、地支",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "秋水通源，金當令，水重重，木囚逢冲…用神必在巳火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 2,
+  "key": "壬午己酉甲申甲子",
+  "pillars": [
+   "壬午",
+   "己酉",
+   "甲申",
+   "甲子"
+  ],
+  "section": "九、干支總論",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "water"
+   }
+  },
+  "basis": "官殺當權…煞印相生，木凋金旺，印星爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 3,
+  "key": "甲寅乙亥乙卯癸未",
+  "pillars": [
+   "甲寅",
+   "乙亥",
+   "乙卯",
+   "癸未"
+  ],
+  "section": "十一、方局",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "special": {
+    "label": "전왕격",
+    "grade": "성립"
+   }
+  },
+  "basis": "此木局全…四柱無金，其勢從强",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 4,
+  "key": "丁丑癸卯乙卯己卯",
+  "pillars": [
+   "丁丑",
+   "癸卯",
+   "乙卯",
+   "己卯"
+  ],
+  "section": "十二、八格",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "生于卯月卯時，旺之極矣，最喜丁火獨發，泄其精英",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 5,
+  "key": "丁亥癸丑甲子辛未",
+  "pillars": [
+   "丁亥",
+   "癸丑",
+   "甲子",
+   "辛未"
+  ],
+  "section": "十二、八格",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "日元生于丑月，支類北方…又水勢乘權，不能冲丑，正得中和之象",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 6,
+  "key": "甲辰丁卯甲子戊辰",
+  "pillars": [
+   "甲辰",
+   "丁卯",
+   "甲子",
+   "戊辰"
+  ],
+  "section": "十七、衰旺",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "木太旺者似金也，以丁火爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 7,
+  "key": "辛巳甲午癸卯癸亥",
+  "pillars": [
+   "辛巳",
+   "甲午",
+   "癸卯",
+   "癸亥"
+  ],
+  "section": "十八、中和",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "日元生于亥時…體用不傷，中和純粹",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 8,
+  "key": "壬戌戊申庚寅丙戌",
+  "pillars": [
+   "壬戌",
+   "戊申",
+   "庚寅",
+   "丙戌"
+  ],
+  "section": "二十七、剛柔",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "庚金生于七月，支類土金，旺之極矣…時透丙火…必以丙火爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 9,
+  "key": "癸巳壬戌壬午壬寅",
+  "pillars": [
+   "癸巳",
+   "壬戌",
+   "壬午",
+   "壬寅"
+  ],
+  "section": "三十四、坎離",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "日元生于戌月，支會火局，年支坐巳…必須金運以解之",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 10,
+  "key": "甲子丙寅戊寅己未",
+  "pillars": [
+   "甲子",
+   "丙寅",
+   "戊寅",
+   "己未"
+  ],
+  "section": "五、何知章",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "春初土虚，殺旺逢財，以丙火爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 11,
+  "key": "戊戌己未丙辰戊戌",
+  "pillars": [
+   "戊戌",
+   "己未",
+   "丙辰",
+   "戊戌"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "滿局傷官，五行無木，印星不現，格成順局",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 12,
+  "key": "戊午乙丑戊戌丙辰",
+  "pillars": [
+   "戊午",
+   "乙丑",
+   "戊戌",
+   "丙辰"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "戊土生于丑月，土旺用事，木正凋枯",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 13,
+  "key": "丁丑壬子辛巳丙申",
+  "pillars": [
+   "丁丑",
+   "壬子",
+   "辛巳",
+   "丙申"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "jihaphwa": {
+    "pair": "巳申",
+    "label": "성립"
+   }
+  },
+  "basis": "丙火官星得祿于日支…且巳申合亦化傷官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 14,
+  "key": "戊子戊午癸酉戊午",
+  "pillars": [
+   "戊子",
+   "戊午",
+   "癸酉",
+   "戊午"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "癸水生于午月，財官並旺，坐下印綬，年支坐祿",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 15,
+  "key": "丁巳戊申癸丑乙卯",
+  "pillars": [
+   "丁巳",
+   "戊申",
+   "癸丑",
+   "乙卯"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "官星食神坐祿，印綬當令逢生…印綬當令，足以扶身",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 16,
+  "key": "己巳癸酉壬辰甲辰",
+  "pillars": [
+   "己巳",
+   "癸酉",
+   "壬辰",
+   "甲辰"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "秋水通源，印星秉令，官殺雖旺，制化合宜",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 17,
+  "key": "庚辰戊寅乙酉壬午",
+  "pillars": [
+   "庚辰",
+   "戊寅",
+   "乙酉",
+   "壬午"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "乙木生于春初，木嫩金堅，最喜午時制殺衛身",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 18,
+  "key": "辛丑辛卯丙子癸巳",
+  "pillars": [
+   "辛丑",
+   "辛卯",
+   "丙子",
+   "癸巳"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "丙火生于仲春，火相木旺之時，正得中和之象",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 19,
+  "key": "己酉辛未戊辰壬戌",
+  "pillars": [
+   "己酉",
+   "辛未",
+   "戊辰",
+   "壬戌"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "土榮夏令，逢金吐秀，更喜無木，富貴之造也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 20,
+  "key": "戊寅甲寅丁未辛丑",
+  "pillars": [
+   "戊寅",
+   "甲寅",
+   "丁未",
+   "辛丑"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "丁火生于春令，印綬太重",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 21,
+  "key": "甲午丙寅乙卯己卯",
+  "pillars": [
+   "甲午",
+   "丙寅",
+   "乙卯",
+   "己卯"
+  ],
+  "section": "六、女命章",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "旺木逢火，通明之象，妙在金水全無",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 22,
+  "key": "庚寅戊子甲寅丙寅",
+  "pillars": [
+   "庚寅",
+   "戊子",
+   "甲寅",
+   "丙寅"
+  ],
+  "section": "十一、閑神",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "甲木生于子月…旺印生身，支坐三寅…時干丙火清透…而爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 23,
+  "key": "己亥戊辰甲寅辛未",
+  "pillars": [
+   "己亥",
+   "戊辰",
+   "甲寅",
+   "辛未"
+  ],
+  "section": "十七、反局",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "甲木生于季春，木有餘氣，坐下印綬，中和之象",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 24,
+  "key": "癸亥甲子戊戌癸丑",
+  "pillars": [
+   "癸亥",
+   "甲子",
+   "戊戌",
+   "癸丑"
+  ],
+  "section": "十七、反局",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "戊日元，生于子月亥年…財勢太旺，物極必反",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 25,
+  "key": "戊子庚申壬寅辛丑",
+  "pillars": [
+   "戊子",
+   "庚申",
+   "壬寅",
+   "辛丑"
+  ],
+  "section": "十九、合局",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   }
+  },
+  "basis": "秋水通源，重重印綬…只得順水之性，以寅木爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 26,
+  "key": "癸卯乙卯甲寅辛未",
+  "pillars": [
+   "癸卯",
+   "乙卯",
+   "甲寅",
+   "辛未"
+  ],
+  "section": "二十一、臣象",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "water"
+   }
+  },
+  "basis": "甲日元，年月皆卯，又透乙癸…當存君之子，以癸水爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 27,
+  "key": "戊午甲寅乙卯己卯",
+  "pillars": [
+   "戊午",
+   "甲寅",
+   "乙卯",
+   "己卯"
+  ],
+  "section": "二十二、母象",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "乙日元，生于寅月卯時，滿盤皆木，只有年支午火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 28,
+  "key": "癸卯丙辰甲寅乙亥",
+  "pillars": [
+   "癸卯",
+   "丙辰",
+   "甲寅",
+   "乙亥"
+  ],
+  "section": "二十二、母象",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "甲日元，生于季春，支類東方，一點丙火虚露",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 29,
+  "key": "癸亥乙卯甲寅乙亥",
+  "pillars": [
+   "癸亥",
+   "乙卯",
+   "甲寅",
+   "乙亥"
+  ],
+  "section": "二十三、子象",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "jihaphwa": {
+    "pair": "寅亥",
+    "label": "성립"
+   }
+  },
+  "basis": "卯亥寅亥拱合，滿局皆木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 30,
+  "key": "己丑丙寅甲子戊辰",
+  "pillars": [
+   "己丑",
+   "丙寅",
+   "甲子",
+   "戊辰"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "甲日元，生于孟春，木當令而不太過，火居相位不烈",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 31,
+  "key": "丙戌甲午丙午己丑",
+  "pillars": [
+   "丙戌",
+   "甲午",
+   "丙午",
+   "己丑"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "丙日元，生于午月，年月又逢甲丙，猛烈極矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 32,
+  "key": "癸未癸亥壬子戊申",
+  "pillars": [
+   "癸未",
+   "癸亥",
+   "壬子",
+   "戊申"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "special": {
+    "label": "전왕격",
+    "grade": "성립"
+   }
+  },
+  "basis": "壬日元，生于亥月申時，年月兩透癸水，只可順其勢，不可逆其流",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 33,
+  "key": "丙戌甲午甲申丙寅",
+  "pillars": [
+   "丙戌",
+   "甲午",
+   "甲申",
+   "丙寅"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "甲日元，生于午月，兩透丙火，支會火局，木奔南方…柔软極矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 34,
+  "key": "丙寅甲午丙午己丑",
+  "pillars": [
+   "丙寅",
+   "甲午",
+   "丙午",
+   "己丑"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "special": {
+    "label": "전왕격",
+    "grade": "성립"
+   }
+  },
+  "basis": "丙日元，生于午月寅年，年月又透甲丙，其焚烈炎上之勢，不可遏也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 35,
+  "key": "己亥丙寅甲寅壬申",
+  "pillars": [
+   "己亥",
+   "丙寅",
+   "甲寅",
+   "壬申"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "甲日元，生于寅月，木旺得丙火透出，順生之機",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 36,
+  "key": "壬子辛亥甲寅甲子",
+  "pillars": [
+   "壬子",
+   "辛亥",
+   "甲寅",
+   "甲子"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "甲日元，生于亥月，水旺木堅，旺之極矣…從其旺神",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 37,
+  "key": "壬寅辛亥甲寅己巳",
+  "pillars": [
+   "壬寅",
+   "辛亥",
+   "甲寅",
+   "己巳"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "甲日元，生于寅年亥月，辛金顺水，不逆木性",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 38,
+  "key": "戊戌丁巳甲寅己巳",
+  "pillars": [
+   "戊戌",
+   "丁巳",
+   "甲寅",
+   "己巳"
+  ],
+  "section": "二十四、性情",
+  "labels": {
+   "strength": {
+    "label": "극신약"
+   },
+   "special": {
+    "label": "종격",
+    "grade": "성립"
+   }
+  },
+  "basis": "雖坐祿支，其精泄盡，火旺木焚…此衰極從弱之理",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 39,
+  "key": "癸未庚申甲申乙亥",
+  "pillars": [
+   "癸未",
+   "庚申",
+   "甲申",
+   "乙亥"
+  ],
+  "section": "二十六、出身",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "甲日元，生于孟秋，庚金兩坐祿旺…殺勢太旺，日主虚弱",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 40,
+  "key": "癸未乙卯丙午丁酉",
+  "pillars": [
+   "癸未",
+   "乙卯",
+   "丙午",
+   "丁酉"
+  ],
+  "section": "二十六、出身",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "丙日元，生于卯月，局中木火兩旺，官坐傷位",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 41,
+  "key": "庚戌壬午丙子壬辰",
+  "pillars": [
+   "庚戌",
+   "壬午",
+   "丙子",
+   "壬辰"
+  ],
+  "section": "二十七、地位",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "丙日元，月時兩透壬水，日主三面受敵…金賴午火旺刃當權爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 42,
+  "key": "己巳戊辰甲子辛未",
+  "pillars": [
+   "己巳",
+   "戊辰",
+   "甲子",
+   "辛未"
+  ],
+  "section": "二十七、地位",
+  "labels": {
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "甲日元，生于季春，木有餘氣。坐下印綬，官星清透",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 43,
+  "key": "乙酉丙戌癸酉丁巳",
+  "pillars": [
+   "乙酉",
+   "丙戌",
+   "癸酉",
+   "丁巳"
+  ],
+  "section": "二十七、地位",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "癸日元，生于戌月，地支官印相生",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 44,
+  "key": "甲申戊辰戊子戊午",
+  "pillars": [
+   "甲申",
+   "戊辰",
+   "戊子",
+   "戊午"
+  ],
+  "section": "二十七、地位",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "戊日元，生于辰月午時，天干三戊，旺可知矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 45,
+  "key": "癸巳甲子壬子庚戌",
+  "pillars": [
+   "癸巳",
+   "甲子",
+   "壬子",
+   "庚戌"
+  ],
+  "section": "二十七、地位",
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "壬日元，生于仲冬，天干又透庚癸，其勢泛滥",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 46,
+  "key": "戊子乙卯丙寅丁酉",
+  "pillars": [
+   "戊子",
+   "乙卯",
+   "丙寅",
+   "丁酉"
+  ],
+  "section": "二十八、歲運",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "丙日元，生于卯月，木火工旺，土金皆傷",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ },
+ {
+  "no": 47,
+  "key": "己酉乙亥丙寅戊子",
+  "pillars": [
+   "己酉",
+   "乙亥",
+   "丙寅",
+   "戊子"
+  ],
+  "section": "五、何知章",
+  "labels": {
+   "jihaphwa": {
+    "pair": "寅亥",
+    "label": "성립"
+   }
+  },
+  "basis": "以酉金爲源頭，生亥水，亥水合寅而生丙",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org"
+ }
+]

@@ -1,0 +1,132 @@
+{
+ "metrics": {
+  "all": {
+   "n": 94,
+   "hit": 28,
+   "accuracy": 29.8,
+   "ci95": [
+    21.5,
+    39.7
+   ],
+   "uniformBaseline": 20,
+   "mostFrequent": {
+    "el": "fire",
+    "rate": 9.6
+   },
+   "balancedAccuracy": 30.3,
+   "perElement": {
+    "wood": {
+     "precision": 24,
+     "recall": 37.5,
+     "support": 16
+    },
+    "fire": {
+     "precision": 37.5,
+     "recall": 34.6,
+     "support": 26
+    },
+    "earth": {
+     "precision": 31.3,
+     "recall": 38.5,
+     "support": 13
+    },
+    "metal": {
+     "precision": 38.5,
+     "recall": 20.8,
+     "support": 24
+    },
+    "water": {
+     "precision": 18.8,
+     "recall": 20,
+     "support": 15
+    }
+   }
+  },
+  "dt150": {
+   "n": 15,
+   "hit": 1,
+   "accuracy": 6.7,
+   "ci95": [
+    1.2,
+    29.8
+   ],
+   "uniformBaseline": 20,
+   "mostFrequent": {
+    "el": "fire",
+    "rate": 6.7
+   },
+   "balancedAccuracy": 3.3,
+   "perElement": {
+    "wood": {
+     "precision": 0,
+     "recall": 0,
+     "support": 2
+    },
+    "fire": {
+     "precision": 50,
+     "recall": 16.7,
+     "support": 6
+    },
+    "earth": {
+     "precision": 0,
+     "recall": 0,
+     "support": 2
+    },
+    "metal": {
+     "precision": 0,
+     "recall": 0,
+     "support": 4
+    },
+    "water": {
+     "precision": 0,
+     "recall": 0,
+     "support": 1
+    }
+   }
+  },
+  "dt119": {
+   "n": 79,
+   "hit": 27,
+   "accuracy": 34.2,
+   "ci95": [
+    24.7,
+    45.2
+   ],
+   "uniformBaseline": 20,
+   "mostFrequent": {
+    "el": "fire",
+    "rate": 10.1
+   },
+   "balancedAccuracy": 35,
+   "perElement": {
+    "wood": {
+     "precision": 30,
+     "recall": 42.9,
+     "support": 14
+    },
+    "fire": {
+     "precision": 36.4,
+     "recall": 40,
+     "support": 20
+    },
+    "earth": {
+     "precision": 38.5,
+     "recall": 45.5,
+     "support": 11
+    },
+    "metal": {
+     "precision": 41.7,
+     "recall": 25,
+     "support": 20
+    },
+    "water": {
+     "precision": 25,
+     "recall": 21.4,
+     "support": 14
+    }
+   }
+  }
+ },
+ "note": "서로 다른 지표를 평균해 종합 적중률이라 하지 않는다. 미래 사건 예측은 사전 등록 자료가 없어 미검증.",
+ "futurePrediction": "미검증(사전 저장 사건 0건)"
+}

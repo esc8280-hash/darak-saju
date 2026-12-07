@@ -1,0 +1,572 @@
+[
+ {
+  "no": 1,
+  "key": "辛未辛丑戊辰壬戌",
+  "pillars": [
+   "辛未",
+   "辛丑",
+   "戊辰",
+   "壬戌"
+  ],
+  "section": "二十六、出身",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   }
+  },
+  "basis": "用神之辛金受傷",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 2,
+  "key": "丁巳癸丑丁卯丙午",
+  "pillars": [
+   "丁巳",
+   "癸丑",
+   "丁卯",
+   "丙午"
+  ],
+  "section": "九、干支總論",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   },
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "必以丑中辛金为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 3,
+  "key": "己酉丁卯庚辰甲申",
+  "pillars": [
+   "己酉",
+   "丁卯",
+   "庚辰",
+   "甲申"
+  ],
+  "section": "九、干支總論",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "此亦以丁火官星为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 4,
+  "key": "庚申壬午辛酉癸巳",
+  "pillars": [
+   "庚申",
+   "壬午",
+   "辛酉",
+   "癸巳"
+  ],
+  "section": "九、干支總論",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "谓午火真神得用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 5,
+  "key": "庚申壬午辛酉甲午",
+  "pillars": [
+   "庚申",
+   "壬午",
+   "辛酉",
+   "甲午"
+  ],
+  "section": "九、干支總論",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "此亦用午中丁火之杀",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 6,
+  "key": "丙午戊戌丙午戊戌",
+  "pillars": [
+   "丙午",
+   "戊戌",
+   "丙午",
+   "戊戌"
+  ],
+  "section": "十、形象",
+  "labels": {
+   "yongsin": {
+    "label": "earth"
+   },
+   "strength": {
+    "label": "중화"
+   }
+  },
+  "basis": "取戌土食神，秀气为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 7,
+  "key": "甲寅丁卯乙未丁亥",
+  "pillars": [
+   "甲寅",
+   "丁卯",
+   "乙未",
+   "丁亥"
+  ],
+  "section": "十一、方局",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "取丁火食神秀气，非前造从强论也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 8,
+  "key": "辛卯丙申癸卯壬戌",
+  "pillars": [
+   "辛卯",
+   "丙申",
+   "癸卯",
+   "壬戌"
+  ],
+  "section": "十二、八格",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   }
+  },
+  "basis": "以申金为用，以丙火为病",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 9,
+  "key": "戊辰戊午戊申己未",
+  "pillars": [
+   "戊辰",
+   "戊午",
+   "戊申",
+   "己未"
+  ],
+  "section": "十三、衰旺",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   },
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "土太旺者，似木也，其用在金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 10,
+  "key": "壬辰辛亥戊子癸丑",
+  "pillars": [
+   "壬辰",
+   "辛亥",
+   "戊子",
+   "癸丑"
+  ],
+  "section": "十三、衰旺",
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "土太衰者，似火也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 11,
+  "key": "壬申己酉庚子庚辰",
+  "pillars": [
+   "壬申",
+   "己酉",
+   "庚子",
+   "庚辰"
+  ],
+  "section": "十三、衰旺",
+  "labels": {
+   "yongsin": {
+    "label": "water"
+   },
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "壬子运用神临旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 12,
+  "key": "壬辰壬子丙寅癸巳",
+  "pillars": [
+   "壬辰",
+   "壬子",
+   "丙寅",
+   "癸巳"
+  ],
+  "section": "十五、月令",
+  "labels": {
+   "yongsin": {
+    "label": "wood"
+   }
+  },
+  "basis": "更妙无金，印星得用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 13,
+  "key": "己丑辛未丙寅己丑",
+  "pillars": [
+   "己丑",
+   "辛未",
+   "丙寅",
+   "己丑"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "wood"
+   }
+  },
+  "basis": "又日坐长生，寅中甲木为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 14,
+  "key": "丙申戊戌丁卯乙巳",
+  "pillars": [
+   "丙申",
+   "戊戌",
+   "丁卯",
+   "乙巳"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   },
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "此火土伤官，劫印重叠，旺可知矣，以申金财星为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 15,
+  "key": "癸亥乙卯壬申乙巳",
+  "pillars": [
+   "癸亥",
+   "乙卯",
+   "壬申",
+   "乙巳"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "日主不弱，足以用巳火之财",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 16,
+  "key": "己未癸酉戊戌庚申",
+  "pillars": [
+   "己未",
+   "癸酉",
+   "戊戌",
+   "庚申"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "earth"
+   }
+  },
+  "basis": "此土金伤官，支类西方，金气太重，以劫为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 17,
+  "key": "戊申己未丙戌己丑",
+  "pillars": [
+   "戊申",
+   "己未",
+   "丙戌",
+   "己丑"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "生于未月，火有余气，必以未中丁火为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 18,
+  "key": "乙酉戊寅癸酉癸丑",
+  "pillars": [
+   "乙酉",
+   "戊寅",
+   "癸酉",
+   "癸丑"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "wood"
+   }
+  },
+  "basis": "地支印星并旺，酉丑拱金，必以寅木为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 19,
+  "key": "辛未辛卯壬辰己酉",
+  "pillars": [
+   "辛未",
+   "辛卯",
+   "壬辰",
+   "己酉"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "earth"
+   },
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "天干两辛，支逢辰酉，益水之源…必以己土官星为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 20,
+  "key": "壬子辛亥壬子癸卯",
+  "pillars": [
+   "壬子",
+   "辛亥",
+   "壬子",
+   "癸卯"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "wood"
+   },
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "六水乘权，其势泛溢，全赖卯木泄其精英",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 21,
+  "key": "丁酉乙巳戊午丙辰",
+  "pillars": [
+   "丁酉",
+   "乙巳",
+   "戊午",
+   "丙辰"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   }
+  },
+  "basis": "亦以辛金为用，非官印论也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 22,
+  "key": "乙卯丁亥戊午丙辰",
+  "pillars": [
+   "乙卯",
+   "丁亥",
+   "戊午",
+   "丙辰"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "strength": {
+    "label": "신강"
+   }
+  },
+  "basis": "日元临旺逢生",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 23,
+  "key": "壬寅壬寅甲寅壬申",
+  "pillars": [
+   "壬寅",
+   "壬寅",
+   "甲寅",
+   "壬申"
+  ],
+  "section": "二十二、伤官",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   }
+  },
+  "basis": "木旺金缺，必要有火有佳",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 24,
+  "key": "甲申丙子癸亥癸亥",
+  "pillars": [
+   "甲申",
+   "丙子",
+   "癸亥",
+   "癸亥"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "wood"
+   },
+   "strength": {
+    "label": "극신강"
+   }
+  },
+  "basis": "用神必是甲木，为奋发之机",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 25,
+  "key": "甲子丙子庚辰庚辰",
+  "pillars": [
+   "甲子",
+   "丙子",
+   "庚辰",
+   "庚辰"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "earth"
+   },
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "用神不在丙火而在辰土",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 26,
+  "key": "丁巳壬子辛巳丁酉",
+  "pillars": [
+   "丁巳",
+   "壬子",
+   "辛巳",
+   "丁酉"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   }
+  },
+  "basis": "用神必在酉金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 27,
+  "key": "丁亥壬子庚子辛巳",
+  "pillars": [
+   "丁亥",
+   "壬子",
+   "庚子",
+   "辛巳"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "earth"
+   }
+  },
+  "basis": "用神在土，不在火也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 28,
+  "key": "戊午壬戌壬子乙巳",
+  "pillars": [
+   "戊午",
+   "壬戌",
+   "壬子",
+   "乙巳"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "metal"
+   }
+  },
+  "basis": "戌中辛金暗藏为用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 29,
+  "key": "戊子壬戌庚寅癸未",
+  "pillars": [
+   "戊子",
+   "壬戌",
+   "庚寅",
+   "癸未"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "water"
+   }
+  },
+  "basis": "用神在水，不在火也",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ },
+ {
+  "no": 30,
+  "key": "己丑庚午戊申癸亥",
+  "pillars": [
+   "己丑",
+   "庚午",
+   "戊申",
+   "癸亥"
+  ],
+  "section": "二十八、岁运",
+  "labels": {
+   "yongsin": {
+    "label": "fire"
+   },
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "喜其午火真神得用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org (2026-12-07 내려받음)"
+ }
+]

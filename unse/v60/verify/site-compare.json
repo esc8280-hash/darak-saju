@@ -1,0 +1,116 @@
+[
+ {
+  "no": 1,
+  "name": "헤아림",
+  "url": "https://heaarim.co.kr/accuracy",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "격국": "57/61 (93.4%) 독립",
+   "용신": "21/42 (50%)",
+   "신강약": "21/24 (87.5%) 개발 표본",
+   "절기오차": "평균 6.8초",
+   "미래사건": "미입증"
+  },
+  "sameCondition": false,
+  "note": "자체 공개 수치만 확인. 동일 명식 입력 비교는 하지 않음(미검증)."
+ },
+ {
+  "no": 2,
+  "name": "묵운 사주",
+  "url": "https://mukwoon.com/accuracy",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "교재사례": "48/55",
+   "신강약": "75%",
+   "용신": "31%",
+   "일주": "50/50",
+   "일진": "500/500",
+   "지식그래프": "185 노드"
+  },
+  "sameCondition": false,
+  "note": "자체 공개 수치만 확인. 동일 명식 비교 미검증."
+ },
+ {
+  "no": 3,
+  "name": "사주몽서",
+  "url": "https://sajums.com/saju/",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "공개검증": "없음(계산 원칙만 공개)"
+  },
+  "sameCondition": false,
+  "note": "입력 화면 접근 가능하나 v60에서 동일 조건 채점은 시행하지 않음(미검증)."
+ },
+ {
+  "no": 4,
+  "name": "플러스만세력",
+  "url": "https://manse.sajuplus.net/",
+  "accessible": false,
+  "checked": "2026-12-07",
+  "claims": {},
+  "sameCondition": false,
+  "note": "접속 HTTP 500 — 미검증."
+ },
+ {
+  "no": 5,
+  "name": "포스텔러",
+  "url": "https://pro.forceteller.com/",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "보정": "서머타임·지역 미세 시차"
+  },
+  "sameCondition": false,
+  "note": "자체 정확도 공개 없음. 동일 조건 비교 미검증."
+ },
+ {
+  "no": 6,
+  "name": "신한라이프",
+  "url": "https://www.shinhanlife.co.kr/hp/cdhg0130.do",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "정확도": "공개 없음",
+   "서비스": "평생운세·토정비결 등"
+  },
+  "sameCondition": false,
+  "note": "무료 운세 입력은 별도 주소. v60 동일 조건 비교 미검증."
+ },
+ {
+  "no": 7,
+  "name": "운세연구소",
+  "url": "https://fortune.hanabooksquare.com/methodology/",
+  "accessible": true,
+  "checked": "2026-12-07",
+  "claims": {
+   "회귀": "200+602+532",
+   "일주": "KASI 200/200",
+   "사주": "316/316"
+  },
+  "sameCondition": false,
+  "note": "계산 검증 방법만 공개. 해석 적중률 공개 없음 — 비교 불가."
+ },
+ {
+  "no": 8,
+  "name": "운세의신",
+  "url": "https://www.unsin.co.kr/",
+  "accessible": false,
+  "checked": "2026-12-07",
+  "claims": {},
+  "sameCondition": false,
+  "note": "유료·광고 경로가 많아 v60에서 동일 조건 채점 미시행 — 미검증."
+ },
+ {
+  "no": 9,
+  "name": "아시아경제 정통사주",
+  "url": "https://saju.asiae.co.kr/",
+  "accessible": false,
+  "checked": "2026-12-07",
+  "claims": {},
+  "sameCondition": false,
+  "note": "유료 리포트 중심 — 미검증."
+ }
+]

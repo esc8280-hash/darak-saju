@@ -1,0 +1,19 @@
+{
+ "hasL1": true,
+ "hasL2": true,
+ "l2Gyeok": "정관격(正官格)",
+ "legacyGyeok": "정관격(정관格)",
+ "statusObj": true,
+ "rendered": true,
+ "callsDuringRender": 37,
+ "legacyCallsDuringRender": 0,
+ "l2RecalcDuringRender": 0,
+ "deterministic": true,
+ "engineAttached": true,
+ "blendModel": "E",
+ "blendCap": 4,
+ "deltaBounded": true,
+ "todayScore": 17,
+ "baseScore": 17,
+ "delta": 0
+}

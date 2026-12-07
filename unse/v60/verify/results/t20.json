@@ -1,0 +1,119 @@
+{
+ "days": 720,
+ "scoreSame": true,
+ "on": {
+  "boundary": 160,
+  "boundaryPct": 22.2,
+  "status": {
+   "good": 160,
+   "neutral": 354,
+   "warn": 206
+  },
+  "sens": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   }
+  },
+  "meanScore": 47.9,
+  "nearThresholdPct": 26.3
+ },
+ "off": {
+  "boundary": 160,
+  "boundaryPct": 22.2,
+  "status": {
+   "good": 160,
+   "neutral": 354,
+   "warn": 206
+  },
+  "sens": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   }
+  },
+  "meanScore": 47.9,
+  "nearThresholdPct": 26.3
+ },
+ "A": {
+  "boundary": 160,
+  "boundaryPct": 22.2,
+  "status": {
+   "good": 160,
+   "neutral": 354,
+   "warn": 206
+  },
+  "sens": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   }
+  },
+  "meanScore": 47.9,
+  "nearThresholdPct": 26.3
+ },
+ "B": {
+  "boundary": 160,
+  "boundaryPct": 22.2,
+  "status": {
+   "good": 160,
+   "neutral": 354,
+   "warn": 206
+  },
+  "sens": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   }
+  },
+  "meanScore": 47.9,
+  "nearThresholdPct": 26.3
+ },
+ "C": {
+  "boundary": 160,
+  "boundaryPct": 22.2,
+  "status": {
+   "good": 160,
+   "neutral": 354,
+   "warn": 206
+  },
+  "sens": {
+   "x0.9": {
+    "flipped": 78,
+    "pct": 10.8
+   },
+   "x1.1": {
+    "flipped": 22,
+    "pct": 3.1
+   }
+  },
+  "meanScore": 47.9,
+  "nearThresholdPct": 26.3
+ },
+ "sensDrop": {
+  "x0_9": 0,
+  "x1_1": 0
+ },
+ "avgFlip": {
+  "A": 7,
+  "B": 7,
+  "C": 7
+ },
+ "pageErrors": []
+}
