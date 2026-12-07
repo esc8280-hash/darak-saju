@@ -5328,7 +5328,7 @@
               const isGi = targetEls.indexOf(a.gisinEl) >= 0;
               const isYong = targetEls.indexOf(a.yongsinEl) >= 0 || targetEls.indexOf(a.huisinEl) >= 0;
               if (isGi) { v = Math.abs(v) * 0.45; c.label += ' · 기신 충거(막힌 것을 치움)'; }
-              else if (isYong) { v = v - Math.abs(v) * 0.3; c.label += ' · 용신 충파(기반 흔들림)'; }
+              else if (isYong) { v = v - Math.abs(v) * 0.3; c.label += ' · 용신·희신 충파(기반 흔들림)'; }
             }
             addS(v, `${c.label}(${pos === 'd' ? '일지' : pos === 'm' ? '월지' : pos === 'y' ? '년지' : '시지'})`, 'rel');
             types.forEach(t => { (relHit[pos][t] = relHit[pos][t] || []).push(c.label); });
@@ -5491,7 +5491,7 @@
 
       const topNeg = basis.filter(b => b.v < 0).sort((x, y) => x.v - y.v).slice(0, 2);
       const topPos = basis.filter(b => b.v > 0).sort((x, y) => y.v - x.v).slice(0, 2);
-      const evidence = `원국 지지 관계 ${raw.d.length + raw.m.length + raw.y.length + raw.h.length}건 · 천간 관계 ${Object.keys(stemSeen).length + 1}건 · 용신·기신 ${elGood === 'gi' ? '기신' : (elGood === 'gong' ? '공망' : (elGood ? '용희신' : '중립'))} · ${dwNote} · 세운 ${seunGrade || '제1부 범위 밖'} · 월건 ${STEMS_KOR[mp.mStem]}${BRANCHES_KOR[mp.mBranch]}월`;
+      const evidence = `원국 지지 관계 ${raw.d.length + raw.m.length + raw.y.length + raw.h.length}건 · 천간 관계 ${basis.filter(b => b.cat === 'stem').length}건 · 용신·기신 ${elGood === 'gi' ? '기신' : (elGood === 'gong' ? '공망' : (elGood ? '용희신' : '중립'))} · ${dwNote} · 세운 ${seunGrade || '제1부 범위 밖'} · 월건 ${STEMS_KOR[mp.mStem]}${BRANCHES_KOR[mp.mBranch]}월`;
       const pillarTriggerSummary = basis.length
         ? `그날 일진 <strong>${STEMS[dp.stem]}${BRANCHES[dp.branch]}</strong>에 대해 ${topPos.length ? `<strong>${topPos.map(b => b.why).join(' · ')}</strong>가 플러스` : '플러스 요인은 적고'}${topNeg.length ? `, <strong>${topNeg.map(b => b.why).join(' · ')}</strong>가 마이너스` : ', 뚜렷한 마이너스 요인은 없'}로 작용해 <strong>${score}점</strong>으로 계산했습니다.`
         : `원국·대운·세운과 특별히 부딪히거나 맞물리는 요인이 적어 <strong>${score}점</strong>(보합)으로 계산했습니다.`;
