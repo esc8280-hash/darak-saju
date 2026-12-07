@@ -6056,26 +6056,13 @@
       const str = (typeof a.strengthScore100 === 'number') ? a.strengthScore100 : 50;
       let yong = a.yongsinEl, hui = a.huisinEl, gi = a.gisinEl, rule = '';
       if (model === 'A') {
+        /* 격국(자평진전): 월지 정기·투출 십성으로 격을 세우고, 그 격을 살리는 오행(용신)을 고른다.
+           희신은 용신을 생하는 오행(상신), 기신은 용신을 극하는 오행(격을 깨는 자)이다. */
         yong = gyeokYongsinOf(a) || a.gyeokYongsinEl || a.eokbuYongsinEl;
         const sip = (a.gyeokStem >= 0) ? getSipsung(a.dStem, a.gyeokStem) : '';
-        if (sip === '정관' || sip === '편관') {
-          hui = (str < 55) ? resourceEl : wealthEl;
-          gi = (str < 55) ? outputEl : outputEl; /* 상관견관 — 관을 치는 식상 */
-          rule = `관격 → 상신 ${str < 55 ? '인성(化官生印)' : '재성(財生官)'}, 기신 식상(傷官)`;
-        } else if (sip === '정재' || sip === '편재') {
-          hui = (str < 55) ? bigeopEl : outputEl;
-          gi = bigeopEl; /* 겁재탈재 */
-          rule = `재격 → 상신 ${str < 55 ? '비겁(幫身)' : '식상(食傷生財)'}, 기신 비겁(奪財)`;
-        } else if (sip === '정인' || sip === '편인') {
-          hui = wealthEl; gi = resourceEl;
-          rule = '인격 → 상신 재성(財剋印), 기신 인성(印多)';
-        } else if (sip === '식신' || sip === '상관') {
-          hui = wealthEl; gi = resourceEl;
-          rule = '식상격 → 상신 재성(食傷生財), 기신 인성(梟神奪食)';
-        } else {
-          hui = officerEl; gi = bigeopEl;
-          rule = '비겁격 → 상신 관성(官殺制劫), 기신 비겁';
-        }
+        hui = genOf(yong) || a.huisinEl;
+        gi = ctlOf(yong) || a.gisinEl;
+        rule = `${sip || '월지'}격 → 격국 용신 ${EL_SHORT[yong]}(${a.gyeokgukName || ''}), 상신 ${EL_SHORT[hui]}, 기신 ${EL_SHORT[gi]}`;
       } else if (model === 'B') {
         yong = a.eokbuYongsinEl;
         if (str <= 45) {
