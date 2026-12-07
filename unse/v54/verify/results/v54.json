@@ -1,4 +1,262 @@
 {
+ "t1": {
+  "case1910": {
+   "year": 1909,
+   "month": 12,
+   "day": 17,
+   "leap": false
+  },
+  "reverse1910": {
+   "year": 1910,
+   "month": 1,
+   "day": 27
+  },
+  "roundTrip": {
+   "checked": 786,
+   "mismatch": 0,
+   "samples": []
+  },
+  "leap": {
+   "checked": 48,
+   "mismatch": 0,
+   "samples": []
+  },
+  "edge": {
+   "1910-02-09": {
+    "year": 1909,
+    "month": 12,
+    "day": 30,
+    "leap": false
+   },
+   "1910-02-10": {
+    "year": 1910,
+    "month": 1,
+    "day": 1,
+    "leap": false
+   },
+   "2040-12-31": {
+    "year": 2040,
+    "month": 11,
+    "day": 28,
+    "leap": false
+   },
+   "1910-01-01": {
+    "year": 1909,
+    "month": 11,
+    "day": 20,
+    "leap": false
+   }
+  },
+  "invalid": [
+   {
+    "input": "leap 2025-5-1",
+    "ok": false,
+    "msg": "음력 2025년에는 윤5월이 존재하지 않습니다. [음력(평달)]로 선택해 주세요."
+   },
+   {
+    "input": "leap 2026-1-1",
+    "ok": false,
+    "msg": "음력 2026년에는 윤1월이 존재하지 않습니다. [음력(평달)]로 선택해 주세요."
+   },
+   {
+    "input": "lunar 2025-2-30",
+    "ok": false,
+    "msg": "음력 2025년 2월은 작은달(29일까지)입니다. 29일로 선택해 주세요."
+   }
+  ],
+  "outOfRange": {
+   "y1909": {
+    "year": 1909,
+    "month": 3,
+    "day": 16,
+    "leap": false
+   },
+   "y2041": null
+  },
+  "pageErrors": []
+ },
+ "t2": {
+  "before1s": {
+   "cases": 396,
+   "wrong": 0,
+   "samples": []
+  },
+  "before1min": {
+   "cases": 396,
+   "wrong": 0,
+   "samples": []
+  },
+  "before5min": {
+   "cases": 395,
+   "wrong": 0,
+   "samples": []
+  },
+  "before30min": {
+   "cases": 389,
+   "wrong": 0,
+   "samples": []
+  },
+  "after1s": {
+   "cases": 396,
+   "wrong": 0,
+   "samples": []
+  },
+  "after5min": {
+   "cases": 395,
+   "wrong": 0,
+   "samples": []
+  },
+  "after30min": {
+   "cases": 385,
+   "wrong": 0,
+   "samples": []
+  },
+  "note": "표가 분 단위라 ±1초는 ±1분과 같은 판정이 됩니다(초 단위 정밀도는 표에 없음 — 한계로 보고).",
+  "pageErrors": []
+ },
+ "t5": {
+  "charts": 80,
+  "days": 320,
+  "yongSame": 4,
+  "statusAgree": 66,
+  "statusPartial": 209,
+  "statusDisagree": 45,
+  "causes": {
+   "격국-억부 충돌": 262,
+   "억부-조후 충돌": 275,
+   "용신-희기신 상충": 228,
+   "판정 경계 차": 138,
+   "합충 해석 차": 2
+  },
+  "spreadSum": 6314,
+  "conflict": 54,
+  "examples": [
+   {
+    "birth": "1931-8-16",
+    "day": "2026-1-15",
+    "statuses": [
+     "A:good:62",
+     "B:warn:34",
+     "C:neutral:55"
+    ],
+    "causes": [
+     "격국-억부 충돌",
+     "억부-조후 충돌",
+     "용신-희기신 상충",
+     "판정 경계 차"
+    ]
+   },
+   {
+    "birth": "1931-8-16",
+    "day": "2026-4-15",
+    "statuses": [
+     "A:good:62",
+     "B:warn:34",
+     "C:neutral:55"
+    ],
+    "causes": [
+     "격국-억부 충돌",
+     "억부-조후 충돌",
+     "용신-희기신 상충",
+     "판정 경계 차"
+    ]
+   },
+   {
+    "birth": "1931-8-16",
+    "day": "2026-7-15",
+    "statuses": [
+     "A:warn:30",
+     "B:neutral:50",
+     "C:neutral:55"
+    ],
+    "causes": [
+     "격국-억부 충돌",
+     "억부-조후 충돌",
+     "용신-희기신 상충"
+    ]
+   }
+  ],
+  "treeSteps": {
+   "A": 960,
+   "B": 960,
+   "C": 960,
+   "D": 960
+  },
+  "agreePct": 20.6,
+  "partialPct": 65.3,
+  "disagreePct": 14.1,
+  "yongSamePct": 1.3,
+  "meanSpread": 19.7,
+  "conflictPct": 16.9,
+  "pageErrors": []
+ },
+ "t6": {
+  "firstImmutable": true,
+  "postHocExcluded": {
+   "postHoc": 1,
+   "preCount": 0
+  },
+  "users": {
+   "count": 2,
+   "labels": [
+    "테스트",
+    "테스트"
+   ],
+   "hashes": [
+    "ue6e883c0_21",
+    "uaf7fd3d3_18"
+   ]
+  },
+  "isolated": true,
+  "confusion": {
+   "TP": 2,
+   "FP": 2,
+   "FN": 1,
+   "TN": 1,
+   "unknown": 1,
+   "noPred": 1,
+   "accuracy": 50,
+   "precision": 50,
+   "recall": 66.7,
+   "specificity": 33.3,
+   "balanced": 50,
+   "fpr": 66.7,
+   "judgedPct": 75
+  },
+  "confusionCorrect": true,
+  "pageErrors": []
+ },
+ "t7": {
+  "structural": {
+   "inputClass": "structural",
+   "note": "이 출생일은 오늘(2026년) 이후입니다. 이 계산은 만세력·원국 구조를"
+  },
+  "beforeBirth": {
+   "blocked": true,
+   "label": "출생 전 (감정 제외)",
+   "score": null
+  },
+  "afterBirth": {
+   "blocked": false,
+   "score": 38
+  },
+  "real": {
+   "inputClass": "real",
+   "note": ""
+  },
+  "outOfRange": {
+   "accepted": false,
+   "err": "⚠️ 출생 연도는 1900~2040년 범위에서 선택해 주세요."
+  }
+ },
+ "t9": {
+  "days": 12,
+  "determinismMismatch": 0,
+  "sumMismatch": 0,
+  "scoreMismatch": 0,
+  "capViolations": 0,
+  "pageErrors": []
+ },
  "t4": {
   "samples": 720,
   "individual": {
@@ -6,7 +264,7 @@
     "base": -3.4,
     "f0_9": {
      "n": 720,
-     "flipPct": 1,
+     "flipPct": 0.8,
      "confirmedFlipPct": 0,
      "confirmedN": 584,
      "meanAbsDelta": 0.32,
@@ -14,7 +272,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 2.4,
+     "flipPct": 1.9,
      "confirmedFlipPct": 0,
      "confirmedN": 588,
      "meanAbsDelta": 0.32,
@@ -25,7 +283,7 @@
     "base": -2.2,
     "f0_9": {
      "n": 720,
-     "flipPct": 0.8,
+     "flipPct": 0.6,
      "confirmedFlipPct": 0,
      "confirmedN": 587,
      "meanAbsDelta": 0.22,
@@ -33,7 +291,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 1.3,
+     "flipPct": 1,
      "confirmedFlipPct": 0,
      "confirmedN": 597,
      "meanAbsDelta": 0.21,
@@ -52,7 +310,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 0.6,
+     "flipPct": 0.4,
      "confirmedFlipPct": 0,
      "confirmedN": 596,
      "meanAbsDelta": 0.07,
@@ -101,7 +359,7 @@
     "base": 1.7,
     "f0_9": {
      "n": 720,
-     "flipPct": 1.4,
+     "flipPct": 1.5,
      "confirmedFlipPct": 0,
      "confirmedN": 587,
      "meanAbsDelta": 0.29,
@@ -109,7 +367,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 1.3,
+     "flipPct": 1,
      "confirmedFlipPct": 0,
      "confirmedN": 584,
      "meanAbsDelta": 0.29,
@@ -147,7 +405,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 0.3,
+     "flipPct": 0.1,
      "confirmedFlipPct": 0,
      "confirmedN": 597,
      "meanAbsDelta": 0.07,
@@ -177,7 +435,7 @@
     "base": 1.7,
     "f0_9": {
      "n": 720,
-     "flipPct": 0.3,
+     "flipPct": 0,
      "confirmedFlipPct": 0,
      "confirmedN": 599,
      "meanAbsDelta": 0.02,
@@ -196,7 +454,7 @@
     "base": 0.5,
     "f0_9": {
      "n": 720,
-     "flipPct": 0.1,
+     "flipPct": 0,
      "confirmedFlipPct": 0,
      "confirmedN": 599,
      "meanAbsDelta": 0,
@@ -337,7 +595,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 0.1,
+     "flipPct": 0,
      "confirmedFlipPct": 0,
      "confirmedN": 599,
      "meanAbsDelta": 0.01,
@@ -413,7 +671,7 @@
     },
     "f1_1": {
      "n": 720,
-     "flipPct": 1.1,
+     "flipPct": 1,
      "confirmedFlipPct": 0,
      "confirmedN": 597,
      "meanAbsDelta": 0.11,
@@ -635,7 +893,7 @@
    },
    "stemChung@1.2": {
     "n": 720,
-    "flipPct": 0.7,
+    "flipPct": 0.4,
     "confirmedFlipPct": 0,
     "confirmedN": 593,
     "meanAbsDelta": 0.15,
@@ -659,7 +917,7 @@
    },
    "banghap@0.8": {
     "n": 720,
-    "flipPct": 0.3,
+    "flipPct": 0,
     "confirmedFlipPct": 0,
     "confirmedN": 599,
     "meanAbsDelta": 0.04,
@@ -675,7 +933,7 @@
    },
    "hapGoodBonus@0.8": {
     "n": 720,
-    "flipPct": 0.1,
+    "flipPct": 0,
     "confirmedFlipPct": 0,
     "confirmedN": 599,
     "meanAbsDelta": 0,
@@ -699,7 +957,7 @@
    },
    "hapOk@1.2": {
     "n": 720,
-    "flipPct": 0.4,
+    "flipPct": 0.3,
     "confirmedFlipPct": 0,
     "confirmedN": 597,
     "meanAbsDelta": 0.03,
@@ -739,7 +997,7 @@
    },
    "chungPa@0.8": {
     "n": 720,
-    "flipPct": 1.1,
+    "flipPct": 1,
     "confirmedFlipPct": 0,
     "confirmedN": 585,
     "meanAbsDelta": 0.21,
@@ -757,15 +1015,15 @@
   "multi": {
    "f0.7": {
     "n": 720,
-    "flipPct": 9.4,
-    "confirmedFlipPct": 2.1,
+    "flipPct": 9.3,
+    "confirmedFlipPct": 2.4,
     "confirmedN": 533,
     "meanAbsDelta": 2.61,
     "boundaryChanged": 125
    },
    "f0.8": {
     "n": 720,
-    "flipPct": 5.6,
+    "flipPct": 5.7,
     "confirmedFlipPct": 0.4,
     "confirmedN": 543,
     "meanAbsDelta": 1.74,
@@ -773,7 +1031,7 @@
    },
    "f0.9": {
     "n": 720,
-    "flipPct": 3.1,
+    "flipPct": 2.9,
     "confirmedFlipPct": 0,
     "confirmedN": 563,
     "meanAbsDelta": 0.86,
@@ -781,7 +1039,7 @@
    },
    "f1.1": {
     "n": 720,
-    "flipPct": 5,
+    "flipPct": 4,
     "confirmedFlipPct": 0,
     "confirmedN": 578,
     "meanAbsDelta": 0.89,
@@ -789,7 +1047,7 @@
    },
    "f1.2": {
     "n": 720,
-    "flipPct": 7.1,
+    "flipPct": 7.2,
     "confirmedFlipPct": 0.5,
     "confirmedN": 561,
     "meanAbsDelta": 1.76,
@@ -807,15 +1065,15 @@
   "ablation": {
    "관계(rel)": {
     "n": 720,
-    "flipPct": 23.6,
-    "confirmedFlipPct": 15.8,
+    "flipPct": 27.1,
+    "confirmedFlipPct": 18.3,
     "confirmedN": 480,
     "meanAbsDelta": 6.9,
     "boundaryChanged": 202
    },
    "천간(stem)": {
     "n": 720,
-    "flipPct": 3.8,
+    "flipPct": 3.5,
     "confirmedFlipPct": 0.4,
     "confirmedN": 564,
     "meanAbsDelta": 0.74,
@@ -823,16 +1081,16 @@
    },
    "합(hap)": {
     "n": 720,
-    "flipPct": 3.6,
-    "confirmedFlipPct": 0.3,
+    "flipPct": 3.8,
+    "confirmedFlipPct": 0.5,
     "confirmedN": 573,
     "meanAbsDelta": 1.02,
     "boundaryChanged": 59
    },
    "충(chung)": {
     "n": 720,
-    "flipPct": 4.4,
-    "confirmedFlipPct": 2.4,
+    "flipPct": 5.4,
+    "confirmedFlipPct": 3.4,
     "confirmedN": 590,
     "meanAbsDelta": 1.06,
     "boundaryChanged": 20
@@ -841,7 +1099,7 @@
   "score": {
    "scale+10%": {
     "n": 720,
-    "flipPct": 3.5,
+    "flipPct": 3.2,
     "confirmedFlipPct": 0,
     "confirmedN": 569,
     "meanAbsDelta": 1.04,
@@ -849,7 +1107,7 @@
    },
    "scale-10%": {
     "n": 720,
-    "flipPct": 4,
+    "flipPct": 3.8,
     "confirmedFlipPct": 0,
     "confirmedN": 564,
     "meanAbsDelta": 1.04,
@@ -857,7 +1115,7 @@
    },
    "base+3": {
     "n": 720,
-    "flipPct": 9.2,
+    "flipPct": 9.7,
     "confirmedFlipPct": 0,
     "confirmedN": 496,
     "meanAbsDelta": 2.7,
@@ -865,7 +1123,7 @@
    },
    "base-3": {
     "n": 720,
-    "flipPct": 11.5,
+    "flipPct": 11.7,
     "confirmedFlipPct": 0,
     "confirmedN": 516,
     "meanAbsDelta": 2.7,
@@ -877,9 +1135,9 @@
    "in60": 69,
    "boundary": 121,
    "pct": 16.8,
-   "bdGood": 52,
+   "bdGood": 44,
    "bdWarn": 24,
-   "bdNeutral": 45,
+   "bdNeutral": 53,
    "note": "경계일은 점수를 41~59로 몰아 만든 것이 아니라 40·60 문턱 ±2점·모델 충돌에서만 붙는다."
   },
   "repeat": {
@@ -888,13 +1146,22 @@
   },
   "distribution": {
    "n": 720,
-   "good": 228,
+   "good": 179,
    "warn": 161,
-   "neutral": 331,
+   "neutral": 380,
    "boundary": 121,
-   "neutralPct": 46
+   "neutralPct": 52.8
   },
   "pageErrors": []
+ },
+ "t8": {
+  "n": 70000,
+  "setFail": 0,
+  "err": 0,
+  "badPillar": 0,
+  "badEl": 0,
+  "blocked": 7236,
+  "errSamples": []
  },
  "pageErrors": []
 }
