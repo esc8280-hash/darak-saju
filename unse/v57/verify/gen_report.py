@@ -157,7 +157,7 @@ HTML = f"""<!DOCTYPE html>
   <table>
     <tr><th>DB 무결성</th><td>{t14['total']}기 · 중복 {t14['total']-t14['unique']} · 간지 형식 오류 {t14['badPillars']} · 출처 없는 항목 {t14['noSource']}</td></tr>
     <tr><th>개인정보 점검</th><td>전화·이메일·주민번호 패턴 <strong>{t14['privateHits']}건</strong> (공개 원전 명조만 수록)</td></tr>
-    <tr><th>예시(庚申 庚辰 戊辰 戊午)</th><td>JP084(일주·월령 같음, 오행 81%) → DT022 → DT016</td></tr>
+    <tr><th>예시(庚申 庚辰 戊辰 戊午)</th><td>{' → '.join(m['id'] + '(' + str(m['score']) + '점)' for m in t14['samples'][0]['matches'])}</td></tr>
   </table>
 </section>
 
