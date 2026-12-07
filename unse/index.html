@@ -3566,6 +3566,17 @@
         wealthRealityText = `재물을 다루는 재성과 명예를 받쳐 주는 관성, 문서를 지켜 주는 인성이 모두 드문 구조이므로, 큰 판을 벌이기보다 <strong>본업의 소득을 알뜰히 모아 안전 자산으로 지키는 방식</strong>이 가장 안전합니다.`;
       }
 
+      /* v47: 특수 생애군 7종(독신·이혼·파산채무·육체노동·자살·반사회·장애) 전수 검정에서
+         유일하게 방향이 재현된 신호 — 재성 치우침(0자 또는 3자 이상)·비겁 3자 이상·신약(44점 이하)·
+         일지 충형파해 가운데 2가지 이상이 겹치는 명식은 파산·채무군 42.9% vs 대조 28.0%
+         (성별·출생연대 층화 p=0.014, 5,000회 순열 p=0.021, 표본 56명).
+         집단을 단정하지 않고 '현금·문서 방어' 조언만 보강한다. */
+      const wealthFragileCount = ((totalJaeseong === 0 || totalJaeseong >= 3) ? 1 : 0)
+        + (totalBigeop >= 3 ? 1 : 0) + (strengthScore100 <= 44 ? 1 : 0) + (isDayChungHyeong ? 1 : 0);
+      if (wealthFragileCount >= 2) {
+        wealthRealityText += ` 여기에 재성의 치우침과 비겁의 경쟁, 신약한 일간, 일지의 흔들림 가운데 ${wealthFragileCount}가지가 겹쳐 있어, 큰돈이 오가는 자리에서 한 번에 무너지지 않도록 <strong>보증·연대책임·무리한 확장을 피하고 현금을 지켜야 하는 결</strong>입니다. 돈이 오갈 때는 말로 끝내지 말고 반드시 문서로 남기고, 생활비와 노후 자금은 본인 명의로 나누어 두십시오.`;
+      }
+
       const hasBaekho = sinsalList.some(s => s.name.includes('백호대살'));
       const hasYangin = sinsalList.some(s => s.name.includes('양인살'));
       const hasGoegang = sinsalList.some(s => s.name.includes('괴강살'));
@@ -6060,7 +6071,7 @@
       const inner = `${topDef.i}. ${secondDef ? `두 번째로 강한 ${second.label.split('(')[0]}(${second.pct}%) 기운이 ${secondDef.t}에서 힘을 보탭니다.` : ''}${comboDef ? ` 두 기운을 겸한 결은 ${comboDef}입니다.` : ''} ${sinsalInner.join('. ')}${sinsalInner.length ? '.' : ''}`;
       const careerRank = buildCareerRank(a, top.key, second.key, sinsalUse);
       const cTop = careerRank.slice(0, 3);
-      const calling = `1순위는 <strong>${cTop[0].job}</strong>입니다${careerWhyText(cTop[0])}. 2순위는 <strong>${cTop[1].job}</strong>${careerWhyText(cTop[1])}, 3순위는 <strong>${cTop[2].job}</strong>${careerWhyText(cTop[2])}입니다. 이 중 ${topDef.w}이 실제 수단이 되고${sinsalWork.length ? `, 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다` : ''}. 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.`;
+      const calling = `1순위는 <strong>${cTop[0].job}</strong>입니다${careerWhyText(cTop[0])}. 2순위는 <strong>${cTop[1].job}</strong>${careerWhyText(cTop[1])}, 3순위는 <strong>${cTop[2].job}</strong>${careerWhyText(cTop[2])}입니다. 이 중 ${topDef.w}이 실제 수단이 되고${sinsalWork.length ? `, 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다` : ''}. 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다.${cTop.slice(0, 3).some(x => x.job === '체육·현장·기술') ? ' 특히 현장·노무·기술직은 몸으로 부딪혀 결과물을 내는 자리라, 책상에만 묶어 두면 힘이 새고 현장에 나가면 성과가 남습니다.' : ''}`;
       const headline = `겉은 ${band.head}, 속은 ${top.key} 기운이 끌고, ${sinsalUse.length ? sinsalUse.join('·') + '의 재주가 얹힌 ' : ''}${(sinsalWork[0] || topDef.w.split('처럼')[0])}에서 빛납니다`;
 
       return {
@@ -6967,12 +6978,13 @@
         geongang: {
           badge: `${cd.hanhanTitle.split(' ')[0]} · 건강 관리 유의`,
           p1: `원국 오행 분포: <strong>목(${a.elRaw.wood}) · 화(${a.elRaw.fire}) · 토(${a.elRaw.earth}) · 금(${a.elRaw.metal}) · 수(${a.elRaw.water})</strong>. 최다 과잉 오행 <strong>${EL_NAME[strongest]}</strong> vs 최약 결핍 오행 <strong>${EL_NAME[weakest]}</strong>. 한난조습 병증: <strong>${cd.hanhanTitle}</strong>.`,
-          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong>${cd.organMatrix ? ` 5장부 우선순위는 <strong>${cd.organMatrix.brief}</strong>입니다.` : ''} 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다.`,
+          p2: `${cd.hanhanDetail} <strong>${cd.organWarning}</strong>${cd.organMatrix ? ` 5장부 우선순위는 <strong>${cd.organMatrix.brief}</strong>입니다.` : ''} 겉으로 건강해 보여도 속으로 병이 깊어질 때까지 참다가 한꺼번에 드러나기 쉬우니, 증상이 없어도 정기 검진으로 미리 살피는 것이 가장 좋은 처방입니다. 몸에 불편한 곳이 있거나 진단받은 질환이 있다면 이 풀이는 참고로만 읽고, 치료·재활 방향은 의료진의 판단을 따르십시오.`,
           p3: `건강 관리에 특히 마음을 써야 하는 해는 <strong>${fieldStr(pickField(d => /(일지|월지)/.test(d.reasons || ''), 3))}</strong>입니다. ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운</strong>과 <strong>${curYear.year}년</strong>도 기혈 순환과 면역을 각별히 챙기면 좋은 시기입니다.`,
           p4: (() => {
             const items = [];
             items.push(`<strong>${cd.organMatrix ? cd.organMatrix.list[0].organ : '1순위 장부'}</strong>는 증상이 없어도 6개월~1년 단위로 영상·내시경 추적 검진을 받으십시오`);
             (cd.organMatrix ? cd.organMatrix.care.slice(0, 3) : []).forEach(c => items.push(c));
+            if (cd.totalGwanseong >= 2 && cd.totalInseong <= 1) items.push('책임과 압박을 혼자 삭이지 마십시오. 관성(책임)이 무겁고 인성(보호·수용)이 얇은 구조는 겉으로는 버티지만 속으로 소진되기 쉬우니, 힘든 일은 가족·친구·전문 상담(자살예방상담 109)과 나누고 잠과 식사를 먼저 챙기십시오');
             items.push(`${a.yongsinEl === a.johuYongsinEl ? `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'obj')} 용신·조후로 함께 보충하기 위해 ` : `<strong>${EL_NAME[a.yongsinEl]}</strong>${elJosa(a.yongsinEl, 'conj')} <strong>${EL_NAME[a.johuYongsinEl]}</strong>${elJosa(a.johuYongsinEl, 'obj')} 보충하기 위해 `}${a.johuYongsinEl === 'fire' ? '따뜻한 음식과 아침 햇볕 20분' : '기상 직후 미지근한 물 한 잔과 식후 20분 산책'}을 습관으로 두십시오`);
             return items.slice(0, 5).map((t, i) => `${['①', '②', '③', '④', '⑤'][i]} ${t}.`).join(' ');
           })()
@@ -6991,7 +7003,7 @@
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
           p2: `${cd.spouseRealityText}`,
           p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충이나 형을 받는 해에 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
-          p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오.`
+          p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오. 이 판정은 혼인 이력을 맞히는 것이 아니라 배우자궁의 결(가까울수록 부딪히는지, 각자 서는지)을 읽은 것입니다. 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과이니 풀이는 참고로만 삼가 읽으십시오.`
         },
         haengdong: {
           badge: cd.accidentSignals.length ? '이동 신중 · 안전 우선형' : '충형일 회피 · 신중이동형',
@@ -7000,7 +7012,7 @@
             ? `원국에 <strong>${cd.accidentSignals.join(' · ')}</strong>${josaKo(cd.accidentSignals[cd.accidentSignals.length - 1], 'subj')} 자리해, 충·형이 겹치는 해에는 본인의 과실 여부와 무관하게 <strong>차량·금속으로 인한 충격이나 낙상·골절</strong>이 생기기 쉬운 명식입니다. 다만 이는 '그런 해가 오면 조심하라'는 뜻이며, 평생 사고가 정해졌다는 말은 아닙니다.`
             : `원국에 백호·양인 같은 사고 인자는 직접 드러나 있지 않습니다. 그래도 일지·월지가 충·형을 맞는 해에는 이동 중 마찰(차량 접촉·낙상)이 생기기 쉬우니, 그런 해에 운전과 이동을 한 번 더 살피면 충분합니다.`,
           p3: `이동과 운전을 특히 살펴야 하는 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.chungMonth || d.f.hyeongDay)), 3))}</strong>이며, 원국 일지·월지가 충·형으로 깨지는 해에 겹칩니다.`,
-          p4: `① <strong>충살년과 월간 달력의 🔴 주의일에는 직접 운전대를 잡지 마십시오.</strong> ② 야간·빗길·장거리 운전을 피하고 대중교통이나 가족 운전을 이용하십시오. ③ 이사, 부동산 계약, 병원 시술, 장거리 이동은 반드시 달력의 <strong>🔵 길일</strong> 오전에만 실행하십시오.`
+          p4: `① <strong>충살년과 월간 달력의 🔴 주의일에는 직접 운전대를 잡지 마십시오.</strong> ② 야간·빗길·장거리 운전을 피하고 대중교통이나 가족 운전을 이용하십시오. ③ 이사, 부동산 계약, 병원 시술, 장거리 이동은 반드시 달력의 <strong>🔵 길일</strong> 오전에만 실행하십시오.${((a.sinsalList || []).some(s => s.name.includes('양인살')) || (a.sinsalList || []).some(s => s.name.includes('괴강살'))) ? ' ④ 양인·괴강의 결은 감정이 앞설 때 한 박자 늦추고 상대의 처지를 한 번 더 헤아리는 습관으로 다스리십시오.' : ''}`
         }
       };
 
