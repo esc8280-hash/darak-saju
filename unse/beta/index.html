@@ -7814,7 +7814,7 @@
           <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1">⑥ 같은 해·달의 다른 화면과 맞춘 판정</h4>
           <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">
             ${ev.year}년 세운은 <strong>${ev.seunGrade || '제1부 범위(2026~2036년) 밖'}</strong>, 이날이 속한 월건은 <strong>${STEMS_KOR[ev.monthPillar[0]]}${BRANCHES_KOR[ev.monthPillar[1]]}월</strong>입니다. 대운은 <strong>${ev.dwNote}</strong>입니다.
-            ${ev.status === 'good' ? '세운·월건까지 겹쳐 점수가 오른 날이니, 1부 세운 등급이 좋은 해라면 이 달의 길일을 실제 일정에 쓰시면 됩니다.' : (ev.status === 'warn' ? '세운·월건의 마이너스가 겹친 날입니다. 세운 화면에서 그해가 주의 등급이라면 특히 무리한 일정을 피하십시오.' : (ev.seunGrade && ['충살 · 주의/경계', '형파 · 주의', '합거 · 주의'].indexOf(ev.seunGrade) >= 0 ? '이날 자체는 보합이지만 그해 세운이 주의 등급이므로, 큰 결정은 세운 화면의 주의 시기를 피해 잡으십시오.' : '세운·월건과 특별히 부딪히지 않는 보합일입니다.'))}
+            ${ev.status === 'good' ? '세운·월건까지 겹쳐 점수가 오른 날이니, 1부 세운 등급이 좋은 해라면 이 달의 길일을 실제 일정에 쓰시면 됩니다.' : (ev.status === 'warn' ? '원국·대운·월건의 마이너스가 겹쳐 점수가 내려간 날입니다. 세운 화면에서 그해까지 주의 등급이라면 특히 무리한 일정을 피하십시오.' : (ev.seunGrade && ['충살 · 주의/경계', '형파 · 주의', '합거 · 주의'].indexOf(ev.seunGrade) >= 0 ? '이날 자체는 보합이지만 그해 세운이 주의 등급이므로, 큰 결정은 세운 화면의 주의 시기를 피해 잡으십시오.' : '세운·월건과 특별히 부딪히지 않는 보합일입니다.'))}
           </p>
         </div>
       `;
