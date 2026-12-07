@@ -25,6 +25,8 @@
       p.value = '2465';
       d.getElementById('unlockBtn').click();
       setTimeout(fill, 500);
+    } else if (d.getElementById('analyzeBtn')) {
+      fill();
     } else {
       setTimeout(step, 300);
     }
