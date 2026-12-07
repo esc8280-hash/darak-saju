@@ -1,0 +1,736 @@
+{
+ "t1": {
+  "charts": 60,
+  "gisinChungCases": 693,
+  "changed": 95,
+  "changedPct": 13.7,
+  "oldGeo": 37,
+  "newGeo": 37,
+  "examples": [
+   {
+    "birth": "2002-9-13 6시",
+    "pos": "m",
+    "day": "2026-2-10",
+    "att": "wood",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "2002-9-13 6시",
+    "pos": "m",
+    "day": "2026-2-22",
+    "att": "wood",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1931-6-10 4시",
+    "pos": "m",
+    "day": "2026-11-10",
+    "att": "water",
+    "oldTgtS": 0.45,
+    "oldKind": "충거",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1931-6-10 4시",
+    "pos": "m",
+    "day": "2026-11-22",
+    "att": "water",
+    "oldTgtS": 0.45,
+    "oldKind": "충거",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1931-6-10 4시",
+    "pos": "m",
+    "day": "2026-12-4",
+    "att": "water",
+    "oldTgtS": 0.45,
+    "oldKind": "충거",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1931-6-10 4시",
+    "pos": "m",
+    "day": "2026-12-16",
+    "att": "water",
+    "oldTgtS": 0.45,
+    "oldKind": "충거",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1931-6-10 4시",
+    "pos": "m",
+    "day": "2026-12-28",
+    "att": "water",
+    "oldTgtS": 0.45,
+    "oldKind": "충거",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1908-9-13 20시",
+    "pos": "m",
+    "day": "2026-2-10",
+    "att": "wood",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1908-9-13 20시",
+    "pos": "m",
+    "day": "2026-2-22",
+    "att": "wood",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "2032-1-17 12시",
+    "pos": "m",
+    "day": "2026-8-1",
+    "att": "earth",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1994-6-13 18시",
+    "pos": "d",
+    "day": "2026-11-10",
+    "att": "water",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   },
+   {
+    "birth": "1994-6-13 18시",
+    "pos": "m",
+    "day": "2026-11-10",
+    "att": "water",
+    "oldTgtS": 0.9,
+    "oldKind": "충동",
+    "newKind": "충파",
+    "why": "기신이 뿌리가 굵어 충이 오히려 자극(제거 실패)"
+   }
+  ],
+  "errors": 0
+ },
+ "t2": {
+  "charts": 60,
+  "days": 5040,
+  "capViolations": 0,
+  "sumMismatch": 0,
+  "scoreMismatch": 0,
+  "maxAbsCat": {
+   "rel": -7.9,
+   "stem": -3.18,
+   "yong": -3.6,
+   "season": 1.98,
+   "unseong": 0.7,
+   "daewoon": -2,
+   "seun": -1.21,
+   "hap": 2.6,
+   "sinsal": 3,
+   "month": -2
+  },
+  "examples": []
+ },
+ "t3": {
+  "appTested": 720,
+  "appMismatch": 0,
+  "examples": [],
+  "permutations": 720,
+  "oldDistinctSums": [
+   4,
+   5,
+   3,
+   -1,
+   0,
+   -2,
+   2,
+   1
+  ],
+  "newDistinctSums": [
+   4
+  ]
+ },
+ "t4": {
+  "cases": 379,
+  "withIndependentKey": 379,
+  "examples": [
+   {
+    "day": "2026-2-16",
+    "has": true,
+    "basis": [
+     "-1.8:일진 지지가 기신 금(金)",
+     "-1:천간·지지가 모두 기신(복합)"
+    ]
+   },
+   {
+    "day": "2026-4-16",
+    "has": true,
+    "basis": [
+     "-1.8:일진 지지가 기신 금(金)",
+     "-1:천간·지지가 모두 기신(복합)"
+    ]
+   },
+   {
+    "day": "2026-6-16",
+    "has": true,
+    "basis": [
+     "-1.8:일진 지지가 기신 금(金)",
+     "-1:천간·지지가 모두 기신(복합)",
+     "-0.935:방합 신유술방(금(金)) — 가능성: 기신 오행을 세우므로 감점 [월령이 금(金)를 받쳐 주지 못함, 천간 1자 투간, 지장간 통근 강]"
+    ]
+   },
+   {
+    "day": "2026-2-1",
+    "has": true,
+    "basis": [
+     "-1.8:일진 지지가 기신 화(火)",
+     "-1:천간·지지가 모두 기신(복합)",
+     "-0.8:대운이 기신 기운"
+    ]
+   },
+   {
+    "day": "2026-6-1",
+    "has": true,
+    "basis": [
+     "-1.8:일진 지지가 기신 화(火)",
+     "-1:천간·지지가 모두 기신(복합)",
+     "-0.8:대운이 기신 기운"
+    ]
+   }
+  ]
+ },
+ "t5": {
+  "groups": 160,
+  "grades": {
+   "가능성": 74,
+   "성립": 86
+  },
+  "examples": [
+   {
+    "birth": "2028-8-11",
+    "day": "2026-7-13",
+    "why": "삼합 신자진국(수(水)) — 가능성: 용신·희신 보강 [월령이 수(水)를 받쳐 주지 못함, 지장간 통근 중]",
+    "v": 1.155
+   },
+   {
+    "birth": "2028-8-11",
+    "day": "2026-7-25",
+    "why": "삼합 신자진국(수(水)) — 가능성: 용신·희신 보강 [월령이 수(水)를 받쳐 주지 못함, 지장간 통근 중]",
+    "v": 1.155
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-1-1",
+    "why": "방합 해자축방(수(水)) — 성립: 용신·희신 보강 [월령 자이 수(水)를 도움, 지장간 통근 강]",
+    "v": 2.2
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-1-13",
+    "why": "방합 해자축방(수(水)) — 가능성: 용신·희신 보강 [월령이 수(水)를 받쳐 주지 못함, 지장간 통근 강]",
+    "v": 0.935
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-1-25",
+    "why": "방합 해자축방(수(水)) — 가능성: 용신·희신 보강 [월령이 수(水)를 받쳐 주지 못함, 지장간 통근 강]",
+    "v": 0.935
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-2-7",
+    "why": "방합 해자축방(수(水)) — 가능성: 용신·희신 보강 [월령이 수(水)를 받쳐 주지 못함, 지장간 통근 강]",
+    "v": 0.935
+   }
+  ],
+  "direct": {
+   "방해": 111,
+   "가능성": 63,
+   "성립": 57
+  },
+  "directExamples": [
+   {
+    "birth": "2028-8-11",
+    "day": "2026-3-15",
+    "group": "신자진",
+    "why": [
+     "월건 묘과 자 충·형",
+     "월령이 수(水)를 받쳐 주지 못함",
+     "지장간 통근 중"
+    ],
+    "el": "water",
+    "gisin": false
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-3-15",
+    "group": "해자축",
+    "why": [
+     "월건 묘과 자 충·형",
+     "월령이 수(水)를 받쳐 주지 못함",
+     "지장간 통근 강"
+    ],
+    "el": "water",
+    "gisin": false
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-5-1",
+    "group": "해자축",
+    "why": [
+     "월건 사과 해 충·형",
+     "월령이 수(水)를 받쳐 주지 못함",
+     "지장간 통근 강"
+    ],
+    "el": "water",
+    "gisin": false
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-5-15",
+    "group": "해자축",
+    "why": [
+     "월건 사과 해 충·형",
+     "월령이 수(水)를 받쳐 주지 못함",
+     "지장간 통근 강"
+    ],
+    "el": "water",
+    "gisin": false
+   },
+   {
+    "birth": "1970-11-17",
+    "day": "2026-6-8",
+    "group": "해자축",
+    "why": [
+     "월건 오과 자 충·형",
+     "월령이 수(水)를 받쳐 주지 못함",
+     "지장간 통근 강"
+    ],
+    "el": "water",
+    "gisin": false
+   }
+  ]
+ },
+ "t6": {
+  "input": 7,
+  "dedupYears": 1,
+  "duplicateEvents": 1,
+  "pendingDate": 1,
+  "baseNow": {
+   "year": 2026,
+   "month": 12,
+   "day": 7
+  },
+  "rows": [
+   {
+    "year": 2019,
+    "month": 3,
+    "phase": "past",
+    "weight": 1,
+    "ignored": false,
+    "reason": ""
+   },
+   {
+    "year": 2019,
+    "month": 8,
+    "phase": "past",
+    "weight": 0.5,
+    "ignored": false,
+    "reason": ""
+   },
+   {
+    "year": 2026,
+    "month": 0,
+    "phase": "pending",
+    "weight": 1,
+    "ignored": true,
+    "reason": "발생일 미상(올해)"
+   },
+   {
+    "year": 2026,
+    "month": 1,
+    "phase": "past",
+    "weight": 1,
+    "ignored": false,
+    "reason": ""
+   },
+   {
+    "year": 2026,
+    "month": 12,
+    "phase": "future",
+    "weight": 0.5,
+    "ignored": true,
+    "reason": "미발생"
+   },
+   {
+    "year": 2028,
+    "month": 0,
+    "phase": "future",
+    "weight": 1,
+    "ignored": true,
+    "reason": "미발생"
+   }
+  ],
+  "overfit": {
+   "tested": 3,
+   "kept": 0,
+   "detail": [
+    {
+     "year": 2019,
+     "kept": false
+    },
+    {
+     "year": 2019,
+     "kept": false
+    },
+    {
+     "year": 2019,
+     "kept": false
+    }
+   ],
+   "note": "과거 사건 3건 중 0건은 그 사건을 빼고도 위험연도 5개 안에 남음"
+  },
+  "calmCount": 0,
+  "ignoredFuture": 2
+ },
+ "t7": {
+  "termShift": {
+   "s1907": 32.1,
+   "s1910": 30,
+   "s1955": 30,
+   "s1970": 0,
+   "solar1970": 32.1,
+   "busan1970": 23.7
+  },
+  "legacyEraTermShift": {
+   "y1907": 32.1,
+   "y1910": 30,
+   "y1955": 30,
+   "y1970": 0
+  },
+  "solarOffset": {
+   "seoul1970": -32,
+   "busan1970": -24,
+   "mokpo1970": -34,
+   "seoul1955": -2,
+   "seoul1907": -0.0,
+   "seoulTrue1970": -36
+  },
+  "dst": {
+   "1948-06-01": {
+    "dst": true,
+    "note": "1948년 서머타임 기간(당시 시계를 1시간 앞당김)"
+   },
+   "1960-09-18": {
+    "dst": false,
+    "note": ""
+   },
+   "1988-05-08_02:30": {
+    "dst": true,
+    "nonexistent": true,
+    "note": "1988년 서머타임 시작일(5월 8일) 02:00~02:59는 시계에 없던 시각"
+   },
+   "1988-05-08_03:00": {
+    "dst": true,
+    "note": "1988년 서머타임 기간(당시 시계를 1시간 앞당김)"
+   },
+   "1988-10-09_02:30": {
+    "dst": true,
+    "ambiguous": true,
+    "note": "1988년 서머타임 해제일(10월 9일) 새벽 — 같은 시각이 두 번 지난 때"
+   },
+   "1988-10-09_04:00": {
+    "dst": false,
+    "note": ""
+   },
+   "1990-06-01": {
+    "dst": false,
+    "note": ""
+   }
+  },
+  "ipchun2026": {
+   "day": 4,
+   "hour": 5,
+   "minute": 1,
+   "utcMs": 1770148860000,
+   "label": "2/4 05:01"
+  },
+  "monthBefore": 1,
+  "monthAfter": 2,
+  "monthBeforeLabel": "소한(1/5 17:22) 이후",
+  "monthAfterLabel": "입춘(2/4 05:01) 이후",
+  "dayPillarAnchor": {
+   "2000-01-01": {
+    "stem": 4,
+    "branch": 6,
+    "idx60": 54
+   },
+   "2026-12-07": {
+    "stem": 1,
+    "branch": 3,
+    "idx60": 51
+   },
+   "1949-10-01": {
+    "stem": 0,
+    "branch": 0,
+    "idx60": 0
+   }
+  }
+ },
+ "t9_-30": {
+  "factorPct": -30,
+  "samples": 480,
+  "meanAbsDelta": 14.18,
+  "maxDelta": 33,
+  "transitionPct": 70,
+  "subFieldMean": {
+   "money": 1.24,
+   "meet": 1.24,
+   "health": 2.35,
+   "act": 2.31
+  }
+ },
+ "t9_-20": {
+  "factorPct": -20,
+  "samples": 480,
+  "meanAbsDelta": 9.36,
+  "maxDelta": 22,
+  "transitionPct": 44.8,
+  "subFieldMean": {
+   "money": 1.09,
+   "meet": 1.1,
+   "health": 1.18,
+   "act": 1.16
+  }
+ },
+ "t9_-10": {
+  "factorPct": -10,
+  "samples": 480,
+  "meanAbsDelta": 4.65,
+  "maxDelta": 11,
+  "transitionPct": 19.8,
+  "subFieldMean": {
+   "money": 0.66,
+   "meet": 0.66,
+   "health": 0.34,
+   "act": 0.34
+  }
+ },
+ "t9_10": {
+  "factorPct": 10,
+  "samples": 480,
+  "meanAbsDelta": 4.59,
+  "maxDelta": 10,
+  "transitionPct": 18.5,
+  "subFieldMean": {
+   "money": 0.76,
+   "meet": 0.77,
+   "health": 0.17,
+   "act": 0.17
+  }
+ },
+ "t9_20": {
+  "factorPct": 20,
+  "samples": 480,
+  "meanAbsDelta": 9.1,
+  "maxDelta": 19,
+  "transitionPct": 34.4,
+  "subFieldMean": {
+   "money": 1.43,
+   "meet": 1.45,
+   "health": 0.3,
+   "act": 0.29
+  }
+ },
+ "t9_30": {
+  "factorPct": 30,
+  "samples": 480,
+  "meanAbsDelta": 13.43,
+  "maxDelta": 28,
+  "transitionPct": 45,
+  "subFieldMean": {
+   "money": 1.87,
+   "meet": 1.89,
+   "health": 0.39,
+   "act": 0.39
+  }
+ },
+ "t10": {
+  "charts": 150,
+  "yongSame": 1,
+  "yongSamePct": 0.7,
+  "huiDiff": 142,
+  "days": 600,
+  "statusAgree": 258,
+  "statusPartial": 326,
+  "statusDisagree": 16,
+  "agreePct": 43,
+  "examples": [
+   {
+    "birth": "1931-8-16",
+    "yong": [
+     "fire",
+     "water",
+     "fire",
+     "water"
+    ],
+    "rules": [
+     "인격 → 상신 재성(財剋印), 기신 인성(印多)",
+     "신약 → 인성·비겁으로 扶身, 극하는 쪽이 기신",
+     "조후 → 한난을 다스리는 오행이 용신, 생하는 쪽 희신, 극하는 쪽 기신",
+     "종합 → 앱 최종 채택값(격국·조후 우선순위 반영)"
+    ]
+   },
+   {
+    "birth": "1901-12-16",
+    "yong": [
+     "water",
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "rules": [
+     "재격 → 상신 비겁(幫身), 기신 비겁(奪財)",
+     "신약 → 인성·비겁으로 扶身, 극하는 쪽이 기신",
+     "조후 → 한난을 다스리는 오행이 용신, 생하는 쪽 희신, 극하는 쪽 기신",
+     "종합 → 앱 최종 채택값(격국·조후 우선순위 반영)"
+    ]
+   },
+   {
+    "birth": "1988-4-2",
+    "yong": [
+     "metal",
+     "earth",
+     "water",
+     "earth"
+    ],
+    "rules": [
+     "인격 → 상신 재성(財剋印), 기신 인성(印多)",
+     "신강 → 식상·재성으로 泄氣, 인성·비겁이 기신",
+     "조후 → 한난을 다스리는 오행이 용신, 생하는 쪽 희신, 극하는 쪽 기신",
+     "종합 → 앱 최종 채택값(격국·조후 우선순위 반영)"
+    ]
+   },
+   {
+    "birth": "1941-1-9",
+    "yong": [
+     "metal",
+     "wood",
+     "fire",
+     "wood"
+    ],
+    "rules": [
+     "식상격 → 상신 재성(食傷生財), 기신 인성(梟神奪食)",
+     "신약 → 인성·비겁으로 扶身, 극하는 쪽이 기신",
+     "조후 → 한난을 다스리는 오행이 용신, 생하는 쪽 희신, 극하는 쪽 기신",
+     "종합 → 앱 최종 채택값(격국·조후 우선순위 반영)"
+    ]
+   },
+   {
+    "birth": "1956-1-11",
+    "yong": [
+     "metal",
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "rules": [
+     "식상격 → 상신 재성(食傷生財), 기신 인성(梟神奪食)",
+     "신약 → 인성·비겁으로 扶身, 극하는 쪽이 기신",
+     "조후 → 한난을 다스리는 오행이 용신, 생하는 쪽 희신, 극하는 쪽 기신",
+     "종합 → 앱 최종 채택값(격국·조후 우선순위 반영)"
+    ]
+   }
+  ],
+  "yongPatterns": {
+   "fire/water/fire/water": 5,
+   "water/fire/fire/fire": 9,
+   "metal/earth/water/earth": 2,
+   "metal/wood/fire/wood": 5,
+   "metal/fire/fire/fire": 1,
+   "fire/fire/fire/fire": 1,
+   "fire/metal/water/metal": 10,
+   "earth/metal/fire/metal": 3,
+   "wood/metal/water/metal": 1,
+   "wood/wood/water/wood": 2,
+   "wood/water/fire/water": 7,
+   "water/earth/water/water": 1,
+   "metal/wood/water/wood": 12,
+   "metal/metal/water/metal": 1,
+   "fire/metal/fire/metal": 5,
+   "fire/wood/water/water": 1,
+   "earth/water/fire/fire": 1,
+   "wood/wood/fire/wood": 3,
+   "earth/metal/fire/fire": 2,
+   "water/wood/water/water": 1,
+   "water/earth/water/earth": 3,
+   "metal/water/water/water": 5,
+   "fire/wood/fire/wood": 3,
+   "wood/earth/water/earth": 2,
+   "metal/earth/water/water": 1,
+   "metal/metal/water/water": 1,
+   "water/wood/fire/wood": 3,
+   "fire/earth/fire/earth": 4,
+   "wood/fire/water/fire": 3,
+   "metal/earth/fire/earth": 1,
+   "earth/metal/water/metal": 5,
+   "wood/earth/fire/earth": 6,
+   "wood/metal/fire/metal": 4,
+   "metal/fire/water/fire": 3,
+   "fire/earth/water/earth": 3,
+   "wood/wood/water/water": 1,
+   "earth/wood/fire/wood": 2,
+   "wood/metal/water/water": 1,
+   "water/water/fire/water": 1,
+   "fire/fire/water/fire": 1,
+   "water/earth/fire/earth": 1,
+   "wood/fire/fire/fire": 2,
+   "earth/water/water/water": 5,
+   "earth/wood/water/wood": 1,
+   "fire/wood/water/wood": 1,
+   "earth/earth/fire/earth": 1,
+   "earth/water/fire/water": 1,
+   "metal/water/fire/water": 3,
+   "water/metal/water/water": 2,
+   "fire/wood/fire/fire": 1,
+   "earth/fire/fire/fire": 1,
+   "earth/earth/water/earth": 1,
+   "fire/metal/fire/fire": 1,
+   "wood/metal/fire/fire": 1,
+   "water/wood/water/wood": 1,
+   "metal/wood/water/water": 1
+  }
+ },
+ "t11": {
+  "days": 12,
+  "mismatch": 0
+ },
+ "t8": {
+  "n": 70000,
+  "setFail": 0,
+  "err": 0,
+  "badPillar": 0,
+  "badEl": 0,
+  "errSamples": []
+ },
+ "pageErrors": []
+}

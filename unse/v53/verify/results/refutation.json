@@ -1,0 +1,15 @@
+{
+ "chungCases": 44,
+ "chungRuleOk": 44,
+ "chungFail": 0,
+ "chungBad": [],
+ "hapCases": 1920,
+ "hapRuleOk": 1920,
+ "hapFail": 0,
+ "hapBad": [],
+ "gisinHapNoPenalty": 201,
+ "gisinChungNoGain": 39,
+ "yongChungPenalty": 103,
+ "note": "규칙 구현 검증(같은 규칙을 독립 계산과 대조). 기신 삼합이 월건 충으로 깨진 경우 감점 0, 기신 충이 강한 경우 이득 없음(충파), 용신 충은 -1.3배를 확인.",
+ "pageErrors": []
+}

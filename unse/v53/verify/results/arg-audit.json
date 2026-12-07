@@ -1,0 +1,15 @@
+{
+ "functionsChecked": [
+  "seasonSupportOf",
+  "getBranchRelations",
+  "getStemRelations",
+  "getSipsung",
+  "getUnseong",
+  "getTwelveSinsal",
+  "getBranchMainStem",
+  "getGongmangBranches",
+  "getCheoneulBranches"
+ ],
+ "suspects": [],
+ "note": "주석 제거 후 같은 줄 호출만 검사(여러 줄에 걸친 호출은 정적 검사 범위 밖)"
+}

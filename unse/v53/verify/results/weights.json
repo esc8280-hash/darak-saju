@@ -1,0 +1,98 @@
+[
+ {
+  "key": "scoreBase",
+  "value": 47.0
+ },
+ {
+  "key": "scoreScale",
+  "value": 4.6
+ },
+ {
+  "key": "rel.충",
+  "value": -3.4
+ },
+ {
+  "key": "rel.형",
+  "value": -2.2
+ },
+ {
+  "key": "rel.파",
+  "value": -1.0
+ },
+ {
+  "key": "rel.해",
+  "value": -0.8
+ },
+ {
+  "key": "rel.원진",
+  "value": -0.6
+ },
+ {
+  "key": "rel.합",
+  "value": 1.7
+ },
+ {
+  "key": "stemHap",
+  "value": 1.2
+ },
+ {
+  "key": "stemChung",
+  "value": -1.6
+ },
+ {
+  "key": "samhap",
+  "value": 2.1
+ },
+ {
+  "key": "banghap",
+  "value": 1.7
+ },
+ {
+  "key": "hapGoodBonus",
+  "value": 0.5
+ },
+ {
+  "key": "hapOk",
+  "value": 1.3
+ },
+ {
+  "key": "hapMaybe",
+  "value": 0.7
+ },
+ {
+  "key": "hapFail",
+  "value": -0.3
+ },
+ {
+  "key": "hapHold",
+  "value": -0.15
+ },
+ {
+  "key": "dayHapOk",
+  "value": 1.4
+ },
+ {
+  "key": "dayHapMaybe",
+  "value": 0.8
+ },
+ {
+  "key": "dayHapFail",
+  "value": -0.5
+ },
+ {
+  "key": "dayHapHold",
+  "value": -0.25
+ },
+ {
+  "key": "chungGeo",
+  "value": 0.45
+ },
+ {
+  "key": "chungDong",
+  "value": -0.6
+ },
+ {
+  "key": "chungPa",
+  "value": -1.15
+ }
+]

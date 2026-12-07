@@ -1,0 +1,54 @@
+{
+ "solarTerms": {
+  "termsCompared": 1716,
+  "within1min": 1711,
+  "within1minPct": 99.71,
+  "within5min": 1716,
+  "meanAbsMin": 0.48,
+  "medianAbsMin": 0.465,
+  "maxAbsMin": 1.003,
+  "over5min": 0,
+  "samplesOver5": [],
+  "note": "ephem은 독립 천문계산(태양 겉보기 황경 15° 교차)이며, KASI 공식 역서와의 직접 대조는 API 키가 없어 시행하지 못했다. 값은 분 단위 반올림 비교."
+ },
+ "lunar": {
+  "solarToLunarChecked": 1000,
+  "solarToLunarMismatch": 1,
+  "samples": [
+   {
+    "solar": [
+     1910,
+     1,
+     27
+    ],
+    "ref": {
+     "iso": "1909-12-17",
+     "y": 1909,
+     "m": 12,
+     "d": 17,
+     "leap": false
+    },
+    "app": null
+   }
+  ],
+  "lunarToSolarChecked": 794,
+  "lunarToSolarMismatch": 0,
+  "lunarSamples": [],
+  "lunarCasesSkippedInvalid": 206,
+  "reference": "korean_lunar_calendar 패키지(KASI 음양력 데이터 기반, 1391~2050)"
+ },
+ "dayPillar": {
+  "checked": 4860,
+  "mismatch": 0,
+  "samples": [],
+  "reference": "korean_lunar_calendar getChineseGapJaString()"
+ },
+ "yearPillar": {
+  "checked": 600,
+  "mismatch": 0,
+  "conventionDiffJanFeb": 15,
+  "samples": [],
+  "reference": "korean_lunar_calendar (월 중순 12:00)",
+  "note": "KLC의 월건은 음력 월 기준이어서 절기 월건 대조에는 부적합 — 월건은 앱 내부 절입 경계 시험으로 검증했다."
+ }
+}
