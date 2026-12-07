@@ -1,0 +1,18 @@
+{
+ "clicked": {
+  "today": true,
+  "next": true,
+  "nextAgain": true,
+  "week": true,
+  "month": true,
+  "specific": true
+ },
+ "errors": [],
+ "days": 24,
+ "posthoc": 10,
+ "firstAllImmutable": true,
+ "tomorrowFirstExists": true,
+ "specificExists": true,
+ "tomorrowStable": true,
+ "msg": "📅 1일 예측 저장 — 최초 원본 0일 · 이미 예측 있음(사후 보관) 1일. 최초 예측은 덮어쓰지 않습니다."
+}

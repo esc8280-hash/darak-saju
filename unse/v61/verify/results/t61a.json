@@ -1,0 +1,88 @@
+{
+ "n": 119,
+ "purposesOk": 119,
+ "primaryConsistent": 119,
+ "statuses": {
+  "determined": 92,
+  "multi": 27
+ },
+ "methods": {
+  "eokbu": 105,
+  "sunse": 14
+ },
+ "conflictsRecorded": 109,
+ "top2Present": 119,
+ "samples": [
+  {
+   "pillars": "庚申 庚辰 戊辰 戊午",
+   "primary": "metal",
+   "second": "water",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):water",
+    "병약용(病藥用):wood",
+    "순세용(順勢用):earth"
+   ]
+  },
+  {
+   "pillars": "癸酉 甲子 癸亥 辛酉",
+   "primary": "fire",
+   "second": "wood",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):earth",
+    "병약용(病藥用):earth",
+    "순세용(順勢用):water"
+   ]
+  },
+  {
+   "pillars": "甲子 戊辰 庚申 壬午",
+   "primary": "water",
+   "second": "wood",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):fire",
+    "병약용(病藥用):wood",
+    "통관용(通關用):metal"
+   ]
+  },
+  {
+   "pillars": "辛卯 丁酉 戊子 戊午",
+   "primary": "fire",
+   "second": "earth",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):water"
+   ]
+  },
+  {
+   "pillars": "庚寅 辛巳 丙寅 辛卯",
+   "primary": "metal",
+   "second": "water",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):water",
+    "조후용(調候用):water",
+    "병약용(病藥用):water"
+   ]
+  },
+  {
+   "pillars": "戊午 乙卯 癸卯 癸亥",
+   "primary": "water",
+   "second": "metal",
+   "method": "eokbu",
+   "status": "determined",
+   "conflicts": [
+    "격국용(格局用):fire",
+    "병약용(病藥用):metal",
+    "순세용(順勢用):wood"
+   ]
+  }
+ ],
+ "note": "여섯 목적 구조가 모두 있고, 채택 용신은 결의(primary)와 같아야 한다. 갈린 목적은 conflicts에 남는다."
+}

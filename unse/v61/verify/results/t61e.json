@@ -1,0 +1,13 @@
+{
+ "domains": 8,
+ "domainsWithBothFaces": 8,
+ "jobs": 3,
+ "windows": 2,
+ "volatilityYears": 10,
+ "rendered": true,
+ "sample": [
+  "독립성:64",
+  "주도성:54",
+  "분석 성향:48"
+ ]
+}

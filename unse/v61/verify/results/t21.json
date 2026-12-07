@@ -1,0 +1,607 @@
+{
+ "n": 47,
+ "summary": {
+  "strength": {
+   "tested": 44,
+   "match": 25,
+   "miss": 19,
+   "rate": 56.8
+  },
+  "yongsin": {
+   "tested": 9,
+   "match": 4,
+   "miss": 5,
+   "rate": 44.4
+  },
+  "special": {
+   "tested": 5,
+   "match": 5,
+   "miss": 0,
+   "rate": 100
+  },
+  "jihaphwa": {
+   "tested": 3,
+   "match": 3,
+   "miss": 0,
+   "rate": 100
+  }
+ },
+ "detail": {
+  "strength": {
+   "tested": 44,
+   "match": 25,
+   "miss": 19,
+   "misses": [
+    {
+     "key": "甲寅壬申癸巳癸亥",
+     "want": "신약",
+     "got": "신강"
+    },
+    {
+     "key": "丁亥癸丑甲子辛未",
+     "want": "중화",
+     "got": "신강"
+    },
+    {
+     "key": "辛巳甲午癸卯癸亥",
+     "want": "중화",
+     "got": "신약"
+    },
+    {
+     "key": "壬戌戊申庚寅丙戌",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "甲子丙寅戊寅己未",
+     "want": "신약",
+     "got": "신강"
+    },
+    {
+     "key": "戊子戊午癸酉戊午",
+     "want": "신약",
+     "got": "중화"
+    },
+    {
+     "key": "辛丑辛卯丙子癸巳",
+     "want": "중화",
+     "got": "신강"
+    },
+    {
+     "key": "甲午丙寅乙卯己卯",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "戊午甲寅乙卯己卯",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "癸卯丙辰甲寅乙亥",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "己丑丙寅甲子戊辰",
+     "want": "중화",
+     "got": "신강"
+    },
+    {
+     "key": "丙戌甲午丙午己丑",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "癸未癸亥壬子戊申",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "丙寅甲午丙午己丑",
+     "want": "극신강",
+     "got": "신강"
+    },
+    {
+     "key": "壬子辛亥甲寅甲子",
+     "want": "신강",
+     "got": "극신강"
+    },
+    {
+     "key": "戊戌丁巳甲寅己巳",
+     "want": "극신약",
+     "got": "신약"
+    },
+    {
+     "key": "癸未庚申甲申乙亥",
+     "want": "신약",
+     "got": "신강"
+    },
+    {
+     "key": "癸未乙卯丙午丁酉",
+     "want": "신강",
+     "got": "극신강"
+    },
+    {
+     "key": "癸巳甲子壬子庚戌",
+     "want": "극신강",
+     "got": "신강"
+    }
+   ],
+   "rate": 56.8
+  },
+  "yongsin": {
+   "tested": 9,
+   "match": 4,
+   "miss": 5,
+   "misses": [
+    {
+     "key": "壬午己酉甲申甲子",
+     "want": "water",
+     "got": "wood"
+    },
+    {
+     "key": "甲辰丁卯甲子戊辰",
+     "want": "fire",
+     "got": "earth"
+    },
+    {
+     "key": "甲子丙寅戊寅己未",
+     "want": "fire",
+     "got": "water"
+    },
+    {
+     "key": "戊子庚申壬寅辛丑",
+     "want": "wood",
+     "got": "fire"
+    },
+    {
+     "key": "癸卯乙卯甲寅辛未",
+     "want": "water",
+     "got": "wood"
+    }
+   ],
+   "rate": 44.4
+  },
+  "special": {
+   "tested": 5,
+   "match": 5,
+   "miss": 0,
+   "misses": [],
+   "rate": 100
+  },
+  "jihaphwa": {
+   "tested": 3,
+   "match": 3,
+   "miss": 0,
+   "misses": [],
+   "rate": 100
+  }
+ },
+ "rows": [
+  {
+   "key": "甲寅壬申癸巳癸亥",
+   "pillars": "甲寅 壬申 癸巳 癸亥",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "壬午己酉甲申甲子",
+   "pillars": "壬午 己酉 甲申 甲子",
+   "app": {
+    "strength": "신약",
+    "yong": "wood",
+    "special": "종살격(從殺格)"
+   }
+  },
+  {
+   "key": "甲寅乙亥乙卯癸未",
+   "pillars": "甲寅 乙亥 乙卯 癸未",
+   "app": {
+    "strength": "극신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "丁丑癸卯乙卯己卯",
+   "pillars": "丁丑 癸卯 乙卯 己卯",
+   "app": {
+    "strength": "극신강",
+    "yong": "earth",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "丁亥癸丑甲子辛未",
+   "pillars": "丁亥 癸丑 甲子 辛未",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "甲辰丁卯甲子戊辰",
+   "pillars": "甲辰 丁卯 甲子 戊辰",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": "양기성상격(兩氣成象格·수(水)목(木))"
+   }
+  },
+  {
+   "key": "辛巳甲午癸卯癸亥",
+   "pillars": "辛巳 甲午 癸卯 癸亥",
+   "app": {
+    "strength": "신약",
+    "yong": "water",
+    "special": ""
+   }
+  },
+  {
+   "key": "壬戌戊申庚寅丙戌",
+   "pillars": "壬戌 戊申 庚寅 丙戌",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "癸巳壬戌壬午壬寅",
+   "pillars": "癸巳 壬戌 壬午 壬寅",
+   "app": {
+    "strength": "신약",
+    "yong": "water",
+    "special": ""
+   }
+  },
+  {
+   "key": "甲子丙寅戊寅己未",
+   "pillars": "甲子 丙寅 戊寅 己未",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": ""
+   }
+  },
+  {
+   "key": "戊戌己未丙辰戊戌",
+   "pillars": "戊戌 己未 丙辰 戊戌",
+   "app": {
+    "strength": "신약",
+    "yong": "fire",
+    "special": "종아격(從兒格)"
+   }
+  },
+  {
+   "key": "戊午乙丑戊戌丙辰",
+   "pillars": "戊午 乙丑 戊戌 丙辰",
+   "app": {
+    "strength": "신강",
+    "yong": "wood",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "丁丑壬子辛巳丙申",
+   "pillars": "丁丑 壬子 辛巳 丙申",
+   "app": {
+    "strength": "중화",
+    "yong": "water",
+    "special": "종아격(從兒格)"
+   }
+  },
+  {
+   "key": "戊子戊午癸酉戊午",
+   "pillars": "戊子 戊午 癸酉 戊午",
+   "app": {
+    "strength": "중화",
+    "yong": "earth",
+    "special": "종관격(從官格)"
+   }
+  },
+  {
+   "key": "丁巳戊申癸丑乙卯",
+   "pillars": "丁巳 戊申 癸丑 乙卯",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "己巳癸酉壬辰甲辰",
+   "pillars": "己巳 癸酉 壬辰 甲辰",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "庚辰戊寅乙酉壬午",
+   "pillars": "庚辰 戊寅 乙酉 壬午",
+   "app": {
+    "strength": "신약",
+    "yong": "water",
+    "special": ""
+   }
+  },
+  {
+   "key": "辛丑辛卯丙子癸巳",
+   "pillars": "辛丑 辛卯 丙子 癸巳",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": "종관격(從官格)"
+   }
+  },
+  {
+   "key": "己酉辛未戊辰壬戌",
+   "pillars": "己酉 辛未 戊辰 壬戌",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "戊寅甲寅丁未辛丑",
+   "pillars": "戊寅 甲寅 丁未 辛丑",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": ""
+   }
+  },
+  {
+   "key": "甲午丙寅乙卯己卯",
+   "pillars": "甲午 丙寅 乙卯 己卯",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "庚寅戊子甲寅丙寅",
+   "pillars": "庚寅 戊子 甲寅 丙寅",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "己亥戊辰甲寅辛未",
+   "pillars": "己亥 戊辰 甲寅 辛未",
+   "app": {
+    "strength": "중화",
+    "yong": "earth",
+    "special": "종재격(從財格)"
+   }
+  },
+  {
+   "key": "癸亥甲子戊戌癸丑",
+   "pillars": "癸亥 甲子 戊戌 癸丑",
+   "app": {
+    "strength": "신약",
+    "yong": "fire",
+    "special": "종재격(從財格)"
+   }
+  },
+  {
+   "key": "戊子庚申壬寅辛丑",
+   "pillars": "戊子 庚申 壬寅 辛丑",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "癸卯乙卯甲寅辛未",
+   "pillars": "癸卯 乙卯 甲寅 辛未",
+   "app": {
+    "strength": "극신강",
+    "yong": "wood",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "戊午甲寅乙卯己卯",
+   "pillars": "戊午 甲寅 乙卯 己卯",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "癸卯丙辰甲寅乙亥",
+   "pillars": "癸卯 丙辰 甲寅 乙亥",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "癸亥乙卯甲寅乙亥",
+   "pillars": "癸亥 乙卯 甲寅 乙亥",
+   "app": {
+    "strength": "극신강",
+    "yong": "wood",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "己丑丙寅甲子戊辰",
+   "pillars": "己丑 丙寅 甲子 戊辰",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": ""
+   }
+  },
+  {
+   "key": "丙戌甲午丙午己丑",
+   "pillars": "丙戌 甲午 丙午 己丑",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "癸未癸亥壬子戊申",
+   "pillars": "癸未 癸亥 壬子 戊申",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "丙戌甲午甲申丙寅",
+   "pillars": "丙戌 甲午 甲申 丙寅",
+   "app": {
+    "strength": "신약",
+    "yong": "wood",
+    "special": "종아격(從兒格)"
+   }
+  },
+  {
+   "key": "丙寅甲午丙午己丑",
+   "pillars": "丙寅 甲午 丙午 己丑",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "己亥丙寅甲寅壬申",
+   "pillars": "己亥 丙寅 甲寅 壬申",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "壬子辛亥甲寅甲子",
+   "pillars": "壬子 辛亥 甲寅 甲子",
+   "app": {
+    "strength": "극신강",
+    "yong": "fire",
+    "special": "곡직격(曲直格)"
+   }
+  },
+  {
+   "key": "壬寅辛亥甲寅己巳",
+   "pillars": "壬寅 辛亥 甲寅 己巳",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "戊戌丁巳甲寅己巳",
+   "pillars": "戊戌 丁巳 甲寅 己巳",
+   "app": {
+    "strength": "신약",
+    "yong": "earth",
+    "special": "종아격(從兒格)"
+   }
+  },
+  {
+   "key": "癸未庚申甲申乙亥",
+   "pillars": "癸未 庚申 甲申 乙亥",
+   "app": {
+    "strength": "신강",
+    "yong": "metal",
+    "special": "종살격(從殺格)"
+   }
+  },
+  {
+   "key": "癸未乙卯丙午丁酉",
+   "pillars": "癸未 乙卯 丙午 丁酉",
+   "app": {
+    "strength": "극신강",
+    "yong": "water",
+    "special": "양기성상격(兩氣成象格·목(木)화(火))"
+   }
+  },
+  {
+   "key": "庚戌壬午丙子壬辰",
+   "pillars": "庚戌 壬午 丙子 壬辰",
+   "app": {
+    "strength": "신약",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "己巳戊辰甲子辛未",
+   "pillars": "己巳 戊辰 甲子 辛未",
+   "app": {
+    "strength": "중화",
+    "yong": "earth",
+    "special": "종재격(從財格)"
+   }
+  },
+  {
+   "key": "乙酉丙戌癸酉丁巳",
+   "pillars": "乙酉 丙戌 癸酉 丁巳",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": ""
+   }
+  },
+  {
+   "key": "甲申戊辰戊子戊午",
+   "pillars": "甲申 戊辰 戊子 戊午",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "癸巳甲子壬子庚戌",
+   "pillars": "癸巳 甲子 壬子 庚戌",
+   "app": {
+    "strength": "신강",
+    "yong": "fire",
+    "special": "종왕격(從旺格)"
+   }
+  },
+  {
+   "key": "戊子乙卯丙寅丁酉",
+   "pillars": "戊子 乙卯 丙寅 丁酉",
+   "app": {
+    "strength": "신강",
+    "yong": "water",
+    "special": "종강격(從强格)"
+   }
+  },
+  {
+   "key": "己酉乙亥丙寅戊子",
+   "pillars": "己酉 乙亥 丙寅 戊子",
+   "app": {
+    "strength": "신강",
+    "yong": "earth",
+    "special": ""
+   }
+  }
+ ],
+ "pageErrors": []
+}

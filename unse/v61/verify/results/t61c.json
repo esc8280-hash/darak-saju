@@ -1,0 +1,12 @@
+{
+ "days": 480,
+ "capped": 3,
+ "maxApplied": 22,
+ "maxRaw": 33,
+ "overCap": 0,
+ "statusVs60": 0,
+ "yongChanged": 0,
+ "cap": 22,
+ "damp": 0.6,
+ "note": "용신 항 기여는 상한(22점)을 넘지 않아야 한다. 초과분은 잘라내고 근거에 남긴다."
+}

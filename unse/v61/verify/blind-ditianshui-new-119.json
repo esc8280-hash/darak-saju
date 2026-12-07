@@ -1,0 +1,3820 @@
+[
+ {
+  "no": 1,
+  "section": "四、知命",
+  "key": "庚申庚辰戊辰戊午",
+  "pillars": [
+   "庚申",
+   "庚辰",
+   "戊辰",
+   "戊午"
+  ],
+  "daewoon": [
+   "辛巳",
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日主過泄·純粹中和, 用神必在午火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 2,
+  "section": "四、知命",
+  "key": "癸酉甲子癸亥辛酉",
+  "pillars": [
+   "癸酉",
+   "甲子",
+   "癸亥",
+   "辛酉"
+  ],
+  "daewoon": [
+   "癸亥",
+   "壬戌",
+   "辛酉",
+   "庚申",
+   "己未",
+   "戊午",
+   "丁巳",
+   "丙辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "水旺逢金 其勢沖奔 順其流爲美",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 3,
+  "section": "六、配合",
+  "key": "甲子戊辰庚申壬午",
+  "pillars": [
+   "甲子",
+   "戊辰",
+   "庚申",
+   "壬午"
+  ],
+  "daewoon": [
+   "己巳",
+   "庚午",
+   "辛未",
+   "壬申",
+   "癸酉",
+   "甲戌",
+   "乙亥",
+   "丙子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "官星不足爲用, 縱用甲木亦是假神",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 4,
+  "section": "八、地支",
+  "key": "辛卯丁酉戊子戊午",
+  "pillars": [
+   "辛卯",
+   "丁酉",
+   "戊子",
+   "戊午"
+  ],
+  "daewoon": [
+   "丙申",
+   "乙未",
+   "甲午",
+   "癸巳",
+   "壬辰",
+   "辛卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "傷官用印, 天干火土虛脫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 5,
+  "section": "八、地支",
+  "key": "庚寅辛巳丙寅辛卯",
+  "pillars": [
+   "庚寅",
+   "辛巳",
+   "丙寅",
+   "辛卯"
+  ],
+  "daewoon": [
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "巳月建祿 兩寅一卯, 財之氣克泄已盡",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 6,
+  "section": "九、干支总论",
+  "key": "戊午乙卯癸卯癸亥",
+  "pillars": [
+   "戊午",
+   "乙卯",
+   "癸卯",
+   "癸亥"
+  ],
+  "daewoon": [
+   "丙辰",
+   "丁巳",
+   "戊午",
+   "己未",
+   "庚申",
+   "辛酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "春水多木 過於泄氣 五行無金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 7,
+  "section": "九、干支总论",
+  "key": "己亥丁卯庚申庚辰",
+  "pillars": [
+   "己亥",
+   "丁卯",
+   "庚申",
+   "庚辰"
+  ],
+  "daewoon": [
+   "丙寅",
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌",
+   "辛酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "支坐祿旺 足以用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 8,
+  "section": "九、干支总论",
+  "key": "戊子戊午戊戌戊午",
+  "pillars": [
+   "戊子",
+   "戊午",
+   "戊戌",
+   "戊午"
+  ],
+  "daewoon": [
+   "己未",
+   "庚申",
+   "辛酉",
+   "壬戌",
+   "癸亥",
+   "甲子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "滿局火土 子衰午旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 9,
+  "section": "九、干支总论",
+  "key": "庚寅庚辰甲寅丁卯",
+  "pillars": [
+   "庚寅",
+   "庚辰",
+   "甲寅",
+   "丁卯"
+  ],
+  "daewoon": [
+   "辛巳",
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "用殺明矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 10,
+  "section": "九、干支总论",
+  "key": "癸巳丙辰丙午庚寅",
+  "pillars": [
+   "癸巳",
+   "丙辰",
+   "丙午",
+   "庚寅"
+  ],
+  "daewoon": [
+   "乙卯",
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥",
+   "庚戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "庚金可用 癸水卽庚金之喜神",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 11,
+  "section": "九、干支总论",
+  "key": "己亥丙子乙丑壬午",
+  "pillars": [
+   "己亥",
+   "丙子",
+   "乙丑",
+   "壬午"
+  ],
+  "daewoon": [
+   "乙亥",
+   "甲戌",
+   "癸酉",
+   "壬申",
+   "辛未",
+   "庚午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   }
+  },
+  "basis": "丙火一無生扶 乙木何能發生",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 12,
+  "section": "九、干支总论",
+  "key": "己丑丙子丁亥庚子",
+  "pillars": [
+   "己丑",
+   "丙子",
+   "丁亥",
+   "庚子"
+  ],
+  "daewoon": [
+   "乙亥",
+   "甲戌",
+   "癸酉",
+   "壬申",
+   "辛未",
+   "庚午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "special": {
+    "label": "종관격"
+   }
+  },
+  "basis": "地支官星乘旺 天地合而從官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 13,
+  "section": "九、干支总论",
+  "key": "己巳癸酉丙寅庚寅",
+  "pillars": [
+   "己巳",
+   "癸酉",
+   "丙寅",
+   "庚寅"
+  ],
+  "daewoon": [
+   "壬申",
+   "辛未",
+   "庚午",
+   "己巳",
+   "戊辰",
+   "丁卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日主兩坐長生 足以用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 14,
+  "section": "九、干支总论",
+  "key": "甲寅庚午乙卯丙子",
+  "pillars": [
+   "甲寅",
+   "庚午",
+   "乙卯",
+   "丙子"
+  ],
+  "daewoon": [
+   "辛未",
+   "壬申",
+   "癸酉",
+   "甲戌",
+   "乙亥",
+   "丙子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "專祿日主 用庚則火旺無土",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 15,
+  "section": "十、形象",
+  "key": "戊戌癸亥戊戌癸亥",
+  "pillars": [
+   "戊戌",
+   "癸亥",
+   "戊戌",
+   "癸亥"
+  ],
+  "daewoon": [
+   "甲子",
+   "乙丑",
+   "丙寅",
+   "丁卯",
+   "戊辰",
+   "己巳"
+  ],
+  "labels": {
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "通根燥土 財命有一",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 16,
+  "section": "十、形象",
+  "key": "己未丁丑戊子己未",
+  "pillars": [
+   "己未",
+   "丁丑",
+   "戊子",
+   "己未"
+  ],
+  "daewoon": [
+   "丙子",
+   "乙亥",
+   "甲戌",
+   "癸酉",
+   "壬申",
+   "辛未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "子丑化土 已成稼穡",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 17,
+  "section": "十、形象",
+  "key": "庚申辛巳丙辰乙未",
+  "pillars": [
+   "庚申",
+   "辛巳",
+   "丙辰",
+   "乙未"
+  ],
+  "daewoon": [
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "財多身弱 獨印受傷",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 18,
+  "section": "十一、方局",
+  "key": "丙辰庚寅乙卯丁亥",
+  "pillars": [
+   "丙辰",
+   "庚寅",
+   "乙卯",
+   "丁亥"
+  ],
+  "daewoon": [
+   "辛卯",
+   "壬辰",
+   "癸巳",
+   "甲午",
+   "乙未",
+   "丙申",
+   "丁酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "支類東方 最喜丙火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 19,
+  "section": "十一、方局",
+  "key": "甲寅丁卯乙亥癸未",
+  "pillars": [
+   "甲寅",
+   "丁卯",
+   "乙亥",
+   "癸未"
+  ],
+  "daewoon": [
+   "戊辰",
+   "己巳",
+   "庚午",
+   "辛未",
+   "壬申",
+   "癸酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "丁火獨透 發泄菁英",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 20,
+  "section": "十一、方局",
+  "key": "庚寅己卯乙亥癸未",
+  "pillars": [
+   "庚寅",
+   "己卯",
+   "乙亥",
+   "癸未"
+  ],
+  "daewoon": [
+   "庚辰",
+   "辛巳",
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "earth"
+   }
+  },
+  "basis": "用財則財會劫局 用官則官臨絶地",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 21,
+  "section": "十二、八格",
+  "key": "庚辰癸未乙未癸未",
+  "pillars": [
+   "庚辰",
+   "癸未",
+   "乙未",
+   "癸未"
+  ],
+  "daewoon": [
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子",
+   "己丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "財旺生官 中和純粹",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 22,
+  "section": "十二、八格",
+  "key": "辛卯丙申癸卯甲寅",
+  "pillars": [
+   "辛卯",
+   "丙申",
+   "癸卯",
+   "甲寅"
+  ],
+  "daewoon": [
+   "乙未",
+   "甲午",
+   "癸巳",
+   "壬辰",
+   "辛卯",
+   "庚寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "以申金爲用 以丙火爲病",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 23,
+  "section": "十二、八格",
+  "key": "己巳庚午丙午甲午",
+  "pillars": [
+   "己巳",
+   "庚午",
+   "丙午",
+   "甲午"
+  ],
+  "daewoon": [
+   "己巳",
+   "戊辰",
+   "丁卯",
+   "丙寅",
+   "乙丑",
+   "甲子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "火土傷官生財 火太旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 24,
+  "section": "十七、衰旺",
+  "key": "癸卯乙卯甲寅乙亥",
+  "pillars": [
+   "癸卯",
+   "乙卯",
+   "甲寅",
+   "乙亥"
+  ],
+  "daewoon": [
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥",
+   "庚戌",
+   "己酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "四支皆木 六木兩水 木旺極",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 25,
+  "section": "十七、衰旺",
+  "key": "乙丑甲申甲申辛未",
+  "pillars": [
+   "乙丑",
+   "甲申",
+   "甲申",
+   "辛未"
+  ],
+  "daewoon": [
+   "癸未",
+   "壬午",
+   "辛巳",
+   "庚辰",
+   "己卯",
+   "戊寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "木無盤根之處 木太衰",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 26,
+  "section": "十七、衰旺",
+  "key": "乙丑壬午丙戌甲午",
+  "pillars": [
+   "乙丑",
+   "壬午",
+   "丙戌",
+   "甲午"
+  ],
+  "daewoon": [
+   "辛巳",
+   "庚辰",
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "月時兩刃 火太旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 27,
+  "section": "十七、衰旺",
+  "key": "癸酉甲子戊子戊午",
+  "pillars": [
+   "癸酉",
+   "甲子",
+   "戊子",
+   "戊午"
+  ],
+  "daewoon": [
+   "癸亥",
+   "壬戌",
+   "辛酉",
+   "庚申",
+   "己未",
+   "戊午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "土衰極 似水",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 28,
+  "section": "十七、衰旺",
+  "key": "丙辰乙未壬午癸卯",
+  "pillars": [
+   "丙辰",
+   "乙未",
+   "壬午",
+   "癸卯"
+  ],
+  "daewoon": [
+   "丙申",
+   "丁酉",
+   "戊戌",
+   "己亥",
+   "庚子",
+   "辛丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "水太衰 似金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 29,
+  "section": "十八、中和",
+  "key": "己酉丙子癸未戊午",
+  "pillars": [
+   "己酉",
+   "丙子",
+   "癸未",
+   "戊午"
+  ],
+  "daewoon": [
+   "乙亥",
+   "甲戌",
+   "癸酉",
+   "壬申",
+   "辛未",
+   "庚午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "似乎是旺相 財殺太重 旺中變弱",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 30,
+  "section": "二十、通关",
+  "key": "己巳丁卯辛卯乙未",
+  "pillars": [
+   "己巳",
+   "丁卯",
+   "辛卯",
+   "乙未"
+  ],
+  "daewoon": [
+   "丙寅",
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌",
+   "辛酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "春金虛弱 卯未會木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 31,
+  "section": "二十一、官杀",
+  "key": "戊辰戊午壬辰甲辰",
+  "pillars": [
+   "戊辰",
+   "戊午",
+   "壬辰",
+   "甲辰"
+  ],
+  "daewoon": [
+   "己未",
+   "庚申",
+   "辛酉",
+   "壬戌",
+   "癸亥",
+   "甲子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "四柱皆殺 通根身庫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 32,
+  "section": "二十一、官杀",
+  "key": "庚申庚辰甲戌丙寅",
+  "pillars": [
+   "庚申",
+   "庚辰",
+   "甲戌",
+   "丙寅"
+  ],
+  "daewoon": [
+   "辛巳",
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "庚金並透 通根斫伐 最喜寅時祿旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 33,
+  "section": "二十一、官杀",
+  "key": "壬子壬子丙戌戊戌",
+  "pillars": [
+   "壬子",
+   "壬子",
+   "丙戌",
+   "戊戌"
+  ],
+  "daewoon": [
+   "癸丑",
+   "甲寅",
+   "乙卯",
+   "丙辰",
+   "丁巳",
+   "戊午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "殺勢猖狂 扶身抑殺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 34,
+  "section": "二十一、官杀",
+  "key": "壬申丁未丁未癸卯",
+  "pillars": [
+   "壬申",
+   "丁未",
+   "丁未",
+   "癸卯"
+  ],
+  "daewoon": [
+   "戊申",
+   "己酉",
+   "庚戌",
+   "辛亥",
+   "壬子",
+   "癸丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "불성"
+   }
+  },
+  "basis": "壬水坐申 合而不化 申金爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 35,
+  "section": "二十一、官杀",
+  "key": "丙辰辛卯乙亥庚辰",
+  "pillars": [
+   "丙辰",
+   "辛卯",
+   "乙亥",
+   "庚辰"
+  ],
+  "daewoon": [
+   "壬辰",
+   "癸巳",
+   "甲午",
+   "乙未",
+   "丙申",
+   "丁酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "月令建祿 足以用財",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 36,
+  "section": "二十一、官杀",
+  "key": "甲子乙亥己巳丁卯",
+  "pillars": [
+   "甲子",
+   "乙亥",
+   "己巳",
+   "丁卯"
+  ],
+  "daewoon": [
+   "丙子",
+   "丁丑",
+   "戊寅",
+   "己卯",
+   "庚辰",
+   "辛巳"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "官遇長生 殺逢祿旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 37,
+  "section": "二十一、官杀",
+  "key": "辛卯戊戌丙辰己亥",
+  "pillars": [
+   "辛卯",
+   "戊戌",
+   "丙辰",
+   "己亥"
+  ],
+  "daewoon": [
+   "丁酉",
+   "丙申",
+   "乙未",
+   "甲午",
+   "癸巳",
+   "壬辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "秋木不足疏土 賴亥中甲木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 38,
+  "section": "二十一、官杀",
+  "key": "辛卯戊戌丙辰壬辰",
+  "pillars": [
+   "辛卯",
+   "戊戌",
+   "丙辰",
+   "壬辰"
+  ],
+  "daewoon": [
+   "丁酉",
+   "丙申",
+   "乙未",
+   "甲午",
+   "癸巳",
+   "壬辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "一殺逢四制",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 39,
+  "section": "二十一、官杀",
+  "key": "壬辰丙午丙午壬辰",
+  "pillars": [
+   "壬辰",
+   "丙午",
+   "丙午",
+   "壬辰"
+  ],
+  "daewoon": [
+   "丁未",
+   "戊申",
+   "乙酉",
+   "庚戌",
+   "辛亥",
+   "壬子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "夏火當權 通根身庫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 40,
+  "section": "二十二、伤官",
+  "key": "丙辰癸巳乙丑丙子",
+  "pillars": [
+   "丙辰",
+   "癸巳",
+   "乙丑",
+   "丙子"
+  ],
+  "daewoon": [
+   "甲午",
+   "乙未",
+   "丙申",
+   "丁酉",
+   "戊戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "water"
+   }
+  },
+  "basis": "木火傷官 印綬通祿支 格局未嘗不美",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 41,
+  "section": "二十二、伤官",
+  "key": "癸亥辛酉戊申己未",
+  "pillars": [
+   "癸亥",
+   "辛酉",
+   "戊申",
+   "己未"
+  ],
+  "daewoon": [
+   "庚申",
+   "己未",
+   "戊午",
+   "丁巳",
+   "丙辰",
+   "乙卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "土金傷官 財星太重 未時劫財通根爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 42,
+  "section": "二十二、伤官",
+  "key": "癸亥甲寅癸亥甲寅",
+  "pillars": [
+   "癸亥",
+   "甲寅",
+   "癸亥",
+   "甲寅"
+  ],
+  "daewoon": [
+   "癸丑",
+   "壬子",
+   "辛亥",
+   "庚戌",
+   "己酉",
+   "戊申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "水木傷官 傷官太重 寅亥化木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 43,
+  "section": "二十二、伤官",
+  "key": "己卯庚午甲寅丁卯",
+  "pillars": [
+   "己卯",
+   "庚午",
+   "甲寅",
+   "丁卯"
+  ],
+  "daewoon": [
+   "己巳",
+   "戊辰",
+   "丁卯",
+   "丙寅",
+   "乙丑",
+   "甲子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日元強 必以丁火爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 44,
+  "section": "二十二、伤官",
+  "key": "壬戌己酉戊戌乙卯",
+  "pillars": [
+   "壬戌",
+   "己酉",
+   "戊戌",
+   "乙卯"
+  ],
+  "daewoon": [
+   "庚戌",
+   "辛亥",
+   "壬子",
+   "癸丑",
+   "甲寅",
+   "乙卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "土金傷官 足以用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 45,
+  "section": "二十二、伤官",
+  "key": "戊申戊午丁巳乙巳",
+  "pillars": [
+   "戊申",
+   "戊午",
+   "丁巳",
+   "乙巳"
+  ],
+  "daewoon": [
+   "己未",
+   "庚申",
+   "辛酉",
+   "壬戌",
+   "癸亥",
+   "甲子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日主旺極 財星得用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 46,
+  "section": "二十二、伤官",
+  "key": "乙酉辛巳戊午丙辰",
+  "pillars": [
+   "乙酉",
+   "辛巳",
+   "戊午",
+   "丙辰"
+  ],
+  "daewoon": [
+   "庚辰",
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "乙木無根 以辛金爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 47,
+  "section": "二十二、伤官",
+  "key": "丁丑丙午己酉辛未",
+  "pillars": [
+   "丁丑",
+   "丙午",
+   "己酉",
+   "辛未"
+  ],
+  "daewoon": [
+   "乙巳",
+   "甲辰",
+   "癸卯",
+   "壬寅",
+   "辛丑",
+   "庚子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "土榮夏令 最喜金透通根",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 48,
+  "section": "二十四、浊气",
+  "key": "乙亥庚辰戊戌丁巳",
+  "pillars": [
+   "乙亥",
+   "庚辰",
+   "戊戌",
+   "丁巳"
+  ],
+  "daewoon": [
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥",
+   "甲戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "無奈何而用財 乙亥運補起財官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 49,
+  "section": "二十八、顺逆",
+  "key": "庚辰庚辰庚申庚辰",
+  "pillars": [
+   "庚辰",
+   "庚辰",
+   "庚申",
+   "庚辰"
+  ],
+  "daewoon": [
+   "辛巳",
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "天干皆庚 印星當令 剛之極矣 權在一人",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 50,
+  "section": "二十九、寒暖",
+  "key": "癸未丁巳丙午癸巳",
+  "pillars": [
+   "癸未",
+   "丁巳",
+   "丙午",
+   "癸巳"
+  ],
+  "daewoon": [
+   "丙辰",
+   "乙卯",
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "支類南方 暖之至矣 反以無寒爲美",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 51,
+  "section": "三十、燥湿",
+  "key": "癸未丁巳甲午庚午",
+  "pillars": [
+   "癸未",
+   "丁巳",
+   "甲午",
+   "庚午"
+  ],
+  "daewoon": [
+   "丙辰",
+   "乙卯",
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "支全巳午未 燥烈極矣 只可順火之氣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 52,
+  "section": "三十二、众寡",
+  "key": "戊辰乙丑戊戌辛酉",
+  "pillars": [
+   "戊辰",
+   "乙丑",
+   "戊戌",
+   "辛酉"
+  ],
+  "daewoon": [
+   "丙寅",
+   "丁卯",
+   "戊辰",
+   "己巳",
+   "庚午",
+   "辛未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "重重厚土 傷官又旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 53,
+  "section": "三十三、震兑",
+  "key": "庚辰壬午甲辰丁卯",
+  "pillars": [
+   "庚辰",
+   "壬午",
+   "甲辰",
+   "丁卯"
+  ],
+  "daewoon": [
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "用水以潤之 五行俱足",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 54,
+  "section": "三十三、震兑",
+  "key": "辛酉庚子甲子丙寅",
+  "pillars": [
+   "辛酉",
+   "庚子",
+   "甲子",
+   "丙寅"
+  ],
+  "daewoon": [
+   "己亥",
+   "戊戌",
+   "丁酉",
+   "丙申",
+   "乙未",
+   "甲午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "木衰金寒 用火以暖之",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 55,
+  "section": "三十四、坎离",
+  "key": "壬午壬寅壬戌庚戌",
+  "pillars": [
+   "壬午",
+   "壬寅",
+   "壬戌",
+   "庚戌"
+  ],
+  "daewoon": [
+   "癸卯",
+   "甲辰",
+   "乙巳",
+   "丙午",
+   "丁未",
+   "戊申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "支全火局 比肩無根 用庚金以降之",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 56,
+  "section": "二、子女",
+  "key": "乙未辛巳戊戌丁巳",
+  "pillars": [
+   "乙未",
+   "辛巳",
+   "戊戌",
+   "丁巳"
+  ],
+  "daewoon": [
+   "庚辰",
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "火土本旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 57,
+  "section": "三、父母",
+  "key": "丁巳辛亥戊子戊午",
+  "pillars": [
+   "丁巳",
+   "辛亥",
+   "戊子",
+   "戊午"
+  ],
+  "daewoon": [
+   "庚戌",
+   "己酉",
+   "戊申",
+   "丁未",
+   "丙午",
+   "乙巳"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "似乎是旺相 亥子當權 火土虛脫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 58,
+  "section": "三、父母",
+  "key": "乙亥辛巳丙辰癸巳",
+  "pillars": [
+   "乙亥",
+   "辛巳",
+   "丙辰",
+   "癸巳"
+  ],
+  "daewoon": [
+   "庚辰",
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "必作弱推 用以巳火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 59,
+  "section": "五、何知章",
+  "key": "癸酉丁巳丙午壬辰",
+  "pillars": [
+   "癸酉",
+   "丁巳",
+   "丙午",
+   "壬辰"
+  ],
+  "daewoon": [
+   "丙辰",
+   "乙卯",
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "身旺者必要官殺混雜而發",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 60,
+  "section": "五、何知章",
+  "key": "乙巳辛巳庚辰甲申",
+  "pillars": [
+   "乙巳",
+   "辛巳",
+   "庚辰",
+   "甲申"
+  ],
+  "daewoon": [
+   "庚辰",
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "身強殺淺 以殺化權",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 61,
+  "section": "五、何知章",
+  "key": "辛丑丙申癸巳庚申",
+  "pillars": [
+   "辛丑",
+   "丙申",
+   "癸巳",
+   "庚申"
+  ],
+  "daewoon": [
+   "乙未",
+   "甲午",
+   "癸巳",
+   "壬辰",
+   "辛卯",
+   "庚寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "丙辛合而化水 以財爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 62,
+  "section": "五、何知章",
+  "key": "庚辰乙酉丁丑乙巳",
+  "pillars": [
+   "庚辰",
+   "乙酉",
+   "丁丑",
+   "乙巳"
+  ],
+  "daewoon": [
+   "丙戌",
+   "丁亥",
+   "戊子",
+   "己丑",
+   "庚寅",
+   "辛卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "乙木從庚而化 四柱皆財",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 63,
+  "section": "五、何知章",
+  "key": "丙辰庚寅丙午壬辰",
+  "pillars": [
+   "丙辰",
+   "庚寅",
+   "丙午",
+   "壬辰"
+  ],
+  "daewoon": [
+   "辛卯",
+   "壬辰",
+   "癸巳",
+   "甲午",
+   "乙未",
+   "丙申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "財絶無根 官又無氣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 64,
+  "section": "五、何知章",
+  "key": "丁卯甲辰辛亥癸巳",
+  "pillars": [
+   "丁卯",
+   "甲辰",
+   "辛亥",
+   "癸巳"
+  ],
+  "daewoon": [
+   "癸卯",
+   "壬寅",
+   "辛丑",
+   "庚子",
+   "己亥",
+   "戊戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "理宜印化殺 日主不能勝任",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 65,
+  "section": "五、何知章",
+  "key": "丁未庚戌庚辰丙子",
+  "pillars": [
+   "丁未",
+   "庚戌",
+   "庚辰",
+   "丙子"
+  ],
+  "daewoon": [
+   "己酉",
+   "戊申",
+   "丁未",
+   "丙午",
+   "乙巳",
+   "甲辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "身旺用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 66,
+  "section": "五、何知章",
+  "key": "戊辰庚申己卯戊辰",
+  "pillars": [
+   "戊辰",
+   "庚申",
+   "己卯",
+   "戊辰"
+  ],
+  "daewoon": [
+   "辛酉",
+   "壬戌",
+   "癸亥",
+   "甲子",
+   "乙丑",
+   "丙寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "土金傷官 獨殺爲權",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 67,
+  "section": "五、何知章",
+  "key": "己丑戊辰辛亥戊戌",
+  "pillars": [
+   "己丑",
+   "戊辰",
+   "辛亥",
+   "戊戌"
+  ],
+  "daewoon": [
+   "丁卯",
+   "丙寅",
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "重重厚土 埋藏脆嫩之金 藏財可用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 68,
+  "section": "六、女命章",
+  "key": "丁未乙巳甲午丁卯",
+  "pillars": [
+   "丁未",
+   "乙巳",
+   "甲午",
+   "丁卯"
+  ],
+  "daewoon": [
+   "丙午",
+   "丁未",
+   "戊申",
+   "己酉",
+   "庚戌",
+   "辛亥",
+   "壬子",
+   "癸丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "火勢猛烈 泄氣太過 只可用劫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 69,
+  "section": "六、女命章",
+  "key": "己亥丙寅丁亥庚戌",
+  "pillars": [
+   "己亥",
+   "丙寅",
+   "丁亥",
+   "庚戌"
+  ],
+  "daewoon": [
+   "丁卯",
+   "戊辰",
+   "己巳",
+   "庚午",
+   "辛未",
+   "壬申",
+   "癸酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "亥水官星爲夫 寅亥化木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 70,
+  "section": "六、女命章",
+  "key": "丁未癸丑庚子丁亥",
+  "pillars": [
+   "丁未",
+   "癸丑",
+   "庚子",
+   "丁亥"
+  ],
+  "daewoon": [
+   "甲寅",
+   "乙卯",
+   "丙辰",
+   "丁巳",
+   "戊午",
+   "己未",
+   "庚申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "寒金喜火 時干之丁虛脫無根",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 71,
+  "section": "六、女命章",
+  "key": "乙未辛巳乙亥丙戌",
+  "pillars": [
+   "乙未",
+   "辛巳",
+   "乙亥",
+   "丙戌"
+  ],
+  "daewoon": [
+   "壬午",
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子",
+   "己丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "傷官用印 坐下亥印",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 72,
+  "section": "六、女命章",
+  "key": "乙亥癸酉甲辰丙寅",
+  "pillars": [
+   "乙亥",
+   "癸酉",
+   "甲辰",
+   "丙寅"
+  ],
+  "daewoon": [
+   "甲戌",
+   "乙亥",
+   "丙子",
+   "丁丑",
+   "戊寅",
+   "乙卯",
+   "庚辰",
+   "辛巳"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "財星得地 四柱通根 純粹",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 73,
+  "section": "六、女命章",
+  "key": "辛酉壬辰丁巳甲辰",
+  "pillars": [
+   "辛酉",
+   "壬辰",
+   "丁巳",
+   "甲辰"
+  ],
+  "daewoon": [
+   "癸巳",
+   "甲午",
+   "乙未",
+   "丙申",
+   "丁酉",
+   "戊戌",
+   "己亥",
+   "庚子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "傷官雖旺 合酉化金 時透印綬",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 74,
+  "section": "六、女命章",
+  "key": "丙辰癸巳丁丑甲辰",
+  "pillars": [
+   "丙辰",
+   "癸巳",
+   "丁丑",
+   "甲辰"
+  ],
+  "daewoon": [
+   "壬辰",
+   "辛卯",
+   "庚寅",
+   "己丑",
+   "戊子",
+   "丁亥",
+   "丙戌",
+   "乙酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "身旺以財爲子",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 75,
+  "section": "六、女命章",
+  "key": "丁酉癸卯丙辰丙申",
+  "pillars": [
+   "丁酉",
+   "癸卯",
+   "丙辰",
+   "丙申"
+  ],
+  "daewoon": [
+   "甲辰",
+   "乙巳",
+   "丙午",
+   "丁未",
+   "戊申",
+   "己酉",
+   "庚戌",
+   "辛亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "似乎是旺相 較之前造更弱 以印星爲夫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 76,
+  "section": "六、女命章",
+  "key": "丁亥壬子癸丑甲寅",
+  "pillars": [
+   "丁亥",
+   "壬子",
+   "癸丑",
+   "甲寅"
+  ],
+  "daewoon": [
+   "癸丑",
+   "甲寅",
+   "乙卯",
+   "丙辰",
+   "丁巳",
+   "戊午",
+   "己未",
+   "庚申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "北方一氣 最喜寅時納水而泄其菁華",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 77,
+  "section": "六、女命章",
+  "key": "乙卯丙戌乙卯丁亥",
+  "pillars": [
+   "乙卯",
+   "丙戌",
+   "乙卯",
+   "丁亥"
+  ],
+  "daewoon": [
+   "丁亥",
+   "戊子",
+   "己丑",
+   "庚寅",
+   "辛卯",
+   "壬辰",
+   "癸巳",
+   "甲午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日元旺矣 財星爲夫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 78,
+  "section": "六、女命章",
+  "key": "壬辰己酉辛丑癸巳",
+  "pillars": [
+   "壬辰",
+   "己酉",
+   "辛丑",
+   "癸巳"
+  ],
+  "daewoon": [
+   "戊申",
+   "丁未",
+   "丙午",
+   "己巳",
+   "甲辰",
+   "癸卯",
+   "壬寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "支全金局 喜壬癸並透 泄其精英",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 79,
+  "section": "八、才德",
+  "key": "丙戌辛丑己卯甲子",
+  "pillars": [
+   "丙戌",
+   "辛丑",
+   "己卯",
+   "甲子"
+  ],
+  "daewoon": [
+   "壬寅",
+   "癸卯",
+   "甲辰",
+   "乙巳",
+   "丙午",
+   "丁未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "丙辛合而化水 反增寒濕",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 80,
+  "section": "十一、闲神",
+  "key": "乙未庚辰戊辰丙辰",
+  "pillars": [
+   "乙未",
+   "庚辰",
+   "戊辰",
+   "丙辰"
+  ],
+  "daewoon": [
+   "己卯",
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥",
+   "甲戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "불성"
+   }
+  },
+  "basis": "乙庚合而不化 庚金亦可作用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 81,
+  "section": "十一、闲神",
+  "key": "丁丑癸卯丙戌辛卯",
+  "pillars": [
+   "丁丑",
+   "癸卯",
+   "丙戌",
+   "辛卯"
+  ],
+  "daewoon": [
+   "壬寅",
+   "辛丑",
+   "庚子",
+   "己亥",
+   "戊戌",
+   "丁酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日元生旺 足以用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 82,
+  "section": "十二、从象",
+  "key": "丁卯壬寅庚午丙戌",
+  "pillars": [
+   "丁卯",
+   "壬寅",
+   "庚午",
+   "丙戌"
+  ],
+  "daewoon": [
+   "辛丑",
+   "庚子",
+   "乙亥",
+   "戊戌",
+   "丁酉",
+   "丙申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신약"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "special": {
+    "label": "종살격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "從象斯眞 丁壬合而化木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 83,
+  "section": "十三、化象",
+  "key": "戊辰壬戌甲辰己巳",
+  "pillars": [
+   "戊辰",
+   "壬戌",
+   "甲辰",
+   "己巳"
+  ],
+  "daewoon": [
+   "癸亥",
+   "甲子",
+   "乙丑",
+   "丙寅",
+   "丁卯",
+   "戊辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "화기격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "甲己合 化氣有餘",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 84,
+  "section": "十三、化象",
+  "key": "己卯丁卯壬午甲辰",
+  "pillars": [
+   "己卯",
+   "丁卯",
+   "壬午",
+   "甲辰"
+  ],
+  "daewoon": [
+   "丙寅",
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌",
+   "辛酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "special": {
+    "label": "화기격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "化象斯眞 甲木元神透露",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 85,
+  "section": "十三、化象",
+  "key": "己卯丁卯壬午癸卯",
+  "pillars": [
+   "己卯",
+   "丁卯",
+   "壬午",
+   "癸卯"
+  ],
+  "daewoon": [
+   "丙寅",
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌",
+   "辛酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "special": {
+    "label": "화기격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "化象更眞 化神更有餘",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 86,
+  "section": "十四、假从",
+  "key": "乙卯己卯戊辰癸亥",
+  "pillars": [
+   "乙卯",
+   "己卯",
+   "戊辰",
+   "癸亥"
+  ],
+  "daewoon": [
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥",
+   "甲戌",
+   "癸酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "종관격"
+   }
+  },
+  "basis": "格取從官 非身衰論",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 87,
+  "section": "十四、假从",
+  "key": "丁卯丙寅辛亥庚寅",
+  "pillars": [
+   "丁卯",
+   "丙寅",
+   "辛亥",
+   "庚寅"
+  ],
+  "daewoon": [
+   "乙丑",
+   "甲子",
+   "癸亥",
+   "壬戌",
+   "辛酉",
+   "庚申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "무근"
+   },
+   "special": {
+    "label": "종살격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "寅亥化木 格取從殺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 88,
+  "section": "十五、假化",
+  "key": "己卯甲戌甲子己巳",
+  "pillars": [
+   "己卯",
+   "甲戌",
+   "甲子",
+   "己巳"
+  ],
+  "daewoon": [
+   "癸酉",
+   "壬申",
+   "辛未",
+   "庚午",
+   "己巳",
+   "戊辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "화기격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "兩甲逢兩己 雖是假化 有情而不悖",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 89,
+  "section": "十五、假化",
+  "key": "甲寅丁丑甲戌己巳",
+  "pillars": [
+   "甲寅",
+   "丁丑",
+   "甲戌",
+   "己巳"
+  ],
+  "daewoon": [
+   "戊寅",
+   "己卯",
+   "庚辰",
+   "辛巳",
+   "壬午",
+   "癸未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "화기격"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "己土通根臨旺 雖是假化",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 90,
+  "section": "十五、假化",
+  "key": "甲寅辛未癸亥戊午",
+  "pillars": [
+   "甲寅",
+   "辛未",
+   "癸亥",
+   "戊午"
+  ],
+  "daewoon": [
+   "壬申",
+   "癸酉",
+   "甲戌",
+   "乙亥",
+   "丙子",
+   "丁丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "불성"
+   }
+  },
+  "basis": "戊土合神眞而且旺 日主不能從合",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 91,
+  "section": "十六、顺局",
+  "key": "辛丑辛丑戊申壬子",
+  "pillars": [
+   "辛丑",
+   "辛丑",
+   "戊申",
+   "壬子"
+  ],
+  "daewoon": [
+   "庚子",
+   "己亥",
+   "戊戌",
+   "丁酉",
+   "丙申",
+   "乙未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "辛金並透通根 旺而逢生",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 92,
+  "section": "十七、反局",
+  "key": "丙辰乙未壬辰甲辰",
+  "pillars": [
+   "丙辰",
+   "乙未",
+   "壬辰",
+   "甲辰"
+  ],
+  "daewoon": [
+   "丙申",
+   "丁酉",
+   "戊戌",
+   "己亥",
+   "庚子",
+   "辛丑",
+   "壬寅",
+   "癸卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "壬水休囚 三逢辰支 通根身庫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 93,
+  "section": "十九、合局",
+  "key": "丁亥壬寅丙午丁酉",
+  "pillars": [
+   "丁亥",
+   "壬寅",
+   "丙午",
+   "丁酉"
+  ],
+  "daewoon": [
+   "辛丑",
+   "庚子",
+   "己亥",
+   "戊戌",
+   "丁酉",
+   "丙申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "丙午日元 殺印相生 劫刃肆逞",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 94,
+  "section": "十九、合局",
+  "key": "丁亥壬寅甲戌甲子",
+  "pillars": [
+   "丁亥",
+   "壬寅",
+   "甲戌",
+   "甲子"
+  ],
+  "daewoon": [
+   "辛丑",
+   "庚子",
+   "己亥",
+   "戊戌",
+   "丁酉",
+   "丙申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "以丙火解凍敵寒爲用 丁壬合化木",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 95,
+  "section": "二十、君象",
+  "key": "甲戌丙寅甲戌乙亥",
+  "pillars": [
+   "甲戌",
+   "丙寅",
+   "甲戌",
+   "乙亥"
+  ],
+  "daewoon": [
+   "丁卯",
+   "戊辰",
+   "己巳",
+   "庚午",
+   "辛未",
+   "壬申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "君盛臣衰 最喜月透丙火",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 96,
+  "section": "二十一、臣象",
+  "key": "戊寅甲寅甲寅庚午",
+  "pillars": [
+   "戊寅",
+   "甲寅",
+   "甲寅",
+   "庚午"
+  ],
+  "daewoon": [
+   "乙卯",
+   "丙辰",
+   "丁巳",
+   "戊午",
+   "己未",
+   "庚申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "滿盤皆木 臣盛君衰 喜其午時流通木性",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 97,
+  "section": "二十三、子象",
+  "key": "乙亥己卯甲寅甲子",
+  "pillars": [
+   "乙亥",
+   "己卯",
+   "甲寅",
+   "甲子"
+  ],
+  "daewoon": [
+   "戊寅",
+   "丁丑",
+   "丙子",
+   "乙亥",
+   "甲戌",
+   "癸酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "滿局皆木 亥卯又拱",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 98,
+  "section": "二十四、性情",
+  "key": "癸亥甲子壬申庚子",
+  "pillars": [
+   "癸亥",
+   "甲子",
+   "壬申",
+   "庚子"
+  ],
+  "daewoon": [
+   "癸亥",
+   "壬戌",
+   "辛酉",
+   "庚申",
+   "己未",
+   "戊午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "其勢沖奔 用庚金順其氣勢",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 99,
+  "section": "二十四、性情",
+  "key": "壬申壬子庚辰丙子",
+  "pillars": [
+   "壬申",
+   "壬子",
+   "庚辰",
+   "丙子"
+  ],
+  "daewoon": [
+   "癸丑",
+   "甲寅",
+   "乙卯",
+   "丙辰",
+   "丁巳",
+   "戊午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "金衰水旺 本屬偏象",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 100,
+  "section": "二十四、性情",
+  "key": "庚午壬午甲戌庚午",
+  "pillars": [
+   "庚午",
+   "壬午",
+   "甲戌",
+   "庚午"
+  ],
+  "daewoon": [
+   "癸未",
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "무근"
+   }
+  },
+  "basis": "火炎土燥 木無托根之地",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 101,
+  "section": "二十五、疾病",
+  "key": "甲辰丙寅丙寅壬辰",
+  "pillars": [
+   "甲辰",
+   "丙寅",
+   "丙寅",
+   "壬辰"
+  ],
+  "daewoon": [
+   "丁卯",
+   "戊辰",
+   "己巳",
+   "庚午",
+   "辛未",
+   "壬申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "극신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "special": {
+    "label": "전왕격"
+   }
+  },
+  "basis": "木火同心 可順而不可逆",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 102,
+  "section": "二十五、疾病",
+  "key": "壬辰甲辰庚午丙戌",
+  "pillars": [
+   "壬辰",
+   "甲辰",
+   "庚午",
+   "丙戌"
+  ],
+  "daewoon": [
+   "乙巳",
+   "丙午",
+   "丁未",
+   "戊申",
+   "己酉",
+   "庚戌",
+   "辛亥"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "春金殺旺 用神在土",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 103,
+  "section": "二十五、疾病",
+  "key": "癸丑戊午壬寅庚戌",
+  "pillars": [
+   "癸丑",
+   "戊午",
+   "壬寅",
+   "庚戌"
+  ],
+  "daewoon": [
+   "丁巳",
+   "丙辰",
+   "乙卯",
+   "甲寅",
+   "癸丑",
+   "壬子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "戊癸化火 金水相傷",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 104,
+  "section": "二十五、疾病",
+  "key": "丁亥丁未乙亥己卯",
+  "pillars": [
+   "丁亥",
+   "丁未",
+   "乙亥",
+   "己卯"
+  ],
+  "daewoon": [
+   "丙午",
+   "乙巳",
+   "甲辰",
+   "癸卯",
+   "壬寅",
+   "辛丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "泄氣太過 格取食神用印",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 105,
+  "section": "二十五、疾病",
+  "key": "甲戌丙子庚子丙戌",
+  "pillars": [
+   "甲戌",
+   "丙子",
+   "庚子",
+   "丙戌"
+  ],
+  "daewoon": [
+   "丁丑",
+   "戊寅",
+   "己卯",
+   "庚辰",
+   "辛巳",
+   "壬午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "其不用火者 身衰之故 衰弱有土",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 106,
+  "section": "二十五、疾病",
+  "key": "庚寅癸未甲午甲戌",
+  "pillars": [
+   "庚寅",
+   "癸未",
+   "甲午",
+   "甲戌"
+  ],
+  "daewoon": [
+   "甲申",
+   "乙酉",
+   "丙戌",
+   "丁亥",
+   "戊子",
+   "己丑"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "木火傷官用印",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 107,
+  "section": "二十五、疾病",
+  "key": "癸酉乙卯庚戌戊寅",
+  "pillars": [
+   "癸酉",
+   "乙卯",
+   "庚戌",
+   "戊寅"
+  ],
+  "daewoon": [
+   "甲寅",
+   "癸丑",
+   "壬子",
+   "辛亥",
+   "庚戌",
+   "己酉"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "卯戌拱合化殺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 108,
+  "section": "二十六、出身",
+  "key": "甲寅丁丑丁卯庚戌",
+  "pillars": [
+   "甲寅",
+   "丁丑",
+   "丁卯",
+   "庚戌"
+  ],
+  "daewoon": [
+   "戊寅",
+   "己卯",
+   "庚辰",
+   "辛巳",
+   "壬午",
+   "癸未"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "弱中變旺 足以用財 丑內藏辛爲用",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 109,
+  "section": "二十六、出身",
+  "key": "癸未癸亥甲午丁卯",
+  "pillars": [
+   "癸未",
+   "癸亥",
+   "甲午",
+   "丁卯"
+  ],
+  "daewoon": [
+   "壬戌",
+   "辛酉",
+   "庚申",
+   "己未",
+   "戊午",
+   "丁巳"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "冬木喜火 丁火通根 日主臨旺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 110,
+  "section": "二十六、出身",
+  "key": "壬辰己酉癸卯己卯",
+  "pillars": [
+   "壬辰",
+   "己酉",
+   "癸卯",
+   "己卯"
+  ],
+  "daewoon": [
+   "庚戌",
+   "辛亥",
+   "壬子",
+   "癸丑",
+   "甲寅",
+   "乙卯"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   },
+   "haphwa": {
+    "label": "성립"
+   }
+  },
+  "basis": "獨印得用 辰酉合而化金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 111,
+  "section": "二十六、出身",
+  "key": "壬午甲辰丁巳己酉",
+  "pillars": [
+   "壬午",
+   "甲辰",
+   "丁巳",
+   "己酉"
+  ],
+  "daewoon": [
+   "乙巳",
+   "丙午",
+   "丁未",
+   "戊申",
+   "己酉",
+   "庚戌"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "日主臨旺 官星坐下無根",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 112,
+  "section": "二十六、出身",
+  "key": "戊申庚申壬申甲辰",
+  "pillars": [
+   "戊申",
+   "庚申",
+   "壬申",
+   "甲辰"
+  ],
+  "daewoon": [
+   "辛酉",
+   "壬戌",
+   "癸亥",
+   "甲子",
+   "乙丑",
+   "丙寅"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "殺生印 印生身 用土用木皆不成",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 113,
+  "section": "二十六、出身",
+  "key": "庚午丙戌乙卯丁丑",
+  "pillars": [
+   "庚午",
+   "丙戌",
+   "乙卯",
+   "丁丑"
+  ],
+  "daewoon": [
+   "丁亥",
+   "戊子",
+   "己丑",
+   "庚寅",
+   "辛卯",
+   "壬辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "earth"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "木火能輝 最喜財神歸庫",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 114,
+  "section": "二十六、出身",
+  "key": "癸巳甲寅丙戌庚寅",
+  "pillars": [
+   "癸巳",
+   "甲寅",
+   "丙戌",
+   "庚寅"
+  ],
+  "daewoon": [
+   "癸丑",
+   "壬子",
+   "辛亥",
+   "庚戌",
+   "己酉",
+   "戊申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "water"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "官透爲用 淸而純粹",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 115,
+  "section": "二十七、地位",
+  "key": "乙卯戊子壬辰戊申",
+  "pillars": [
+   "乙卯",
+   "戊子",
+   "壬辰",
+   "戊申"
+  ],
+  "daewoon": [
+   "丁亥",
+   "丙戌",
+   "乙酉",
+   "甲申",
+   "癸未",
+   "壬午"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "通根辰支 子水當權 殺刃神情",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 116,
+  "section": "二十七、地位",
+  "key": "丙寅戊戌丁酉乙巳",
+  "pillars": [
+   "丙寅",
+   "戊戌",
+   "丁酉",
+   "乙巳"
+  ],
+  "daewoon": [
+   "己亥",
+   "庚子",
+   "辛丑",
+   "壬寅",
+   "癸卯",
+   "甲辰"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "yongsin": {
+    "label": "metal"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "木火重重 傷官用財",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 117,
+  "section": "二十七、地位",
+  "key": "丙子庚寅辛巳戊子",
+  "pillars": [
+   "丙子",
+   "庚寅",
+   "辛巳",
+   "戊子"
+  ],
+  "daewoon": [
+   "辛卯",
+   "壬辰",
+   "癸巳",
+   "甲午",
+   "乙未",
+   "丙申"
+  ],
+  "labels": {
+   "strength": {
+    "label": "중화"
+   },
+   "yongsin": {
+    "label": "fire"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "中和純粹 日元足以用官",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 118,
+  "section": "二十八、岁运",
+  "key": "辛卯甲午丙辰庚寅",
+  "pillars": [
+   "辛卯",
+   "甲午",
+   "丙辰",
+   "庚寅"
+  ],
+  "daewoon": [
+   "癸巳",
+   "壬辰",
+   "辛卯",
+   "庚寅",
+   "己丑",
+   "戊子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신강"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "旺刃當權",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 119,
+  "section": "二十八、岁运",
+  "key": "辛卯甲午乙卯乙酉",
+  "pillars": [
+   "辛卯",
+   "甲午",
+   "乙卯",
+   "乙酉"
+  ],
+  "daewoon": [
+   "癸巳",
+   "壬辰",
+   "辛卯",
+   "庚寅",
+   "己丑",
+   "戊子"
+  ],
+  "labels": {
+   "strength": {
+    "label": "신약"
+   },
+   "yongsin": {
+    "label": "wood"
+   },
+   "tonggeun": {
+    "label": "유근"
+   }
+  },
+  "basis": "傷官用劫 所忌者金",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ }
+]

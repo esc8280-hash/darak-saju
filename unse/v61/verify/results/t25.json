@@ -1,0 +1,174 @@
+{
+ "charts": 119,
+ "days": 4284,
+ "scoreChangedDays": 2335,
+ "scoreChangedPct": 54.5,
+ "statusChangedDays": 521,
+ "statusChangedPct": 12.2,
+ "maxAbsScoreDiff": 50,
+ "yongChangedCharts": 19,
+ "strengthChangedCharts": 42,
+ "specialChangedCharts": 70,
+ "examples": [
+  {
+   "key": "庚申庚辰戊辰戊午",
+   "yong": [
+    "earth",
+    "earth"
+   ],
+   "strength": [
+    "중화",
+    "신강"
+   ],
+   "special": [
+    "",
+    "종왕격(從旺格)"
+   ],
+   "dayScoreDiff": 17
+  },
+  {
+   "key": "癸酉甲子癸亥辛酉",
+   "yong": [
+    "water",
+    "water"
+   ],
+   "strength": [
+    "극신강",
+    "극신강"
+   ],
+   "special": [
+    "",
+    "종왕격(從旺格)"
+   ],
+   "dayScoreDiff": 27
+  },
+  {
+   "key": "甲子戊辰庚申壬午",
+   "yong": [
+    "water",
+    "water"
+   ],
+   "strength": [
+    "중화",
+    "신강"
+   ],
+   "special": [
+    "",
+    ""
+   ],
+   "dayScoreDiff": 10
+  },
+  {
+   "key": "辛卯丁酉戊子戊午",
+   "yong": [
+    "fire",
+    "fire"
+   ],
+   "strength": [
+    "신약",
+    "신약"
+   ],
+   "special": [
+    "",
+    ""
+   ],
+   "dayScoreDiff": 9
+  },
+  {
+   "key": "庚寅辛巳丙寅辛卯",
+   "yong": [
+    "water",
+    "water"
+   ],
+   "strength": [
+    "신강",
+    "신강"
+   ],
+   "special": [
+    "",
+    ""
+   ],
+   "dayScoreDiff": 21
+  },
+  {
+   "key": "戊午乙卯癸卯癸亥",
+   "yong": [
+    "wood",
+    "wood"
+   ],
+   "strength": [
+    "신약",
+    "신약"
+   ],
+   "special": [
+    "",
+    "종아격(從兒格)"
+   ],
+   "dayScoreDiff": 10
+  },
+  {
+   "key": "己亥丁卯庚申庚辰",
+   "yong": [
+    "metal",
+    "metal"
+   ],
+   "strength": [
+    "신약",
+    "중화"
+   ],
+   "special": [
+    "",
+    ""
+   ],
+   "dayScoreDiff": 14
+  },
+  {
+   "key": "戊子戊午戊戌戊午",
+   "yong": [
+    "earth",
+    "earth"
+   ],
+   "strength": [
+    "극신강",
+    "극신강"
+   ],
+   "special": [
+    "",
+    "종왕격(從旺格)"
+   ],
+   "dayScoreDiff": 22
+  },
+  {
+   "key": "庚寅庚辰甲寅丁卯",
+   "yong": [
+    "metal",
+    "metal"
+   ],
+   "strength": [
+    "중화",
+    "신강"
+   ],
+   "special": [
+    "",
+    ""
+   ],
+   "dayScoreDiff": 10
+  },
+  {
+   "key": "癸巳丙辰丙午庚寅",
+   "yong": [
+    "water",
+    "fire"
+   ],
+   "strength": [
+    "신강",
+    "신강"
+   ],
+   "special": [
+    "",
+    "종왕격(從旺格)"
+   ],
+   "dayScoreDiff": 34
+  }
+ ]
+}

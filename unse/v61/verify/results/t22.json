@@ -1,0 +1,884 @@
+{
+ "n": 94,
+ "kg": 15,
+ "cond": 28,
+ "v60": 16,
+ "nodes": 8,
+ "rows": [
+  {
+   "key": "庚辰己丑己亥壬申",
+   "want": "water",
+   "kg": "metal",
+   "cond": "earth",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K2",
+    "K4",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "종격·전왕 순세(earth) ↔ 조후 시급(fire)",
+    "조후 시급(fire) ↔ 종격·전왕 순세(earth)",
+    "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+   ]
+  },
+  {
+   "key": "乙未戊子庚辰丁丑",
+   "want": "wood",
+   "kg": "earth",
+   "cond": "water",
+   "v60": "earth",
+   "fired": [
+    "K4",
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丁亥庚戌甲辰壬申",
+   "want": "fire",
+   "kg": "wood",
+   "cond": "wood",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸未甲寅戊戌庚申",
+   "want": "metal",
+   "kg": "fire",
+   "cond": "wood",
+   "v60": "fire",
+   "fired": [
+    "K3",
+    "K4",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸卯乙丑庚申丁丑",
+   "want": "fire",
+   "kg": "metal",
+   "cond": "fire",
+   "v60": "metal",
+   "fired": [
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丁丑癸丑庚子乙酉",
+   "want": "fire",
+   "kg": "wood",
+   "cond": "wood",
+   "v60": "wood",
+   "fired": [
+    "K3",
+    "K5",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": [
+    "병약(病藥)(wood) ↔ 격국 성패·구응(metal)",
+    "격국 성패·구응(metal) ↔ 병약(病藥)(wood)"
+   ]
+  },
+  {
+   "key": "庚戌甲申甲戌乙丑",
+   "want": "earth",
+   "kg": "metal",
+   "cond": "metal",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K3",
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "병약(病藥)(wood) ↔ 격국 성패·구응(earth)",
+    "격국 성패·구응(earth) ↔ 병약(病藥)(wood)",
+    "억부 강약(water) ↔ 종격·전왕 순세(metal)"
+   ]
+  },
+  {
+   "key": "庚戌己卯甲寅丁卯",
+   "want": "earth",
+   "kg": "wood",
+   "cond": "wood",
+   "v60": "metal",
+   "fired": [
+    "K1",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+   ]
+  },
+  {
+   "key": "戊午丁巳己卯庚午",
+   "want": "metal",
+   "kg": "wood",
+   "cond": "water",
+   "v60": "wood",
+   "fired": [
+    "K2",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丙寅甲午丙午癸巳",
+   "want": "wood",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸未庚申戊戌己未",
+   "want": "metal",
+   "kg": "wood",
+   "cond": "earth",
+   "v60": "earth",
+   "fired": [
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸巳癸亥甲寅壬申",
+   "want": "fire",
+   "kg": "earth",
+   "cond": "water",
+   "v60": "earth",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "庚辰丁亥庚辰丁丑",
+   "want": "fire",
+   "kg": "metal",
+   "cond": "water",
+   "v60": "metal",
+   "fired": [
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丙寅庚寅甲申乙丑",
+   "want": "fire",
+   "kg": "water",
+   "cond": "wood",
+   "v60": "water",
+   "fired": [
+    "K4",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "戊申戊午戊戌戊午",
+   "want": "metal",
+   "kg": "earth",
+   "cond": "earth",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "庚申庚辰戊辰戊午",
+   "want": "fire",
+   "kg": "wood",
+   "cond": "earth",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+   ]
+  },
+  {
+   "key": "癸酉甲子癸亥辛酉",
+   "want": "water",
+   "kg": "earth",
+   "cond": "water",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K2",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "종격·전왕 순세(water) ↔ 조후 시급(fire)",
+    "조후 시급(fire) ↔ 종격·전왕 순세(water)",
+    "억부 강약(earth) ↔ 종격·전왕 순세(water)"
+   ]
+  },
+  {
+   "key": "甲子戊辰庚申壬午",
+   "want": "wood",
+   "kg": "metal",
+   "cond": "water",
+   "v60": "fire",
+   "fired": [
+    "K3",
+    "K4",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "통관(通關)(metal) ↔ 병약(病藥)(wood)"
+   ]
+  },
+  {
+   "key": "辛卯丁酉戊子戊午",
+   "want": "fire",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "庚寅辛巳丙寅辛卯",
+   "want": "metal",
+   "kg": "metal",
+   "cond": "water",
+   "v60": "water",
+   "fired": [
+    "K2",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "己亥丁卯庚申庚辰",
+   "want": "fire",
+   "kg": "metal",
+   "cond": "metal",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K4",
+    "K8"
+   ],
+   "conflicts": [
+    "통관(通關)(water) ↔ 병약(病藥)(metal)"
+   ]
+  },
+  {
+   "key": "庚寅庚辰甲寅丁卯",
+   "want": "metal",
+   "kg": "metal",
+   "cond": "metal",
+   "v60": "metal",
+   "fired": [
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸巳丙辰丙午庚寅",
+   "want": "metal",
+   "kg": "water",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "己丑丙子丁亥庚子",
+   "want": "water",
+   "kg": "wood",
+   "cond": "fire",
+   "v60": "metal",
+   "fired": [
+    "K3",
+    "K4",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": [
+    "통관(通關)(metal) ↔ 병약(病藥)(wood)"
+   ]
+  },
+  {
+   "key": "己巳癸酉丙寅庚寅",
+   "want": "water",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "己未丁丑戊子己未",
+   "want": "earth",
+   "kg": "wood",
+   "cond": "earth",
+   "v60": "wood",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(wood) ↔ 종격·전왕 순세(earth)"
+   ]
+  },
+  {
+   "key": "庚申辛巳丙辰乙未",
+   "want": "wood",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丙辰庚寅乙卯丁亥",
+   "want": "fire",
+   "kg": "metal",
+   "cond": "wood",
+   "v60": "metal",
+   "fired": [
+    "K1",
+    "K3",
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "병약(病藥)(metal) ↔ 격국 성패·구응(earth)",
+    "격국 성패·구응(earth) ↔ 병약(病藥)(metal)",
+    "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+   ]
+  },
+  {
+   "key": "甲寅丁卯乙亥癸未",
+   "want": "fire",
+   "kg": "fire",
+   "cond": "wood",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(fire) ↔ 종격·전왕 순세(wood)"
+   ]
+  },
+  {
+   "key": "庚寅己卯乙亥癸未",
+   "want": "earth",
+   "kg": "metal",
+   "cond": "wood",
+   "v60": "metal",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+   ]
+  },
+  {
+   "key": "庚辰癸未乙未癸未",
+   "want": "metal",
+   "kg": "wood",
+   "cond": "wood",
+   "v60": "wood",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "辛卯丙申癸卯甲寅",
+   "want": "metal",
+   "kg": "metal",
+   "cond": "wood",
+   "v60": "metal",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(metal) ↔ 종격·전왕 순세(wood)"
+   ]
+  },
+  {
+   "key": "己巳庚午丙午甲午",
+   "want": "metal",
+   "kg": "earth",
+   "cond": "fire",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K2",
+    "K3",
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "종격·전왕 순세(fire) ↔ 조후 시급(water)",
+    "조후 시급(water) ↔ 종격·전왕 순세(fire)",
+    "병약(病藥)(earth) ↔ 격국 성패·구응(wood)",
+    "격국 성패·구응(wood) ↔ 병약(病藥)(earth)",
+    "억부 강약(earth) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "壬申丁未丁未癸卯",
+   "want": "metal",
+   "kg": "wood",
+   "cond": "earth",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丙辰辛卯乙亥庚辰",
+   "want": "earth",
+   "kg": "metal",
+   "cond": "metal",
+   "v60": "metal",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丙辰癸巳乙丑丙子",
+   "want": "water",
+   "kg": "wood",
+   "cond": "water",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "己卯庚午甲寅丁卯",
+   "want": "fire",
+   "kg": "water",
+   "cond": "wood",
+   "v60": "wood",
+   "fired": [
+    "K2",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "壬戌己酉戊戌乙卯",
+   "want": "wood",
+   "kg": "earth",
+   "cond": "wood",
+   "v60": "earth",
+   "fired": [
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "戊申戊午丁巳乙巳",
+   "want": "metal",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "乙酉辛巳戊午丙辰",
+   "want": "metal",
+   "kg": "water",
+   "cond": "water",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K4",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "통관(通關)(earth) ↔ 병약(病藥)(water)"
+   ]
+  },
+  {
+   "key": "丁丑丙午己酉辛未",
+   "want": "metal",
+   "kg": "water",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "乙亥庚辰戊戌丁巳",
+   "want": "water",
+   "kg": "wood",
+   "cond": "wood",
+   "v60": "water",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "庚辰庚辰庚申庚辰",
+   "want": "metal",
+   "kg": "water",
+   "cond": "metal",
+   "v60": "metal",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(metal)"
+   ]
+  },
+  {
+   "key": "癸未丁巳丙午癸巳",
+   "want": "fire",
+   "kg": "water",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "癸未丁巳甲午庚午",
+   "want": "fire",
+   "kg": "water",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "庚辰壬午甲辰丁卯",
+   "want": "water",
+   "kg": "metal",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "辛酉庚子甲子丙寅",
+   "want": "fire",
+   "kg": "earth",
+   "cond": "metal",
+   "v60": "earth",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "壬午壬寅壬戌庚戌",
+   "want": "metal",
+   "kg": "water",
+   "cond": "water",
+   "v60": "water",
+   "fired": [
+    "K5",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "乙亥辛巳丙辰癸巳",
+   "want": "fire",
+   "kg": "metal",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "癸酉丁巳丙午壬辰",
+   "want": "water",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "water",
+   "fired": [
+    "K1",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "乙巳辛巳庚辰甲申",
+   "want": "fire",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "wood",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "辛丑丙申癸巳庚申",
+   "want": "fire",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "庚辰乙酉丁丑乙巳",
+   "want": "metal",
+   "kg": "metal",
+   "cond": "metal",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K7",
+    "K8"
+   ],
+   "conflicts": [
+    "억부 강약(wood) ↔ 종격·전왕 순세(metal)"
+   ]
+  },
+  {
+   "key": "丁卯甲辰辛亥癸巳",
+   "want": "earth",
+   "kg": "metal",
+   "cond": "earth",
+   "v60": "wood",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丁未庚戌庚辰丙子",
+   "want": "fire",
+   "kg": "wood",
+   "cond": "fire",
+   "v60": "wood",
+   "fired": [
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "戊辰庚申己卯戊辰",
+   "want": "wood",
+   "kg": "earth",
+   "cond": "earth",
+   "v60": "earth",
+   "fired": [
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "己丑戊辰辛亥戊戌",
+   "want": "wood",
+   "kg": "earth",
+   "cond": "earth",
+   "v60": "earth",
+   "fired": [
+    "K1",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "丁未乙巳甲午丁卯",
+   "want": "wood",
+   "kg": "fire",
+   "cond": "fire",
+   "v60": "fire",
+   "fired": [
+    "K1",
+    "K2",
+    "K3",
+    "K6",
+    "K8"
+   ],
+   "conflicts": [
+    "종격·전왕 순세(fire) ↔ 조후 시급(water)",
+    "조후 시급(water) ↔ 종격·전왕 순세(fire)"
+   ]
+  },
+  {
+   "key": "己亥丙寅丁亥庚戌",
+   "want": "water",
+   "kg": "water",
+   "cond": "water",
+   "v60": "water",
+   "fired": [
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  },
+  {
+   "key": "乙未辛巳乙亥丙戌",
+   "want": "water",
+   "kg": "water",
+   "cond": "wood",
+   "v60": "wood",
+   "fired": [
+    "K6",
+    "K8"
+   ],
+   "conflicts": []
+  }
+ ]
+}

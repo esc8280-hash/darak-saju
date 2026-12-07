@@ -1,0 +1,439 @@
+[
+ {
+  "no": 1,
+  "key": "戊戌丙辰乙未丙戌",
+  "pillars": [
+   "戊戌",
+   "丙辰",
+   "乙未",
+   "丙戌"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종재격",
+    "grade": "성립"
+   }
+  },
+  "basis": "四柱皆財 其勢必從",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 2,
+  "key": "壬寅壬寅庚寅戊寅",
+  "pillars": [
+   "壬寅",
+   "壬寅",
+   "庚寅",
+   "戊寅"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종재격",
+    "grade": "성립"
+   }
+  },
+  "basis": "引通庚金 生扶嫩木而從財",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 3,
+  "key": "丙寅庚寅壬午乙巳",
+  "pillars": [
+   "丙寅",
+   "庚寅",
+   "壬午",
+   "乙巳"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종재격",
+    "grade": "성립"
+   }
+  },
+  "basis": "從財格眞",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 4,
+  "key": "辛巳辛丑乙酉乙酉",
+  "pillars": [
+   "辛巳",
+   "辛丑",
+   "乙酉",
+   "乙酉"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종살격",
+    "grade": "성립"
+   }
+  },
+  "basis": "從殺斯眞",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 5,
+  "key": "丙午甲午丙午甲午",
+  "pillars": [
+   "丙午",
+   "甲午",
+   "丙午",
+   "甲午"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "전왕격",
+    "grade": "성립"
+   }
+  },
+  "basis": "强旺極矣 可順而不可逆",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 6,
+  "key": "丙戌壬辰癸巳甲寅",
+  "pillars": [
+   "丙戌",
+   "壬辰",
+   "癸巳",
+   "甲寅"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종관격",
+    "grade": "성립"
+   }
+  },
+  "basis": "須從官星之勢",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 7,
+  "key": "癸酉乙丑丙申丙申",
+  "pillars": [
+   "癸酉",
+   "乙丑",
+   "丙申",
+   "丙申"
+  ],
+  "section": "十二、从象",
+  "labels": {
+   "special": {
+    "label": "종재격",
+    "grade": "성립"
+   }
+  },
+  "basis": "從化金水之勢",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 8,
+  "key": "乙丑甲申甲辰己巳",
+  "pillars": [
+   "乙丑",
+   "甲申",
+   "甲辰",
+   "己巳"
+  ],
+  "section": "十三、化象",
+  "labels": {
+   "special": {
+    "label": "화기격",
+    "grade": "성립"
+   }
+  },
+  "basis": "合神眞實 乃謂眞化",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 9,
+  "key": "丙戌戊戌癸巳壬戌",
+  "pillars": [
+   "丙戌",
+   "戊戌",
+   "癸巳",
+   "壬戌"
+  ],
+  "section": "十三、化象",
+  "labels": {
+   "special": {
+    "label": "화기격",
+    "grade": "성립"
+   }
+  },
+  "basis": "丙火透而通根 化火斯眞",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 10,
+  "key": "甲子丙子甲申己巳",
+  "pillars": [
+   "甲子",
+   "丙子",
+   "甲申",
+   "己巳"
+  ],
+  "section": "十五、假化",
+  "labels": {
+   "special": {
+    "label": "화기격",
+    "grade": "유보"
+   }
+  },
+  "basis": "化神假而不淸",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 11,
+  "key": "甲寅辛未癸亥戊午",
+  "pillars": [
+   "甲寅",
+   "辛未",
+   "癸亥",
+   "戊午"
+  ],
+  "section": "十五、假化",
+  "labels": {
+   "special": {
+    "label": "화기격",
+    "grade": "불성립"
+   }
+  },
+  "basis": "日主不能從合矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 12,
+  "key": "甲辰丁卯壬辰辛亥",
+  "pillars": [
+   "甲辰",
+   "丁卯",
+   "壬辰",
+   "辛亥"
+  ],
+  "section": "十五、假化",
+  "labels": {
+   "special": {
+    "label": "화기격",
+    "grade": "성립"
+   }
+  },
+  "basis": "日干不得不從合而化矣",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 13,
+  "key": "癸巳乙卯己亥癸酉",
+  "pillars": [
+   "癸巳",
+   "乙卯",
+   "己亥",
+   "癸酉"
+  ],
+  "section": "十四、假从",
+  "labels": {
+   "special": {
+    "label": "종살격",
+    "grade": "유보"
+   }
+  },
+  "basis": "不作眞從而論",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 14,
+  "key": "丁丑壬寅丙申壬辰",
+  "pillars": [
+   "丁丑",
+   "壬寅",
+   "丙申",
+   "壬辰"
+  ],
+  "section": "十四、假从",
+  "labels": {
+   "special": {
+    "label": "종살격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格成從殺",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 15,
+  "key": "丁卯壬寅癸卯丙辰",
+  "pillars": [
+   "丁卯",
+   "壬寅",
+   "癸卯",
+   "丙辰"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格成水木從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 16,
+  "key": "丁巳癸卯癸卯丙辰",
+  "pillars": [
+   "丁巳",
+   "癸卯",
+   "癸卯",
+   "丙辰"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "亦水木從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 17,
+  "key": "己未丁丑丙戌戊戌",
+  "pillars": [
+   "己未",
+   "丁丑",
+   "丙戌",
+   "戊戌"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格成火土從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 18,
+  "key": "己未辛未丙戌戊戌",
+  "pillars": [
+   "己未",
+   "辛未",
+   "丙戌",
+   "戊戌"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格取從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 19,
+  "key": "甲午丁丑甲午丙寅",
+  "pillars": [
+   "甲午",
+   "丁丑",
+   "甲午",
+   "丙寅"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格取從兒 非身弱論",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 20,
+  "key": "庚子庚辰戊申辛酉",
+  "pillars": [
+   "庚子",
+   "庚辰",
+   "戊申",
+   "辛酉"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格取從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 21,
+  "key": "壬寅辛亥辛亥壬辰",
+  "pillars": [
+   "壬寅",
+   "辛亥",
+   "辛亥",
+   "壬辰"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格取從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 22,
+  "key": "壬子辛亥辛卯辛卯",
+  "pillars": [
+   "壬子",
+   "辛亥",
+   "辛卯",
+   "辛卯"
+  ],
+  "section": "十六、顺局",
+  "labels": {
+   "special": {
+    "label": "종아격",
+    "grade": "성립"
+   }
+  },
+  "basis": "格取從兒",
+  "source": "《滴天髓闡微》(任鐵樵 疏) — zh.wikisource.org 原文 任氏曰"
+ },
+ {
+  "no": 23,
+  "key": "壬午癸丑己丑戊辰",
+  "pillars": [
+   "壬午",
+   "癸丑",
+   "己丑",
+   "戊辰"
+  ],
+  "section": "《神峰通考》",
+  "labels": {
+   "special": {
+    "label": "전왕격",
+    "grade": "성립"
+   }
+  },
+  "basis": "四柱純土 土全稼穡",
+  "source": "《神峰通考》(明 張楠) — zh.wikisource.org"
+ }
+]

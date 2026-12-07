@@ -1,0 +1,230 @@
+{
+ "sample": "blind-new-v61.json",
+ "charts": 19,
+ "sha256_before": "be717f0ef4bd1a8681fe83e32091fb3969aaed56811d27ec770638fc463b8656",
+ "sha256_after": "be717f0ef4bd1a8681fe83e32091fb3969aaed56811d27ec770638fc463b8656",
+ "yongsin": {
+  "tested": 19,
+  "top1": 5,
+  "top1Rate": 26.3,
+  "top2": 12,
+  "top2Rate": 63.2
+ },
+ "strength": {
+  "tested": 7,
+  "match": 5,
+  "rate": 71.4
+ },
+ "rows": [
+  {
+   "key": "甲寅戊辰丙寅丙申",
+   "want": "metal",
+   "got": "water",
+   "second": "earth",
+   "method": "eokbu",
+   "status": "multi",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "壬申丙午庚午庚辰",
+   "want": "water",
+   "got": "water",
+   "second": "fire",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "壬寅甲辰丁亥己酉",
+   "want": "earth",
+   "got": "wood",
+   "second": "fire",
+   "method": "eokbu",
+   "status": "multi",
+   "wantStrength": null,
+   "gotStrength": "신약",
+   "sub": "신약(상)"
+  },
+  {
+   "key": "甲午丁卯甲午丁卯",
+   "want": "fire",
+   "got": "fire",
+   "second": "earth",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "丁卯乙巳丁卯乙巳",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "극신강",
+   "sub": "극신강(상)"
+  },
+  {
+   "key": "戊申壬戌庚申乙酉",
+   "want": "metal",
+   "got": "metal",
+   "second": "water",
+   "method": "sunse",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(상)"
+  },
+  {
+   "key": "戊寅甲寅甲辰丁卯",
+   "want": "fire",
+   "got": "earth",
+   "second": "fire",
+   "method": "eokbu",
+   "status": "multi",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(상)"
+  },
+  {
+   "key": "辛未辛卯乙未丁亥",
+   "want": "fire",
+   "got": "metal",
+   "second": "fire",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": "신강",
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "辛亥壬辰丙申己亥",
+   "want": "metal",
+   "got": "fire",
+   "second": "wood",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": "극신약",
+   "gotStrength": "신약",
+   "sub": "신약(하)"
+  },
+  {
+   "key": "戊戌丙辰己巳己巳",
+   "want": "metal",
+   "got": "water",
+   "second": "metal",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": "극신강",
+   "gotStrength": "극신강",
+   "sub": "극신강(상)"
+  },
+  {
+   "key": "壬申丙午庚午丙戌",
+   "want": "water",
+   "got": "metal",
+   "second": "earth",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신약",
+   "sub": "신약(상)"
+  },
+  {
+   "key": "壬辰壬子壬子癸卯",
+   "want": "wood",
+   "got": "water",
+   "second": "wood",
+   "method": "sunse",
+   "status": "determined",
+   "wantStrength": "극신강",
+   "gotStrength": "극신강",
+   "sub": "극신강(하)"
+  },
+  {
+   "key": "戊午丙辰戊辰辛酉",
+   "want": "metal",
+   "got": "water",
+   "second": "metal",
+   "method": "eokbu",
+   "status": "multi",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(상)"
+  },
+  {
+   "key": "己卯辛未丙子辛卯",
+   "want": "metal",
+   "got": "metal",
+   "second": "water",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "丙子己亥丙寅戊子",
+   "want": "wood",
+   "got": "earth",
+   "second": "water",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": "신약",
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "丁未乙巳丁酉癸卯",
+   "want": "metal",
+   "got": "water",
+   "second": "metal",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "庚申戊寅壬子甲辰",
+   "want": "wood",
+   "got": "earth",
+   "second": "wood",
+   "method": "eokbu",
+   "status": "multi",
+   "wantStrength": "신강",
+   "gotStrength": "신강",
+   "sub": "신강(하)"
+  },
+  {
+   "key": "戊申癸亥丙午壬辰",
+   "want": "water",
+   "got": "fire",
+   "second": "wood",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": "신약",
+   "gotStrength": "신약",
+   "sub": "신약(상)"
+  },
+  {
+   "key": "甲辰己巳戊辰乙卯",
+   "want": "wood",
+   "got": "wood",
+   "second": "water",
+   "method": "eokbu",
+   "status": "determined",
+   "wantStrength": null,
+   "gotStrength": "신강",
+   "sub": "신강(상)"
+  }
+ ],
+ "note": "봉인 표본은 엔진 확정 뒤 1회만 평가했다. 평가 전후 SHA-256 동일."
+}

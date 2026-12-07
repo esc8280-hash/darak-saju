@@ -1,0 +1,11 @@
+{
+ "skipScale": {
+  "n": 300,
+  "flipRate": 3.7
+ },
+ "withScale": {
+  "n": 300,
+  "flipRate": 19.5
+ },
+ "note": "신호 가중치만 ±10%(척도 변환 상수 scoreScale·scoreBase 제외)와, 척도까지 포함한 ±10%를 나눠 잰다."
+}

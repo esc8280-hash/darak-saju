@@ -1,0 +1,101 @@
+{
+ "charts": 10,
+ "pass": 10,
+ "rows": [
+  {
+   "key": "甲寅壬申癸巳癸亥",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "壬午己酉甲申甲子",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "甲辰丁卯甲子戊辰",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "壬戌戊申庚寅丙戌",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "癸未癸亥壬子戊申",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "己巳庚午丙午甲午",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "辛卯丙申癸卯壬戌",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "庚申壬午辛酉癸酉",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "戊戌丙辰乙未丙戌",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  },
+  {
+   "key": "丁卯壬寅庚寅丙戌",
+   "yongSame": true,
+   "sangSame": true,
+   "giSame": true,
+   "gyOk": true,
+   "sangNotGenerated": true,
+   "giNotController": true
+  }
+ ],
+ "unknownGyeok": {
+  "gyeokAlive": null,
+  "noGyeokPenalty": true,
+  "rule": "격국 · 상신 미판정"
+ }
+}
