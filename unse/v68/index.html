@@ -299,6 +299,31 @@
       .analyze-arrow { animation: none; }
     }
 /* v68 Q&A 상담실 화면 스타일 — 한지 톤, 큰 글씨 */
+
+/* 2026-12-09 주인님 지시: 제5부 제목을 배경색 배너 + 큰 볼드체로 강조 */
+.qa-title-banner {
+  background: linear-gradient(135deg, #0f4c5c 0%, #12626d 100%);
+  border: 2px solid #d4a84f;
+  border-radius: 18px;
+  padding: 13px 12px;
+  margin: -2px 0 14px;
+  box-shadow: 0 5px 12px rgba(15, 76, 92, .28), inset 0 1px 0 rgba(255, 248, 225, .18);
+  text-align: center;
+}
+.qa-title-text {
+  font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff8e1;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+  word-break: keep-all;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+}
+@media (min-width: 640px) {
+  .qa-title-banner { padding: 16px 18px; border-radius: 20px; }
+  .qa-title-text { font-size: 27px; }
+}
 .qa-chip {
   display: flex;
   align-items: center;
@@ -514,7 +539,7 @@
           ⚠️ 입장코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.
         </p>
       </div>
-      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🧪 v68 시험판(beta) — 2026-12-09 · <strong>💬 내 사주 맞춤 Q&A 상담실</strong>을 더한 판입니다. <span class="block mt-0.5">위키데이터·Lahman에서 만든 106,303명 DB를 직접 받아 전수 집계(중복 0)하고, 다락 만세력으로 연·월·일주를 전수 재계산해 <strong>97,642명 100.0000% 일치</strong>를 확인했습니다. 이번 판은 <strong>사주 계산 엔진을 바꾸지 않았습니다</strong>(v67과 계산 동일) — 계산된 내 사주에 대고 궁금한 것을 묻는 상담실(맨 아래 제5부)만 더했습니다. 질문과 답은 <strong>이 휴대폰 안에서만</strong> 만들어지고 어디로도 전송·저장되지 않습니다. ※ 이 DB는 대부분 무명 공개 인물이고 출생 시각이 없어, 적중률 시험 자료가 아니라 명세 검산용 자료입니다.</span></p>
+      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🧪 v68 시험판(beta) — 2026-12-09 · <strong>💬 내 사주 맞춤 Q&A 상담실</strong>을 더한 판입니다. <span class="block mt-0.5">위키데이터·Lahman에서 만든 106,303명 DB를 직접 받아 전수 집계(중복 0)하고, 다락 만세력으로 연·월·일주를 전수 재계산해 <strong>97,642명 100.0000% 일치</strong>를 확인했습니다. 이번 판은 <strong>사주 계산 엔진을 바꾸지 않았습니다</strong>(v67과 계산 동일) — 계산된 내 사주에 대고 궁금한 것을 묻는 상담실(맨 아래 제5부)만 더했습니다. 질문과 답은 <strong>어디로도 전송·저장되지 않고</strong> 이 화면 안에서만 만들어집니다. ※ 이 DB는 대부분 무명 공개 인물이고 출생 시각이 없어, 적중률 시험 자료가 아니라 명세 검산용 자료입니다.</span></p>
       <!-- v49: 입장 카드 안쪽 우측 상단 乙相 이름 로고(아주 작게·원형) — 카드 안에 절대 배치, 장식 전용(터치 통과) -->
       <div id="eulsangBadge" class="eulsang-mark absolute top-3 right-3" title="乙相" aria-label="제작 표시 乙相"></div>
     </div>
@@ -1928,9 +1953,8 @@
 
         <!-- [0-Z] v68 제5부 · 💬 내 사주 맞춤 Q&A 상담실 (결과 말미) -->
         <section id="qaCard" class="hanji-card bg-[#f6fbfa] border-[3px] border-[#0f766e] rounded-3xl p-4 sm:p-5 shadow-md no-print">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-[#cfe6e2]">
-            <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#0f5f57]">💬 제5부 · 내 사주 맞춤 Q&amp;A 상담실</h2>
-            <span class="text-[11px] sm:text-xs font-extrabold px-2 py-1 rounded-full bg-[#0f766e] text-white">100% 내 휴대폰 안에서만</span>
+          <div class="qa-title-banner">
+            <h2 class="qa-title-text font-serif-kr">💬 제5부 · 내 사주 맞춤 Q&amp;A 상담실</h2>
           </div>
           <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-3">
             결과를 다 읽으셨으니, 이제 궁금한 것을 물어보십시오. 방금 계산한 <strong id="qaWho">내</strong> 님의 사주 값(원국·강약·격국·용신·5장부·대운·세운)을 그대로 인용해 답합니다.
