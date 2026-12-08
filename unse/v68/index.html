@@ -14348,7 +14348,7 @@
       if (hasHour) {
         const hs = getSipsung(a.dStem, a.hStem);
         const un = getUnseong(a.dStem, a.hBranch);
-        hourLine = `시주(말년궁·자녀궁)는 <strong>${qaPil(a, 'hour')}(${qaPilHanja(a, 'hour')})</strong>이고, 천간은 ${hs}, 12운성은 <strong>${un}</strong>입니다. ${['장생', '관대', '건록', '제왕', '양'].some(x => un.indexOf(x) >= 0) ? '말년의 기운이 살아 있어, 나이가 들어도 할 일과 사람이 남는 자리입니다.' : '말년의 기운이 차분한 단계라, 크게 벌이기보다 정리하고 나누는 쪽이 맞습니다.'}`;
+        hourLine = `시주(말년궁·자녀궁)는 <strong>${qaPil(a, 'hour')}(${qaPilHanja(a, 'hour')})</strong>이고, 천간은 ${hs}, 12운성은 <strong>‘${un}’</strong>입니다. ${['장생', '관대', '건록', '제왕', '양'].some(x => un.indexOf(x) >= 0) ? '말년의 기운이 살아 있어, 나이가 들어도 할 일과 사람이 남는 자리입니다.' : '말년의 기운이 차분한 단계라, 크게 벌이기보다 정리하고 나누는 쪽이 맞습니다.'}`;
       } else {
         hourLine = '태어난 시간을 모르셔서 시주(말년궁)가 없습니다. 그래서 말년운은 년·월·일 세 기둥과 대운으로만 참고해 말씀드립니다 — 시간을 알면 말년운이 달라질 수 있습니다.';
       }
@@ -14356,7 +14356,7 @@
         const els = [STEMS_EL[d.stem], BRANCHES_EL[d.branch]];
         const yong = els.includes(a.yongsinEl) || els.includes(a.huisinEl);
         const gi = els.includes(a.gisinEl);
-        return `<strong>${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]} 대운(${d.startAge}~${d.endAge}세)</strong> — ${yong ? '용신·희신을 실어 와 힘이 붙는 10년' : (gi ? '기신을 실어 와 버티는 10년' : '중립의 10년')}`;
+        return `<strong>${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]} 대운(${d.startAge}~${d.endAge}세)</strong> — ${yong ? '용신·희신을 실어 와 힘이 붙는 10년.' : (gi ? '기신을 실어 와 버티는 10년.' : '중립의 10년.')}`;
       }).join('<br>') : '계산된 대운 표에 말년 구간이 없습니다.';
       const body = [
         qaP('말년궁 — ', hourLine),
