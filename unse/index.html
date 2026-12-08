@@ -767,8 +767,9 @@
               </div>
               <div class="grid grid-cols-12 gap-2 items-center">
                 <input id="birthLon" type="number" step="0.01" min="124" max="132" placeholder="경도" aria-label="출생지 경도 직접 입력" class="col-span-5 h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]" />
-                <p id="birthRegionNote" class="col-span-7 text-[11px] font-bold text-[#57534e] leading-tight">시군구를 고르면 경도가 자동으로 들어갑니다.</p>
+                <span class="col-span-7 text-[11px] font-bold text-[#57534e] leading-tight">경도(동경) — 시·군·구를 고르면 자동으로 들어갑니다.</span>
               </div>
+              <p id="birthRegionNote" class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">—</p>
             </div>
             <label class="mt-2 flex items-center gap-2 text-[12.5px] font-bold text-[#44403c]">
               <input id="useTrueSolar" type="checkbox" class="w-4 h-4 accent-[#102a2e]" />
@@ -2692,7 +2693,8 @@
       const o = regEl.options[regEl.selectedIndex];
       const lon = parseFloat(regEl.value);
       if (!(lon > 124 && lon < 132)) { noteEl.textContent = ''; return; }
-      let txt = `${prov} ${(o && o.dataset && o.dataset.name) ? o.dataset.name : ''} · 경도 ${lon.toFixed(2)}°`;
+      const regionLabel = `${prov} ${(o && o.dataset && o.dataset.name) ? o.dataset.name : ''}`;
+      let txt = `${regionLabel} · 경도 ${lon.toFixed(2)}°`;
       try {
         const y = parseInt(document.getElementById('birthYear').value, 10);
         const m = parseInt(document.getElementById('birthMonth').value, 10);
@@ -2700,7 +2702,7 @@
         const solarOn = (typeof getPillVal === 'function') && String(getPillVal('solarTimeGroup')) !== '0';
         if (solarOn && y >= 1900 && y <= 2040 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
           const trueEl = document.getElementById('useTrueSolar');
-          txt += ` → ${solarBreakdownText(lon, y, m, d, !!(trueEl && trueEl.checked))}`;
+          txt = `${regionLabel} · ${solarBreakdownText(lon, y, m, d, !!(trueEl && trueEl.checked))}`;
         }
       } catch (e) {}
       noteEl.textContent = txt;
