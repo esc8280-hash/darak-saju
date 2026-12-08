@@ -11209,7 +11209,9 @@
         const elTxt = `${EL_SHORT[sy.elS] || '—'}·${EL_SHORT[sy.elB] || '—'}${sy.elDwS ? ' / 대운 ' + EL_SHORT[sy.elDwS] + '·' + EL_SHORT[sy.elDwB] : ''}`;
         const isYong = (sy.elB === a.yongsinEl || sy.elS === a.yongsinEl || sy.elB === a.huisinEl || sy.elS === a.huisinEl);
         const isGi = (sy.elB === a.gisinEl || sy.elS === a.gisinEl);
-        const yongTxt = isYong ? '<strong class="text-[#14532d]">용신·희신</strong>' : (isGi ? '<strong class="text-[#b71c1c]">기신</strong>' : '—');
+        const yongTxt = (isYong && isGi)
+          ? '<strong class="text-[#14532d]">용신·희신</strong> + <strong class="text-[#b71c1c]">기신</strong>'
+          : (isYong ? '<strong class="text-[#14532d]">용신·희신</strong>' : (isGi ? '<strong class="text-[#b71c1c]">기신</strong>' : '—'));
         const sigTxt = (r.credited && r.credited.length)
           ? r.credited.map(k => CAL_SIG_LABEL[k] || k).join(' · ')
           : (r.calm ? '충형·기신 신호 없던 해' : (r.ignored ? (r.ignoreReason || '학습 제외') : '뚜렷한 신호 없음'));
