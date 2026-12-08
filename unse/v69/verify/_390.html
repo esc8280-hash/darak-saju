@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>v69 390px 확인용 임시 하네스</title>
+<style>
+  body{margin:0;background:#333;font-family:sans-serif;color:#fff}
+  .bar{padding:6px 10px;font-size:13px}
+  iframe{width:390px;height:1600px;border:0;background:#fff;display:block;margin:0 auto}
+</style></head><body>
+<div class="bar">v69 390px 확인용 — 검수 끝나면 삭제</div>
+<iframe id="fr" src="../index.html"></iframe>
+<script>
+const qs = new URLSearchParams(location.search);
+const target = qs.get('target') || 'persona';
+const fr = document.getElementById('fr');
+fr.addEventListener('load', () => {
+  const w = fr.contentWindow, d = fr.contentDocument;
+  const wait = (ms) => new Promise(r => setTimeout(r, ms));
+  (async () => {
+    await wait(1200);
+    try {
+      const code = d.getElementById('passcodeInput');
+      if (code) { code.value = '2465'; d.getElementById('unlockBtn').click(); }
+      await wait(1000);
+      if (qs.get('noinput') !== '1') {
+        d.getElementById('userName').value = qs.get('name') || '이청준';
+        d.getElementById('birthYear').value = qs.get('y') || '1939';
+        d.getElementById('birthMonth').value = qs.get('m') || '8';
+        d.getElementById('birthDay').value = qs.get('d') || '9';
+        d.getElementById('birthHour').value = qs.get('hour') || '12';
+        const g = qs.get('g') || 'M';
+        const gb = d.querySelector('#genderGroup button[data-val="' + g + '"]');
+        if (gb) gb.click();
+        d.getElementById('analyzeBtn').click();
+        await wait(3500);
+      }
+      const ids = { persona: 'v61Persona8Box', organ: 'organPriorityBox', spouse: null };
+      if (target === 'spouse') {
+        const ps = [...d.querySelectorAll('p')].find(p => p.textContent.includes('배우자운 판독'));
+        if (ps) w.scrollTo(0, ps.getBoundingClientRect().top + w.scrollY - 10);
+      } else if (ids[target]) {
+        const e = d.getElementById(ids[target]);
+        if (e) w.scrollTo(0, e.getBoundingClientRect().top + w.scrollY - 10);
+      } else if (target === 'qa') {
+        const card = d.getElementById('qaCard');
+        if (card) w.scrollTo(0, card.getBoundingClientRect().top + w.scrollY - 10);
+      }
+      await wait(500);
+      document.title = 'ready:' + target;
+    } catch (e) { document.title = 'error:' + e.message; }
+  })();
+});
+</script>
+</body></html>
