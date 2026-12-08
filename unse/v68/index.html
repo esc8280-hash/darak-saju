@@ -14048,7 +14048,7 @@
       const body = [
         qaP('한 줄 — ', `<strong>${a.iljuFull.split('(')[0]}</strong> · ${a.strengthType} ${a.strengthScore100}점 · ${a.gyeokgukName} — 용신 ${qaElK(a.yongsinEl)} · 희신 ${qaElK(a.huisinEl)}, 5장부 1순위 ${organs.length ? organs[0].organ : '-'}. ${s0 ? `${y0}년 ${s0.grade}` : ''}${s1 ? `, ${y1}년 ${s1.grade}` : ''}.`),
         qaP('성향 — ', `${per.headline || ''} ${per.bandLabel ? `(강약 ${per.bandLabel} ${a.strengthScore100}점)` : ''}`),
-        qaP('가장 먼저 챙길 것 — ', `${organs.length ? `<strong>${organs[0].organ}</strong> 검진과 ${QA_HABIT[a.yongsinEl]}을 첫째로 두십시오.` : '잠과 걷기를 첫째로 두십시오.'}`),
+        qaP('가장 먼저 챙길 것 — ', `${organs.length ? `검진은 <strong>${organs[0].organ}</strong>부터 받으십시오. 생활에서는 ${QA_HABIT[a.yongsinEl]}.` : `${QA_HABIT[a.yongsinEl]}.`}`),
         qaP('올해 할 일 — ', `${s0 ? qaGradeTone(s0.grade).s : ''} ${dw ? `지금은 ${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${dw.startAge}~${dw.endAge}세)의 흐름 안에 있습니다.` : ''}`),
         qaP('돈 — ', `재성 ${(a.coldDiag && a.coldDiag.totalJaeseong) || 0}자리, 비겁 ${(a.coldDiag && a.coldDiag.totalBigeop) || 0}자리. ${((a.coldDiag && a.coldDiag.totalBigeop) || 0) >= 2 ? '동업·보증에서 새는 길을 막는 것이 재물 관리의 핵심입니다.' : '큰 지출은 하루 묵혀 결정하십시오.'}`),
         keys.length ? qaP('미리 볼 해 — ', keys.slice(0, 3).map(y => `${y}년`).join(' · ') + '을 달력에 표시해 두십시오. 검진과 계약을 그 앞에 끝내 두면 마음이 놓입니다.') : ''
