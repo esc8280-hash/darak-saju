@@ -2734,7 +2734,9 @@
       if (!provEl || !regEl || !lonEl) return;
       const startProv = BIRTH_REGION_TREE[provEl.value] ? provEl.value : BIRTH_REGION_DEFAULT_PROVINCE;
       provEl.value = startProv;
-      fillBirthRegionOptions(startProv, parseFloat(lonEl.value));
+      /* 처음 열 때는 예전 기본값(서울 126.98°)과 같은 곳을 골라 둔다. */
+      const _startLon = parseFloat(lonEl.value);
+      fillBirthRegionOptions(startProv, (_startLon > 124 && _startLon < 132) ? _startLon : BIRTH_REGION_DEFAULT_LON);
       if (!(parseFloat(lonEl.value) > 124 && parseFloat(lonEl.value) < 132)) {
         lonEl.value = parseFloat(regEl.value).toFixed(2);
       }
@@ -13125,8 +13127,6 @@
     document.addEventListener('DOMContentLoaded', () => {
       /* v55 ③ Path B: 간지 선택칸을 화면이 열릴 때 채워 둔다(버튼을 누르기 전에도 보이게) */
       try { initPathBSelects(); } catch (e) {}
-      /* v66: 출생 지역 2단계 선택칸(시·도 → 시·군·구)을 채운다. */
-      try { initBirthRegionUI(); } catch (e) {}
       const authState = checkAuthStatus();
       /* v47: 잠금 화면은 언제나 자물쇠(입장) 버튼을 직접 눌러야 열린다.
          종전에는 저장된 인증이 유효하면 새로 열 때 자동으로 통과됐고,
@@ -13197,6 +13197,9 @@
       });
 
       initControls();
+      /* v66: 출생 지역 2단계 선택칸(시·도 → 시·군·구)을 채운다.
+         연·월·일 선택칸이 채워진 뒤에 불러야 경도 안내에 평균태양시까지 함께 적힌다. */
+      try { initBirthRegionUI(); } catch (e) {}
 
       document.getElementById('analyzeBtn').addEventListener('click', () => {
         const ok = runSajuDiagnosis();

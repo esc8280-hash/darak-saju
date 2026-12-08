@@ -401,7 +401,7 @@
           ⚠️ 입장코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.
         </p>
       </div>
-      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🔬 v65 운영판 — 2026-12-08부터 열린 판입니다. <span class="block mt-0.5">생애 전성기(수상·취임) 4,928건 실증 · 강약 분류기 재보정 · 일진 신호 정규화(가중치 상한) · 다중 후보 경쟁 용신 · 성격 8영역·직무군 Top-3</span></p>
+      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🔬 v65 운영판 — 2026-12-08부터 열린 판입니다. <span class="block mt-0.5">생애 전성기(수상·취임) 4,928건 실증 · 강약 분류기 재보정 · 일진 신호 정규화(가중치 상한) · 다중 후보 경쟁 용신 · 성격 8영역·직무군 Top-3 · 출생지역 시·군·구 230곳 선택</span></p>
       <!-- v49: 입장 카드 안쪽 우측 상단 乙相 이름 로고(아주 작게·원형) — 카드 안에 절대 배치, 장식 전용(터치 통과) -->
       <div id="eulsangBadge" class="eulsang-mark absolute top-3 right-3" title="乙相" aria-label="제작 표시 乙相"></div>
     </div>
@@ -723,7 +723,7 @@
             <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">진태양시 (출생 당시 표준자오선·서머타임 반영)</label>
             <div id="solarTimeGroup" class="grid grid-cols-2 gap-2">
               <button type="button" data-val="-30" class="pill-btn active h-12 px-2 rounded-xl border border-[#102a2e] bg-[#102a2e] text-[#faf6ee] text-xs sm:text-sm font-extrabold transition">
-                서울 기준 자동 보정 (권장)
+                출생 지역 기준 자동 보정 (권장)
               </button>
               <button type="button" data-val="0" class="pill-btn h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-[#1c1917] text-xs sm:text-sm font-bold transition">
                 보정 미적용 (0분)
@@ -734,38 +734,47 @@
 
           <div>
             <label for="birthRegion" class="block text-sm font-extrabold text-[#44403c] mb-1.5">출생 지역 (경도 보정)</label>
-            <div class="grid grid-cols-12 gap-2">
-              <select id="birthRegion" aria-label="출생 지역" class="col-span-7 h-12 px-2.5 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]">
-                <option value="126.98" selected>서울 (126.98°)</option>
-                <option value="">출생지 모름 (서울로 가정)</option>
-                <option value="129.08">부산 (129.08°)</option>
-                <option value="128.60">대구 (128.60°)</option>
-                <option value="126.71">인천 (126.71°)</option>
-                <option value="126.85">광주 (126.85°)</option>
-                <option value="127.38">대전 (127.38°)</option>
-                <option value="129.31">울산 (129.31°)</option>
-                <option value="126.53">제주 (126.53°)</option>
-                <option value="128.90">강릉 (128.90°)</option>
-                <option value="127.15">전주 (127.15°)</option>
-                <option value="127.49">청주 (127.49°)</option>
-                <option value="128.68">창원 (128.68°)</option>
-                <option value="129.34">포항 (129.34°)</option>
-                <option value="126.39">목포 (126.39°)</option>
-                <option value="127.73">춘천 (127.73°)</option>
-                <option value="128.39">원주 (128.39°)</option>
-                <option value="127.29">수원 (127.29°)</option>
-                <option value="126.55">군산 (126.55°)</option>
-                <option value="128.57">안동 (128.57°)</option>
-                <option value="126.90">해남 (126.90°)</option>
-                <option value="custom">직접 입력</option>
-              </select>
-              <input id="birthLon" type="number" step="0.01" min="124" max="132" placeholder="경도" aria-label="출생지 경도 직접 입력" class="col-span-5 h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]" />
+            <div class="space-y-2">
+              <div>
+                <span class="block text-[11px] font-extrabold text-[#57534e] mb-1">① 시·도</span>
+                <select id="birthProvince" aria-label="출생 시·도" class="w-full h-12 px-2.5 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]">
+                  <option value="서울특별시" selected>서울특별시</option>
+                  <option value="부산광역시">부산광역시</option>
+                  <option value="대구광역시">대구광역시</option>
+                  <option value="인천광역시">인천광역시</option>
+                  <option value="광주광역시">광주광역시</option>
+                  <option value="대전광역시">대전광역시</option>
+                  <option value="울산광역시">울산광역시</option>
+                  <option value="세종특별자치시">세종특별자치시</option>
+                  <option value="경기도">경기도</option>
+                  <option value="강원특별자치도">강원특별자치도</option>
+                  <option value="충청북도">충청북도</option>
+                  <option value="충청남도">충청남도</option>
+                  <option value="전북특별자치도">전북특별자치도</option>
+                  <option value="전라남도">전라남도</option>
+                  <option value="경상북도">경상북도</option>
+                  <option value="경상남도">경상남도</option>
+                  <option value="제주특별자치도">제주특별자치도</option>
+                  <option value="">출생지 모름 (서울로 가정)</option>
+                  <option value="custom">직접 경도 입력</option>
+                </select>
+              </div>
+              <div>
+                <span class="block text-[11px] font-extrabold text-[#57534e] mb-1">② 시·군·구 (가나다순)</span>
+                <select id="birthRegion" aria-label="출생 시·군·구" class="w-full h-12 px-2.5 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]">
+                  <option value="126.98" data-name="종로구" data-full="서울특별시 종로구" selected>종로구 (126.98°)</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-12 gap-2 items-center">
+                <input id="birthLon" type="number" step="0.01" min="124" max="132" placeholder="경도" aria-label="출생지 경도 직접 입력" class="col-span-5 h-12 px-2 rounded-xl border border-[#c8b99e] bg-white text-sm font-bold text-[#1c1917]" />
+                <p id="birthRegionNote" class="col-span-7 text-[11px] font-bold text-[#57534e] leading-tight">시군구를 고르면 경도가 자동으로 들어갑니다.</p>
+              </div>
             </div>
             <label class="mt-2 flex items-center gap-2 text-[12.5px] font-bold text-[#44403c]">
               <input id="useTrueSolar" type="checkbox" class="w-4 h-4 accent-[#102a2e]" />
               진태양시(균시차 ±16분)까지 적용 — 시진 경계에 아주 가까운 출생만 해당
             </label>
-            <p class="text-[11px] text-[#57534e] font-bold mt-1 leading-relaxed">표준시(법정 자오선) · 경도에 따른 평균태양시 · 균시차(진태양시) · 서머타임을 각각 따로 계산해 화면에 근거를 적습니다.</p>
+            <p class="text-[11px] text-[#57534e] font-bold mt-1 leading-relaxed">표준시(법정 자오선) · 경도에 따른 평균태양시 · 균시차(진태양시) · 서머타임을 각각 따로 계산해 화면에 근거를 적습니다. 시·군·구는 전국 230곳(시청·군청·구청 소재지 경도)입니다.</p>
           </div>
 
           <div>
@@ -2615,6 +2624,133 @@
          1908.4.1 이전: 그 지역 평균태양시가 곧 시계였으므로 0분
        진태양시를 고르면 여기에 균시차(equation of time, ±16분)를 더한다. */
     const BIRTH_REGION_DEFAULT_LON = 126.98;
+    const BIRTH_REGION_TREE = {
+      '서울특별시': [['강남구',127.03], ['강동구',127.12], ['강북구',127.03], ['강서구',126.85], ['관악구',126.95], ['광진구',127.08], ['구로구',126.88], ['금천구',126.90], ['노원구',127.06], ['도봉구',127.05], ['동대문구',127.04], ['동작구',126.94], ['마포구',126.91], ['서대문구',126.94], ['서초구',127.03], ['성동구',127.04], ['성북구',127.02], ['송파구',127.11], ['양천구',126.87], ['영등포구',126.90], ['용산구',126.97], ['은평구',126.93], ['종로구',126.98], ['중구',126.97], ['중랑구',127.09]],
+      '부산광역시': [['강서구',128.98], ['금정구',129.09], ['기장군',129.22], ['남구',129.08], ['동구',129.05], ['동래구',129.08], ['부산진구',129.05], ['북구',128.99], ['사상구',128.99], ['사하구',128.97], ['서구',129.02], ['수영구',129.11], ['연제구',129.08], ['영도구',129.06], ['중구',129.03], ['해운대구',129.16]],
+      '대구광역시': [['군위군',128.57], ['남구',128.60], ['달서구',128.53], ['달성군',128.43], ['동구',128.64], ['북구',128.58], ['서구',128.56], ['수성구',128.63], ['중구',128.61]],
+      '인천광역시': [['강화군',126.49], ['검단구',126.70], ['계양구',126.74], ['남동구',126.73], ['미추홀구',126.65], ['부평구',126.72], ['서해구',126.68], ['연수구',126.68], ['영종구',126.48], ['옹진군',126.18], ['제물포구',126.63]],
+      '광주광역시': [['광산구',126.79], ['남구',126.91], ['동구',126.92], ['북구',126.91], ['서구',126.89]],
+      '대전광역시': [['대덕구',127.42], ['동구',127.43], ['서구',127.38], ['유성구',127.36], ['중구',127.42]],
+      '울산광역시': [['남구',129.33], ['동구',129.42], ['북구',129.36], ['울주군',129.20], ['중구',129.33]],
+      '세종특별자치시': [['세종특별자치시',127.28]],
+      '경기도': [['가평군',127.51], ['고양시',126.83], ['과천시',126.99], ['광명시',126.87], ['광주시',127.26], ['구리시',127.14], ['군포시',126.95], ['김포시',126.71], ['남양주시',127.21], ['동두천시',127.06], ['부천시',126.78], ['성남시',127.14], ['수원시',127.01], ['시흥시',126.80], ['안산시',126.82], ['안성시',127.28], ['안양시',126.93], ['양주시',127.05], ['양평군',127.49], ['여주시',127.64], ['연천군',127.08], ['오산시',127.07], ['용인시',127.20], ['의왕시',126.97], ['의정부시',127.04], ['이천시',127.44], ['파주시',126.82], ['평택시',127.09], ['포천시',127.20], ['하남시',127.21], ['화성시',126.77]],
+      '강원특별자치도': [['강릉시',128.90], ['고성군',128.47], ['동해시',129.11], ['삼척시',129.17], ['속초시',128.59], ['양구군',127.99], ['양양군',128.62], ['영월군',128.47], ['원주시',127.92], ['인제군',128.18], ['정선군',128.66], ['철원군',127.22], ['춘천시',127.73], ['태백시',128.99], ['평창군',128.39], ['홍천군',127.88], ['화천군',127.71], ['횡성군',127.99]],
+      '충청북도': [['괴산군',127.79], ['단양군',128.36], ['보은군',127.72], ['영동군',127.78], ['옥천군',127.57], ['음성군',127.69], ['제천시',128.21], ['증평군',127.58], ['진천군',127.44], ['청주시',127.49], ['충주시',127.93]],
+      '충청남도': [['계룡시',127.25], ['공주시',127.12], ['금산군',127.49], ['논산시',127.08], ['당진시',126.63], ['보령시',126.62], ['부여군',126.91], ['서산시',126.45], ['서천군',126.69], ['아산시',127.00], ['예산군',126.84], ['천안시',127.15], ['청양군',126.80], ['태안군',126.30], ['홍성군',126.66]],
+      '전북특별자치도': [['고창군',126.70], ['군산시',126.71], ['김제시',126.89], ['남원시',127.39], ['무주군',127.66], ['부안군',126.73], ['순창군',127.14], ['완주군',127.25], ['익산시',126.95], ['임실군',127.28], ['장수군',127.52], ['전주시',127.15], ['정읍시',126.86], ['진안군',127.43]],
+      '전라남도': [['강진군',126.77], ['고흥군',127.29], ['곡성군',127.30], ['광양시',127.70], ['구례군',127.46], ['나주시',126.72], ['담양군',126.98], ['목포시',126.39], ['무안군',126.47], ['보성군',127.08], ['순천시',127.49], ['신안군',126.10], ['여수시',127.66], ['영광군',126.51], ['영암군',126.70], ['완도군',126.75], ['장성군',126.78], ['장흥군',126.91], ['진도군',126.26], ['함평군',126.52], ['해남군',126.60], ['화순군',126.98]],
+      '경상북도': [['경산시',128.73], ['경주시',129.22], ['고령군',128.27], ['구미시',128.35], ['김천시',128.12], ['문경시',128.20], ['봉화군',128.75], ['상주시',128.16], ['성주군',128.29], ['안동시',128.72], ['영덕군',129.38], ['영양군',129.12], ['영주시',128.63], ['영천시',128.94], ['예천군',128.46], ['울릉군',130.90], ['울진군',129.38], ['의성군',128.68], ['청도군',128.74], ['청송군',129.06], ['칠곡군',128.40], ['포항시',129.37]],
+      '경상남도': [['거제시',128.59], ['거창군',127.91], ['고성군',128.32], ['김해시',128.88], ['남해군',127.89], ['밀양시',128.75], ['사천시',128.36], ['산청군',127.87], ['양산시',129.04], ['의령군',128.26], ['진주시',128.08], ['창녕군',128.50], ['창원시',128.68], ['통영시',128.42], ['하동군',127.75], ['함안군',128.42], ['함양군',127.73], ['합천군',128.16]],
+      '제주특별자치도': [['서귀포시',126.56], ['제주시',126.52]],
+    };
+
+    /* v66: 출생 지역 2단계 선택 — 시·도(17) → 시·군·구(전국 230곳).
+       좌표는 각 시청·군청·구청 소재지의 경도(동경, 소수 둘째 자리)이며, 한국 위키백과·위키데이터
+       좌표를 썼다. 섬 지역 군(신안·옹진)은 섬 전체의 대표점이다.
+       옛 화면과의 호환: #birthRegion 의 option value 는 지금까지처럼 '경도 숫자',
+       ''(출생지 모름)·'custom'(직접 입력)도 그대로 둔다. */
+    const BIRTH_REGION_DEFAULT_PROVINCE = '서울특별시';
+    function fillBirthRegionOptions(provinceName, preferLon) {
+      const sel = document.getElementById('birthRegion');
+      if (!sel) return;
+      const list = BIRTH_REGION_TREE[provinceName] || [];
+      sel.innerHTML = '';
+      list.forEach((pair) => {
+        const name = pair[0], lon = pair[1];
+        const o = document.createElement('option');
+        o.value = lon.toFixed(2);
+        o.textContent = `${name} (${lon.toFixed(2)}°)`;
+        o.dataset.name = name;
+        o.dataset.full = `${provinceName} ${name}`;
+        sel.appendChild(o);
+      });
+      if (!list.length) return;
+      let idx = 0;
+      if (isFinite(preferLon)) {
+        let best = Infinity;
+        list.forEach((pair, i) => {
+          const d = Math.abs(pair[1] - preferLon);
+          if (d < best) { best = d; idx = i; }
+        });
+      }
+      sel.selectedIndex = idx;
+    }
+    function updateBirthRegionNote() {
+      const noteEl = document.getElementById('birthRegionNote');
+      const provEl = document.getElementById('birthProvince');
+      const regEl = document.getElementById('birthRegion');
+      if (!noteEl || !provEl || !regEl) return;
+      const prov = provEl.value;
+      if (prov === '') {
+        noteEl.textContent = '출생지를 모르면 서울(경도 126.98°)로 가정해 계산합니다.';
+        return;
+      }
+      if (prov === 'custom') {
+        noteEl.textContent = '경도를 직접 넣어 주세요(124~132, 동경).';
+        return;
+      }
+      const o = regEl.options[regEl.selectedIndex];
+      const lon = parseFloat(regEl.value);
+      if (!(lon > 124 && lon < 132)) { noteEl.textContent = ''; return; }
+      let txt = `${prov} ${(o && o.dataset && o.dataset.name) ? o.dataset.name : ''} · 경도 ${lon.toFixed(2)}°`;
+      try {
+        const y = parseInt(document.getElementById('birthYear').value, 10);
+        const m = parseInt(document.getElementById('birthMonth').value, 10);
+        const d = parseInt(document.getElementById('birthDay').value, 10);
+        const solarOn = (typeof getPillVal === 'function') && String(getPillVal('solarTimeGroup')) !== '0';
+        if (solarOn && y >= 1900 && y <= 2040 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
+          const trueEl = document.getElementById('useTrueSolar');
+          txt += ` → ${solarBreakdownText(lon, y, m, d, !!(trueEl && trueEl.checked))}`;
+        }
+      } catch (e) {}
+      noteEl.textContent = txt;
+    }
+    function applyBirthProvinceChange(focusInput) {
+      const provEl = document.getElementById('birthProvince');
+      const regEl = document.getElementById('birthRegion');
+      const lonEl = document.getElementById('birthLon');
+      if (!provEl || !regEl || !lonEl) return;
+      const prov = provEl.value;
+      if (prov === '') {
+        regEl.disabled = true;
+        regEl.innerHTML = '<option value="" selected>— 시·도를 먼저 고르세요 —</option>';
+        lonEl.value = '';
+      } else if (prov === 'custom') {
+        regEl.disabled = true;
+        regEl.innerHTML = '<option value="custom" selected>— 경도 직접 입력 —</option>';
+        lonEl.value = '';
+        if (focusInput) lonEl.focus();
+      } else {
+        regEl.disabled = false;
+        fillBirthRegionOptions(prov, NaN);
+        lonEl.value = parseFloat(regEl.value).toFixed(2);
+      }
+      updateBirthRegionNote();
+    }
+    function initBirthRegionUI() {
+      const provEl = document.getElementById('birthProvince');
+      const regEl = document.getElementById('birthRegion');
+      const lonEl = document.getElementById('birthLon');
+      if (!provEl || !regEl || !lonEl) return;
+      const startProv = BIRTH_REGION_TREE[provEl.value] ? provEl.value : BIRTH_REGION_DEFAULT_PROVINCE;
+      provEl.value = startProv;
+      /* 처음 열 때는 예전 기본값(서울 126.98°)과 같은 곳을 골라 둔다. */
+      const _startLon = parseFloat(lonEl.value);
+      fillBirthRegionOptions(startProv, (_startLon > 124 && _startLon < 132) ? _startLon : BIRTH_REGION_DEFAULT_LON);
+      if (!(parseFloat(lonEl.value) > 124 && parseFloat(lonEl.value) < 132)) {
+        lonEl.value = parseFloat(regEl.value).toFixed(2);
+      }
+      provEl.addEventListener('change', () => applyBirthProvinceChange(provEl.value === 'custom'));
+      regEl.addEventListener('change', () => {
+        const lon = parseFloat(regEl.value);
+        if (lon > 124 && lon < 132) lonEl.value = lon.toFixed(2);
+        updateBirthRegionNote();
+      });
+      lonEl.addEventListener('input', updateBirthRegionNote);
+      const trueEl = document.getElementById('useTrueSolar');
+      if (trueEl) trueEl.addEventListener('change', updateBirthRegionNote);
+      updateBirthRegionNote();
+    }
     function equationOfTime(year, month, day) {
       const n = Math.round((Date.UTC(year, month - 1, day) - Date.UTC(year, 0, 1)) / 86400000) + 1;
       const B = (2 * Math.PI / 364) * (n - 81);
@@ -5918,6 +6054,11 @@
         const birthLon = (isFinite(_lonInput) && _lonInput > 124 && _lonInput < 132) ? _lonInput
           : (isFinite(parseFloat(_regionVal)) ? parseFloat(_regionVal) : BIRTH_REGION_DEFAULT_LON);
         const useTrueSolar = !!(_trueEl && _trueEl.checked);
+        /* v66: 결과 화면에 '어느 시·군·구'를 골랐는지도 함께 적는다. */
+        const _regionOpt = (_regionEl && _regionEl.options && _regionEl.selectedIndex >= 0)
+          ? _regionEl.options[_regionEl.selectedIndex] : null;
+        const birthRegionName = (_regionOpt && _regionOpt.dataset && _regionOpt.dataset.full)
+          ? _regionOpt.dataset.full : '';
 
         const valid = validateInputDate(calType, rawYear, rawMonth, rawDay);
         if (!valid.ok) {
@@ -6013,6 +6154,8 @@
            경도 1도 = 4분이므로 목포(126.39°)와 강릉(128.90°)은 10분 차이가 난다. */
         if (regionUnknown) {
           timeDetailNote += ` · 출생지 미상 → 서울(경도 ${BIRTH_REGION_DEFAULT_LON}°)로 가정해 계산했습니다(경도 1도당 4분 차이, 시진 경계에 가까우면 시주가 달라질 수 있음)`;
+        } else if (birthRegionName) {
+          timeDetailNote += ` · 출생지 ${birthRegionName}(경도 ${birthLon}°)`;
         }
         const termClock = (effectiveHour >= 0)
           ? addMinutesToYmd(year, month, day, effectiveHour, effectiveMinute, eraTermShift)
@@ -13054,6 +13197,9 @@
       });
 
       initControls();
+      /* v66: 출생 지역 2단계 선택칸(시·도 → 시·군·구)을 채운다.
+         연·월·일 선택칸이 채워진 뒤에 불러야 경도 안내에 평균태양시까지 함께 적힌다. */
+      try { initBirthRegionUI(); } catch (e) {}
 
       document.getElementById('analyzeBtn').addEventListener('click', () => {
         const ok = runSajuDiagnosis();
