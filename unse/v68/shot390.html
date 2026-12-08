@@ -6,7 +6,7 @@ iframe{display:inline-block;vertical-align:top;border:0;background:#fff}
 #d{width:1280px;height:900px}
 </style>
 </head><body>
-<iframe id="m" src="./"></iframe><iframe id="d" src="./"></iframe>
+<iframe id="m" src="./?h=6"></iframe><iframe id="d" src="./?h=6"></iframe>
 <script>
 (function(){
   function drive(f, tag){
@@ -37,7 +37,7 @@ iframe{display:inline-block;vertical-align:top;border:0;background:#fff}
                   setTimeout(function(){
                     var q1 = d.querySelector('[data-qa="health"]'); if (q1) q1.click();
                     setTimeout(function(){
-                      var q2 = d.querySelector('[data-qa="summary"]'); if (q2) q2.click();
+                      var c = d.getElementById('qaCard'); if (c) c.scrollIntoView({block:'start'});
                       setTimeout(function(){ window['done_'+tag] = true; }, 700);
                     }, 700);
                   }, 2800);
