@@ -2629,7 +2629,14 @@
       '서울특별시': [['강남구',127.03], ['강동구',127.12], ['강북구',127.03], ['강서구',126.85], ['관악구',126.95], ['광진구',127.08], ['구로구',126.88], ['금천구',126.90], ['노원구',127.06], ['도봉구',127.05], ['동대문구',127.04], ['동작구',126.94], ['마포구',126.91], ['서대문구',126.94], ['서초구',127.03], ['성동구',127.04], ['성북구',127.02], ['송파구',127.11], ['양천구',126.87], ['영등포구',126.90], ['용산구',126.97], ['은평구',126.93], ['종로구',126.98], ['중구',126.97], ['중랑구',127.09]],
       '부산광역시': [['강서구',128.98], ['금정구',129.09], ['기장군',129.22], ['남구',129.08], ['동구',129.05], ['동래구',129.08], ['부산진구',129.05], ['북구',128.99], ['사상구',128.99], ['사하구',128.97], ['서구',129.02], ['수영구',129.11], ['연제구',129.08], ['영도구',129.06], ['중구',129.03], ['해운대구',129.16]],
       '대구광역시': [['군위군',128.57], ['남구',128.60], ['달서구',128.53], ['달성군',128.43], ['동구',128.64], ['북구',128.58], ['서구',128.56], ['수성구',128.63], ['중구',128.61]],
-      '인천광역시': [['강화군',126.49], ['검단구',126.70], ['계양구',126.74], ['남동구',126.73], ['미추홀구',126.65], ['부평구',126.72], ['서해구',126.68], ['연수구',126.68], ['영종구',126.48], ['옹진군',126.18], ['제물포구',126.63]],
+      /* 인천은 2026년 7월 1일 행정체제 개편(2군 8구 → 2군 9구)으로 구 이름이 바뀌었다.
+         세 번째 값은 옛 구 이름이다. 근거: 「인천광역시 제물포구·영종구 및 검단구 설치 등에 관한 법률」
+         (법률 제20161호, 2026.7.1. 시행)
+           제물포구 ← 옛 중구 내륙 + 옛 동구 전역
+           영종구   ← 옛 중구 중 섬지역(영종·용유·무의)
+           서해구   ← 옛 서구 남부(경인아라뱃길 남쪽)
+           검단구   ← 옛 서구 북부(검단·아라) */
+      '인천광역시': [['강화군',126.49], ['검단구',126.70,'옛 서구 검단'], ['계양구',126.74], ['남동구',126.73], ['미추홀구',126.65], ['부평구',126.72], ['서해구',126.68,'옛 서구 남부'], ['연수구',126.68], ['영종구',126.48,'옛 중구 섬지역'], ['옹진군',126.18], ['제물포구',126.63,'옛 중구 내륙·동구']],
       '광주광역시': [['광산구',126.79], ['남구',126.91], ['동구',126.92], ['북구',126.91], ['서구',126.89]],
       '대전광역시': [['대덕구',127.42], ['동구',127.43], ['서구',127.38], ['유성구',127.36], ['중구',127.42]],
       '울산광역시': [['남구',129.33], ['동구',129.42], ['북구',129.36], ['울주군',129.20], ['중구',129.33]],
@@ -2657,12 +2664,16 @@
       const list = BIRTH_REGION_TREE[provinceName] || [];
       sel.innerHTML = '';
       list.forEach((pair) => {
-        const name = pair[0], lon = pair[1];
+        const name = pair[0], lon = pair[1], oldName = pair[2] || '';
         const o = document.createElement('option');
         o.value = lon.toFixed(2);
-        o.textContent = `${name} (${lon.toFixed(2)}°)`;
+        /* 인천처럼 구 이름이 바뀐 곳은 괄호 안에 옛 이름을 함께 적는다 — '이름 (옛 이름, 경도)'. */
+        o.textContent = oldName
+          ? `${name} (${oldName}, ${lon.toFixed(2)}°)`
+          : `${name} (${lon.toFixed(2)}°)`;
         o.dataset.name = name;
-        o.dataset.full = `${provinceName} ${name}`;
+        o.dataset.oldName = oldName;
+        o.dataset.full = oldName ? `${provinceName} ${name} (${oldName})` : `${provinceName} ${name}`;
         sel.appendChild(o);
       });
       if (!list.length) return;
@@ -2693,7 +2704,8 @@
       const o = regEl.options[regEl.selectedIndex];
       const lon = parseFloat(regEl.value);
       if (!(lon > 124 && lon < 132)) { noteEl.textContent = ''; return; }
-      const regionLabel = `${prov} ${(o && o.dataset && o.dataset.name) ? o.dataset.name : ''}`;
+      const regionLabel = (o && o.dataset && o.dataset.full) ? o.dataset.full
+        : `${prov} ${(o && o.dataset && o.dataset.name) ? o.dataset.name : ''}`;
       let txt = `${regionLabel} · 경도 ${lon.toFixed(2)}°`;
       try {
         const y = parseInt(document.getElementById('birthYear').value, 10);
@@ -6157,7 +6169,7 @@
         if (regionUnknown) {
           timeDetailNote += ` · 출생지 미상 → 서울(경도 ${BIRTH_REGION_DEFAULT_LON}°)로 가정해 계산했습니다(경도 1도당 4분 차이, 시진 경계에 가까우면 시주가 달라질 수 있음)`;
         } else if (birthRegionName) {
-          timeDetailNote += ` · 출생지 ${birthRegionName}(경도 ${birthLon}°)`;
+          timeDetailNote += ` · 출생지 ${birthRegionName} · 경도 ${birthLon}°`;
         }
         const termClock = (effectiveHour >= 0)
           ? addMinutesToYmd(year, month, day, effectiveHour, effectiveMinute, eraTermShift)
