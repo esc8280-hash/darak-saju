@@ -1,0 +1,8 @@
+{
+ "tried": 200,
+ "ok": 200,
+ "bad_index": [],
+ "page_errors": [],
+ "determinism_60": 20,
+ "note": "v64 화면 경로 200명 + 같은 입력 3회 결정성 60회"
+}

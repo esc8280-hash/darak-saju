@@ -1,0 +1,85 @@
+{
+ "n": 1262,
+ "test1_gishin_year": {
+  "n": 1262,
+  "observed_rate": 0.5435816164817749,
+  "expected_rate": 0.5487196566231165,
+  "diff": -0.00513804014134156,
+  "obs_ci95": [
+   0.5166402535657686,
+   0.572107765451664
+  ],
+  "sign_test_pos": 686,
+  "sign_test_neg": 576,
+  "p_sign": 0.0021405712277384956
+ },
+ "test2_chung": {
+  "n": 1262,
+  "observed": 0.14025356576862125,
+  "expected": 0.16012289030052104,
+  "obs_ci95": [
+   0.12123613312202852,
+   0.15847860538827258
+  ]
+ },
+ "test3_lifespan": {
+  "n_train": 883,
+  "n_test": 379,
+  "mae_saju_linear": 14.35,
+  "mae_decade_baseline": 12.79,
+  "sd_lifespan": 18.15,
+  "r2_test": -0.018
+ },
+ "fail_samples": [
+  {
+   "pid": "P0014",
+   "lifespan": 60,
+   "exp_rate": 0.378
+  },
+  {
+   "pid": "P0016",
+   "lifespan": 40,
+   "exp_rate": 0.6
+  },
+  {
+   "pid": "P0041",
+   "lifespan": 51,
+   "exp_rate": 0.639
+  },
+  {
+   "pid": "P0042",
+   "lifespan": 60,
+   "exp_rate": 0.422
+  },
+  {
+   "pid": "P0050",
+   "lifespan": 86,
+   "exp_rate": 0.592
+  },
+  {
+   "pid": "P0056",
+   "lifespan": 74,
+   "exp_rate": 0.61
+  },
+  {
+   "pid": "P0059",
+   "lifespan": 52,
+   "exp_rate": 0.649
+  },
+  {
+   "pid": "P0060",
+   "lifespan": 100,
+   "exp_rate": 0.588
+  },
+  {
+   "pid": "P0067",
+   "lifespan": 96,
+   "exp_rate": 0.593
+  },
+  {
+   "pid": "P0074",
+   "lifespan": 63,
+   "exp_rate": 0.604
+  }
+ ]
+}
