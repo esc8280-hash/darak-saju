@@ -20,7 +20,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 ul{padding-left:18px;font-size:12px} li{margin:3px 0}
 </style></head><body><div class="wrap">
 <h1>다락(多樂) 운세감정 v63 beta — 시험 성적서</h1>
-<div class="sub">생성 2026-12-08 10:23 · 신규 봉인 표본 112기 · 엔진 SHA-256 <code>7d4c686bd1b2e882…</code> · 봉인 <code>d6d1cc5b3f504924…</code></div>
+<div class="sub">생성 2026-12-08 10:28 · 신규 봉인 표본 112기 · 엔진 SHA-256 <code>7d4c686bd1b2e882…</code> · 봉인 <code>d6d1cc5b3f504924…</code></div>
 
 <div class="card">
 <div class="big">Top-1 25.9%</div>
@@ -88,7 +88,7 @@ v62 봉인 106기: Top-1 30/106 (28.3%) · Top-2 46.2% · 오답 76건.
 </table>
 <div class="sub">길일 27.6% · 주의일 36.0% · 중립 36.4% · 경계일 6.1% (v62 26.2/36.4/37.4)</div>
 <div class="card"><b>v62의 4.1%는 무엇이었나</b>
-<div class="sub">일진 신호 가중치의 상당수가 DAY_TUNE 밖 숫자 리터럴로 박혀 있어, '모든 가중치를 같은 배율로' 흔드는 시험이 실제로는 일부만 흔드는 혼합 배율이었습니다. 정규화 지수 R = Σw·x / Σ|w| 은 모든 항이 같은 배율일 때만 불변입니다. v63은 모든 가중치를 한 표로 옮겼고, 같은 시험에서 v62 33/800 → v63 0/800이 되었습니다.</div>
+<div class="sub">일진 신호 가중치의 상당수가 DAY_TUNE 밖 숫자 리터럴로 박혀 있어, '모든 가중치를 같은 배율로' 흔드는 시험이 실제로는 일부만 흔드는 혼합 배율이었습니다. 정규화 지수 R = Σw·x / Σ|w| 은 모든 항이 같은 배율일 때만 불변입니다. v63은 모든 가중치를 한 표로 옮겼고, 같은 시험에서 v62 33/800(4.1%) → v63 1/800(0.1%)이 되었습니다.</div>
 <div class="note">반례: v63에서 DAY_TUNE만 흔들고 통합표(W)는 고정하면 31/800(3.9%)이 뒤집힙니다 — v62가 겪던 혼합 배율 조건을 재현한 값입니다.</div></div>
 
 <h2>8. 회귀·결정성</h2>
