@@ -1,0 +1,344 @@
+{
+ "split": "val",
+ "n_people_total": 228,
+ "perms": 3000,
+ "note": "사건 연도의 용신·희신 적중률을 같은 인물의 생애 평균과 비교. delta>0 이면 전성기 해가 평소보다 유리한 오행.",
+ "design": {
+  "events": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "channels": [
+   "YS",
+   "YB",
+   "DS",
+   "DB"
+  ],
+  "perms": 3000,
+  "bonferroni_alpha": 0.0031
+ },
+ "results": {
+  "P1_YS": {
+   "n_people": 159,
+   "n_events": 632,
+   "obs_event_fav_pct": 38.91,
+   "obs_life_fav_pct": 39.95,
+   "delta_pp": -1.28,
+   "delta_ci95": [
+    -5.05,
+    2.28
+   ],
+   "p_perm": 0.75808,
+   "p_perm_age_matched": 0.77907,
+   "sign_pos": 76,
+   "sign_neg": 83,
+   "p_sign": 0.737037746837248,
+   "p_wilcoxon": 0.8739612898915438,
+   "null_mean_delta_pp": 0.015,
+   "null_p95_pp": 3.126,
+   "null_age_p95_pp": 2.994
+  },
+  "P1_YB": {
+   "n_people": 159,
+   "n_events": 632,
+   "obs_event_fav_pct": 37.97,
+   "obs_life_fav_pct": 40.11,
+   "delta_pp": 1.51,
+   "delta_ci95": [
+    -2.04,
+    5.12
+   ],
+   "p_perm": 0.20393,
+   "p_perm_age_matched": 0.17194,
+   "sign_pos": 81,
+   "sign_neg": 76,
+   "p_sign": 0.37483253755579,
+   "p_wilcoxon": 0.4369892633827467,
+   "null_mean_delta_pp": 0.009,
+   "null_p95_pp": 3.122,
+   "null_age_p95_pp": 2.784
+  },
+  "P1_DS": {
+   "n_people": 159,
+   "n_events": 632,
+   "obs_event_fav_pct": 35.09,
+   "obs_life_fav_pct": 38.44,
+   "delta_pp": -1.47,
+   "delta_ci95": [
+    -5.06,
+    2.41
+   ],
+   "p_perm": 0.82439,
+   "p_perm_age_matched": 0.84805,
+   "sign_pos": 73,
+   "sign_neg": 84,
+   "p_sign": 0.830882334602494,
+   "p_wilcoxon": 0.8669302717007794,
+   "null_mean_delta_pp": 0.032,
+   "null_p95_pp": 2.763,
+   "null_age_p95_pp": 0.74
+  },
+  "P1_DB": {
+   "n_people": 159,
+   "n_events": 632,
+   "obs_event_fav_pct": 41.94,
+   "obs_life_fav_pct": 41.38,
+   "delta_pp": 1.85,
+   "delta_ci95": [
+    -2.14,
+    5.55
+   ],
+   "p_perm": 0.14862,
+   "p_perm_age_matched": 0.57614,
+   "sign_pos": 79,
+   "sign_neg": 79,
+   "p_sign": 0.5316879651757493,
+   "p_wilcoxon": 0.16290845553948663,
+   "null_mean_delta_pp": 0.019,
+   "null_p95_pp": 2.961,
+   "null_age_p95_pp": 4.246
+  },
+  "P2_YS": {
+   "n_people": 121,
+   "n_events": 348,
+   "obs_event_fav_pct": 40.66,
+   "obs_life_fav_pct": 39.87,
+   "delta_pp": 1.36,
+   "delta_ci95": [
+    -3.05,
+    5.69
+   ],
+   "p_perm": 0.28057,
+   "p_perm_age_matched": 0.33289,
+   "sign_pos": 62,
+   "sign_neg": 59,
+   "p_sign": 0.4279107996055398,
+   "p_wilcoxon": 0.451107485634133,
+   "null_mean_delta_pp": -0.003,
+   "null_p95_pp": 3.655,
+   "null_age_p95_pp": 4.153
+  },
+  "P2_YB": {
+   "n_people": 121,
+   "n_events": 348,
+   "obs_event_fav_pct": 41.38,
+   "obs_life_fav_pct": 39.96,
+   "delta_pp": 2.59,
+   "delta_ci95": [
+    -1.57,
+    6.72
+   ],
+   "p_perm": 0.12896,
+   "p_perm_age_matched": 0.11596,
+   "sign_pos": 64,
+   "sign_neg": 55,
+   "p_sign": 0.23174408831138193,
+   "p_wilcoxon": 0.2135341377369378,
+   "null_mean_delta_pp": 0.026,
+   "null_p95_pp": 3.795,
+   "null_age_p95_pp": 3.533
+  },
+  "P2_DS": {
+   "n_people": 121,
+   "n_events": 348,
+   "obs_event_fav_pct": 37.52,
+   "obs_life_fav_pct": 39.47,
+   "delta_pp": -1.56,
+   "delta_ci95": [
+    -6.0,
+    3.02
+   ],
+   "p_perm": 0.76608,
+   "p_perm_age_matched": 0.2929,
+   "sign_pos": 52,
+   "sign_neg": 67,
+   "p_sign": 0.9289339859624708,
+   "p_wilcoxon": 0.8117546876223657,
+   "null_mean_delta_pp": -0.047,
+   "null_p95_pp": 3.488,
+   "null_age_p95_pp": -0.187
+  },
+  "P2_DB": {
+   "n_people": 121,
+   "n_events": 348,
+   "obs_event_fav_pct": 45.21,
+   "obs_life_fav_pct": 40.56,
+   "delta_pp": 4.2,
+   "delta_ci95": [
+    0.13,
+    8.36
+   ],
+   "p_perm": 0.02532,
+   "p_perm_age_matched": 0.26391,
+   "sign_pos": 68,
+   "sign_neg": 51,
+   "p_sign": 0.07106601403752918,
+   "p_wilcoxon": 0.018807722463452962,
+   "null_mean_delta_pp": 0.02,
+   "null_p95_pp": 3.569,
+   "null_age_p95_pp": 5.677
+  },
+  "P3_YS": {
+   "n_people": 44,
+   "n_events": 106,
+   "obs_event_fav_pct": 37.42,
+   "obs_life_fav_pct": 40.03,
+   "delta_pp": -2.5,
+   "delta_ci95": [
+    -9.08,
+    4.39
+   ],
+   "p_perm": 0.75908,
+   "p_perm_age_matched": 0.76141,
+   "sign_pos": 19,
+   "sign_neg": 25,
+   "p_sign": 0.8543923817270525,
+   "p_wilcoxon": 0.8556543668053109,
+   "null_mean_delta_pp": -0.015,
+   "null_p95_pp": 6.099,
+   "null_age_p95_pp": 6.112
+  },
+  "P3_YB": {
+   "n_people": 44,
+   "n_events": 106,
+   "obs_event_fav_pct": 35.77,
+   "obs_life_fav_pct": 39.32,
+   "delta_pp": -3.47,
+   "delta_ci95": [
+    -9.46,
+    2.69
+   ],
+   "p_perm": 0.83572,
+   "p_perm_age_matched": 0.85605,
+   "sign_pos": 19,
+   "sign_neg": 23,
+   "p_sign": 0.7796004663287022,
+   "p_wilcoxon": 0.881203152590615,
+   "null_mean_delta_pp": 0.062,
+   "null_p95_pp": 6.039,
+   "null_age_p95_pp": 5.91
+  },
+  "P3_DS": {
+   "n_people": 44,
+   "n_events": 106,
+   "obs_event_fav_pct": 36.56,
+   "obs_life_fav_pct": 39.38,
+   "delta_pp": 0.66,
+   "delta_ci95": [
+    -5.94,
+    7.9
+   ],
+   "p_perm": 0.42453,
+   "p_perm_age_matched": 0.66811,
+   "sign_pos": 20,
+   "sign_neg": 23,
+   "p_sign": 0.728807994071758,
+   "p_wilcoxon": 0.48808387975429923,
+   "null_mean_delta_pp": 0.052,
+   "null_p95_pp": 5.438,
+   "null_age_p95_pp": 4.709
+  },
+  "P3_DB": {
+   "n_people": 44,
+   "n_events": 106,
+   "obs_event_fav_pct": 32.55,
+   "obs_life_fav_pct": 39.0,
+   "delta_pp": -2.59,
+   "delta_ci95": [
+    -9.89,
+    4.45
+   ],
+   "p_perm": 0.78774,
+   "p_perm_age_matched": 0.6078,
+   "sign_pos": 18,
+   "sign_neg": 26,
+   "p_sign": 0.9129144263646367,
+   "p_wilcoxon": 0.8529831224522013,
+   "null_mean_delta_pp": 0.073,
+   "null_p95_pp": 5.615,
+   "null_age_p95_pp": 1.803
+  },
+  "P4_YS": {
+   "n_people": 121,
+   "n_events": 131,
+   "obs_event_fav_pct": 40.78,
+   "obs_life_fav_pct": 39.87,
+   "delta_pp": 1.52,
+   "delta_ci95": [
+    -4.65,
+    7.27
+   ],
+   "p_perm": 0.28724,
+   "p_perm_age_matched": 0.35022,
+   "sign_pos": 58,
+   "sign_neg": 63,
+   "p_sign": 0.7071872410722497,
+   "p_wilcoxon": 0.3258639406934366,
+   "null_mean_delta_pp": -0.073,
+   "null_p95_pp": 4.653,
+   "null_age_p95_pp": 4.859
+  },
+  "P4_YB": {
+   "n_people": 121,
+   "n_events": 131,
+   "obs_event_fav_pct": 41.79,
+   "obs_life_fav_pct": 39.96,
+   "delta_pp": 1.48,
+   "delta_ci95": [
+    -3.82,
+    6.9
+   ],
+   "p_perm": 0.30323,
+   "p_perm_age_matched": 0.31656,
+   "sign_pos": 58,
+   "sign_neg": 63,
+   "p_sign": 0.7071872410722497,
+   "p_wilcoxon": 0.3717560249369178,
+   "null_mean_delta_pp": -0.045,
+   "null_p95_pp": 4.51,
+   "null_age_p95_pp": 4.787
+  },
+  "P4_DS": {
+   "n_people": 121,
+   "n_events": 131,
+   "obs_event_fav_pct": 40.39,
+   "obs_life_fav_pct": 39.47,
+   "delta_pp": -0.64,
+   "delta_ci95": [
+    -5.83,
+    4.64
+   ],
+   "p_perm": 0.58414,
+   "p_perm_age_matched": 0.23625,
+   "sign_pos": 56,
+   "sign_neg": 63,
+   "p_sign": 0.7682559116886181,
+   "p_wilcoxon": 0.649209638552697,
+   "null_mean_delta_pp": -0.059,
+   "null_p95_pp": 4.253,
+   "null_age_p95_pp": 0.842
+  },
+  "P4_DB": {
+   "n_people": 121,
+   "n_events": 131,
+   "obs_event_fav_pct": 45.04,
+   "obs_life_fav_pct": 40.56,
+   "delta_pp": 4.55,
+   "delta_ci95": [
+    -0.76,
+    10.03
+   ],
+   "p_perm": 0.04598,
+   "p_perm_age_matched": 0.33755,
+   "sign_pos": 64,
+   "sign_neg": 55,
+   "p_sign": 0.23174408831138193,
+   "p_wilcoxon": 0.05978111015951832,
+   "null_mean_delta_pp": -0.003,
+   "null_p95_pp": 4.443,
+   "null_age_p95_pp": 6.853
+  }
+ }
+}

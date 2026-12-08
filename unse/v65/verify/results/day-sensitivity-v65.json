@@ -1,0 +1,58 @@
+{
+ "v64": {
+  "case_days": 66,
+  "days": 800,
+  "pct": 8.25,
+  "dist": {
+   "good": 26.4,
+   "warn": 43.1,
+   "neu": 30.5
+  }
+ },
+ "v65_setting": {
+  "case_days": 26,
+  "days": 800,
+  "pct": 3.2,
+  "dist": {
+   "good": 24.9,
+   "warn": 37.8,
+   "neu": 37.4
+  }
+ },
+ "v65_independent": [
+  {
+   "case_days": 41,
+   "days": 800,
+   "pct": 5.1,
+   "dist": {
+    "good": 18.4,
+    "warn": 42.2,
+    "neu": 39.4
+   }
+  },
+  {
+   "case_days": 33,
+   "days": 800,
+   "pct": 4.1,
+   "dist": {
+    "good": 18.1,
+    "warn": 43.2,
+    "neu": 38.6
+   }
+  }
+ ],
+ "pooled_independent": {
+  "case_days": 74,
+  "days": 1600,
+  "pct": 4.6
+ },
+ "method": "40명조×20일=800일. 모든 날짜 가중치를 하나씩 독립 ±10% 5회. 문턱·판정규칙 불변, 히스테리시스·경계일 제외 없음.",
+ "uniform_scale_changed_days": {
+  "v64": 7,
+  "v65": [
+   3,
+   8,
+   6
+  ]
+ }
+}

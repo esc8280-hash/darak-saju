@@ -1,0 +1,147 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>다락 운세감정 v65 beta — 시험성적서</title><style>
+:root{--ink:#1c1917;--mut:#57534e;--line:#e7e1d5;--acc:#0f766e;--bg:#fffdf9}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f1e8;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:14px}
+header{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;border-radius:18px;padding:18px}
+header h1{margin:0 0 4px;font-size:20px;line-height:1.35}
+header p{margin:2px 0;font-size:12.5px;opacity:.95}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+h2{font-size:16px;margin:2px 0 8px;color:var(--acc)}
+h3{font-size:14px;margin:12px 0 4px}
+p,li{font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:11.5px;margin:6px 0}
+th,td{border-bottom:1px solid var(--line);padding:4px 3px;text-align:left;vertical-align:top}
+th{background:#e6f4f1;color:#0f4c46}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.sig td{background:#fff3cd;font-weight:700}
+.kpi{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.kpi div{flex:1 1 150px;background:#e6f4f1;border-radius:12px;padding:8px 10px}
+.kpi b{display:block;font-size:18px;color:#0f4c46}
+.kpi span{font-size:11.5px;color:var(--mut)}
+.bad{color:#b91c1c;font-weight:800}
+.note{font-size:11.5px;color:var(--mut)}
+code{background:#f1ece1;padding:1px 4px;border-radius:4px;font-size:11px;word-break:break-all}
+a{color:#0f4c46}
+</style></head><body><div class="wrap">
+<header>
+  <h1>다락(多樂) 운세감정 v65 beta — 시험성적서</h1>
+  <p>생애 전성기(수상·취임) 실증 · 강약 분류기 재보정 · 일진 안정성</p>
+  <p>작성 2026-12-08 · 시험판 전용(운영판 승격 없음)</p>
+  <p><a href="../" style="color:#bff3ea">← 앱으로 돌아가기</a></p>
+</header>
+
+<div class="card">
+  <h2>0. 한눈에 — 좋은 소식보다 사실부터</h2>
+  <div class="kpi">
+    <div><b>229명</b><span>봉인 표본 인원(전성기 시험)</span></div>
+    <div><b>4,928건</b><span>수상·취임 사건</span></div>
+    <div><b class="bad">증거 없음</b><span>전성기 해 = 용신·희신?</span></div>
+    <div><b>4.2%</b><span>일진 ±10% 뒤집힘(통합)</span></div>
+  </div>
+  <p><strong>1) 생애 전성기:</strong> 전성기(수상·취임) 해의 세운·대운이 용신·희신인 비율은 40% 안팎으로,
+  같은 사람의 생애 평균과 다르지 않았습니다. 16개 검정 중 하나만 명목상 유의했고, 나이대를 맞추면 사라졌습니다.</p>
+  <p><strong>2) 강약 판정:</strong> 개발 표본 187기에서는 정확일치 61.0%→64.2%로 올랐지만,
+  새로 봉인한 31기에서는 45.2%→48.4%(방향 83.3%→77.8%)로 <span class="bad">개선이 재현되지 않았습니다.</span>
+  그래서 앱의 강약 표시는 v64 계산을 그대로 두었습니다.</p>
+  <p><strong>3) 일진 안정성:</strong> 개별 가중치 ±10%로 판정이 뒤집히는 날이 800일 중 66일(8.25%)에서
+  설정 표본 26일(3.2%), 독립 표본 41일·33일(5.1%·4.1%)로 줄었습니다. 합쳐 100/2,400일 = 4.2%로 목표(5%) 통과, 강화 목표(3.38%) 미달.</p>
+</div>
+
+<div class="card">
+  <h2>1. 생애 전성기 실증 (수상 P166·P585 / 취임 P39·P580)</h2>
+  <h3>1-1. 데이터</h3>
+  <ul>
+    <li>위키데이터에서 생년월일이 있는 실제 인물 2,713명 중, <strong>수상 또는 취임 연도가 있는 1,151명</strong>을 대상으로 했습니다(분석 가능 1,144명).</li>
+    <li>사건 <strong>4,928건</strong>: 수상 연도 전체(P1), 취임 연도 전체(P2), 주요 수상(위키백과 문서 20개 이상, P3), 최고위 취임(직위 항목 문서 수 최대, P4).</li>
+    <li>출생 <strong>시각 보유 0명</strong> → 12시진 각각의 용신·희신을 구해 적중 비율(0~1)의 평균을 썼습니다(임의 시주 확정 금지).</li>
+    <li>60/20/20 층화 분할: 개발 687명 · 검증 228명 · <strong>봉인 229명</strong>(해시 <code>9d64cbbe06a064776cdfbe84…</code>, 채점 1회).</li>
+  </ul>
+  <h3>1-2. 방법</h3>
+  <p>사건 연도의 세운 천간·지지, 대운 천간·지지가 그 사람의 용신·희신일 확률을 계산하고,
+  <strong>같은 사람의 생애 전체 연도 평균</strong>과 비교했습니다. 인물 안에서 사건 연도 수만큼 생애 연도를 다시 뽑는
+  순열검정 5,000회와, 사건 연도의 나이 ±7년 안에서만 뽑는 <strong>나이대 맞춤 순열</strong>을 함께 썼습니다.
+  검정 16개 → 본페로니 기준 p&lt;0.0031.</p>
+  <h3>1-3. 봉인 표본 결과 (1회 채점, 229명)</h3>
+  <table><thead><tr><th>사건</th><th>채널</th><th class="n">인원</th><th class="n">사건</th><th class="n">전성기</th><th class="n">생애</th><th class="n">차이%p</th><th class="n">순열 p</th><th class="n">나이맞춤 p</th></tr></thead>
+  <tbody><tr><td>수상 연도 전체</td><td>세운 천간</td><td class='n'>160</td><td class='n'>598</td><td class='n'>39.4%</td><td class='n'>40.1%</td><td class='n'>-2.1</td><td class='n'>0.8810</td><td class='n'>0.8046</td></tr><tr><td>수상 연도 전체</td><td>세운 지지</td><td class='n'>160</td><td class='n'>598</td><td class='n'>38.2%</td><td class='n'>40.0%</td><td class='n'>-1.0</td><td class='n'>0.7121</td><td class='n'>0.6087</td></tr><tr><td>수상 연도 전체</td><td>대운 천간</td><td class='n'>160</td><td class='n'>598</td><td class='n'>35.5%</td><td class='n'>38.9%</td><td class='n'>-2.8</td><td class='n'>0.9484</td><td class='n'>0.6671</td></tr><tr><td>수상 연도 전체</td><td>대운 지지</td><td class='n'>160</td><td class='n'>598</td><td class='n'>42.2%</td><td class='n'>39.9%</td><td class='n'>+1.1</td><td class='n'>0.2561</td><td class='n'>0.7197</td></tr><tr><td>취임 연도 전체</td><td>세운 천간</td><td class='n'>122</td><td class='n'>397</td><td class='n'>41.4%</td><td class='n'>39.9%</td><td class='n'>+0.4</td><td class='n'>0.4283</td><td class='n'>0.3991</td></tr><tr><td>취임 연도 전체</td><td>세운 지지</td><td class='n'>122</td><td class='n'>397</td><td class='n'>37.1%</td><td class='n'>39.6%</td><td class='n'>-1.5</td><td class='n'>0.7599</td><td class='n'>0.8118</td></tr><tr><td>취임 연도 전체</td><td>대운 천간</td><td class='n'>122</td><td class='n'>397</td><td class='n'>40.0%</td><td class='n'>40.0%</td><td class='n'>-3.5</td><td class='n'>0.9562</td><td class='n'>0.7826</td></tr><tr><td>취임 연도 전체</td><td>대운 지지</td><td class='n'>122</td><td class='n'>397</td><td class='n'>46.2%</td><td class='n'>41.2%</td><td class='n'>+6.1</td><td class='n'>0.0012</td><td class='n'>0.2640</td></tr><tr><td>주요 수상</td><td>세운 천간</td><td class='n'>46</td><td class='n'>88</td><td class='n'>35.3%</td><td class='n'>40.3%</td><td class='n'>-0.8</td><td class='n'>0.5707</td><td class='n'>0.5291</td></tr><tr><td>주요 수상</td><td>세운 지지</td><td class='n'>46</td><td class='n'>88</td><td class='n'>37.2%</td><td class='n'>39.5%</td><td class='n'>-5.5</td><td class='n'>0.9122</td><td class='n'>0.9124</td></tr><tr><td>주요 수상</td><td>대운 천간</td><td class='n'>46</td><td class='n'>88</td><td class='n'>25.9%</td><td class='n'>39.4%</td><td class='n'>-11.0</td><td class='n'>0.9982</td><td class='n'>0.7139</td></tr><tr><td>주요 수상</td><td>대운 지지</td><td class='n'>46</td><td class='n'>88</td><td class='n'>45.4%</td><td class='n'>40.9%</td><td class='n'>+6.2</td><td class='n'>0.0522</td><td class='n'>0.3047</td></tr><tr><td>최고위 취임</td><td>세운 천간</td><td class='n'>122</td><td class='n'>127</td><td class='n'>39.3%</td><td class='n'>39.9%</td><td class='n'>-0.8</td><td class='n'>0.6027</td><td class='n'>0.6299</td></tr><tr><td>최고위 취임</td><td>세운 지지</td><td class='n'>122</td><td class='n'>127</td><td class='n'>39.8%</td><td class='n'>39.6%</td><td class='n'>+0.6</td><td class='n'>0.4067</td><td class='n'>0.4551</td></tr><tr><td>최고위 취임</td><td>대운 천간</td><td class='n'>122</td><td class='n'>127</td><td class='n'>36.4%</td><td class='n'>40.0%</td><td class='n'>-3.8</td><td class='n'>0.9266</td><td class='n'>0.6699</td></tr><tr><td>최고위 취임</td><td>대운 지지</td><td class='n'>122</td><td class='n'>127</td><td class='n'>46.1%</td><td class='n'>41.2%</td><td class='n'>+4.7</td><td class='n'>0.0440</td><td class='n'>0.5263</td></tr></tbody></table>
+  <p class="note">노란 줄은 명목상 유의(p&lt;0.0031)한 항목. ‘취임 연도 × 대운 지지’가 유일했지만 나이대 맞춤 p=0.26으로 사라졌습니다.
+  개발(p 최소 0.0013)·검증(p 최소 0.025)에서 나온 신호도 봉인에서 재현되지 않았습니다.</p>
+  <h3>1-4. 개발·검증 표본 요약</h3>
+  <table><thead><tr><th>표본</th><th>인원</th><th>최소 순열 p</th><th>최소 나이맞춤 p</th><th>본페로니 통과</th></tr></thead><tbody>
+  <tr><td>개발</td><td class="n">687</td><td class="n">0.0013</td><td class="n">0.0077</td><td>1건(P2 대운 천간)</td></tr>
+  <tr><td>검증</td><td class="n">228</td><td class="n">0.0253</td><td class="n">0.1160</td><td>0건</td></tr>
+  <tr><td>봉인</td><td class="n">229</td><td class="n">0.0012</td><td class="n">0.2640</td><td>0건(나이 맞춤 기준)</td></tr>
+  </tbody></table>
+  <p class="note">한계: 수상·직위 기록이 위키데이터에 있는 사람만(유명인 편향), 출생시각 0명, 직위·수상의 ‘크기’를 문서 수로 대신함,
+  기원·정밀도가 낮은 값은 제외. 전체 사건 목록은 <code>db/peak-events-deid.csv</code>(비식별 ID).</p>
+</div>
+
+<div class="card">
+  <h2>2. 강약(신강·신약) 분류기 재보정</h2>
+  <h3>2-1. 왜 v64의 64.27%는 ‘정확도’가 아니었나</h3>
+  <p>v64의 64.27%는 <strong>서로 다른 두 공식</strong>(파이썬 구현은 지장간 십성 비율, 운영 엔진은 오행 세력 비율+득령·득지·득세)의
+  방향 일치율이었습니다. 공식을 하나로 맞추면 일치율은 100%가 되지만 그것은 정확도가 아닙니다.
+  v65는 <strong>원전 문장에서 뽑은 전문가 라벨</strong>과 비교했습니다.</p>
+  <h3>2-2. 라벨</h3>
+  <ul>
+    <li>개발 187기: 《적천수천미》·《신봉통고》 등에서 강약이 문장으로 드러난 명조(v60/v61에서 쓴 라벨).</li>
+    <li>신규 봉인 31기: 《신봉통고》·《적천수천미》·《자평진전》 원문에서 규칙으로 뽑고(<code>身强·身旺·身弱·旺之極·衰極·中和</code>)
+      작업자가 문장을 하나씩 대조해 판정이 아닌 문장 7건을 제외. 해시 <code>c8101d4c35c0fcc011116dcd…</code></li>
+  </ul>
+  <p class="note">라벨도 AI 규칙 추출이라는 한계가 있습니다(외부 전문가 2인 블라인드 아님). 그래서 ‘전문가 라벨’이라 부르지 않고 ‘원전 문장 라벨’로 적습니다.</p>
+  <h3>2-3. 결과</h3>
+  <table><thead><tr><th>분류기</th><th class="n">5단계 정확일치</th><th class="n">3단계(강·중·약)</th><th class="n">방향(강/약)</th></tr></thead>
+  <tbody>
+    <tr><td colspan="4" style="background:#f1ece1;font-weight:800">개발 187기</td></tr>
+    <tr><td>v64 (운영 엔진)</td><td class='n'><strong>61.0%</strong></td><td class='n'>76.5%</td><td class='n'>83.9%</td></tr><tr><td>v65 (재보정)</td><td class='n'><strong>64.2%</strong></td><td class='n'>78.1%</td><td class='n'>86.6%</td></tr>
+    <tr><td colspan="4" style="background:#f1ece1;font-weight:800">신규 봉인 31기 (1회)</td></tr>
+    <tr><td>v64 (운영 엔진)</td><td class='n'><strong>45.2%</strong></td><td class='n'>67.7%</td><td class='n'>83.3%</td></tr><tr><td>v65 (재보정)</td><td class='n'><strong>48.4%</strong></td><td class='n'>67.7%</td><td class='n'>77.8%</td></tr>
+  </tbody></table>
+  <p><strong>v65가 바꾼 것:</strong> 점수 = 오행 세력 + 득령·득지·득세 + <strong>통근 깊이·투출 수</strong> 보정, 문턱 19.3/41.8/44.3/81.3(개발 5겹 교차검증).
+  개발 교차검증 정확일치 63.6%. 그러나 <strong>신규 표본에서 개선이 재현되지 않아 앱 기본값으로 채택하지 않았습니다.</strong></p>
+  <p class="note">31기 중 신강 15·극신강 6·신약 5·중화 4·극신약 1로 치우쳐 있어 극신약 판정은 사실상 시험되지 않았습니다.
+  명조별 표는 <code>results/strength-eval.json</code>.</p>
+</div>
+
+<div class="card">
+  <h2>3. 일진(날짜) 판정 안정성</h2>
+  <p>40명조 × 20일 = 800일에서, 모든 날짜 가중치를 하나씩 독립으로 ±10% 흔들어(5회) 판정이 뒤집히는 날을 셌습니다.
+  중립일을 늘리는 히스테리시스·문턱 확대·경계일 제외는 쓰지 않았습니다.</p>
+  <table><thead><tr><th>판</th><th>방식</th><th class="n">뒤집힘(일/800)</th><th class="n">비율</th><th class="n">길일</th><th class="n">주의</th><th class="n">중립</th></tr></thead><tbody>
+    <tr><td>v64</td><td>정규화 R 그대로</td><td class="n">66</td><td class="n">8.25%</td><td class="n">26.4%</td><td class="n">43.1%</td><td class="n">30.5%</td></tr>
+    <tr><td>v65</td><td>tanh 누름 + 신호 비중 상한 17%</td><td class="n">26</td><td class="n">3.2%</td><td class="n">24.9%</td><td class="n">37.8%</td><td class="n">37.4%</td></tr>
+    <tr><td>v65</td><td>독립 표본 B(다른 40명조·다른 20일)</td><td class="n">41</td><td class="n">5.1%</td><td class="n">18.4%</td><td class="n">42.2%</td><td class="n">39.4%</td></tr>
+    <tr><td>v65</td><td>독립 표본 C</td><td class="n">33</td><td class="n">4.1%</td><td class="n">18.1%</td><td class="n">43.2%</td><td class="n">38.6%</td></tr>
+  </tbody></table>
+  <p><strong>판정:</strong> 목표 5%(40/800) — 통합 100/2,400 = 4.2%로 충족. 강화 3%(27/800) — 미달.
+  설정 표본(3.2%)은 탐색에 쓴 표본이라 낙관적입니다. 독립 표본 평균은 4.6%.</p>
+  <p class="note">부작용: 중립일이 30.5% → 37~39%로 늘었습니다(가중치 상한의 부수 효과, 문턱은 불변).
+  모든 가중치 동일 배율 ×1.1에서는 3~8일이 바뀌었습니다(반올림 잔재, 0건 목표 미달).</p>
+</div>
+
+<div class="card">
+  <h2>4. 화면 회귀 · 보호 파일</h2>
+  <ul>
+    <li>화면 경로 200명: <strong>200/200 정상</strong>, JS 오류 0건, 결정성 60회 20/20.</li>
+    <li>보호 파일(운영판·v50~v64): 해시 기록 전/후 비교는 배포 후 갱신.</li>
+    <li>입장코드 4653(3주) / 연장 2465 유지. 운영판(/unse/) 승격 없음.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>5. 한계 — 그대로 적습니다</h2>
+  <ol>
+    <li>전성기 시험은 ‘수상·취임 기록이 위키데이터에 있는 사람’만 대상입니다. 기록이 없는 사람의 전성기는 시험하지 못했습니다.</li>
+    <li>출생시각 보유 0명 — 시주·대운수 일부가 12시진 평균/정오 근사입니다.</li>
+    <li>사건 정의(수상·취임)는 ‘전성기’의 대리 지표일 뿐입니다. 사람에 따라 전성기는 다른 해일 수 있습니다.</li>
+    <li>강약 라벨은 원전 문장 규칙 추출이며 외부 전문가 블라인드 판정이 아닙니다. 신규 표본 31기는 작습니다.</li>
+    <li>일진 시험은 실제 사건 라벨이 없어 ‘안정성’만 잰 것입니다. 판정이 안정되어도 정확해졌다는 뜻은 아닙니다.</li>
+    <li>사주명리학의 예측 능력은 과학적으로 확립되어 있지 않습니다. 이 문서는 그 주장을 검증한 실측이며, 인생의 정확도가 아닙니다.</li>
+  </ol>
+</div>
+
+<p class="note" style="text-align:center;margin:18px 0 30px">다락(多樂) 운세감정 v65 beta · 시험판 · 2026-12-08</p>
+</div></body></html>

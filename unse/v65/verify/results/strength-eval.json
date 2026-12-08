@@ -1,0 +1,388 @@
+{
+ "n_dev": 187,
+ "n_sealed": 31,
+ "engine_errors": 0,
+ "v65_params": {
+  "w_root": 6.0,
+  "w_exposed": 6.0,
+  "thresholds": [
+   19.3,
+   41.8,
+   44.3,
+   81.3
+  ]
+ },
+ "dev": {
+  "v64": {
+   "exact": 0.6096,
+   "three_level": 0.7647,
+   "direction": 0.8393,
+   "n_direction": 168
+  },
+  "v65": {
+   "exact": 0.6417,
+   "three_level": 0.7807,
+   "direction": 0.8659,
+   "n_direction": 164
+  }
+ },
+ "sealed_new": {
+  "v64": {
+   "exact": 0.4516,
+   "three_level": 0.6774,
+   "direction": 0.8333,
+   "n_direction": 24
+  },
+  "v65": {
+   "exact": 0.4839,
+   "three_level": 0.6774,
+   "direction": 0.7778,
+   "n_direction": 27
+  }
+ },
+ "sealed_rows": [
+  {
+   "k": "庚辰甲申丁未丙午",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 37.65,
+   "support": 38.1,
+   "rootWeight": 0.975,
+   "exposed": 1
+  },
+  {
+   "k": "甲午丁丑壬辰甲辰",
+   "label": "신약",
+   "source": "神峰通考",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 19.65,
+   "support": 26.4,
+   "rootWeight": 0.925,
+   "exposed": 0
+  },
+  {
+   "k": "乙酉辛巳己酉乙亥",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 23.5,
+   "support": 29.1,
+   "rootWeight": 0.44999999999999996,
+   "exposed": 0
+  },
+  {
+   "k": "辛巳丁酉丙寅己丑",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 49.45,
+   "support": 43.9,
+   "rootWeight": 0.975,
+   "exposed": 1
+  },
+  {
+   "k": "戊寅乙丑丙申庚寅",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신약",
+   "score65": 39.0,
+   "support": 41.8,
+   "rootWeight": 0.5,
+   "exposed": 0
+  },
+  {
+   "k": "丁卯乙巳丙寅丁酉",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "극신강",
+   "v65": "신강",
+   "score65": 78.65,
+   "support": 75.5,
+   "rootWeight": 1.575,
+   "exposed": 0
+  },
+  {
+   "k": "戊午己未丙戌己亥",
+   "label": "신약",
+   "source": "신봉통고",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 29.25,
+   "support": 27,
+   "rootWeight": 1.425,
+   "exposed": 1
+  },
+  {
+   "k": "己巳丙寅甲寅乙亥",
+   "label": "중화",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 65.3,
+   "support": 55,
+   "rootWeight": 2.3499999999999996,
+   "exposed": 1
+  },
+  {
+   "k": "乙卯戊寅丙戌乙未",
+   "label": "신약",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 69.65,
+   "support": 63.3,
+   "rootWeight": 1.025,
+   "exposed": 1
+  },
+  {
+   "k": "丙寅壬辰甲子甲子",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "극신강",
+   "v65": "신강",
+   "score65": 73.6,
+   "support": 74.5,
+   "rootWeight": 0.8999999999999999,
+   "exposed": 0
+  },
+  {
+   "k": "乙巳乙酉庚午丁亥",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 48.7,
+   "support": 44.5,
+   "rootWeight": 1.75,
+   "exposed": 0
+  },
+  {
+   "k": "己酉丙寅癸巳庚申",
+   "label": "신약",
+   "source": "神峰通考",
+   "v64": "중화",
+   "v65": "신약",
+   "score65": 39.8,
+   "support": 42.1,
+   "rootWeight": 0.25,
+   "exposed": 1
+  },
+  {
+   "k": "丁卯甲辰甲寅甲子",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 74.0,
+   "support": 72.1,
+   "rootWeight": 1.95,
+   "exposed": 0
+  },
+  {
+   "k": "甲申丙寅乙卯辛巳",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 67.05,
+   "support": 50.9,
+   "rootWeight": 2.3249999999999997,
+   "exposed": 2
+  },
+  {
+   "k": "戊午戊午乙丑辛巳",
+   "label": "중화",
+   "source": "神峰通考",
+   "v64": "신약",
+   "v65": "극신약",
+   "score65": 3.0,
+   "support": 11.8,
+   "rootWeight": 0,
+   "exposed": 0
+  },
+  {
+   "k": "辛亥戊戌壬辰甲子",
+   "label": "중화",
+   "source": "神峰通考",
+   "v64": "중화",
+   "v65": "신강",
+   "score65": 55.25,
+   "support": 42.7,
+   "rootWeight": 1.725,
+   "exposed": 2
+  },
+  {
+   "k": "癸丑辛酉乙卯癸未",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 52.65,
+   "support": 44.2,
+   "rootWeight": 1.375,
+   "exposed": 1
+  },
+  {
+   "k": "壬寅辛亥壬寅辛亥",
+   "label": "신강",
+   "source": "神峰通考",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 55.6,
+   "support": 48.6,
+   "rootWeight": 1.7999999999999998,
+   "exposed": 1
+  },
+  {
+   "k": "壬寅戊申壬辰壬寅",
+   "label": "신강",
+   "source": "자평진전",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 57.85,
+   "support": 46.4,
+   "rootWeight": 0.875,
+   "exposed": 2
+  },
+  {
+   "k": "丁未癸卯癸亥癸丑",
+   "label": "신강",
+   "source": "자평진전",
+   "v64": "중화",
+   "v65": "신약",
+   "score65": 39.5,
+   "support": 43,
+   "rootWeight": 1.0499999999999998,
+   "exposed": 0
+  },
+  {
+   "k": "己未壬申戊子庚申",
+   "label": "신강",
+   "source": "자평진전",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 35.7,
+   "support": 29.7,
+   "rootWeight": 1.0499999999999998,
+   "exposed": 2
+  },
+  {
+   "k": "壬午己酉戊午庚申",
+   "label": "신강",
+   "source": "자평진전",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 54.15,
+   "support": 53.3,
+   "rootWeight": 0.775,
+   "exposed": 1
+  },
+  {
+   "k": "己未丙子庚子丙子",
+   "label": "신약",
+   "source": "자평진전",
+   "v64": "신약",
+   "v65": "극신약",
+   "score65": 10.1,
+   "support": 22.4,
+   "rootWeight": 0,
+   "exposed": 0
+  },
+  {
+   "k": "丁未壬寅乙卯己卯",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 79.25,
+   "support": 69.1,
+   "rootWeight": 3.3249999999999997,
+   "exposed": 0
+  },
+  {
+   "k": "甲子丁卯甲寅庚午",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 73.0,
+   "support": 62.4,
+   "rootWeight": 2.4,
+   "exposed": 1
+  },
+  {
+   "k": "丙寅甲午丙午癸巳",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "극신강",
+   "v65": "극신강",
+   "score65": 93.75,
+   "support": 76.7,
+   "rootWeight": 3.475,
+   "exposed": 1
+  },
+  {
+   "k": "癸酉戊午庚寅丁丑",
+   "label": "중화",
+   "source": "적천수천미(본문)",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 58.6,
+   "support": 52.4,
+   "rootWeight": 1,
+   "exposed": 1
+  },
+  {
+   "k": "癸丑戊午丙午壬辰",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "중화",
+   "v65": "신강",
+   "score65": 48.65,
+   "support": 42.7,
+   "rootWeight": 2.625,
+   "exposed": 0
+  },
+  {
+   "k": "壬申戊申庚辰甲申",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "신강",
+   "v65": "극신강",
+   "score65": 88.6,
+   "support": 68.5,
+   "rootWeight": 2.4,
+   "exposed": 2
+  },
+  {
+   "k": "辛卯庚寅甲辰丙寅",
+   "label": "극신강",
+   "source": "적천수천미(본문)",
+   "v64": "신강",
+   "v65": "신강",
+   "score65": 63.15,
+   "support": 50.3,
+   "rootWeight": 2.775,
+   "exposed": 1
+  },
+  {
+   "k": "戊辰己酉乙亥甲申",
+   "label": "극신약",
+   "source": "적천수천미(본문)",
+   "v64": "신약",
+   "v65": "신약",
+   "score65": 31.15,
+   "support": 36.3,
+   "rootWeight": 0.525,
+   "exposed": 0
+  }
+ ],
+ "sealed_sha256_check": "c8101d4c35c0fcc011116dcdea78942f67eabe05db724384ef4f10fbdb96a0e2",
+ "note": "개발 187기는 v60/v61에서 쓰인 라벨(문헌 표제·본문 문장). 신규 31기는 이 채점에서 처음 사용."
+}
