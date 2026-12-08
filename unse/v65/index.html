@@ -2715,7 +2715,7 @@
       const prov = provEl.value;
       if (prov === '') {
         regEl.disabled = true;
-        regEl.innerHTML = '<option value="" selected>— 시·도를 먼저 고르세요 —</option>';
+        regEl.innerHTML = '<option value="" selected>— 출생지 모름 (서울로 가정) —</option>';
         lonEl.value = '';
       } else if (prov === 'custom') {
         regEl.disabled = true;
