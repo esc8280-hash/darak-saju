@@ -924,6 +924,7 @@
                 <span id="resStrengthBadge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#efe2c6] text-[#1c1917] border border-[#d4bc8c]">신강(身强)</span>
                 <span id="resAnimalBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#f3ece0] text-[#44403c]">용띠</span>
               </div>
+              <p id="strengthJungHwaNote" class="hidden mt-1 mb-1 text-[12.5px] sm:text-[13.5px] font-bold text-[#14532d] bg-[#f0fdf4] border border-[#86efac] rounded-xl px-2.5 py-2 leading-relaxed"></p>
               <h2 id="resHeaderTitle" class="font-serif-kr text-lg sm:text-xl font-black text-[#1c1917]">📌 사주 원국표 (四柱原局)</h2>
             </div>
             <div class="text-left sm:text-right text-xs text-[#44403c]">
@@ -9117,6 +9118,20 @@
       if (rels.some(i => i.type === '합')) return '일지에 합이 있어 사람과 한번 얽히면 쉽게 끊지 못합니다. 그래서 인연은 적어도 깊습니다';
       return '사람 사이를 흔드는 충·형·원진이 원국에 뚜렷하지 않아, 대체로 관계가 잔잔한 편입니다';
     }
+    /* v65.1 — 중화(45~54점)를 어르신도 한눈에 이해하실 수 있게 풀어 쓰는 공통 문장.
+       원국표 강약 배지·정량 판정 근거·인성 카드·용신 판정 근거가 같은 말을 쓰도록 한 곳에 둔다. */
+    function isJungHwaScore(score) { return score >= 45 && score <= 54; }
+    function jungHwaNoteText(score, opts) {
+      const o = opts || {};
+      const head = o.short
+        ? '비겁·인성과 식상·재관이 거의 반반(50:50)으로'
+        : '나(일간)를 돕는 힘(비겁·인성)과 쓰고 다스리는 힘(식상·재성·관성)이 거의 반반(50:50)으로 균형 잡힌 상태를 말합니다.';
+      const tail = o.short
+        ? '균형 잡힌 상태입니다.'
+        : `한쪽으로 치우치지 않고 상황과 사람에 맞춰 온도를 조절하는 고른 사주라는 뜻입니다(지금 ${score}점은 균형 잡힌 중화 상태입니다).`;
+      return `※ <strong>중화(45~54점)</strong>란 ${head} ${tail}`;
+    }
+
     function renderInnateCharacterHTML(a) {
       const p = a.persona || buildCrossPersona(a);
       const prof = DAY_STEM_PROFILE[a.dStem] || { title: '' };
@@ -9139,6 +9154,7 @@
           <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 인성(성격·성품) — 타고난 기질 · 대인 성품 · 장점 · 보완할 점</div>
           <div class="flex flex-wrap gap-1 mb-2">${chips.map(c => `<span class="text-[10.5px] font-extrabold px-1.5 py-0.5 rounded bg-white border border-[#e4cfa2] text-[#7c2d12]">${c}</span>`).join('')}</div>
           <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[1] ? `${(prof.title || '').split(' · ')[1]}${roJosa((prof.title || '').split(' · ')[1])} 비유되는 ` : ''}${STEMS_FULL[a.dStem]}의 결에 <strong>${bandLabel} ${a.strengthScore100}점</strong>이 얹혔습니다. ${INSA_TEMPER[bandLabel] || ''}. ${INSA_WEATHER[seasonKey] || ''}. ${body.s}.</p>
+          ${bandLabel === '중화' ? `<p class="mb-1.5 text-[12.5px] sm:text-[13.5px] font-bold text-[#14532d] bg-[#f0fdf4] border border-[#86efac] rounded-lg px-2 py-1.5">${jungHwaNoteText(a.strengthScore100)}</p>` : ''}
           <p class="mb-1.5"><strong>② 대인 성품</strong> — ${INSA_DAEIN[topKey] || ''}.${secondKey ? ` 두 번째 기운인 ${secondKey}(${p.secondPct}%)이 붙어 <strong>${INSA_SECOND[secondKey] || ''}</strong>이 더해집니다.` : ''} ${insaRelationNote(a)}.</p>
           <p class="mb-1.5"><strong>③ 장점</strong> — 사람들이 먼저 알아보는 강점은 <strong>${INSA_MERIT_BAND[bandLabel] || ''}</strong>, <strong>${INSA_MERIT_SEASON[seasonKey] || ''}</strong>, <strong>${INSA_MERIT_SIPSUNG[topKey] || ''}</strong>입니다.${meritSinsal ? ` 여기에 ${meritSinsal}.` : ''}</p>
           <p class="mb-1.5"><strong>④ 보완할 점</strong> — ${INSA_WEAK_BAND[bandLabel] || ''}. ${INSA_WEAK_SEASON[seasonKey] || ''}. ${INSA_WEAK_SIPSUNG[topKey] || ''} 같은 대목이 흠입니다. 그래서 ${INSA_ADVICE[topKey] || '큰일은 하루 묵혀 결정하십시오'}.</p>
@@ -9338,6 +9354,7 @@
         <div class="font-black text-[#7c2d12] mb-1">🔎 왜 강약 ${a.strengthScore100}점 · 용신 ${EL_NAME[a.yongsinEl]}인가 — 판정 근거</div>
         <div class="space-y-1">
           <div>• <strong>강약</strong>: 일간을 돕는 힘(비겁 ${EL_SHORT[a.myEl]} + 인성 ${EL_SHORT[a.resourceEl]}) <strong>${a.supportPower.toFixed(1)}</strong> ÷ 전체 세력 <strong>${a.totalPower.toFixed(1)}</strong> = <strong>${a.strengthScore100}점(${a.strengthType})</strong>. 출처는 월지(계절) ${a.scoreRyeong}% · 일지 ${a.scoreJi}% · 천간·년지·시지 ${a.scoreSe}%이고, 45~54점을 중화·55점 이상을 신강으로 봅니다. ${a.isMyRooted ? '일간이 지지 지장간에 뿌리를 두고 있어 힘이 실제로 붙습니다.' : '일간이 지지에 뿌리가 약해 점수보다 버티는 힘이 약합니다.'}</div>
+          ${isJungHwaScore(a.strengthScore100) ? `<div class="p-2 rounded-lg bg-[#f0fdf4] border border-[#86efac] text-[#14532d]">${jungHwaNoteText(a.strengthScore100)}</div>` : ''}
           <div>• <strong>억부용신</strong>: <strong>${EL_NAME[a.eokbuYongsinEl]}</strong> — ${a.eokbuReason || `강약 ${a.strengthScore100}점 기준으로 일간을 돕는 쪽을 잡았습니다.`}</div>
           <div>• <strong>조후용신</strong>: <strong>${EL_NAME[a.johuYongsinEl]}</strong> — ${a.johuSeasonDesc}</div>
           <div>• <strong>대표 용신</strong>: <strong>${EL_NAME[a.yongsinEl]}</strong> — ${same ? '억부와 조후가 같은 오행이라 이견 없이 확정됩니다.' : (mainIsEokbu ? `억부(${EL_SHORT[a.eokbuYongsinEl]})를 먼저 보고, 조후(${EL_SHORT[a.johuYongsinEl]})는 원국에 그 기운이 이미 있어 보약으로 함께 씹니다.` : `원국의 계절 편중이 심해 조후(${EL_SHORT[a.johuYongsinEl]})를 대표 용신으로 앞세웠습니다.` )}</div>
@@ -11671,6 +11688,12 @@
       try { renderV61Extras(a); } catch (e) { console.warn('v61 extras', e); }
       document.getElementById('resGyeokBadge').textContent = a.gyeokgukName;
       document.getElementById('resStrengthBadge').textContent = `${a.strengthType} (${a.strengthScore100}점)`;
+      const jhNoteEl = document.getElementById('strengthJungHwaNote');
+      if (jhNoteEl) {
+        const isJh = isJungHwaScore(a.strengthScore100);
+        jhNoteEl.innerHTML = isJh ? jungHwaNoteText(a.strengthScore100) : '';
+        jhNoteEl.classList.toggle('hidden', !isJh);
+      }
       document.getElementById('resAnimalBadge').textContent = `${BRANCHES_ANIMAL[a.yBranch]}띠 (${STEMS_KOR[a.yStem]}${BRANCHES_KOR[a.yBranch]}생)`;
       document.getElementById('resHeaderTitle').textContent = `📌 ${a.userName} 님의 사주 원국표 (${a.gender === 'M' ? '남 · 乾命' : '여 · 坤命'})`;
       document.getElementById('resCalSub').textContent = `${a.calLabel} · ${a.timeDetailNote}${a.jasiRuleNote}`;
@@ -11798,7 +11821,7 @@
       `;
 
       document.getElementById('resDeukScoreText').innerHTML = `
-        • <strong>적천수 100점 정량 판정:</strong> 월지(계절) <strong>${a.scoreRyeong}%</strong> · 일지 <strong>${a.scoreJi}%</strong> · 천간·년지·시지 <strong>${a.scoreSe}%</strong> → 일간 편 세력 <strong>${a.strengthScore100}점 (${a.strengthType})</strong> (${a.strengthPlain})<br/>
+        • <strong>적천수 100점 정량 판정:</strong> 월지(계절) <strong>${a.scoreRyeong}%</strong> · 일지 <strong>${a.scoreJi}%</strong> · 천간·년지·시지 <strong>${a.scoreSe}%</strong> → 일간 편 세력 <strong>${a.strengthScore100}점 (${a.strengthType})</strong> (${a.strengthPlain})${isJungHwaScore(a.strengthScore100) ? `<br/><span class="text-[#14532d]">${jungHwaNoteText(a.strengthScore100, { short: true })}</span>` : ''}<br/>
         • <strong>격국 산출:</strong> ${a.gyeokStemPos === '천간투출'
           ? `월지 ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})의 정기 ${STEMS[getBranchMainStem(a.mBranch)]}(비견·겁재)로는 격을 세울 수 없어, ${a.gyeokFallbackPos}에 투출한 ${STEMS[a.gyeokStem]}(${a.gyeokSip})으로 취격`
           : (String(a.gyeokgukBase).includes('건록격')
