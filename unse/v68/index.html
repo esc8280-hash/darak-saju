@@ -13592,8 +13592,11 @@
         .replace(/<br\s*\/?>/gi, ' ')
         .replace(/<[^>]+>/g, '')
         .replace(/\s+/g, ' ')
+        .replace(/\s+([.,])/g, '$1')
         .trim();
     }
+    function qaElTop(el) { return `${EL_SHORT[el] || el}${elJosa(el, 'top')}`; }
+    function qaJosa(word, kind) { return josaKo(qaPlain(word), kind); }
     function qaClip(html, n) {
       const p = qaPlain(html);
       const out = [];
@@ -13651,11 +13654,10 @@
     function qaNowYear(a) {
       return (a && a.saeunList && a.saeunList[0]) ? a.saeunList[0].year : new Date().getFullYear();
     }
-    function qaCurMonthRec(a) {
+    function qaMonthRec(a, y, m, d) {
       const now = new Date();
-      const y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
       try {
-        const mp = getMonthPillarForDate(y, m, d, now.getHours(), now.getMinutes());
+        const mp = getMonthPillarForDate(y, m, d, 12, 0);
         if (!mp || mp.mBranch < 0) return null;
         const ms = mp.mStem, mb = mp.mBranch;
         const dRels = getBranchRelations(a.dBranch, mb).map(r => '일지 ' + r.label);
@@ -13677,6 +13679,19 @@
           grade: isChung ? '충월 · 주의' : (isGood ? '길월' : '평월')
         };
       } catch (e) { return null; }
+    }
+    function qaCurMonthRec(a) {
+      const now = new Date();
+      return qaMonthRec(a, now.getFullYear(), now.getMonth() + 1, now.getDate());
+    }
+    /* 질문에 적힌 특정 달의 월운을 덧붙인다 */
+    function qaMonthNote(a, year, month) {
+      const m = qaMonthRec(a, year, month, 15);
+      if (!m) return '';
+      const harsh = m.rels.filter(x => /충|형|파|해/.test(x));
+      const tone = m.grade === '길월' ? '용무·계약·인사를 잡기에 좋은 달입니다.'
+        : (m.grade === '충월 · 주의' ? '원국을 흔드는 달이라 큰 계약·이사·검사 날짜는 피하십시오.' : '무난한 달입니다. 서두르지 않으면 탈이 없습니다.');
+      return qaP('그 달 — ', `${year}년 ${month}월은 <strong>${STEMS_KOR[m.stem]}${BRANCHES_KOR[m.branch]}월(${m.grade})</strong>입니다. ${tone}${harsh.length ? ` 원국과 <strong>${[...new Set(harsh)].join(', ')}</strong>이 걸립니다.` : ''}`);
     }
     /* 그해 월건이 원국 일지·월지와 충·형을 이루는 달을 찾는다(계약·이동 날짜를 피하는 데 쓴다) */
     function qaCautionMonths(a, year) {
@@ -13742,21 +13757,21 @@
       const months = qaCautionMonths(a, y);
       const body = [
         qaP('내 사주에서 읽은 근거 — ',
-          `${y}년은 <strong>${qaYearGanji(a, y)}</strong>입니다. 일간 ${STEMS_KOR[a.dStem]} 기준으로 천간은 <strong>${s.sSip}</strong>, 지지는 <strong>${s.bSip}</strong>이며 12운성은 ${s.unseong}입니다. 원국과는 ${rels.length ? `<strong>${[...new Set(rels)].join(' · ')}</strong>의 관계를 맺습니다` : '직접 부딪히는 충·형 없이 지나갑니다'}. ${dw ? `지금은 ${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${dw.startAge}~${dw.endAge}세) 안입니다.` : ''}`),
+          `${y}년은 <strong>${qaYearGanji(a, y)}</strong>입니다. 일간 ${STEMS_KOR[a.dStem]}(${STEMS[a.dStem]}) 기준으로 천간은 <strong>${s.sSip}</strong>, 지지는 <strong>${s.bSip}</strong>이며 12운성은 ${s.unseong}입니다. 원국과는 ${rels.length ? `<strong>${[...new Set(rels)].join(' · ')}</strong>의 관계를 맺습니다` : '직접 부딪히는 충·형 없이 지나갑니다'}. ${dw ? `지금은 ${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${dw.startAge}~${dw.endAge}세) 안입니다.` : ''}`),
         qaP('이 해의 결 — ', `[${s.grade}] ${t.s}`),
         qaP('조심할 점 — ',
           `${harsh.length ? `원국과 <strong>[${[...new Set(harsh)].join(', ')}]</strong>이 걸려 있어, 이동·계약·말에서 마찰이 생기기 쉽습니다. ` : '원국을 정면으로 흔드는 충·형은 없습니다. '}`
           + `${isGi ? `이 해의 <strong>${qaElK(a.gisinEl)} 기운은 ○○님의 기신</strong>(기운을 누르는 오행)이라 ${QA_EL_FIELD[a.gisinEl]} 쪽이 먼저 흔들립니다. ` : '기신이 정면으로 겹치는 해는 아닙니다. '}`
-          + `${isYong ? `반대로 <strong>${qaElK(a.yongsinEl)}</strong>은 ○○님의 용신이라, 이 해에 힘을 실어 주는 기운이 함께 들어옵니다.` : ''}`),
+          + `${isYong ? `반대로 <strong>${qaElK(a.yongsinEl)}</strong>${elJosa(a.yongsinEl, 'top')} ○○님의 용신이라, 이 해에 힘을 실어 주는 기운이 함께 들어옵니다.` : ''}`),
         months.length && harsh.length
           ? qaP('날짜 피할 달 — ', `그해 ${months.slice(0, 3).map(x => x.label).join(' · ')}에 월건이 원국 일지·월지와 충·형을 이룹니다. 큰 계약·이사·검사 날짜는 이 달을 피해 잡으시면 좋습니다.`)
           : '',
         qaP('분야별 한 줄 — ',
           `${isWealth ? '재물 기운이 드는 해라 돈이 오가는 일이 생깁니다. ' : '큰 재물을 새로 벌기보다 지키는 편이 좋습니다. '}`
           + `${isOfficer || isOutput ? '일과 바깥 활동이 분주해집니다. ' : '일은 크게 벌이지 말고 하던 것을 다지십시오. '}`
-          + `${organs.length ? `몸에서는 <strong>${organs[0].organ}</strong>${organs[1] ? `과 ${organs[1].organ}` : ''}을 먼저 보십시오.` : ''}`),
+          + `${organs.length ? `몸에서는 <strong>${organs[0].organ}</strong>${organs[1] ? `${qaJosa(organs[0].organ, 'conj')} ${organs[1].organ}` : ''}${qaJosa(organs[1] ? organs[1].organ : organs[0].organ, 'obj')} 먼저 보십시오.` : ''}`),
         qaP('이렇게 하십시오 — ',
-          `${qaElK(a.yongsinEl)}의 기운을 가까이하십시오(${EL_DIRECTION_ONLY[a.yongsinEl]}). 큰 결정은 달력의 🔵 길일 오전으로 잡고, 서류는 조건·기한·책임 세 가지를 눈으로 확인하십시오.`)
+          `용신인 ${qaElK(a.yongsinEl)}의 기운을 가까이하십시오. ${EL_DIRECTION_ONLY[a.yongsinEl]} 쪽이 ○○님께 맞습니다. 큰 결정은 달력의 🔵 길일 오전으로 잡고, 서류는 조건·기한·책임 세 가지를 눈으로 확인하십시오.`)
       ].filter(Boolean).join('');
       return qaBL(`${y}년(${qaGanjiShort(a, y)}) — ${s.grade}`, body + qaEvidence(a)
         + `<div class="qa-note">※ 이 해의 등급은 원국·대운·세운을 계산한 값이며, 미래를 정해 놓은 예언이 아닙니다.</div>`);
@@ -13802,13 +13817,13 @@
       } catch (e) { volNote = ''; }
       const body = [
         qaP('지금 대운 — ',
-          `<strong>${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운</strong>(${dw.startAge}~${dw.endAge}세, ${dw.startYear}~${dw.endYear}년)입니다. 천간은 ${dw.dsSipsung}, 지지는 ${dw.dbSipsung}, 12운성은 ${dw.unseong}입니다.`),
+          `<strong>${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운</strong>(${dw.startAge}~${dw.endAge}세, ${dw.startYear}~${String(dw.endYmd || '').slice(0, 4)}년)입니다. 천간은 ${dw.dsSipsung}, 지지는 ${dw.dbSipsung}, 12운성은 ${dw.unseong}입니다.`),
         qaP('이 10년의 물줄기 — ',
           `${isYong ? `대운이 <strong>${qaElK(a.yongsinEl)}</strong> 용신·희신을 실어 와, ○○님 편에 서는 10년입니다. 미뤄 둔 일을 이 안에서 매듭지으십시오.` : (isGi ? `대운이 <strong>${qaElK(a.gisinEl)}</strong> 기신을 실어 와, 버티는 힘이 필요한 10년입니다. 크게 벌이기보다 지키는 쪽이 이깁니다.` : '용신도 기신도 아닌 중립 기운의 10년입니다. 스스로 방향을 정하면 그만큼 갑니다.')}`
           + `${harsh.length ? ` 다만 원국과 <strong>${[...new Set(harsh)].join(', ')}</strong>로 부딪혀 몸과 가정이 흔들리기 쉬우니, 정기검진과 가족과의 약속을 미루지 마십시오.` : ''}`
           + `${soft.length ? ` 원국과 <strong>${[...new Set(soft)].join(', ')}</strong>의 합이 있어 사람·조직의 도움을 받기 쉬운 흐름입니다.` : ''}`),
         nxt ? qaP('전환기 — ',
-          `${nxt.startYear}년 ${nxt.startYmd} 무렵 <strong>${STEMS_KOR[nxt.stem]}${BRANCHES_KOR[nxt.branch]} 대운</strong>(${nxt.startAge}~${nxt.endAge}세)으로 넘어갑니다. 대운이 바뀌는 앞뒤 1~2년은 이사·큰 계약·투자를 새로 벌이지 말고 정리하는 때로 쓰십시오. 몸도 그 시기에 한 번 크게 검진해 두면 좋습니다.`)
+          `${String(nxt.startYmd || '').slice(0, 4)}년 ${Number(String(nxt.startYmd || '').slice(5, 7)) || ''}월 무렵 <strong>${STEMS_KOR[nxt.stem]}${BRANCHES_KOR[nxt.branch]} 대운</strong>(${nxt.startAge}~${nxt.endAge}세)으로 넘어갑니다. 대운이 바뀌는 앞뒤 1~2년은 이사·큰 계약·투자를 새로 벌이지 말고 정리하는 때로 쓰십시오. 몸도 그 시기에 한 번 크게 검진해 두면 좋습니다.`)
           : qaP('전환기 — ', '계산된 대운 표의 마지막 구간에 계셔서 다음 대운 전환은 표에 없습니다. 지금 흐름을 이어 가시면 됩니다.'),
         volNote ? qaP('변동이 큰 구간 — ', volNote) : '',
         dw.beyondTable ? qaP('참고 — ', '대운 표(9구간)를 넘어선 나이라 마지막 대운을 말년 대운으로 표시했습니다.') : ''
@@ -13848,7 +13863,7 @@
       }
       const body = [
         qaP('내 사주에서 읽은 근거 — ',
-          `재성(${qaElK(a.wealthEl)}) <strong>${nJ}자리</strong>, 비겁 ${nB}자리, 식상 ${nS}자리, 인성 ${nI}자리입니다(일간을 뺀 일곱 자리 기준). 십성 비중으로는 재성 <strong>${pct}%</strong>입니다.`),
+          `재성 ${qaElK(a.wealthEl)} <strong>${nJ}자리</strong>, 비겁 ${nB}자리, 식상 ${nS}자리, 인성 ${nI}자리입니다(일간을 뺀 일곱 자리 기준). 십성 비중으로는 재성 <strong>${pct}%</strong>입니다.`),
         qaP('구조 — ', struct + (cd.wealthRealityText ? ' ' + qaClip(cd.wealthRealityText, 1) : '')),
         qaP('들어오는 길 — ', inflow + '.'),
         qaP('새는 길 — ', (leak.length ? leak.join(' · ') : '두드러진 새는 길은 없습니다') + '.'),
@@ -13909,9 +13924,9 @@
         care.length ? qaP('생활 수칙 — ', care.slice(0, 3).map(x => qaPlain(x)).join(' ')) : '',
         yrLine ? qaP(`${yr.year}년 몸 — `, yrLine) : '',
         /수술|검사|시술/.test(String(text || '')) ? qaP('수술·검사 날짜 — ', '급하지 않은 검사·시술이라면 달력의 🔵 길일 오전으로 잡으십시오. 다만 응급 상황에서는 사주보다 병원의 판단이 언제나 먼저입니다.') : '',
-        qaP('이렇게 하십시오 — ', `${organs.length ? `${organs[0].organ}은 6개월~1년에 한 번 영상·내시경으로 확인하십시오. ` : ''}잠은 밤 11시 이전에 들고, 혈압약을 드신다면 임의로 끊지 말고 아침저녁으로 재어 기록하십시오.`)
+        qaP('이렇게 하십시오 — ', `${organs.length ? `${organs[0].organ}${qaJosa(organs[0].organ, 'top')} 6개월~1년에 한 번 영상·내시경으로 확인하십시오. ` : ''}잠은 밤 11시 이전에 들고, 혈압약을 드신다면 임의로 끊지 말고 아침저녁으로 재어 기록하십시오.`)
       ].filter(Boolean).join('');
-      return qaBL(`건강 — 5장부로 보면 ${organs.length ? `‘${organs[0].organ}’을 먼저` : '몸의 균형을'} 챙기십시오`, body + qaEvidence(a)
+      return qaBL(`건강 — 5장부로 보면 ${organs.length ? `‘${organs[0].organ}’${qaJosa(organs[0].organ, 'obj')} 먼저` : '몸의 균형을'} 챙기십시오`, body + qaEvidence(a)
         + `<div class="qa-note">※ 이것은 병명 진단이 아닙니다. 전통 명리에서 몸의 약한 자리를 상징으로 본 값이며, 실제 건강은 병원 검진과 진료로 확인하십시오.</div>`);
     }
 
@@ -13950,8 +13965,8 @@
         moveLine = `${yr.year}년은 ${yr.grade}입니다. ${harsh.length ? `원국과 <strong>${[...new Set(harsh)].join(', ')}</strong>이 걸려 이사·이동수가 있는 해입니다. 변동 자체는 피할 수 없으니, 방향과 날짜를 내가 정하면 실속이 남습니다.` : (t.k === '크게 열림' || t.k === '순항' ? '이사·자리 잡기에 힘이 실리는 해입니다. 마음먹었다면 길일을 골라 진행하십시오.' : '급하게 옮기기보다 조건을 비교하며 준비하는 편이 좋습니다.')}`;
       }
       const body = [
-        qaP('좋은 방향 — ', `<strong>${EL_DIRECTION_ONLY[a.yongsinEl]}</strong>이 ○○님의 용신 방위입니다(${EL_COLOR_ADVICE[a.yongsinEl]}). 이사·자리·산책 모두 이쪽이 마음이 편합니다.`),
-        qaP('피할 방향 — ', `<strong>${EL_DIRECTION_ONLY[a.gisinEl]}</strong>은 기신 방위입니다. 집을 고르거나 좌향을 정할 때 이쪽으로 창·현관이 크게 트인 곳은 피하시면 좋습니다.`),
+        qaP('좋은 방향 — ', `○○님의 용신 방위는 <strong>${EL_DIRECTION_ONLY[a.yongsinEl]}</strong>입니다. 색으로는 ${EL_COLOR_ADVICE[a.yongsinEl]}이 맞습니다. 이사·자리·산책 모두 이쪽이 마음이 편합니다.`),
+        qaP('피할 방향 — ', `기신 방위는 <strong>${EL_DIRECTION_ONLY[a.gisinEl]}</strong>입니다. 집을 고르거나 좌향을 정할 때 이쪽으로 창·현관이 크게 트인 곳은 피하시면 좋습니다.`),
         moveLine ? qaP('이사 운 — ', moveLine + (yeokma ? ' 원국에 역마가 있어 원래 이동이 잦은 사주입니다 — 한곳에 오래 묶이는 것보다 옮기는 쪽이 오히려 기운이 통합니다.' : '')) : '',
         qaP('계약·문서 — ', `${nI === 0 ? '원국에 인성(문서를 받쳐 주는 기운)이 없어, 서류를 눈으로 다 보기 어려운 구조입니다. 계약서는 혼자 판단하지 말고 가족이나 전문가에게 한 번 보여 주십시오.' : `인성이 ${nI}자리 있어 문서를 읽고 판단하는 힘은 있습니다. 그래도 조건·기한·책임 세 가지는 눈으로 확인하십시오.`}`),
         /시험|합격|소송|재판/.test(String(text || '')) ? qaP('시험·소송 — ', '시험은 관성과 인성이 받쳐 주는 때에 붙습니다. 소송·분쟁은 형·충이 겹치는 달을 피해 진행하고, 모든 말은 기록으로 남기십시오.') : '',
@@ -14027,7 +14042,7 @@
       const keys = ((a.coldDiag && a.coldDiag.keyDangerYears) || []).filter(d => d.year >= a.baseNowYear).map(d => d.year);
       const dw = qaCurDaeun(a);
       const body = [
-        qaP('한 줄 — ', `<strong>${a.iljuFull.split('(')[0]}</strong> · ${a.strengthType} ${a.strengthScore100}점 · ${a.gyeokgukName} — 용신 ${qaElK(a.yongsinEl)}(희신 ${qaElK(a.huisinEl)}), 5장부 1순위 ${organs.length ? organs[0].organ : '-'}. ${s0 ? `${y0}년 ${s0.grade}` : ''}${s1 ? `, ${y1}년 ${s1.grade}` : ''}.`),
+        qaP('한 줄 — ', `<strong>${a.iljuFull.split('(')[0]}</strong> · ${a.strengthType} ${a.strengthScore100}점 · ${a.gyeokgukName} — 용신 ${qaElK(a.yongsinEl)} · 희신 ${qaElK(a.huisinEl)}, 5장부 1순위 ${organs.length ? organs[0].organ : '-'}. ${s0 ? `${y0}년 ${s0.grade}` : ''}${s1 ? `, ${y1}년 ${s1.grade}` : ''}.`),
         qaP('성향 — ', `${per.headline || ''} ${per.bandLabel ? `(강약 ${per.bandLabel} ${a.strengthScore100}점)` : ''}`),
         qaP('가장 먼저 챙길 것 — ', `${organs.length ? `<strong>${organs[0].organ}</strong> 검진과 ${QA_HABIT[a.yongsinEl]}을 첫째로 두십시오.` : '잠과 걷기를 첫째로 두십시오.'}`),
         qaP('올해 할 일 — ', `${s0 ? qaGradeTone(s0.grade).s : ''} ${dw ? `지금은 ${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${dw.startAge}~${dw.endAge}세)의 흐름 안에 있습니다.` : ''}`),
@@ -14060,7 +14075,7 @@
       if (kind === 'disease') {
         return qaBL('병명은 사주로 확진할 수 없습니다', [
           qaP('솔직히 말씀드립니다 — ', '사주로 “무슨 병”인지 맞힐 수는 없습니다. 병명은 병원 검사로만 알 수 있고, 사주로 병명을 단정하는 것은 위험한 일입니다.'),
-          qaP('대신 참고할 점 — ', organs.length ? `5장부로 보면 <strong>${organs.slice(0, 2).map(o => o.organ).join('·')}</strong>이 구조적으로 약하게 나옵니다. 이는 ‘검진에서 먼저 확인해 볼 곳’이라는 뜻이지 병명이 아닙니다. ${organs[0].why}.` : '5장부 계산값이 없습니다.'),
+          qaP('대신 참고할 점 — ', organs.length ? `5장부로 보면 <strong>${organs.slice(0, 2).map(o => o.organ).join('·')}</strong>${qaJosa(organs.slice(0, 2).map(o => o.organ).join('·'), 'subj')} 구조적으로 약하게 나옵니다. 이는 ‘검진에서 먼저 확인해 볼 곳’이라는 뜻이지 병명이 아닙니다. ${organs[0].why}.` : '5장부 계산값이 없습니다.'),
           qaP('이렇게 하십시오 — ', '증상이 있으시면 미루지 말고 병원에서 검사받으십시오. 위에 짚은 장부는 6개월~1년에 한 번 영상·내시경으로 확인해 두시면 좋습니다.')
         ].join('') + qaEvidence(a));
       }
@@ -14119,6 +14134,16 @@
       return { kind: 'unknown' };
     }
     function qaAnswerFor(a, text, preset) {
+      const html = qaAnswerCore(a, text, preset);
+      const mm = a ? String(text || '').match(/(\d{1,2})\s*월/) : null;
+      if (!mm) return html;
+      const mo = parseInt(mm[1], 10);
+      if (!(mo >= 1 && mo <= 12)) return html;
+      const c = preset || qaClassify(text);
+      if (c.kind === 'month') return html; /* '이번 달'은 이미 월운 답변 안에서 다룠다 */
+      try { return html + qaMonthNote(a, c.year || qaNowYear(a), mo); } catch (e) { return html; }
+    }
+    function qaAnswerCore(a, text, preset) {
       if (!a) return '<div class="qa-a-title">먼저 사주를 계산해 주십시오</div><p class="qa-p">위쪽에서 생년월일시를 넣고 <strong>[정통 만세력 분석]</strong> 버튼을 누르시면, 그 결과로 답해 드립니다.</p>';
       const c = preset || qaClassify(text);
       try {
