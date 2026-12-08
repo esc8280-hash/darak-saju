@@ -1,0 +1,48 @@
+{
+ "days": 800,
+ "charts": 40,
+ "uniform_x1.1_flip": 7,
+ "uniform_pct": 0.88,
+ "scale_only_flip": 0,
+ "indep_flip_draws": 107,
+ "indep_draws": 4000,
+ "indep_pct": 2.67,
+ "indep_case_rate": 8.25,
+ "base_dist": {
+  "good": 26.4,
+  "warn": 43.1,
+  "neut": 30.5
+ },
+ "note": "40명조 × 20일 = 800일. 개별 가중치 ±10%를 5회 독립 적용.",
+ "deadzone": {
+  "delta_0": {
+   "dist": {
+    "good": 26.4,
+    "warn": 43.1,
+    "neutral": 30.5
+   }
+  },
+  "delta_1": {
+   "dist": {
+    "good": 25.4,
+    "warn": 40.8,
+    "neutral": 33.9
+   }
+  },
+  "delta_2": {
+   "dist": {
+    "good": 23.9,
+    "warn": 38.5,
+    "neutral": 37.6
+   }
+  },
+  "delta_3": {
+   "dist": {
+    "good": 22.8,
+    "warn": 35.4,
+    "neutral": 41.9
+   }
+  }
+ },
+ "deadzone_note": "데드존은 원래 판정을 바꾸지 않고 표시만 바꾸는 방식이어야 하나, 여기서는 문턱을 δ만큼 넓혔을 때의 분포 변화를 계산했다. 중립일이 늘어나는 방식은 브리프가 금지한 편법과 구별이 필요해 채택하지 않았다."
+}
