@@ -11227,6 +11227,30 @@
           <td class="py-1.5 border-b border-[#efe2c6]">${sigTxt}</td>
         </tr>`;
       }).join('');
+      /* 휴대폰(390px)에서는 7열 표가 글자 단위로 찌그러져 못 읽으므로, 한 해를 세로 카드로 보여 준다 */
+      const trajCardHtml = trajSorted.map(r => {
+        const sy = r.sy || {};
+        const dwTxt = (sy.dw && sy.dw.stem !== undefined) ? `${STEMS_KOR[sy.dw.stem]}${BRANCHES_KOR[sy.dw.branch]}(${sy.dw.startAge}~${sy.dw.endAge}세)` : '—';
+        const elTxt = `${EL_SHORT[sy.elS] || '—'}·${EL_SHORT[sy.elB] || '—'}${sy.elDwS ? ' / 대운 ' + EL_SHORT[sy.elDwS] + '·' + EL_SHORT[sy.elDwB] : ''}`;
+        const isYong = (sy.elB === a.yongsinEl || sy.elS === a.yongsinEl || sy.elB === a.huisinEl || sy.elS === a.huisinEl);
+        const isGi = (sy.elB === a.gisinEl || sy.elS === a.gisinEl);
+        const yongTxt = (isYong && isGi) ? '용신·희신 + 기신' : (isYong ? '용신·희신' : (isGi ? '기신' : '—'));
+        const sigTxt = (r.credited && r.credited.length)
+          ? r.credited.map(k => CAL_SIG_LABEL[k] || k).join(' · ')
+          : (r.calm ? '충형·기신 신호 없던 해' : (r.ignored ? (r.ignoreReason || '학습 제외') : '뚜렷한 신호 없음'));
+        const phaseTxt = r.ignored ? '학습 제외' : (r.phase === 'past' ? '지난 해' : '앞으로');
+        const toneCls = r.positive ? 'text-[#14532d]' : (r.calm || r.neutral ? 'text-[#57534e]' : 'text-[#b71c1c]');
+        return `<div class="p-2.5 rounded-xl bg-white border border-[#e4cfa2]">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-black text-[14px] text-[#1c1917]">${r.year}년 · ${sy.age}세 · ${sy.ganji || '—'}</span>
+            <span class="text-[10.5px] font-black px-1.5 py-0.5 rounded-full ${r.phase === 'past' ? 'bg-[#efe2c6] text-[#7c2d12]' : 'bg-[#e3f2fd] text-[#1e40af]'}">${phaseTxt}</span>
+          </div>
+          <div class="text-[12.5px] font-extrabold ${toneCls} mt-0.5">${calTypeText(r.type)}</div>
+          <div class="text-[11.5px] font-bold text-[#44403c]">체감 ${calStrengthLabel(r.strength)} · 대운 ${dwTxt}</div>
+          <div class="text-[11.5px] font-bold text-[#44403c]">그해 오행 ${elTxt} · ${yongTxt}</div>
+          <div class="text-[11.5px] font-bold text-[#1c1917] mt-0.5">걸린 신호: ${sigTxt}</div>
+        </div>`;
+      }).join('');
       const trajPatternHtml = `
         <div class="mt-2 pt-2 border-t border-dashed border-[#d9c8a4] text-[12px] sm:text-[13px] font-bold text-[#1c1917]">
           <div class="font-black text-[#14532d] mb-0.5">🔁 공통으로 되풀이된 패턴</div>
@@ -11237,7 +11261,7 @@
         </div>`;
       const trajHtml = `<div class="p-3.5 rounded-2xl bg-[#fffdf9] border-2 border-[#14532d] mb-2.5 text-sm">
         <div class="font-black text-[#14532d] mb-1">🗺 내 삶의 궤적 요약표 — 적어 주신 ${pc.rows.length}개 해 (시간순)</div>
-        <div class="overflow-x-auto">
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-[11.5px] sm:text-[12.5px] text-[#1c1917] border-collapse">
             <thead><tr class="text-[#57534e] text-left">
               <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">해</th>
@@ -11251,6 +11275,7 @@
             <tbody>${trajRowHtml}</tbody>
           </table>
         </div>
+        <div class="md:hidden space-y-1.5">${trajCardHtml}</div>
         ${trajPatternHtml}
       </div>`;
 
