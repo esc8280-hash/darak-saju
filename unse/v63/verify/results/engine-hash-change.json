@@ -1,0 +1,9 @@
+{
+ "at": "2026-12-08",
+ "change": "입장 화면의 시험판 표기 v62→v63 (문구만 변경, 계산 코드 무변경)",
+ "engine_sha256_at_scoring": "7d4c686bd1b2e8825cd23d0b214cdb4f739796abe86700621823d262d27674b9",
+ "engine_sha256_after_text_change": "793148ac0866daeac9265bbc97b26c9e0d759829389ff191d70e2236857ce2e3",
+ "identical_outputs_on_112": true,
+ "n_checked": 112,
+ "note": "봉인 표본을 다시 채점한 것이 아니라, 문구만 바꾼 파일이 같은 112기에서 같은 값을 내는지 확인했다(동일 여부만 기록)."
+}
