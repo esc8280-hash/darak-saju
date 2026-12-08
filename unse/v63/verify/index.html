@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다락 운세감정 v63 beta — 시험 성적서</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;margin:0;background:#faf7f2;color:#1c1917;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:8px 0 4px} h2{font-size:16px;margin:26px 0 8px;border-left:5px solid #1e3a5f;padding-left:8px}
+h3{font-size:14px;margin:16px 0 6px}
+.sub{color:#57534e;font-size:12px}
+.card{background:#fff;border:1px solid #e7ddcd;border-radius:10px;padding:12px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{border-bottom:1px solid #eee6d8;padding:5px 4px;text-align:left;vertical-align:top}
+th{background:#f3ece1;font-size:11px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.big{font-size:26px;font-weight:900;color:#1e3a5f}
+.ok{color:#166534;font-weight:700} .no{color:#b91c1c;font-weight:700}
+.kv{display:flex;flex-wrap:wrap;gap:8px}
+.kv div{flex:1 1 150px;background:#fff;border:1px solid #e7ddcd;border-radius:8px;padding:8px}
+.note{font-size:11px;color:#78716c}
+ul{padding-left:18px;font-size:12px} li{margin:3px 0}
+</style></head><body><div class="wrap">
+<h1>다락(多樂) 운세감정 v63 beta — 시험 성적서</h1>
+<div class="sub">생성 2026-12-08 10:23 · 신규 봉인 표본 112기 · 엔진 SHA-256 <code>7d4c686bd1b2e882…</code> · 봉인 <code>d6d1cc5b3f504924…</code></div>
+
+<div class="card">
+<div class="big">Top-1 25.9%</div>
+<div class="sub">95% 윌슨 구간 [18.7, 34.7] · 29/112기 · 목표 35%(도전 40%) <span class="no">미달</span></div>
+<div class="sub">같은 표본에서 v62: 29.5% (33/112) · McNemar p=0.5572 (v63만 맞음 11 vs v62만 맞음 15)</div>
+</div>
+
+<h2>1. 목표 대비</h2>
+<table><tr><th>지표</th><th class=n>v63</th><th class=n>v62(같은 표본)</th><th class=n>목표</th><th>판정</th></tr>
+<tr><td>용신 Top-1</td><td class=n>25.9% [18.7, 34.7]</td><td class=n>29.5%</td><td class=n>35% (도전 40%)</td><td><span class="no">미달</span></td></tr>
+<tr><td>용신 Top-2</td><td class=n>38.4% [29.9, 47.6]</td><td class=n>42.9%</td><td class=n>55%</td><td><span class="no">미달</span></td></tr>
+<tr><td>신강 규칙(억부·신강)</td><td class=n>26.9% (18/67)</td><td class=n>28.4%</td><td class=n>35%</td><td><span class="no">미달</span></td></tr>
+<tr><td>금(金) 재현율</td><td class=n>30.8% (8/26)</td><td class=n>38.5%</td><td class=n>25%</td><td><span class="ok">달성</span></td></tr>
+</table>
+<div class="note">분모는 표본 전체이며 판정 유보(복수 후보)도 포함했습니다. v62는 코드를 바꾸지 않고 같은 표본에 1회만 돌렸습니다.</div>
+
+<h2>2. 이번 판에서 바꾼 것</h2>
+<ul>
+<li><b>용신 결정 구조</b>: v62의 규칙표(처음 성립하는 규칙이 1순위) → <b>다중 후보 경쟁</b>(순세·억부·병약·조후·격국이 각각 후보를 내고 근거 점수로 경쟁). 조기 확정으로 후보를 지우지 않습니다.</li>
+<li><b>R4(신강) 세분화</b>: 비겁 태과·인성 태과·식상 유효·관살 유효·재성 태과·식상 태과를 따로 평가하고, 인성·비겁도 후보로 세웁니다.</li>
+<li><b>조후 독립 후보화</b>: v62의 R7(조후를 동점 처리로 앞세움, 봉인 1/10)을 없애고 조후를 별도 후보로만 둡니다.</li>
+<li><b>신강약 가중</b>: 득령·득지·득세를 A(50:30:20)·B(40:35:25)·C(30:40:30)로 비교해 B/C를 기본으로 채택.</li>
+<li><b>일진 가중치 통합</b>: 모든 일진 신호 가중치를 DAY_TUNE.W 한 표로 모았습니다.</li>
+</ul>
+
+<h2>3. 봉인 표본</h2>
+<div class="kv">
+<div><b>112기</b><div class="sub">기존 507기와 간지 중복 0</div></div>
+<div><b>금26/목26/화25/수16/토19</b><div class="sub">오행 분포(목/화/토/금/수)</div></div>
+<div><b>A 14 · B 91 · C 7</b><div class="sub">라벨 등급</div></div>
+<div><b>12-08 10:09</b><div class="sub">봉인 시각(엔진 수정 전)</div></div>
+</div>
+<table><tr><th>출처</th><th class=n>기수</th><th class=n>v63</th><th class=n>v62</th></tr><tr><td>《子平眞詮》(清 沈孝瞻)</td><td class=n>74</td><td>22</td><td>21</td></tr><tr><td>《神峰通考》(明 張楠)</td><td class=n>29</td><td>6</td><td>9</td></tr><tr><td>《淵海子平》(明 楊淙)</td><td class=n>4</td><td>1</td><td>1</td></tr><tr><td>《滴天髓闡微》(任鐵樵 疏)</td><td class=n>5</td><td>0</td><td>2</td></tr></table>
+<div class="note">표본 200기를 목표로 했으나 원전에서 중복 없이 라벨을 확보한 명조가 112기였습니다(기존 사용 507기, 세 원전의 남은 명조 298기 중 원문이 用神을 밝힌 것). 라벨을 억지로 만들지 않았습니다.</div>
+
+<h2>4. 오행별·등급별</h2>
+<table><tr><th>정답 오행</th><th class=n>기수</th><th class=n>v63 Top-1</th><th class=n>v62 Top-1</th><th class=n>v63 Top-2</th></tr><tr><td>목(木)</td><td class=n>26</td><td>9 (34.6%)</td><td>6 (23.1%)</td><td>11</td></tr><tr><td>화(火)</td><td class=n>25</td><td>4 (16.0%)</td><td>6 (24.0%)</td><td>8</td></tr><tr><td>토(土)</td><td class=n>19</td><td>5 (26.3%)</td><td>4 (21.1%)</td><td>7</td></tr><tr><td>금(金)</td><td class=n>26</td><td>8 (30.8%)</td><td>10 (38.5%)</td><td>11</td></tr><tr><td>수(水)</td><td class=n>16</td><td>3 (18.8%)</td><td>7 (43.8%)</td><td>6</td></tr></table>
+<table style="margin-top:8px"><tr><th>라벨 등급</th><th class=n>기수</th><th class=n>v63 Top-1</th></tr><tr><td>A</td><td class=n>14</td><td>4 (28.6%)</td></tr><tr><td>B</td><td class=n>91</td><td>23 (25.3%)</td></tr><tr><td>C</td><td class=n>7</td><td>2 (28.6%)</td></tr></table>
+
+<h3>혼동행렬 (행=정답, 열=v63)</h3>
+<table><tr><th>정답＼예측</th><th class=n>목</th><th class=n>화</th><th class=n>토</th><th class=n>금</th><th class=n>수</th></tr><tr><td>목(木)</td><td class=n>9</td><td class=n>2</td><td class=n>4</td><td class=n>6</td><td class=n>5</td></tr><tr><td>화(火)</td><td class=n>9</td><td class=n>4</td><td class=n>4</td><td class=n>2</td><td class=n>6</td></tr><tr><td>토(土)</td><td class=n>6</td><td class=n>3</td><td class=n>5</td><td class=n>3</td><td class=n>2</td></tr><tr><td>금(金)</td><td class=n>1</td><td class=n>7</td><td class=n>6</td><td class=n>8</td><td class=n>4</td></tr><tr><td>수(水)</td><td class=n>4</td><td class=n>2</td><td class=n>3</td><td class=n>4</td><td class=n>3</td></tr></table>
+
+<h3>어떤 해석이 이겼나</h3>
+<table><tr><th>채택 해석/강약</th><th class=n>기수</th><th class=n>정답</th></tr><tr><td>억부/신강</td><td class=n>52</td><td>13</td></tr><tr><td>억부/신약</td><td class=n>31</td><td>6</td></tr><tr><td>순세/신약</td><td class=n>7</td><td>5</td></tr><tr><td>억부/중화</td><td class=n>5</td><td>0</td></tr><tr><td>순세/신강</td><td class=n>7</td><td>2</td></tr><tr><td>순세/극신강</td><td class=n>2</td><td>0</td></tr><tr><td>억부/극신강</td><td class=n>4</td><td>3</td></tr><tr><td>순세/중화</td><td class=n>1</td><td>0</td></tr><tr><td>순세/극신약</td><td class=n>1</td><td>0</td></tr><tr><td>병약/신강</td><td class=n>2</td><td>0</td></tr></table>
+
+<h2>5. 1단계 — v62 오답 전수 감사(106기)</h2>
+<div class="card">
+v62 봉인 106기: Top-1 30/106 (28.3%) · Top-2 46.2% · 오답 76건.
+<ul><li>순위 결정 오류 <b>35</b></li><li>강약 분류 오류 <b>34</b></li><li>격국 분류 오류 <b>7</b></li><li>후보 누락 0</li></ul>
+금(金) 오답 <b>18</b>기 × R4 오답 <b>44</b>기 → <b>교차 12기</b>.
+<div class="note">오답의 45%가 강약 분류(v62가 신강/신약을 반대로 봄)였고, R4(신강)는 53기 중 9기만 맞았습니다. 이것이 v63에서 억부 분기와 신강약 가중을 다시 짠 이유입니다.</div>
+</div>
+<table><tr><th>규칙(v62)</th><th class=n>기수</th><th class=n>정답</th></tr><tr><td>R7</td><td class=n>10</td><td class=n>1</td></tr><tr><td>R5</td><td class=n>29</td><td class=n>16</td></tr><tr><td>R4</td><td class=n>53</td><td class=n>9</td></tr><tr><td>R3</td><td class=n>7</td><td class=n>2</td></tr><tr><td>R2</td><td class=n>5</td><td class=n>2</td></tr><tr><td>R6</td><td class=n>2</td><td class=n>0</td></tr></table>
+
+<h2>6. 2단계 — 신강약 3모델 비교(개발 표본 141기)</h2>
+<table><tr><th>모델(득령:득지:득세)</th><th class=n>용신 Top-1</th><th class=n>Top-2</th><th class=n>신강약 정확</th></tr><tr><td>A</td><td>52/141 (36.9%)</td><td>87/141 (61.7%)</td><td>104/162 (64.2%)</td></tr><tr><td>B</td><td>54/141 (38.3%)</td><td>90/141 (63.8%)</td><td>105/162 (64.8%)</td></tr><tr><td>C</td><td>54/141 (38.3%)</td><td>91/141 (64.5%)</td><td>105/162 (64.8%)</td></tr><tr><td>v62(4:2:2)</td><td>51/141 (36.2%)</td><td>86/141 (61.0%)</td><td>103/162 (63.6%)</td></tr></table>
+<div class="note">A=50:30:20 · B=40:35:25(채택) · C=30:40:30 · v62(4:2:2). 개발 표본은 엔진 조정에 쓴 표본이라 독립 검증이 아닙니다. B/C가 v62 가중보다 2%p 높았습니다.</div>
+
+<h2>7. 4단계 — 일진 안정성</h2>
+<table><tr><th>시험</th><th class=n>v63</th><th class=n>v62</th><th class=n>목표</th></tr>
+<tr><td>점수·판정 불일치</td><td class=n>0/800</td><td class=n>0/800</td><td class=n>0건 <span class="ok">달성</span></td></tr>
+<tr><td>모든 가중치 동일 배율 ×1.1</td><td class=n>1/800 (0.1%)</td><td class=n>33/800 (4.1%)</td><td class=n>0건 <span class="no">미달</span></td></tr>
+<tr><td>척도 상수만 ±10%</td><td class=n>1/800 (0.1%)</td><td class=n>33/800</td><td class=n>0건 <span class="no">미달</span></td></tr>
+<tr><td>개별 가중치 독립 ±10%(5회)</td><td class=n>61/800 (7.6%)</td><td class=n>51/800 (6.4%)</td><td class=n>≤5%(27건) <span class="no">미달</span></td></tr>
+</table>
+<div class="sub">길일 27.6% · 주의일 36.0% · 중립 36.4% · 경계일 6.1% (v62 26.2/36.4/37.4)</div>
+<div class="card"><b>v62의 4.1%는 무엇이었나</b>
+<div class="sub">일진 신호 가중치의 상당수가 DAY_TUNE 밖 숫자 리터럴로 박혀 있어, '모든 가중치를 같은 배율로' 흔드는 시험이 실제로는 일부만 흔드는 혼합 배율이었습니다. 정규화 지수 R = Σw·x / Σ|w| 은 모든 항이 같은 배율일 때만 불변입니다. v63은 모든 가중치를 한 표로 옮겼고, 같은 시험에서 v62 33/800 → v63 0/800이 되었습니다.</div>
+<div class="note">반례: v63에서 DAY_TUNE만 흔들고 통합표(W)는 고정하면 31/800(3.9%)이 뒤집힙니다 — v62가 겪던 혼합 배율 조건을 재현한 값입니다.</div></div>
+
+<h2>8. 회귀·결정성</h2>
+<table><tr><th>시험</th><th class=n>결과</th></tr>
+<tr><td>무작위 명조 70,000기(만세력·엔진)</td><td class=n>예외 0건 · 형식오류 0건 <span class="ok">달성</span></td></tr>
+<tr><td>화면 200명(입력→결과 렌더)</td><td class=n>성공 200/200 · 예외 0건 <span class="ok">달성</span></td></tr>
+<tr><td>같은 입력 3회 결정성</td><td class=n>60/60 동일 <span class="ok">달성</span></td></tr>
+</table>
+
+<h2>9. 오답 전수(83기)</h2>
+<table><tr><th>#</th><th>명조</th><th>정답</th><th>v63</th><th>채택 해석</th><th>강약</th><th>등급</th></tr><tr><td>1</td><td>甲申壬申乙巳戊寅</td><td>금(金)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>2</td><td>乙卯丁亥丁未庚戌</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>3</td><td>丁丑壬寅己巳丙寅</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>4</td><td>壬寅壬寅庚辰辛巳</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>5</td><td>乙未甲申丙申庚寅</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>중화</td><td>B</td></tr><tr><td>6</td><td>乙未己卯庚寅辛巳</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>중화</td><td>B</td></tr><tr><td>7</td><td>庚戌戊子戊子丙辰</td><td>수(水)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>8</td><td>壬辰乙巳癸巳辛酉</td><td>토(土)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>9</td><td>甲子辛未辛酉壬辰</td><td>목(木)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>10</td><td>乙酉庚辰甲午戊辰</td><td>토(土)</td><td>금(金)</td><td>순세</td><td>신약</td><td>B</td></tr><tr><td>11</td><td>乙丑丁亥己亥乙亥</td><td>수(水)</td><td>토(土)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>12</td><td>丙寅癸巳癸未壬戌</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>13</td><td>丙辰癸巳壬戌壬寅</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>14</td><td>丙辰丙申丙午壬辰</td><td>목(木)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>15</td><td>丙寅戊戌辛酉戊子</td><td>토(土)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>16</td><td>戊戌乙卯丙午乙亥</td><td>목(木)</td><td>화(火)</td><td>순세</td><td>극신강</td><td>B</td></tr><tr><td>17</td><td>己巳癸酉癸未庚申</td><td>금(金)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>18</td><td>壬寅戊申壬辰壬寅</td><td>금(金)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>19</td><td>乙丑辛巳己巳庚午</td><td>목(木)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>20</td><td>庚寅乙酉癸亥丙辰</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>21</td><td>己未甲戌辛未癸巳</td><td>토(土)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>22</td><td>辛亥庚子甲辰乙亥</td><td>수(水)</td><td>금(金)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>23</td><td>庚戌戊子甲戌乙亥</td><td>수(水)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>24</td><td>丙午庚寅丙午癸巳</td><td>금(金)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>25</td><td>丁未癸卯癸亥癸丑</td><td>목(木)</td><td>수(水)</td><td>억부</td><td>중화</td><td>B</td></tr><tr><td>26</td><td>己未壬申戊子庚申</td><td>금(金)</td><td>토(土)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>27</td><td>甲午丁卯癸丑丙辰</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>28</td><td>己未己巳甲寅丙寅</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>29</td><td>戊戌壬戌丙子戊戌</td><td>토(土)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>30</td><td>癸酉辛酉己卯乙亥</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>31</td><td>乙亥乙酉乙卯丁丑</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>32</td><td>丙寅戊戌壬戌辛丑</td><td>토(土)</td><td>금(金)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>33</td><td>戊戌甲子丁未庚戌</td><td>수(水)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>34</td><td>癸卯丁巳庚寅庚辰</td><td>화(火)</td><td>토(土)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>35</td><td>丙子甲午辛亥辛卯</td><td>화(火)</td><td>금(金)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>36</td><td>戊辰甲寅戊寅戊午</td><td>토(土)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>37</td><td>甲子乙亥辛未戊子</td><td>목(木)</td><td>토(土)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>38</td><td>己卯丁丑丙寅庚寅</td><td>토(土)</td><td>금(金)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>39</td><td>壬戌己酉戊午丁巳</td><td>금(金)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>40</td><td>丙申己亥辛未己亥</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>41</td><td>甲子壬申己亥辛未</td><td>수(水)</td><td>토(土)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>42</td><td>己酉丙子壬寅丙午</td><td>토(土)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>43</td><td>辛丑甲午丙申壬辰</td><td>수(水)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>44</td><td>甲午癸酉庚寅戊寅</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>45</td><td>丁酉丙午丁巳壬寅</td><td>수(水)</td><td>화(火)</td><td>순세</td><td>신강</td><td>B</td></tr><tr><td>46</td><td>庚午戊子癸卯丁巳</td><td>토(土)</td><td>화(火)</td><td>억부</td><td>중화</td><td>B</td></tr><tr><td>47</td><td>甲子丙子癸丑丙辰</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>48</td><td>己未己巳丁未辛丑</td><td>금(金)</td><td>토(土)</td><td>순세</td><td>신약</td><td>B</td></tr><tr><td>49</td><td>庚子甲申庚子甲申</td><td>목(木)</td><td>수(水)</td><td>순세</td><td>중화</td><td>B</td></tr><tr><td>50</td><td>戊辰癸亥壬午丙午</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>51</td><td>甲子丙寅甲子丙寅</td><td>화(火)</td><td>목(木)</td><td>순세</td><td>신강</td><td>B</td></tr><tr><td>52</td><td>癸卯庚申庚子庚辰</td><td>수(水)</td><td>금(金)</td><td>순세</td><td>신강</td><td>B</td></tr><tr><td>53</td><td>癸丑己未戊辰庚申</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>54</td><td>丁丑壬寅庚子乙酉</td><td>화(火)</td><td>토(土)</td><td>억부</td><td>신약</td><td>A</td></tr><tr><td>55</td><td>乙酉辛巳己酉乙亥</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신약</td><td>A</td></tr><tr><td>56</td><td>辛丑辛丑乙亥丙戌</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>57</td><td>甲戌辛未乙丑乙酉</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>58</td><td>辛亥庚子戊戌己未</td><td>목(木)</td><td>토(土)</td><td>억부</td><td>중화</td><td>A</td></tr><tr><td>59</td><td>甲辰丙子己未戊辰</td><td>수(水)</td><td>목(木)</td><td>억부</td><td>신강</td><td>A</td></tr><tr><td>60</td><td>己酉丙寅甲子乙丑</td><td>목(木)</td><td>토(土)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>61</td><td>乙卯己丑丁亥壬寅</td><td>토(土)</td><td>목(木)</td><td>순세</td><td>신강</td><td>A</td></tr><tr><td>62</td><td>甲戌辛未己酉己巳</td><td>금(金)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>63</td><td>戊申己未戊午辛酉</td><td>수(水)</td><td>금(金)</td><td>억부</td><td>신강</td><td>C</td></tr><tr><td>64</td><td>癸卯甲寅丙午戊戌</td><td>수(水)</td><td>화(火)</td><td>순세</td><td>극신강</td><td>A</td></tr><tr><td>65</td><td>辛丑丙申己丑庚午</td><td>화(火)</td><td>금(金)</td><td>순세</td><td>신강</td><td>A</td></tr><tr><td>66</td><td>壬戌壬寅丁卯戊申</td><td>목(木)</td><td>수(水)</td><td>억부</td><td>신강</td><td>A</td></tr><tr><td>67</td><td>丁亥癸丑己未癸酉</td><td>금(金)</td><td>수(水)</td><td>억부</td><td>신강</td><td>C</td></tr><tr><td>68</td><td>乙巳乙酉庚午丁亥</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신강</td><td>C</td></tr><tr><td>69</td><td>甲午乙亥癸巳丁巳</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>70</td><td>丙子甲午壬辰甲辰</td><td>화(火)</td><td>수(水)</td><td>억부</td><td>신약</td><td>A</td></tr><tr><td>71</td><td>戊寅乙卯甲戌甲子</td><td>토(土)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>72</td><td>甲辰壬申丙子己丑</td><td>금(金)</td><td>목(木)</td><td>억부</td><td>신약</td><td>B</td></tr><tr><td>73</td><td>癸未己未丙戌己丑</td><td>토(土)</td><td>목(木)</td><td>억부</td><td>신약</td><td>C</td></tr><tr><td>74</td><td>甲戌丁卯壬寅甲辰</td><td>화(火)</td><td>목(木)</td><td>순세</td><td>극신약</td><td>A</td></tr><tr><td>75</td><td>甲寅癸酉乙酉乙酉</td><td>금(金)</td><td>수(水)</td><td>병약</td><td>신강</td><td>B</td></tr><tr><td>76</td><td>丁巳戊申壬子戊申</td><td>화(火)</td><td>토(土)</td><td>억부</td><td>신강</td><td>C</td></tr><tr><td>77</td><td>丁未丁未己亥丁卯</td><td>화(火)</td><td>목(木)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>78</td><td>庚子戊寅戊子丁巳</td><td>화(火)</td><td>토(土)</td><td>병약</td><td>신강</td><td>B</td></tr><tr><td>79</td><td>癸未乙卯丙午辛卯</td><td>목(木)</td><td>금(金)</td><td>억부</td><td>극신강</td><td>B</td></tr><tr><td>80</td><td>丙辰辛卯庚申丁丑</td><td>목(木)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>81</td><td>丙辰丁酉庚午戊寅</td><td>금(金)</td><td>화(火)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>82</td><td>壬子丙午壬子丙午</td><td>토(土)</td><td>수(水)</td><td>억부</td><td>신강</td><td>B</td></tr><tr><td>83</td><td>乙亥辛巳甲子庚午</td><td>수(水)</td><td>금(金)</td><td>억부</td><td>신강</td><td>B</td></tr></table>
+
+<h2>10. 한계 — 그대로 적습니다</h2>
+<ul>
+<li><b>Top-1 25.9%는 목표 35%에 미달</b>했습니다. 같은 표본에서 v62(29.5%)보다 낮았지만 McNemar 검정 p=0.5572로 <b>통계적으로 유의한 차이는 아닙니다</b>(차이 3.6%p, 구간이 크게 겹침).</li>
+<li><b>구조를 바꿨다고 성적이 오르지는 않았습니다.</b> 개발 표본에서는 v63 38.3%(v62 가중 36.2%)로 소폭 높았지만, 새 봉인 표본에서는 v62보다 3.6%p 낮았습니다. 개발 표본 개선이 일반화되지 않았다는 뜻입니다.</li>
+<li><b>표본 200기 목표 미달(112기).</b> 기존 507기와 중복되지 않으면서 원문이 用神을 밝힌 명조가 세 원전에 112기뿐이었습니다. 표본을 늘리려 라벨을 임의로 만들지 않았습니다.</li>
+<li><b>표본의 66%가 《자평진전》 格 표제에서 유도한 B등급</b>입니다. 엔진도 격국을 계산하므로 이 부분은 엔진에 다소 유리하게 작용할 수 있습니다. 실제로 자평진전 74기에서는 v63 22기 · v62 21기로 거의 같았습니다.</li>
+<li><b>라벨은 AI 판독</b>이며 명리 전문가 2인의 독립 검수가 아닙니다. 등급(A/A'/B/C)으로 근거 강도를 나눠 적었고, 판단이 갈리는 명조는 표본에서 뺐습니다.</li>
+<li><b>일진 개별 가중치 독립 ±10%는 7.6%</b>로 목표(5%)를 넘습니다. 동시 배율은 0%로 원인을 제거했지만, 개별 섭동에 대한 민감도는 남았습니다.</li>
+<li>표본을 만들면서 원문을 읽었으므로 완전 블라인드는 아닙니다. SHA-256은 '파일이 바뀌지 않았음'만 증명합니다.</li>
+<li>사주명리학의 예측 능력은 과학적으로 확립되어 있지 않습니다. 여기 수치는 <b>원전 용신 라벨 재현율</b>이며 인생의 정확도가 아닙니다.</li>
+</ul>
+
+<h2>11. 재현 절차</h2>
+<div class="card sub">
+1) 봉인 표본 <code>blind-v63.json</code> (SHA-256 <code>d6d1cc5b3f504924a9137d6271496373b6f93bec64baa23c523d593cbcf6e39b</code>)<br>
+2) 엔진 <code>unse/v63/index.html</code> (SHA-256 <code>7d4c686bd1b2e8825cd23d0b214cdb4f739796abe86700621823d262d27674b9</code>) — 채점 전후 동일<br>
+3) 채점: <code>python3 work-v63/eval_sealed_v63.py</code> (1회, 결과 파일 있으면 중단)<br>
+4) 개발 표본·신강약 비교: <code>python3 work-v63/eval_dev_v63.py</code><br>
+5) 일진: <code>python3 work-v63/day_v63.py</code> · 원인 재현 <code>day_rootcause.py</code><br>
+6) 회귀: <code>regress_v63.py</code> · <code>regress_ui_v63.py</code>
+</div>
+<div class="note">자료 파일: <code>verify/seal-manifest.json</code> · <code>verify/blind-v63.json</code> · <code>verify/results/*.json</code> · <code>verify/audit-v62-106.json</code>. 개인정보 0건.</div>
+
+<h2>12. 다음 판(v64)에 남긴 것</h2>
+<ul>
+<li>신약 분기(억부·신약 6/31)가 약합니다. 인성·비겁 판단을 격국·조후와 더 정교하게 겨루게 해야 합니다.</li>
+<li>《신봉통고》 표본(29기)에서 v63이 v62보다 낮았습니다(6 vs 9). 시(詩) 형식 라벨의 난이도가 다른지 따로 볼 필요가 있습니다.</li>
+<li>일진 개별 가중치 민감도 7.6% → 5% 이하. 신호 수를 줄이거나 문턱을 재설계해야 합니다.</li>
+<li>표본을 200기 이상으로: 《삼명통회》 정격·《자평진전》 잔여분을 사람이 직접 판독해야 합니다.</li>
+</ul>
+<div class="note" style="margin:20px 0 40px">이 성적서는 원전 라벨 재현율을 잰 것이며 실제 운세 적중률이 아닙니다. 헤아림 유료 결과는 결제·열람하지 않았습니다.</div>
+</div></body></html>

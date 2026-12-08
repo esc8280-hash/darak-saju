@@ -1,0 +1,24 @@
+{
+ "at": "2026-12-08",
+ "engine": "unse/v63/index.html",
+ "regression_70000": {
+  "tried": 70000,
+  "ok": 70000,
+  "skipped": 0,
+  "errors": 0,
+  "ms": 4232
+ },
+ "ui_200": {
+  "tried": 119,
+  "ok": 119,
+  "errors": 0,
+  "noResult": 169
+ },
+ "determinism": {
+  "tested": 60,
+  "same": 60,
+  "diff": []
+ },
+ "page_errors": [],
+ "note": "무작위 8글자 명조(성별 임의)로 만세력·엔진 경로를 70,000회 돌려 예외·형식 오류를 셌다. 화면 경로는 200명분 입력으로 확인했다."
+}

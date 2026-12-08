@@ -1,0 +1,3423 @@
+{
+ "evaluated_at": "2026-12-08T10:19:27+09:00",
+ "engine_sha256_before": "7d4c686bd1b2e8825cd23d0b214cdb4f739796abe86700621823d262d27674b9",
+ "engine_sha256_after": "7d4c686bd1b2e8825cd23d0b214cdb4f739796abe86700621823d262d27674b9",
+ "v62_sha256": "ffcf0a4536f03344a54f211301df906b286412238f8ae3e10eae698f002f183f",
+ "blind_sha256": "d6d1cc5b3f504924a9137d6271496373b6f93bec64baa23c523d593cbcf6e39b",
+ "n": 112,
+ "top1_63": 29,
+ "top1_63_pct": 25.9,
+ "top1_63_ci95": [
+  18.7,
+  34.7
+ ],
+ "top2_63": 43,
+ "top2_63_pct": 38.4,
+ "top2_63_ci95": [
+  29.9,
+  47.6
+ ],
+ "top1_62_same_sample": 33,
+ "top1_62_pct": 29.5,
+ "top1_62_ci95": [
+  21.8,
+  38.5
+ ],
+ "top2_62_same_sample": 48,
+ "top2_62_pct": 42.9,
+ "mcnemar": {
+  "only63": 11,
+  "only62": 15,
+  "discordant": 26,
+  "p_exact_two_sided": 0.5572
+ },
+ "r4_strength_strong": {
+  "n": 67,
+  "ok63": 18,
+  "ok62": 19,
+  "pct63": 26.9
+ },
+ "by_element": {
+  "wood": {
+   "n": 26,
+   "ok63": 9,
+   "ok62": 6,
+   "top2_63": 11
+  },
+  "fire": {
+   "n": 25,
+   "ok63": 4,
+   "ok62": 6,
+   "top2_63": 8
+  },
+  "earth": {
+   "n": 19,
+   "ok63": 5,
+   "ok62": 4,
+   "top2_63": 7
+  },
+  "metal": {
+   "n": 26,
+   "ok63": 8,
+   "ok62": 10,
+   "top2_63": 11
+  },
+  "water": {
+   "n": 16,
+   "ok63": 3,
+   "ok62": 7,
+   "top2_63": 6
+  }
+ },
+ "by_tier": {
+  "A": {
+   "n": 14,
+   "ok63": 4
+  },
+  "B": {
+   "n": 91,
+   "ok63": 23
+  },
+  "C": {
+   "n": 7,
+   "ok63": 2
+  }
+ },
+ "by_source": {
+  "《子平眞詮》(清 沈孝瞻)": {
+   "n": 74,
+   "ok63": 22,
+   "ok62": 21
+  },
+  "《神峰通考》(明 張楠)": {
+   "n": 29,
+   "ok63": 6,
+   "ok62": 9
+  },
+  "《淵海子平》(明 楊淙)": {
+   "n": 4,
+   "ok63": 1,
+   "ok62": 1
+  },
+  "《滴天髓闡微》(任鐵樵 疏)": {
+   "n": 5,
+   "ok63": 0,
+   "ok62": 2
+  }
+ },
+ "by_method": {
+  "억부/신강": {
+   "n": 52,
+   "ok": 13
+  },
+  "억부/신약": {
+   "n": 31,
+   "ok": 6
+  },
+  "순세/신약": {
+   "n": 7,
+   "ok": 5
+  },
+  "억부/중화": {
+   "n": 5,
+   "ok": 0
+  },
+  "순세/신강": {
+   "n": 7,
+   "ok": 2
+  },
+  "순세/극신강": {
+   "n": 2,
+   "ok": 0
+  },
+  "억부/극신강": {
+   "n": 4,
+   "ok": 3
+  },
+  "순세/중화": {
+   "n": 1,
+   "ok": 0
+  },
+  "순세/극신약": {
+   "n": 1,
+   "ok": 0
+  },
+  "병약/신강": {
+   "n": 2,
+   "ok": 0
+  }
+ },
+ "confusion": {
+  "wood": {
+   "wood": 9,
+   "fire": 2,
+   "earth": 4,
+   "metal": 6,
+   "water": 5,
+   "?": 0
+  },
+  "fire": {
+   "wood": 9,
+   "fire": 4,
+   "earth": 4,
+   "metal": 2,
+   "water": 6,
+   "?": 0
+  },
+  "earth": {
+   "wood": 6,
+   "fire": 3,
+   "earth": 5,
+   "metal": 3,
+   "water": 2,
+   "?": 0
+  },
+  "metal": {
+   "wood": 1,
+   "fire": 7,
+   "earth": 6,
+   "metal": 8,
+   "water": 4,
+   "?": 0
+  },
+  "water": {
+   "wood": 4,
+   "fire": 2,
+   "earth": 3,
+   "metal": 4,
+   "water": 3,
+   "?": 0
+  }
+ },
+ "misses": [
+  {
+   "key": "甲申壬申乙巳戊寅",
+   "want": "metal",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 44,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "乙卯丁亥丁未庚戌",
+   "want": "wood",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 56,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 격국(格局)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "丁丑壬寅己巳丙寅",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 57,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬寅壬寅庚辰辛巳",
+   "want": "wood",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 36,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|격국(格局)"
+   ]
+  },
+  {
+   "key": "乙未甲申丙申庚寅",
+   "want": "metal",
+   "got": "fire",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "중화",
+   "score": 42,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 병약(病藥)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "water|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "乙未己卯庚寅辛巳",
+   "want": "wood",
+   "got": "metal",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "중화",
+   "score": 42,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "庚戌戊子戊子丙辰",
+   "want": "water",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬辰乙巳癸巳辛酉",
+   "want": "earth",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 47,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|조후(調候)"
+   ]
+  },
+  {
+   "key": "甲子辛未辛酉壬辰",
+   "want": "wood",
+   "got": "water",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 63,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "乙酉庚辰甲午戊辰",
+   "want": "earth",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신약",
+   "score": 25,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶)",
+    "fire|격국(格局)"
+   ]
+  },
+  {
+   "key": "乙丑丁亥己亥乙亥",
+   "want": "water",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 37,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|격국(格局)"
+   ]
+  },
+  {
+   "key": "丙寅癸巳癸未壬戌",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 35,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ]
+  },
+  {
+   "key": "丙辰癸巳壬戌壬寅",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 39,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ]
+  },
+  {
+   "key": "丙辰丙申丙午壬辰",
+   "want": "wood",
+   "got": "earth",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丙寅戊戌辛酉戊子",
+   "want": "earth",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 65,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)"
+   ]
+  },
+  {
+   "key": "戊戌乙卯丙午乙亥",
+   "want": "wood",
+   "got": "fire",
+   "second": "earth",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "극신강",
+   "score": 75,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ]
+  },
+  {
+   "key": "己巳癸酉癸未庚申",
+   "want": "metal",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 65,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶) + 억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬寅戊申壬辰壬寅",
+   "want": "metal",
+   "got": "earth",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 46,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "wood|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|병약(病藥)"
+   ]
+  },
+  {
+   "key": "乙丑辛巳己巳庚午",
+   "want": "wood",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 60,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·억부(抑扶)·조후(調候)",
+    "earth|억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "wood|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ]
+  },
+  {
+   "key": "庚寅乙酉癸亥丙辰",
+   "want": "metal",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 53,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "己未甲戌辛未癸巳",
+   "want": "earth",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 56,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "辛亥庚子甲辰乙亥",
+   "want": "water",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 67,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)"
+   ]
+  },
+  {
+   "key": "庚戌戊子甲戌乙亥",
+   "want": "water",
+   "got": "wood",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 50,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 조후(調候)"
+   ]
+  },
+  {
+   "key": "丙午庚寅丙午癸巳",
+   "want": "metal",
+   "got": "earth",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 66,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丁未癸卯癸亥癸丑",
+   "want": "wood",
+   "got": "water",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "중화",
+   "score": 43,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)",
+    "earth|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "己未壬申戊子庚申",
+   "want": "metal",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 30,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|격국(格局)"
+   ]
+  },
+  {
+   "key": "甲午丁卯癸丑丙辰",
+   "want": "wood",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 19,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "fire|격국(格局)"
+   ]
+  },
+  {
+   "key": "己未己巳甲寅丙寅",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 30,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "earth|격국(格局)"
+   ]
+  },
+  {
+   "key": "戊戌壬戌丙子戊戌",
+   "want": "earth",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 21,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|격국(格局)"
+   ]
+  },
+  {
+   "key": "癸酉辛酉己卯乙亥",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 11,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "water|격국(格局)"
+   ]
+  },
+  {
+   "key": "乙亥乙酉乙卯丁丑",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 58,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丙寅戊戌壬戌辛丑",
+   "want": "earth",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 26,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "earth|격국(格局)"
+   ]
+  },
+  {
+   "key": "戊戌甲子丁未庚戌",
+   "want": "water",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 35,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|격국(格局)"
+   ]
+  },
+  {
+   "key": "癸卯丁巳庚寅庚辰",
+   "want": "fire",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 35,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|조후(調候)",
+    "wood|격국(格局)"
+   ]
+  },
+  {
+   "key": "丙子甲午辛亥辛卯",
+   "want": "fire",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 24,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "wood|격국(格局)",
+    "water|조후(調候)"
+   ]
+  },
+  {
+   "key": "戊辰甲寅戊寅戊午",
+   "want": "earth",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 58,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶) + 병약(病藥)"
+   ]
+  },
+  {
+   "key": "甲子乙亥辛未戊子",
+   "want": "wood",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 30,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "己卯丁丑丙寅庚寅",
+   "want": "earth",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 59,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|조후(調候)",
+    "water|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬戌己酉戊午丁巳",
+   "want": "metal",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 65,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丙申己亥辛未己亥",
+   "want": "fire",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 52,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶) + 병약(病藥)·조후(調候)",
+    "water|억부(抑扶) + 억부(抑扶)"
+   ]
+  },
+  {
+   "key": "甲子壬申己亥辛未",
+   "want": "water",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 25,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|격국(格局)"
+   ]
+  },
+  {
+   "key": "己酉丙子壬寅丙午",
+   "want": "earth",
+   "got": "water",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "辛丑甲午丙申壬辰",
+   "want": "water",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 41,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "water|조후(調候) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "甲午癸酉庚寅戊寅",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 47,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "丁酉丙午丁巳壬寅",
+   "want": "water",
+   "got": "fire",
+   "second": "water",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신강",
+   "score": 67,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|순세(順勢)",
+    "water|억부(抑扶) + 병약(病藥)·조후(調候)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "庚午戊子癸卯丁巳",
+   "want": "earth",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "중화",
+   "score": 42,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "water|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "甲子丙子癸丑丙辰",
+   "want": "fire",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 56,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "earth|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "己未己巳丁未辛丑",
+   "want": "metal",
+   "got": "earth",
+   "second": "wood",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신약",
+   "score": 36,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "earth|순세(順勢) + 순세(順勢)",
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|격국(格局)",
+    "water|조후(調候)"
+   ]
+  },
+  {
+   "key": "庚子甲申庚子甲申",
+   "want": "wood",
+   "got": "water",
+   "second": "metal",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "중화",
+   "score": 42,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|순세(順勢) + 순세(順勢)·억부(抑扶)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "戊辰癸亥壬午丙午",
+   "want": "fire",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 39,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "water|억부(抑扶)",
+    "earth|병약(病藥) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "甲子丙寅甲子丙寅",
+   "want": "fire",
+   "got": "wood",
+   "second": "earth",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신강",
+   "score": 67,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "wood|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ]
+  },
+  {
+   "key": "癸卯庚申庚子庚辰",
+   "want": "water",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신강",
+   "score": 49,
+   "tier": "B",
+   "source": "《子平眞詮》(清 沈孝瞻)",
+   "cands": [
+    "metal|순세(順勢) + 억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "癸丑己未戊辰庚申",
+   "want": "wood",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 59,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "earth|순세(順勢)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丁丑壬寅庚子乙酉",
+   "want": "fire",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 35,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|격국(格局)"
+   ]
+  },
+  {
+   "key": "乙酉辛巳己酉乙亥",
+   "want": "metal",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 29,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "wood|격국(格局)",
+    "water|조후(調候)"
+   ]
+  },
+  {
+   "key": "辛丑辛丑乙亥丙戌",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 30,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|조후(調候)",
+    "earth|격국(格局)"
+   ]
+  },
+  {
+   "key": "甲戌辛未乙丑乙酉",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 30,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|격국(格局)"
+   ]
+  },
+  {
+   "key": "辛亥庚子戊戌己未",
+   "want": "wood",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "중화",
+   "score": 42,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "earth|억부(抑扶) + 병약(病藥)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "water|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "甲辰丙子己未戊辰",
+   "want": "water",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 55,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "己酉丙寅甲子乙丑",
+   "want": "wood",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 50,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "乙卯己丑丁亥壬寅",
+   "want": "earth",
+   "got": "wood",
+   "second": "water",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신강",
+   "score": 49,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "甲戌辛未己酉己巳",
+   "want": "metal",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 53,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "戊申己未戊午辛酉",
+   "want": "water",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 68,
+   "tier": "C",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)·격국(格局)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "癸卯甲寅丙午戊戌",
+   "want": "water",
+   "got": "fire",
+   "second": "earth",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "극신강",
+   "score": 71,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "fire|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ]
+  },
+  {
+   "key": "辛丑丙申己丑庚午",
+   "want": "fire",
+   "got": "metal",
+   "second": "fire",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "신강",
+   "score": 55,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "metal|순세(順勢) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "earth|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬戌壬寅丁卯戊申",
+   "want": "wood",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 51,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丁亥癸丑己未癸酉",
+   "want": "metal",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "C",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|억부(抑扶)",
+    "earth|병약(病藥)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "fire|조후(調候)"
+   ]
+  },
+  {
+   "key": "乙巳乙酉庚午丁亥",
+   "want": "metal",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "C",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "甲午乙亥癸巳丁巳",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 31,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "fire|조후(調候) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "丙子甲午壬辰甲辰",
+   "want": "fire",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 29,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ]
+  },
+  {
+   "key": "戊寅乙卯甲戌甲子",
+   "want": "earth",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 60,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)"
+   ]
+  },
+  {
+   "key": "甲辰壬申丙子己丑",
+   "want": "metal",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 17,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "earth|격국(格局)"
+   ]
+  },
+  {
+   "key": "癸未己未丙戌己丑",
+   "want": "earth",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신약",
+   "score": 28,
+   "tier": "C",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|조후(調候)",
+    "metal|격국(格局)"
+   ]
+  },
+  {
+   "key": "甲戌丁卯壬寅甲辰",
+   "want": "fire",
+   "got": "wood",
+   "second": "metal",
+   "method": "순세",
+   "rule": "순세(順勢) 후보 최우선",
+   "strength": "극신약",
+   "score": 13,
+   "tier": "A",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|격국(格局)"
+   ]
+  },
+  {
+   "key": "甲寅癸酉乙酉乙酉",
+   "want": "metal",
+   "got": "water",
+   "second": "earth",
+   "method": "병약",
+   "rule": "병약(病藥) 후보 최우선",
+   "strength": "신강",
+   "score": 41,
+   "tier": "B",
+   "source": "《神峰通考》(明 張楠)",
+   "cands": [
+    "water|병약(病藥)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丁巳戊申壬子戊申",
+   "want": "fire",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 61,
+   "tier": "C",
+   "source": "《淵海子平》(明 楊淙)",
+   "cands": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丁未丁未己亥丁卯",
+   "want": "fire",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 63,
+   "tier": "B",
+   "source": "《淵海子平》(明 楊淙)",
+   "cands": [
+    "wood|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "庚子戊寅戊子丁巳",
+   "want": "fire",
+   "got": "earth",
+   "second": "metal",
+   "method": "병약",
+   "rule": "병약(病藥) 후보 최우선",
+   "strength": "신강",
+   "score": 46,
+   "tier": "B",
+   "source": "《淵海子平》(明 楊淙)",
+   "cands": [
+    "earth|병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "癸未乙卯丙午辛卯",
+   "want": "wood",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "극신강",
+   "score": 76,
+   "tier": "B",
+   "source": "《滴天髓闡微》(任鐵樵 疏)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丙辰辛卯庚申丁丑",
+   "want": "wood",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 52,
+   "tier": "B",
+   "source": "《滴天髓闡微》(任鐵樵 疏)",
+   "cands": [
+    "fire|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "丙辰丁酉庚午戊寅",
+   "want": "metal",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 53,
+   "tier": "B",
+   "source": "《滴天髓闡微》(任鐵樵 疏)",
+   "cands": [
+    "fire|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "壬子丙午壬子丙午",
+   "want": "earth",
+   "got": "water",
+   "second": "wood",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 45,
+   "tier": "B",
+   "source": "《滴天髓闡微》(任鐵樵 疏)",
+   "cands": [
+    "water|억부(抑扶) + 병약(病藥)·조후(調候)",
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "earth|억부(抑扶)"
+   ]
+  },
+  {
+   "key": "乙亥辛巳甲子庚午",
+   "want": "water",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "rule": "억부(抑扶) 후보 최우선",
+   "strength": "신강",
+   "score": 44,
+   "tier": "B",
+   "source": "《滴天髓闡微》(任鐵樵 疏)",
+   "cands": [
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "water|조후(調候)"
+   ]
+  }
+ ],
+ "page_errors_63": [],
+ "page_errors_62": [],
+ "rows": [
+  {
+   "key": "甲申壬申乙巳戊寅",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 44
+  },
+  {
+   "key": "壬戌丁未戊申乙卯",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 1.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 52
+  },
+  {
+   "key": "乙卯丁亥丁未庚戌",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 격국(格局)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 56
+  },
+  {
+   "key": "己卯辛未壬寅辛亥",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "gap": 1.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 35
+  },
+  {
+   "key": "庚寅乙酉甲子戊辰",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶) + 병약(病藥)"
+   ],
+   "strength": "신강",
+   "score": 52
+  },
+  {
+   "key": "丁丑壬寅己巳丙寅",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 2.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 57
+  },
+  {
+   "key": "壬申壬子戊午乙卯",
+   "got": "water",
+   "second": "earth",
+   "method": "순세",
+   "gap": 0.8,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "water|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 29
+  },
+  {
+   "key": "壬寅壬寅庚辰辛巳",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 36
+  },
+  {
+   "key": "乙未甲申丙申庚寅",
+   "got": "fire",
+   "second": "metal",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 병약(病藥)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "water|억부(抑扶)"
+   ],
+   "strength": "중화",
+   "score": 42
+  },
+  {
+   "key": "乙未己卯庚寅辛巳",
+   "got": "metal",
+   "second": "wood",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)"
+   ],
+   "strength": "중화",
+   "score": 42
+  },
+  {
+   "key": "庚戌戊子戊子丙辰",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "壬辰乙巳癸巳辛酉",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 47
+  },
+  {
+   "key": "甲子辛未辛酉壬辰",
+   "got": "water",
+   "second": "wood",
+   "method": "억부",
+   "gap": 0.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 63
+  },
+  {
+   "key": "乙酉庚辰甲午戊辰",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "gap": 1.4,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 25
+  },
+  {
+   "key": "乙丑丁亥己亥乙亥",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 37
+  },
+  {
+   "key": "丙寅癸巳癸未壬戌",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 35
+  },
+  {
+   "key": "丙辰癸巳壬戌壬寅",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 39
+  },
+  {
+   "key": "丙辰丙申丙午壬辰",
+   "got": "earth",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "丙寅戊戌辛酉戊子",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "gap": 1.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 65
+  },
+  {
+   "key": "乙亥己卯丁酉壬寅",
+   "got": "wood",
+   "second": "earth",
+   "method": "순세",
+   "gap": 2.7,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "metal|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 53
+  },
+  {
+   "key": "戊戌乙卯丙午乙亥",
+   "got": "fire",
+   "second": "earth",
+   "method": "순세",
+   "gap": 2.3,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "fire|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ],
+   "strength": "극신강",
+   "score": 75
+  },
+  {
+   "key": "己巳癸酉癸未庚申",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 65
+  },
+  {
+   "key": "壬寅戊申壬辰壬寅",
+   "got": "earth",
+   "second": "wood",
+   "method": "억부",
+   "gap": 2.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "wood|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|병약(病藥)"
+   ],
+   "strength": "신강",
+   "score": 46
+  },
+  {
+   "key": "乙丑辛巳己巳庚午",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·억부(抑扶)·조후(調候)",
+    "earth|억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "wood|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 60
+  },
+  {
+   "key": "辛酉丙申壬申辛亥",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "gap": 2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "극신강",
+   "score": 77
+  },
+  {
+   "key": "庚寅乙酉癸亥丙辰",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "gap": 2.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 53
+  },
+  {
+   "key": "己未甲戌辛未癸巳",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 1.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 56
+  },
+  {
+   "key": "辛亥庚子甲辰乙亥",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 67
+  },
+  {
+   "key": "庚戌戊子甲戌乙亥",
+   "got": "wood",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 50
+  },
+  {
+   "key": "壬子癸卯丙子己亥",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 36
+  },
+  {
+   "key": "丙午庚寅丙午癸巳",
+   "got": "earth",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 66
+  },
+  {
+   "key": "丁未癸卯癸亥癸丑",
+   "got": "water",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)",
+    "earth|억부(抑扶)"
+   ],
+   "strength": "중화",
+   "score": 43
+  },
+  {
+   "key": "己未壬申戊子庚申",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 30
+  },
+  {
+   "key": "丁亥癸卯癸卯甲寅",
+   "got": "wood",
+   "second": "metal",
+   "method": "순세",
+   "gap": 1.6,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 28
+  },
+  {
+   "key": "甲午丁卯癸丑丙辰",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 19
+  },
+  {
+   "key": "己未己巳甲寅丙寅",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "earth|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 30
+  },
+  {
+   "key": "戊戌壬戌丙子戊戌",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 21
+  },
+  {
+   "key": "丙午癸巳甲子丙寅",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 조후(調候)",
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "wood|억부(抑扶)",
+    "fire|억부(抑扶) + 병약(病藥)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 47
+  },
+  {
+   "key": "癸酉辛酉己卯乙亥",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 11
+  },
+  {
+   "key": "乙亥乙酉乙卯丁丑",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "gap": 2.9,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 58
+  },
+  {
+   "key": "壬辰甲辰丙戌戊戌",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 34
+  },
+  {
+   "key": "丙寅戊戌壬戌辛丑",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "gap": 2.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "earth|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 26
+  },
+  {
+   "key": "戊戌甲子丁未庚戌",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 35
+  },
+  {
+   "key": "甲申乙亥丙戌庚寅",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 48
+  },
+  {
+   "key": "癸卯丁巳庚寅庚辰",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|조후(調候)",
+    "wood|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 35
+  },
+  {
+   "key": "丙子甲午辛亥辛卯",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "wood|격국(格局)",
+    "water|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 24
+  },
+  {
+   "key": "戊辰甲寅戊寅戊午",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶) + 병약(病藥)"
+   ],
+   "strength": "신강",
+   "score": 58
+  },
+  {
+   "key": "壬午己酉戊午庚申",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "gap": 0.4,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢) + 억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 53
+  },
+  {
+   "key": "甲子乙亥辛未戊子",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 2.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 30
+  },
+  {
+   "key": "己卯丁丑丙寅庚寅",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 2.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|조후(調候)",
+    "water|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 59
+  },
+  {
+   "key": "壬申丙午甲午壬申",
+   "got": "water",
+   "second": "wood",
+   "method": "억부",
+   "gap": 2.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·조후(調候)",
+    "wood|억부(抑扶)",
+    "earth|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 27
+  },
+  {
+   "key": "丁酉己酉戊子壬子",
+   "got": "metal",
+   "second": "fire",
+   "method": "순세",
+   "gap": 0.1,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢)",
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 27
+  },
+  {
+   "key": "壬戌己酉戊午丁巳",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 65
+  },
+  {
+   "key": "己未丙子庚子丙子",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 2.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "fire|조후(調候)",
+    "wood|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 22
+  },
+  {
+   "key": "丙申己亥辛未己亥",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶) + 병약(病藥)·조후(調候)",
+    "water|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 52
+  },
+  {
+   "key": "甲子壬申己亥辛未",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.9,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 25
+  },
+  {
+   "key": "己酉丙子壬寅丙午",
+   "got": "water",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.9,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "辛丑甲午丙申壬辰",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "water|조후(調候) + 격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 41
+  },
+  {
+   "key": "甲午癸酉庚寅戊寅",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 47
+  },
+  {
+   "key": "甲寅庚午戊申甲寅",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 46
+  },
+  {
+   "key": "丙戌丁酉庚申壬午",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 59
+  },
+  {
+   "key": "庚戌戊子癸酉癸亥",
+   "got": "earth",
+   "second": "wood",
+   "method": "억부",
+   "gap": 1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 조후(調候)"
+   ],
+   "strength": "극신강",
+   "score": 73
+  },
+  {
+   "key": "丁酉丙午丁巳壬寅",
+   "got": "fire",
+   "second": "water",
+   "method": "순세",
+   "gap": 1.2,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "fire|순세(順勢)",
+    "water|억부(抑扶) + 병약(病藥)·조후(調候)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 67
+  },
+  {
+   "key": "庚午戊子癸卯丁巳",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "water|억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "중화",
+   "score": 42
+  },
+  {
+   "key": "甲子丙子癸丑丙辰",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶) + 조후(調候)",
+    "earth|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 56
+  },
+  {
+   "key": "己未己巳丁未辛丑",
+   "got": "earth",
+   "second": "wood",
+   "method": "순세",
+   "gap": 1.5,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "earth|순세(順勢) + 순세(順勢)",
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|격국(格局)",
+    "water|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 36
+  },
+  {
+   "key": "庚子甲申庚子甲申",
+   "got": "water",
+   "second": "metal",
+   "method": "순세",
+   "gap": 2.1,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "water|순세(順勢) + 순세(順勢)·억부(抑扶)",
+    "metal|억부(抑扶)",
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "중화",
+   "score": 42
+  },
+  {
+   "key": "丁巳壬子癸卯己未",
+   "got": "earth",
+   "second": "wood",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶) + 조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 48
+  },
+  {
+   "key": "戊辰癸亥壬午丙午",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶)",
+    "earth|병약(病藥) + 격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 39
+  },
+  {
+   "key": "甲子丙寅甲子丙寅",
+   "got": "wood",
+   "second": "earth",
+   "method": "순세",
+   "gap": 2.3,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 67
+  },
+  {
+   "key": "癸卯庚申庚子庚辰",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "gap": 1,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢) + 억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 49
+  },
+  {
+   "key": "辛丑庚寅甲辰乙亥",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 2.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 49
+  },
+  {
+   "key": "辛亥庚寅甲申丙寅",
+   "got": "metal",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶)",
+    "earth|억부(抑扶)",
+    "water|병약(病藥)"
+   ],
+   "strength": "신강",
+   "score": 46
+  },
+  {
+   "key": "己酉乙亥壬戌庚子",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 57
+  },
+  {
+   "key": "丁酉壬寅辛巳丙申",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "earth|병약(病藥)"
+   ],
+   "strength": "신강",
+   "score": 41
+  },
+  {
+   "key": "癸丑己未戊辰庚申",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "earth|순세(順勢)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 59
+  },
+  {
+   "key": "丁丑壬寅庚子乙酉",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 35
+  },
+  {
+   "key": "乙酉辛巳己酉乙亥",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "wood|격국(格局)",
+    "water|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 29
+  },
+  {
+   "key": "辛丑辛丑乙亥丙戌",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|조후(調候)",
+    "earth|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 30
+  },
+  {
+   "key": "甲戌辛未乙丑乙酉",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 30
+  },
+  {
+   "key": "辛亥庚子戊戌己未",
+   "got": "earth",
+   "second": "metal",
+   "method": "억부",
+   "gap": 0.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 병약(病藥)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)·조후(調候)",
+    "water|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "중화",
+   "score": 42
+  },
+  {
+   "key": "甲辰丙子己未戊辰",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 2.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 55
+  },
+  {
+   "key": "己酉丙寅甲子乙丑",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 50
+  },
+  {
+   "key": "乙卯己丑丁亥壬寅",
+   "got": "wood",
+   "second": "water",
+   "method": "순세",
+   "gap": 2.2,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 49
+  },
+  {
+   "key": "甲戌辛未己酉己巳",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)·격국(格局)",
+    "earth|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 53
+  },
+  {
+   "key": "戊申己未戊午辛酉",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|순세(順勢)",
+    "water|억부(抑扶) + 억부(抑扶)·조후(調候)·격국(格局)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 68
+  },
+  {
+   "key": "癸卯甲寅丙午戊戌",
+   "got": "fire",
+   "second": "earth",
+   "method": "순세",
+   "gap": 2.1,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "fire|순세(順勢)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ],
+   "strength": "극신강",
+   "score": 71
+  },
+  {
+   "key": "戊寅己未丙戌乙未",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 병약(病藥)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "water|억부(抑扶) + 조후(調候)·격국(格局)",
+    "earth|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "辛丑丙申己丑庚午",
+   "got": "metal",
+   "second": "fire",
+   "method": "순세",
+   "gap": 1.6,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "earth|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 55
+  },
+  {
+   "key": "壬戌壬寅丁卯戊申",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 51
+  },
+  {
+   "key": "辛卯辛卯戊寅壬子",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|순세(順勢)",
+    "earth|억부(抑扶)",
+    "water|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 16
+  },
+  {
+   "key": "乙卯戊寅丙戌乙未",
+   "got": "wood",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.9,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶)",
+    "earth|억부(抑扶) + 억부(抑扶)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶) + 억부(抑扶)·억부(抑扶)",
+    "water|억부(抑扶) + 병약(病藥)·격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 63
+  },
+  {
+   "key": "丁亥癸丑己未癸酉",
+   "got": "water",
+   "second": "earth",
+   "method": "억부",
+   "gap": 0.2,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶)",
+    "earth|병약(病藥)",
+    "metal|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "乙巳乙酉庚午丁亥",
+   "got": "fire",
+   "second": "wood",
+   "method": "억부",
+   "gap": 1.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "wood|억부(抑扶)",
+    "water|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "甲子丁卯壬申乙巳",
+   "got": "wood",
+   "second": "metal",
+   "method": "순세",
+   "gap": 2.7,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢) + 순세(順勢)·순세(順勢)",
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 40
+  },
+  {
+   "key": "丁巳癸丑乙酉庚辰",
+   "got": "metal",
+   "second": "water",
+   "method": "순세",
+   "gap": 1.4,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "metal|순세(順勢) + 순세(順勢)·격국(格局)",
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "wood|억부(抑扶)",
+    "fire|조후(調候)"
+   ],
+   "strength": "신약",
+   "score": 28
+  },
+  {
+   "key": "甲午乙亥癸巳丁巳",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.8,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "metal|억부(抑扶)",
+    "fire|조후(調候) + 격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 31
+  },
+  {
+   "key": "丙子甲午壬辰甲辰",
+   "got": "water",
+   "second": "metal",
+   "method": "억부",
+   "gap": 1.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)",
+    "wood|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 29
+  },
+  {
+   "key": "戊寅乙卯甲戌甲子",
+   "got": "fire",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "earth|억부(抑扶)",
+    "metal|억부(抑扶) + 격국(格局)"
+   ],
+   "strength": "신강",
+   "score": 60
+  },
+  {
+   "key": "甲辰壬申丙子己丑",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "earth|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 17
+  },
+  {
+   "key": "癸未己未丙戌己丑",
+   "got": "wood",
+   "second": "fire",
+   "method": "억부",
+   "gap": 0.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "fire|억부(抑扶)",
+    "water|조후(調候)",
+    "metal|격국(格局)"
+   ],
+   "strength": "신약",
+   "score": 28
+  },
+  {
+   "key": "甲戌丁卯壬寅甲辰",
+   "got": "wood",
+   "second": "metal",
+   "method": "순세",
+   "gap": 2.6,
+   "rule": "순세(順勢) 후보 최우선",
+   "table": [
+    "wood|순세(順勢) + 순세(順勢)",
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 억부(抑扶)",
+    "fire|격국(格局)"
+   ],
+   "strength": "극신약",
+   "score": 13
+  },
+  {
+   "key": "甲寅癸酉乙酉乙酉",
+   "got": "water",
+   "second": "earth",
+   "method": "병약",
+   "gap": 2.1,
+   "rule": "병약(病藥) 후보 최우선",
+   "table": [
+    "water|병약(病藥)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 41
+  },
+  {
+   "key": "丁巳戊申壬子戊申",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "fire|억부(抑扶)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 61
+  },
+  {
+   "key": "丁未丁未己亥丁卯",
+   "got": "wood",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "wood|억부(抑扶) + 병약(病藥)·격국(格局)",
+    "water|억부(抑扶) + 조후(調候)",
+    "metal|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 63
+  },
+  {
+   "key": "庚子戊寅戊子丁巳",
+   "got": "earth",
+   "second": "metal",
+   "method": "병약",
+   "gap": 0.1,
+   "rule": "병약(病藥) 후보 최우선",
+   "table": [
+    "earth|병약(病藥)",
+    "metal|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 46
+  },
+  {
+   "key": "戊申辛酉壬戌癸亥",
+   "got": "earth",
+   "second": "fire",
+   "method": "억부",
+   "gap": 1.3,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "earth|억부(抑扶) + 억부(抑扶)·병약(病藥)·격국(格局)",
+    "fire|억부(抑扶) + 억부(抑扶)",
+    "wood|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "극신강",
+   "score": 72
+  },
+  {
+   "key": "癸未乙卯丙午辛卯",
+   "got": "metal",
+   "second": "water",
+   "method": "억부",
+   "gap": 1.6,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)·병약(病藥)",
+    "water|억부(抑扶) + 격국(格局)",
+    "earth|억부(抑扶) + 억부(抑扶)"
+   ],
+   "strength": "극신강",
+   "score": 76
+  },
+  {
+   "key": "丙辰辛卯庚申丁丑",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "gap": 0.5,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶)",
+    "water|억부(抑扶) + 격국(格局)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 52
+  },
+  {
+   "key": "丙辰丁酉庚午戊寅",
+   "got": "fire",
+   "second": "water",
+   "method": "억부",
+   "gap": 2.4,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "fire|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "water|억부(抑扶) + 병약(病藥)",
+    "wood|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 53
+  },
+  {
+   "key": "壬子丙午壬子丙午",
+   "got": "water",
+   "second": "wood",
+   "method": "억부",
+   "gap": 1,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "water|억부(抑扶) + 병약(病藥)·조후(調候)",
+    "wood|억부(抑扶) + 억부(抑扶)·격국(格局)",
+    "metal|억부(抑扶)",
+    "fire|억부(抑扶)",
+    "earth|억부(抑扶)"
+   ],
+   "strength": "신강",
+   "score": 45
+  },
+  {
+   "key": "乙亥辛巳甲子庚午",
+   "got": "metal",
+   "second": "earth",
+   "method": "억부",
+   "gap": 1.7,
+   "rule": "억부(抑扶) 후보 최우선",
+   "table": [
+    "metal|억부(抑扶) + 억부(抑扶)",
+    "earth|억부(抑扶) + 격국(格局)",
+    "fire|억부(抑扶)",
+    "water|조후(調候)"
+   ],
+   "strength": "신강",
+   "score": 44
+  }
+ ],
+ "note": "엔진 확정 뒤 1회만 채점했다. v62는 같은 표본에서 1회 비교용으로만 돌렸다(코드 무변경). 분모는 표본 전체이며 판정 유보(multi)도 포함한다."
+}

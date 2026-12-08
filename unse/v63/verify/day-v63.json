@@ -1,0 +1,46 @@
+{
+ "at": "2026-12-08",
+ "sample": "개발 명조 40기 × 20일 = 800일(2026년)",
+ "v62_vs_v63_identical": false,
+ "v62": {
+  "days": 800,
+  "good": 210,
+  "warn": 291,
+  "neu": 299,
+  "bnd": 64,
+  "mismatch": 0
+ },
+ "v63": {
+  "days": 800,
+  "good": 221,
+  "warn": 288,
+  "neu": 291,
+  "bnd": 49,
+  "mismatch": 0
+ },
+ "sensitivity": {
+  "days": 800,
+  "uni": 1,
+  "scale": 1,
+  "indep": 61,
+  "indepDraws": 4000,
+  "worst": 0,
+  "onlyFlat": 31,
+  "uniPct": 0.1,
+  "scalePct": 0.1,
+  "indepPct": 7.6,
+  "onlyFlatPct": 3.9
+ },
+ "worst_case_detail": [
+  [
+   "丙辰辛卯乙亥庚辰",
+   2026,
+   12,
+   21,
+   "uni"
+  ]
+ ],
+ "determinism": true,
+ "note": "일진 신호 가중치를 전부 DAY_TUNE.W 로 모은 뒤의 시험. ①모든 가중치 동일 배율 ×1.1 ②척도 상수만 ±10% ③개별 가중치 독립 ±10%(5회) ④반례: DAY_TUNE만 흔들고 W는 고정. 판정은 정규화 지수 R 문턱으로만 한다.",
+ "page_errors": []
+}

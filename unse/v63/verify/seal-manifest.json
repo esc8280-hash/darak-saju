@@ -1,0 +1,25 @@
+{
+ "sealed_at": "2026-12-08T10:09:19+09:00",
+ "blind_file": "darak-saju/unse/v63/verify/blind-v63.json",
+ "sha256": "d6d1cc5b3f504924a9137d6271496373b6f93bec64baa23c523d593cbcf6e39b",
+ "count": 112,
+ "element_dist": {
+  "metal": 26,
+  "wood": 26,
+  "fire": 25,
+  "water": 16,
+  "earth": 19
+ },
+ "tier_dist": {
+  "B": 91,
+  "A": 14,
+  "C": 7
+ },
+ "source_dist": {
+  "《子平眞詮》(清 沈孝瞻)": 74,
+  "《神峰通考》(明 張楠)": 29,
+  "《淵海子平》(明 楊淙)": 4,
+  "《滴天髓闡微》(任鐵樵 疏)": 5
+ },
+ "note": "봉인은 엔진 수정 전에 했다. 이 파일의 해시가 바뀌면 봉인이 깨진 것이다."
+}

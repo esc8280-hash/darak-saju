@@ -1,0 +1,9605 @@
+{
+ "at": "2026-12-08",
+ "engine": "darak-saju/unse/v62/index.html (SHA-256 ffcf0a45…)",
+ "sample": "blind-v62.json 106기 — v63에서는 오류분석·회귀 전용",
+ "n": 106,
+ "top1": 30,
+ "top1_pct": 28.3,
+ "top2": 49,
+ "top2_pct": 46.2,
+ "misses_n": 76,
+ "error_categories": {
+  "순위 결정 오류": 35,
+  "강약 분류 오류": 34,
+  "격국 분류 오류": 7
+ },
+ "by_element": {
+  "wood": {
+   "n": 24,
+   "ok": 7,
+   "miss": [
+    "癸亥己未癸亥己未",
+    "己亥丁卯庚寅丙子",
+    "壬申壬寅丙子乙未",
+    "辛酉丁酉乙未丁丑",
+    "戊子癸亥壬戌甲辰",
+    "癸亥乙卯己未丁卯",
+    "壬子壬寅甲子壬申",
+    "乙亥辛巳丁巳庚戌",
+    "辛卯乙未甲子庚午",
+    "丙戌戊戌辛未壬辰",
+    "丙戌庚子丁卯丙午",
+    "庚午己丑壬辰甲辰",
+    "己未己巳庚子甲申",
+    "丁酉丙午戊寅丁巳",
+    "庚子己丑壬寅辛亥",
+    "丙寅庚子壬子辛亥",
+    "壬寅辛亥丁巳辛亥"
+   ]
+  },
+  "fire": {
+   "n": 26,
+   "ok": 8,
+   "miss": [
+    "丁丑庚戌庚子甲申",
+    "戊子甲寅戊午甲寅",
+    "己酉辛未壬寅壬寅",
+    "癸酉辛酉乙卯己卯",
+    "壬申壬寅壬午甲辰",
+    "乙亥辛巳戊申甲寅",
+    "丁丑辛亥癸亥癸亥",
+    "壬戌甲辰甲戌丙寅",
+    "癸巳己未庚子甲申",
+    "乙丑乙酉辛巳甲午",
+    "丁亥壬子辛巳丁酉",
+    "辛巳丁酉丙寅己丑",
+    "丁丑庚戌乙巳壬午",
+    "己巳辛未乙亥丁丑",
+    "己巳癸酉戊辰丙辰",
+    "甲戌庚午乙亥丁丑",
+    "丙寅壬辰甲辰丁卯",
+    "丙子丁酉壬申辛亥"
+   ]
+  },
+  "earth": {
+   "n": 21,
+   "ok": 8,
+   "miss": [
+    "戊寅乙丑丙寅庚寅",
+    "己巳己巳乙酉丙戌",
+    "壬寅辛亥壬子辛丑",
+    "戊午丙辰庚寅丙戌",
+    "庚申戊寅戊寅庚申",
+    "庚辰甲申癸亥癸亥",
+    "丙子庚子丁丑辛亥",
+    "戊子乙卯丁巳丁未",
+    "壬子丙午乙亥丁亥",
+    "乙巳丁亥壬午庚戌",
+    "壬辰丁未辛丑壬辰",
+    "甲午丙寅乙丑癸未",
+    "丁亥辛亥乙亥丁亥"
+   ]
+  },
+  "metal": {
+   "n": 19,
+   "ok": 1,
+   "miss": [
+    "戊寅乙卯甲辰辛未",
+    "庚申乙酉庚戌庚辰",
+    "戊辰乙卯辛丑丁酉",
+    "丁酉丁未戊戌丁巳",
+    "乙卯乙酉庚寅壬午",
+    "戊戌丙辰辛丑戊戌",
+    "丙戌戊戌辛丑戊戌",
+    "戊午戊午戊午甲寅",
+    "庚子己卯癸酉辛酉",
+    "乙酉丁亥丙午己丑",
+    "丁未己酉乙巳丁亥",
+    "戊寅乙丑丙申庚寅",
+    "丙寅甲午丁酉乙巳",
+    "乙酉己丑庚子壬午",
+    "丁酉丙午丁丑辛亥",
+    "乙巳癸未戊子癸丑",
+    "己巳丙寅甲寅乙亥",
+    "辛卯辛丑丁卯癸卯"
+   ]
+  },
+  "water": {
+   "n": 16,
+   "ok": 6,
+   "miss": [
+    "戊辰庚申甲子甲子",
+    "壬子辛亥乙亥丙子",
+    "癸丑庚申戊午己未",
+    "庚午乙酉庚午壬午",
+    "丁亥丙午戊寅甲寅",
+    "庚辰甲申丁未丙午",
+    "壬寅丁未丙寅壬辰",
+    "己酉戊辰癸酉丙辰",
+    "壬辰丁未辛丑甲午",
+    "甲寅辛未辛未丁酉"
+   ]
+  }
+ },
+ "by_rule": {
+  "R7": {
+   "n": 10,
+   "ok": 1
+  },
+  "R5": {
+   "n": 29,
+   "ok": 16
+  },
+  "R4": {
+   "n": 53,
+   "ok": 9
+  },
+  "R3": {
+   "n": 7,
+   "ok": 2
+  },
+  "R2": {
+   "n": 5,
+   "ok": 2
+  },
+  "R6": {
+   "n": 2,
+   "ok": 0
+  }
+ },
+ "gold_x_r4_cross": {
+  "gold_miss": 18,
+  "r4_miss": 44,
+  "both": 12,
+  "rows": [
+   {
+    "key": "丁酉丙午丁丑辛亥",
+    "want": "metal",
+    "got": "earth",
+    "second": "metal",
+    "rule": "R4 身强 → 食傷 泄秀",
+    "level": "신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "丙戌戊戌辛丑戊戌",
+    "want": "metal",
+    "got": "fire",
+    "second": "water",
+    "rule": "R4 身强 → 官殺",
+    "level": "극신강",
+    "errCat": "강약 분류 오류"
+   },
+   {
+    "key": "乙巳癸未戊子癸丑",
+    "want": "metal",
+    "got": "water",
+    "second": "wood",
+    "rule": "R4 身强 → 財星",
+    "level": "신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "乙酉己丑庚子壬午",
+    "want": "metal",
+    "got": "water",
+    "second": "fire",
+    "rule": "R4 身强 → 食傷 泄秀",
+    "level": "신강",
+    "errCat": "강약 분류 오류"
+   },
+   {
+    "key": "己巳丙寅甲寅乙亥",
+    "want": "metal",
+    "got": "fire",
+    "second": "earth",
+    "rule": "R4 身强 → 食傷 泄秀",
+    "level": "신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "庚子己卯癸酉辛酉",
+    "want": "metal",
+    "got": "wood",
+    "second": "earth",
+    "rule": "R4 身强 → 食傷 泄秀",
+    "level": "신강",
+    "errCat": "강약 분류 오류"
+   },
+   {
+    "key": "庚申乙酉庚戌庚辰",
+    "want": "metal",
+    "got": "wood",
+    "second": "water",
+    "rule": "R4 身强 → 財星",
+    "level": "극신강",
+    "errCat": "강약 분류 오류"
+   },
+   {
+    "key": "戊午戊午戊午甲寅",
+    "want": "metal",
+    "got": "wood",
+    "second": "metal",
+    "rule": "R4 身强 → 官殺",
+    "level": "극신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "戊寅乙丑丙申庚寅",
+    "want": "metal",
+    "got": "earth",
+    "second": "metal",
+    "rule": "R4 身强 → 食傷 泄秀",
+    "level": "신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "戊寅乙卯甲辰辛未",
+    "want": "metal",
+    "got": "earth",
+    "second": "fire",
+    "rule": "R4 身强 → 財星",
+    "level": "신강",
+    "errCat": "순위 결정 오류"
+   },
+   {
+    "key": "戊戌丙辰辛丑戊戌",
+    "want": "metal",
+    "got": "fire",
+    "second": "water",
+    "rule": "R4 身强 → 官殺",
+    "level": "신강",
+    "errCat": "강약 분류 오류"
+   },
+   {
+    "key": "戊辰乙卯辛丑丁酉",
+    "want": "metal",
+    "got": "wood",
+    "second": "water",
+    "rule": "R4 身强 → 財星",
+    "level": "신강",
+    "errCat": "강약 분류 오류"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "key": "戊寅乙丑丙寅庚寅",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3757575757575758,
+    "fire": 0.19696969696969696,
+    "earth": 0.2696969696969697,
+    "metal": 0.12121212121212122,
+    "water": 0.03636363636363636
+   },
+   "rank": [
+    "wood:37.6",
+    "earth:27",
+    "fire:19.7",
+    "metal:12.1",
+    "water:3.6"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.875,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 55,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 57.3,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.11666666666666667,
+    "siksang": 0.2966666666666667,
+    "jaeseong": 0.13333333333333333,
+    "gwanseong": 0.04,
+    "inseong": 0.41333333333333333
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "癸亥癸亥丙辰甲午",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.1787878787878788,
+    "fire": 0.18181818181818182,
+    "earth": 0.1939393939393939,
+    "metal": 0,
+    "water": 0.44545454545454544
+   },
+   "rank": [
+    "water:44.5",
+    "earth:19.4",
+    "fire:18.2",
+    "wood:17.9",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.75,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 36,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 36.1,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.1,
+    "siksang": 0.21333333333333332,
+    "jaeseong": 0,
+    "gwanseong": 0.49,
+    "inseong": 0.19666666666666668
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "戊戌庚申癸亥乙卯",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.22727272727272727,
+    "fire": 0.030303030303030304,
+    "earth": 0.19696969696969696,
+    "metal": 0.2848484848484848,
+    "water": 0.2606060606060606
+   },
+   "rank": [
+    "metal:28.5",
+    "water:26.1",
+    "wood:22.7",
+    "earth:19.7",
+    "fire:3"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.4
+   },
+   "strength": 55,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 54.5,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.18666666666666665,
+    "siksang": 0.25,
+    "jaeseong": 0.03333333333333333,
+    "gwanseong": 0.21666666666666667,
+    "inseong": 0.3133333333333333
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   }
+  },
+  {
+   "key": "癸亥己未癸亥己未",
+   "want": "wood",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.16666666666666666,
+    "fire": 0.05454545454545454,
+    "earth": 0.44545454545454544,
+    "metal": 0,
+    "water": 0.3333333333333333
+   },
+   "rank": [
+    "earth:44.5",
+    "water:33.3",
+    "wood:16.7",
+    "fire:5.5",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 2,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.5
+   },
+   "strength": 33,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 33.3,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.26666666666666666,
+    "siksang": 0.18333333333333332,
+    "jaeseong": 0.05999999999999999,
+    "gwanseong": 0.49,
+    "inseong": 0
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(33점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "戊寅乙卯甲辰辛未",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 財星",
+    "fire|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.5848484848484847,
+    "fire": 0.048484848484848485,
+    "earth": 0.2606060606060606,
+    "metal": 0.06060606060606061,
+    "water": 0.045454545454545456
+   },
+   "rank": [
+    "wood:58.5",
+    "earth:26.1",
+    "metal:6.1",
+    "fire:4.8",
+    "water:4.5"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 2.5749999999999997,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 63,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 63,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.5433333333333333,
+    "siksang": 0.053333333333333344,
+    "jaeseong": 0.2866666666666667,
+    "gwanseong": 0.06666666666666668,
+    "inseong": 0.05
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "곡직격(曲直格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙寅甲午丙戌乙未",
+   "want": "fire",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "fire|R3 專旺·兩氣 順勢",
+    "earth|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.28484848484848485,
+    "fire": 0.42727272727272725,
+    "earth": 0.2606060606060606,
+    "metal": 0.02727272727272727,
+    "water": 0
+   },
+   "rank": [
+    "fire:42.7",
+    "wood:28.5",
+    "earth:26.1",
+    "metal:2.7",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 2.275,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 71,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 71.2,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.37,
+    "siksang": 0.2866666666666667,
+    "jaeseong": 0.029999999999999995,
+    "gwanseong": 0,
+    "inseong": 0.31333333333333335
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "염상격(炎上格)",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "전왕",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "庚申乙酉庚戌庚辰",
+   "want": "metal",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 財星",
+    "water|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13939393939393938,
+    "fire": 0.045454545454545456,
+    "earth": 0.19999999999999998,
+    "metal": 0.5545454545454545,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "metal:55.5",
+    "earth:20",
+    "wood:13.9",
+    "water:6.1",
+    "fire:4.5"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 3,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 2.3249999999999997,
+    "water": 0
+   },
+   "strength": 75,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 75.5,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.51,
+    "siksang": 0.06666666666666667,
+    "jaeseong": 0.15333333333333332,
+    "gwanseong": 0.05,
+    "inseong": 0.22
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "종혁격(從革格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 극신강(75점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "丁丑庚戌庚子甲申",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "fire|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.06060606060606061,
+    "fire": 0.12121212121212122,
+    "earth": 0.23636363636363633,
+    "metal": 0.3515151515151515,
+    "water": 0.2303030303030303
+   },
+   "rank": [
+    "metal:35.2",
+    "earth:23.6",
+    "water:23",
+    "fire:12.1",
+    "wood:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.15,
+    "water": 0
+   },
+   "strength": 59,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 58.8,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2866666666666667,
+    "siksang": 0.2533333333333333,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.25999999999999995
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "壬子癸丑丙午壬辰",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.01818181818181818,
+    "fire": 0.22727272727272727,
+    "earth": 0.3618181818181818,
+    "metal": 0.03333333333333333,
+    "water": 0.3593939393939394
+   },
+   "rank": [
+    "earth:36.2",
+    "water:35.9",
+    "fire:22.7",
+    "metal:3.3",
+    "wood:1.8"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 3
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.125,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 25,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 24.5,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.15,
+    "siksang": 0.39799999999999996,
+    "jaeseong": 0.03666666666666667,
+    "gwanseong": 0.3953333333333333,
+    "inseong": 0.02
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "己巳己巳乙酉丙戌",
+   "want": "earth",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.09090909090909091,
+    "fire": 0.3090909090909091,
+    "earth": 0.3090909090909091,
+    "metal": 0.2909090909090909,
+    "water": 0
+   },
+   "rank": [
+    "fire:30.9",
+    "earth:30.9",
+    "metal:29.1",
+    "wood:9.1",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 2,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 9,
+   "strengthLevel": "극신약",
+   "sub": "극신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": false
+   },
+   "support": 9.1,
+   "basis": "월령실령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0,
+    "siksang": 0.34,
+    "jaeseong": 0.34,
+    "gwanseong": 0.32,
+    "inseong": 0
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 극신약(9점)이라 인성·비겁만 후보로 세움 — 정답은 재성"
+  },
+  {
+   "key": "戊寅丁巳丙寅甲午",
+   "want": "earth",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.24242424242424243,
+    "fire": 0.5242424242424243,
+    "earth": 0.1727272727272727,
+    "metal": 0.06060606060606061,
+    "water": 0
+   },
+   "rank": [
+    "fire:52.4",
+    "wood:24.2",
+    "earth:17.3",
+    "metal:6.1",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 2.5749999999999997,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 77,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 76.7,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.4766666666666667,
+    "siksang": 0.18999999999999997,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0,
+    "inseong": 0.26666666666666666
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "염상격(炎上格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "辛巳丁酉丁酉辛丑",
+   "want": "wood",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0,
+    "fire": 0.28484848484848485,
+    "earth": 0.09090909090909091,
+    "metal": 0.6060606060606061,
+    "water": 0.01818181818181818
+   },
+   "rank": [
+    "metal:60.6",
+    "fire:28.5",
+    "earth:9.1",
+    "water:1.8",
+    "wood:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.6,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 28,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 28.5,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.21333333333333335,
+    "siksang": 0.1,
+    "jaeseong": 0.6666666666666666,
+    "gwanseong": 0.02,
+    "inseong": 0
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "己卯庚午辛卯甲午",
+   "want": "earth",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.36363636363636365,
+    "fire": 0.2727272727272727,
+    "earth": 0.15151515151515152,
+    "metal": 0.21212121212121213,
+    "water": 0
+   },
+   "rank": [
+    "wood:36.4",
+    "fire:27.3",
+    "metal:21.2",
+    "earth:15.2",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 36,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 36.4,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.13333333333333333,
+    "siksang": 0,
+    "jaeseong": 0.4,
+    "gwanseong": 0.3,
+    "inseong": 0.16666666666666666
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "己亥丁卯庚寅丙子",
+   "want": "wood",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.38181818181818183,
+    "fire": 0.22727272727272727,
+    "earth": 0.10606060606060606,
+    "metal": 0.09090909090909091,
+    "water": 0.1939393939393939
+   },
+   "rank": [
+    "wood:38.2",
+    "fire:22.7",
+    "water:19.4",
+    "earth:10.6",
+    "metal:9.1"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 20,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 19.7,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0,
+    "siksang": 0.21333333333333332,
+    "jaeseong": 0.42,
+    "gwanseong": 0.25,
+    "inseong": 0.11666666666666667
+   },
+   "gyeok": "정재격(正財格)",
+   "gyeokStatus": "구응으로 구제",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "water",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(20점)이라 인성·비겁만 후보로 세움 — 정답은 재성"
+  },
+  {
+   "key": "壬寅辛亥壬子辛丑",
+   "want": "earth",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13333333333333333,
+    "fire": 0.030303030303030304,
+    "earth": 0.23090909090909092,
+    "metal": 0.1984848484848485,
+    "water": 0.40696969696969704
+   },
+   "rank": [
+    "water:40.7",
+    "earth:23.1",
+    "metal:19.8",
+    "wood:13.3",
+    "fire:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 2,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 2.4749999999999996
+   },
+   "strength": 61,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 60.5,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.3476666666666666,
+    "siksang": 0.14666666666666667,
+    "jaeseong": 0.033333333333333326,
+    "gwanseong": 0.25399999999999995,
+    "inseong": 0.2183333333333333
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "癸亥癸亥壬子庚子",
+   "want": "water",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "level": "종격",
+   "table": [
+    "water|R2 從格(棄命從)",
+    "metal|R2b 從하는 기운을 생하는 오행"
+   ],
+   "shares": {
+    "wood": 0.09090909090909091,
+    "fire": 0,
+    "earth": 0.05454545454545454,
+    "metal": 0.06060606060606061,
+    "water": 0.793939393939394
+   },
+   "rank": [
+    "water:79.4",
+    "wood:9.1",
+    "metal:6.1",
+    "earth:5.5",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1,
+    "water": 3
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 3.675
+   },
+   "strength": 85,
+   "strengthLevel": "극신강",
+   "sub": "극신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 85.5,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.7733333333333333,
+    "siksang": 0.1,
+    "jaeseong": 0,
+    "gwanseong": 0.05999999999999999,
+    "inseong": 0.06666666666666667
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "윤하격(潤下格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   }
+  },
+  {
+   "key": "癸卯戊午壬寅丙午",
+   "want": "fire",
+   "tier": "A'",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R2 從格(棄命從)",
+   "level": "종격",
+   "table": [
+    "fire|R2 從格(棄命從)",
+    "wood|R2b 從하는 기운을 생하는 오행"
+   ],
+   "shares": {
+    "wood": 0.2303030303030303,
+    "fire": 0.3787878787878788,
+    "earth": 0.2393939393939394,
+    "metal": 0,
+    "water": 0.15151515151515152
+   },
+   "rank": [
+    "fire:37.9",
+    "earth:23.9",
+    "wood:23",
+    "water:15.2",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 1,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 15,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 15.2,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.06666666666666667,
+    "siksang": 0.2533333333333333,
+    "jaeseong": 0.4166666666666667,
+    "gwanseong": 0.26333333333333336,
+    "inseong": 0
+   },
+   "gyeok": "정재격(正財格)",
+   "gyeokStatus": "구응으로 구제",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   }
+  },
+  {
+   "key": "戊辰乙卯辛丑丁酉",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 財星",
+    "water|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3818181818181818,
+    "fire": 0.06060606060606061,
+    "earth": 0.24242424242424243,
+    "metal": 0.25757575757575757,
+    "water": 0.05757575757575757
+   },
+   "rank": [
+    "wood:38.2",
+    "metal:25.8",
+    "earth:24.2",
+    "fire:6.1",
+    "water:5.8"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.125,
+    "water": 0
+   },
+   "strength": 50,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 50,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.18333333333333335,
+    "siksang": 0.06333333333333334,
+    "jaeseong": 0.42,
+    "gwanseong": 0.06666666666666668,
+    "inseong": 0.2666666666666667
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "water",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(50점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "戊子甲寅戊午甲寅",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 官殺",
+    "water|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.4,
+    "fire": 0.22727272727272727,
+    "earth": 0.2515151515151515,
+    "metal": 0,
+    "water": 0.1212121212121212
+   },
+   "rank": [
+    "wood:40",
+    "earth:25.2",
+    "fire:22.7",
+    "water:12.1",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 2,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0.8250000000000001,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 48,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 47.9,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.17666666666666667,
+    "siksang": 0,
+    "jaeseong": 0.13333333333333333,
+    "gwanseong": 0.44000000000000006,
+    "inseong": 0.25
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(48점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "戊辰庚申甲子甲子",
+   "want": "water",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 官殺",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.16969696969696968,
+    "fire": 0,
+    "earth": 0.1696969696969697,
+    "metal": 0.26666666666666666,
+    "water": 0.3939393939393939
+   },
+   "rank": [
+    "water:39.4",
+    "metal:26.7",
+    "earth:17",
+    "wood:17",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.15,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 56,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 56.4,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.08666666666666666,
+    "siksang": 0,
+    "jaeseong": 0.18666666666666668,
+    "gwanseong": 0.29333333333333333,
+    "inseong": 0.4333333333333333
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(56점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "戊午丙辰庚寅丙戌",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 官殺",
+    "wood|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.14545454545454545,
+    "fire": 0.3484848484848485,
+    "earth": 0.33636363636363636,
+    "metal": 0.1090909090909091,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "fire:34.8",
+    "earth:33.6",
+    "wood:14.5",
+    "metal:10.9",
+    "water:6.1"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.15,
+    "water": 0
+   },
+   "strength": 45,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 44.5,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.019999999999999997,
+    "siksang": 0.06666666666666665,
+    "jaeseong": 0.15999999999999998,
+    "gwanseong": 0.3833333333333333,
+    "inseong": 0.36999999999999994
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(45점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "戊午己未壬申辛亥",
+   "want": "metal",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.06363636363636364,
+    "fire": 0.07,
+    "earth": 0.48757575757575766,
+    "metal": 0.16969696969696968,
+    "water": 0.2090909090909091
+   },
+   "rank": [
+    "earth:48.8",
+    "water:20.9",
+    "metal:17",
+    "fire:7",
+    "wood:6.4"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 2,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0.975
+   },
+   "strength": 38,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": false
+   },
+   "support": 37.9,
+   "basis": "월령득령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.13,
+    "siksang": 0.07,
+    "jaeseong": 0.077,
+    "gwanseong": 0.5363333333333334,
+    "inseong": 0.18666666666666665
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   }
+  },
+  {
+   "key": "庚申戊寅戊寅庚申",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 食傷 泄秀",
+    "wood|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2545454545454545,
+    "fire": 0.10606060606060606,
+    "earth": 0.31212121212121213,
+    "metal": 0.26666666666666666,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "earth:31.2",
+    "metal:26.7",
+    "wood:25.5",
+    "fire:10.6",
+    "water:6.1"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 2,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0.825,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 42,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 41.8,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2433333333333333,
+    "siksang": 0.29333333333333333,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0.27999999999999997,
+    "inseong": 0.11666666666666667
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(42점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "壬戌壬子庚辰己卯",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.14848484848484847,
+    "fire": 0.030303030303030304,
+    "earth": 0.24242424242424243,
+    "metal": 0.1090909090909091,
+    "water": 0.4696969696969697
+   },
+   "rank": [
+    "water:47",
+    "earth:24.2",
+    "wood:14.8",
+    "metal:10.9",
+    "fire:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.15,
+    "water": 0
+   },
+   "strength": 35,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": false
+   },
+   "support": 35.2,
+   "basis": "월령실령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.02,
+    "siksang": 0.5166666666666667,
+    "jaeseong": 0.1633333333333333,
+    "gwanseong": 0.03333333333333333,
+    "inseong": 0.26666666666666666
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "甲子丙寅己亥辛未",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "fire|R5 身弱 → 印星",
+    "earth|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.38681818181818184,
+    "fire": 0.17272727272727273,
+    "earth": 0.19863636363636367,
+    "metal": 0.06060606060606062,
+    "water": 0.18121212121212124
+   },
+   "rank": [
+    "wood:38.7",
+    "earth:19.9",
+    "water:18.1",
+    "fire:17.3",
+    "metal:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.125,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 37,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 37.1,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.11850000000000001,
+    "siksang": 0.06666666666666668,
+    "jaeseong": 0.19933333333333333,
+    "gwanseong": 0.4255,
+    "inseong": 0.19
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·토(土)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   }
+  },
+  {
+   "key": "癸亥己未丙午己丑",
+   "want": "wood",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.06363636363636364,
+    "fire": 0.1859090909090909,
+    "earth": 0.5686363636363635,
+    "metal": 0.030303030303030304,
+    "water": 0.15151515151515152
+   },
+   "rank": [
+    "earth:56.9",
+    "fire:18.6",
+    "water:15.2",
+    "wood:6.4",
+    "metal:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 2,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.4249999999999998,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 25,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 25,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.1045,
+    "siksang": 0.6255,
+    "jaeseong": 0.03333333333333333,
+    "gwanseong": 0.16666666666666666,
+    "inseong": 0.07
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "壬申壬寅丙子乙未",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 官殺",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.23636363636363636,
+    "fire": 0.16969696969696968,
+    "earth": 0.12727272727272726,
+    "metal": 0.07272727272727272,
+    "water": 0.3939393939393939
+   },
+   "rank": [
+    "water:39.4",
+    "wood:23.6",
+    "fire:17",
+    "earth:12.7",
+    "metal:7.3"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.65,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 41,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 40.6,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.08666666666666667,
+    "siksang": 0.13999999999999999,
+    "jaeseong": 0.08,
+    "gwanseong": 0.43333333333333335,
+    "inseong": 0.26
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(41점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "辛酉丁酉乙未丁丑",
+   "want": "wood",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R2 從格(棄命從)",
+   "level": "종격",
+   "table": [
+    "metal|R2 從格(棄命從)",
+    "earth|R2b 從하는 기운을 생하는 오행"
+   ],
+   "shares": {
+    "wood": 0.13636363636363635,
+    "fire": 0.2090909090909091,
+    "earth": 0.18181818181818182,
+    "metal": 0.45454545454545453,
+    "water": 0.01818181818181818
+   },
+   "rank": [
+    "metal:45.5",
+    "fire:20.9",
+    "earth:18.2",
+    "wood:13.6",
+    "water:1.8"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.375,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 15,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 15.5,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.05,
+    "siksang": 0.23,
+    "jaeseong": 0.2,
+    "gwanseong": 0.5,
+    "inseong": 0.02
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(종격)으로 조기 확정 — 정답 wood는 후보로 세우지 않음"
+  },
+  {
+   "key": "戊辰己酉乙亥甲申",
+   "want": "water",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.20696969696969697,
+    "fire": 0,
+    "earth": 0.2672727272727273,
+    "metal": 0.36969696969696975,
+    "water": 0.15606060606060604
+   },
+   "rank": [
+    "metal:37",
+    "earth:26.7",
+    "wood:20.7",
+    "water:15.6",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 2,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.525,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 36,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 36.3,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.12766666666666668,
+    "siksang": 0,
+    "jaeseong": 0.294,
+    "gwanseong": 0.4066666666666667,
+    "inseong": 0.17166666666666666
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "壬子辛亥乙亥丙子",
+   "want": "water",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "fire",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 官殺",
+    "fire|R4b 다음 후보",
+    "earth|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.19696969696969696,
+    "fire": 0.06060606060606061,
+    "earth": 0.06363636363636363,
+    "metal": 0.12121212121212122,
+    "water": 0.5575757575757576
+   },
+   "rank": [
+    "water:55.8",
+    "wood:19.7",
+    "metal:12.1",
+    "earth:6.4",
+    "fire:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0.875,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 75,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 75.5,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.11666666666666667,
+    "siksang": 0.06666666666666667,
+    "jaeseong": 0.06999999999999999,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.6133333333333334
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 극신강(75점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "丁未壬子庚戌丙戌",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.21515151515151515,
+    "earth": 0.2545454545454546,
+    "metal": 0.13636363636363635,
+    "water": 0.36363636363636365
+   },
+   "rank": [
+    "water:36.4",
+    "earth:25.5",
+    "fire:21.5",
+    "metal:13.6",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.375,
+    "water": 0
+   },
+   "strength": 39,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 39.1,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.05,
+    "siksang": 0.4,
+    "jaeseong": 0.03333333333333333,
+    "gwanseong": 0.23666666666666666,
+    "inseong": 0.28
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "戊子癸亥壬戌甲辰",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 官殺",
+    "wood|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13939393939393938,
+    "fire": 0.045454545454545456,
+    "earth": 0.27878787878787875,
+    "metal": 0.02727272727272727,
+    "water": 0.5090909090909091
+   },
+   "rank": [
+    "water:50.9",
+    "earth:27.9",
+    "wood:13.9",
+    "fire:4.5",
+    "metal:2.7"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 2.2
+   },
+   "strength": 54,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 53.6,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.46,
+    "siksang": 0.15333333333333332,
+    "jaeseong": 0.05,
+    "gwanseong": 0.30666666666666664,
+    "inseong": 0.029999999999999995
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 wood가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丁酉丁未戊戌丁巳",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "fire|R3 專旺·兩氣 順勢",
+    "earth|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.06060606060606061,
+    "fire": 0.396969696969697,
+    "earth": 0.3636363636363636,
+    "metal": 0.17878787878787877,
+    "water": 0
+   },
+   "rank": [
+    "fire:39.7",
+    "earth:36.4",
+    "metal:17.9",
+    "wood:6.1",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 3,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 2.2499999999999996,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 76,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 76.1,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.29999999999999993,
+    "siksang": 0.19666666666666666,
+    "jaeseong": 0,
+    "gwanseong": 0.06666666666666667,
+    "inseong": 0.43666666666666665
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·화(火)토(土))",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "양기",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(순세)으로 조기 확정 — 정답 metal는 후보로 세우지 않음"
+  },
+  {
+   "key": "乙卯乙酉庚寅壬午",
+   "want": "metal",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.4121212121212121,
+    "fire": 0.13636363636363635,
+    "earth": 0.05757575757575757,
+    "metal": 0.3333333333333333,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "wood:41.2",
+    "metal:33.3",
+    "fire:13.6",
+    "water:6.1",
+    "earth:5.8"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.5,
+    "water": 0
+   },
+   "strength": 39,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 39.1,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.26666666666666666,
+    "siksang": 0.06666666666666668,
+    "jaeseong": 0.45333333333333337,
+    "gwanseong": 0.15000000000000002,
+    "inseong": 0.06333333333333334
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "己酉辛未壬寅壬寅",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.24242424242424243,
+    "fire": 0.11212121212121212,
+    "earth": 0.25151515151515147,
+    "metal": 0.24242424242424243,
+    "water": 0.15151515151515152
+   },
+   "rank": [
+    "earth:25.2",
+    "wood:24.2",
+    "metal:24.2",
+    "water:15.2",
+    "fire:11.2"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 39,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 39.4,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.06666666666666668,
+    "siksang": 0.2666666666666667,
+    "jaeseong": 0.12333333333333335,
+    "gwanseong": 0.27666666666666667,
+    "inseong": 0.2666666666666667
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(39점)이라 인성·비겁만 후보로 세움 — 정답은 재성"
+  },
+  {
+   "key": "癸丑庚申戊午己未",
+   "want": "water",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 食傷 泄秀",
+    "water|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.016666666666666666,
+    "fire": 0.085,
+    "earth": 0.4619696969696969,
+    "metal": 0.296969696969697,
+    "water": 0.13939393939393938
+   },
+   "rank": [
+    "earth:46.2",
+    "metal:29.7",
+    "water:13.9",
+    "fire:8.5",
+    "wood:1.7"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 2,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.875,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 52,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 54.7,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.4081666666666666,
+    "siksang": 0.3266666666666667,
+    "jaeseong": 0.15333333333333332,
+    "gwanseong": 0.018333333333333333,
+    "inseong": 0.0935
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·토(土)금(金))",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙寅庚子己亥甲戌",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "fire|R5 身弱 → 印星",
+    "earth|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.1787878787878788,
+    "fire": 0.12121212121212122,
+    "earth": 0.2090909090909091,
+    "metal": 0.13939393939393938,
+    "water": 0.35151515151515145
+   },
+   "rank": [
+    "water:35.2",
+    "earth:20.9",
+    "wood:17.9",
+    "metal:13.9",
+    "fire:12.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0.975,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 33,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 33,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.13,
+    "siksang": 0.15333333333333335,
+    "jaeseong": 0.38666666666666666,
+    "gwanseong": 0.1966666666666667,
+    "inseong": 0.13333333333333336
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·토(土)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   }
+  },
+  {
+   "key": "丁酉乙巳丁丑丙午",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.4484848484848485,
+    "earth": 0.17575757575757575,
+    "metal": 0.22727272727272727,
+    "water": 0.02727272727272727
+   },
+   "rank": [
+    "fire:44.8",
+    "metal:22.7",
+    "earth:17.6",
+    "wood:12.1",
+    "water:2.7"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 3,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.9499999999999997,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 57,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 57,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.39333333333333337,
+    "siksang": 0.19333333333333333,
+    "jaeseong": 0.25,
+    "gwanseong": 0.029999999999999995,
+    "inseong": 0.13333333333333333
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "癸亥乙卯己未丁卯",
+   "want": "wood",
+   "tier": "A",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "fire|R5 身弱 → 印星",
+    "earth|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.5606060606060606,
+    "fire": 0.08787878787878788,
+    "earth": 0.21818181818181817,
+    "metal": 0,
+    "water": 0.13333333333333333
+   },
+   "rank": [
+    "wood:56.1",
+    "earth:21.8",
+    "water:13.3",
+    "fire:8.8",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.0499999999999998,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 31,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 30.6,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.13999999999999999,
+    "siksang": 0,
+    "jaeseong": 0.14666666666666667,
+    "gwanseong": 0.6166666666666667,
+    "inseong": 0.09666666666666666
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(31점)이라 인성·비겁만 후보로 세움 — 정답은 관살"
+  },
+  {
+   "key": "甲申丙子乙酉丙戌",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "earth|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.15151515151515152,
+    "fire": 0.21212121212121213,
+    "earth": 0.09090909090909091,
+    "metal": 0.27272727272727265,
+    "water": 0.2727272727272727
+   },
+   "rank": [
+    "water:27.3",
+    "metal:27.3",
+    "fire:21.2",
+    "wood:15.2",
+    "earth:9.1"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 42,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 42.4,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.06666666666666667,
+    "siksang": 0.23333333333333334,
+    "jaeseong": 0.1,
+    "gwanseong": 0.29999999999999993,
+    "inseong": 0.3
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "戊戌丙辰辛丑戊戌",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 官殺",
+    "water|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.03636363636363636,
+    "fire": 0.18181818181818182,
+    "earth": 0.5212121212121212,
+    "metal": 0.1727272727272727,
+    "water": 0.08787878787878788
+   },
+   "rank": [
+    "earth:52.1",
+    "fire:18.2",
+    "metal:17.3",
+    "water:8.8",
+    "wood:3.6"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 2,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.675,
+    "water": 0
+   },
+   "strength": 69,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 69.4,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.09000000000000001,
+    "siksang": 0.09666666666666668,
+    "jaeseong": 0.04,
+    "gwanseong": 0.2,
+    "inseong": 0.5733333333333334
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·수(水)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(69점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "丙戌戊戌辛丑戊戌",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 官殺",
+    "water|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0,
+    "fire": 0.18181818181818185,
+    "earth": 0.5818181818181818,
+    "metal": 0.20909090909090913,
+    "water": 0.027272727272727275
+   },
+   "rank": [
+    "earth:58.2",
+    "metal:20.9",
+    "fire:18.2",
+    "water:2.7",
+    "wood:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 2,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.975,
+    "water": 0
+   },
+   "strength": 79,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 79.1,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.13000000000000003,
+    "siksang": 0.030000000000000006,
+    "jaeseong": 0,
+    "gwanseong": 0.20000000000000004,
+    "inseong": 0.64
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·수(水)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 극신강(79점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "壬子壬寅甲子壬申",
+   "want": "wood",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "earth|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.23636363636363636,
+    "fire": 0.06060606060606061,
+    "earth": 0.05454545454545454,
+    "metal": 0.07272727272727272,
+    "water": 0.5757575757575758
+   },
+   "rank": [
+    "water:57.6",
+    "wood:23.6",
+    "metal:7.3",
+    "fire:6.1",
+    "earth:5.5"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 3
+   },
+   "rootW": {
+    "wood": 1.2,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 81,
+   "strengthLevel": "극신강",
+   "sub": "극신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 81.2,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.16,
+    "siksang": 0.06666666666666667,
+    "jaeseong": 0.05999999999999999,
+    "gwanseong": 0.08,
+    "inseong": 0.6333333333333333
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·수(水)목(木))",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 극신강(81점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "乙亥辛巳丁巳庚戌",
+   "want": "wood",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.09090909090909091,
+    "fire": 0.37575757575757573,
+    "earth": 0.15454545454545454,
+    "metal": 0.30606060606060603,
+    "water": 0.07272727272727272
+   },
+   "rank": [
+    "fire:37.6",
+    "metal:30.6",
+    "earth:15.5",
+    "wood:9.1",
+    "water:7.3"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 2.3499999999999996,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 47,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 46.7,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.3133333333333333,
+    "siksang": 0.16999999999999998,
+    "jaeseong": 0.33666666666666667,
+    "gwanseong": 0.08,
+    "inseong": 0.1
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(47점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "癸酉辛酉乙卯己卯",
+   "want": "fire",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 官殺",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3939393939393939,
+    "fire": 0,
+    "earth": 0.06060606060606061,
+    "metal": 0.48484848484848486,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "metal:48.5",
+    "wood:39.4",
+    "earth:6.1",
+    "water:6.1",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 1.875,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 45,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 45.5,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.3333333333333333,
+    "siksang": 0,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0.5333333333333333,
+    "inseong": 0.06666666666666667
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종살격(從殺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "壬申壬寅壬午甲辰",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "level": "중화",
+   "table": [
+    "earth|R6 中和·病藥",
+    "water|R6b 調候",
+    "fire|R6c 格局用"
+   ],
+   "shares": {
+    "wood": 0.22424242424242422,
+    "fire": 0.19696969696969696,
+    "earth": 0.1727272727272727,
+    "metal": 0.07272727272727272,
+    "water": 0.3333333333333333
+   },
+   "rank": [
+    "water:33.3",
+    "wood:22.4",
+    "fire:19.7",
+    "earth:17.3",
+    "metal:7.3"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 3
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0.5
+   },
+   "strength": 41,
+   "strengthLevel": "중화",
+   "sub": "중화(약)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 40.6,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2666666666666667,
+    "siksang": 0.24666666666666667,
+    "jaeseong": 0.2166666666666667,
+    "gwanseong": 0.19,
+    "inseong": 0.08
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "乙亥辛巳戊申甲寅",
+   "want": "fire",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "water|R7 調候 우선(근소)",
+    "fire|R5 身弱 → 印星",
+    "earth|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.22424242424242424,
+    "fire": 0.17575757575757575,
+    "earth": 0.1909090909090909,
+    "metal": 0.2909090909090909,
+    "water": 0.11818181818181818
+   },
+   "rank": [
+    "metal:29.1",
+    "wood:22.4",
+    "earth:19.1",
+    "fire:17.6",
+    "water:11.8"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0.825,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 37,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 36.7,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.11,
+    "siksang": 0.32,
+    "jaeseong": 0.13,
+    "gwanseong": 0.24666666666666667,
+    "inseong": 0.19333333333333333
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "戊午戊午戊午甲寅",
+   "want": "metal",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "metal",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 官殺",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13333333333333333,
+    "fire": 0.4393939393939394,
+    "earth": 0.42727272727272725,
+    "metal": 0,
+    "water": 0
+   },
+   "rank": [
+    "fire:43.9",
+    "earth:42.7",
+    "wood:13.3",
+    "metal:0",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 3,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.275,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 87,
+   "strengthLevel": "극신강",
+   "sub": "극신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 86.7,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.37,
+    "siksang": 0,
+    "jaeseong": 0,
+    "gwanseong": 0.14666666666666667,
+    "inseong": 0.48333333333333334
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "壬寅壬子壬辰壬寅",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.1727272727272727,
+    "fire": 0.06060606060606061,
+    "earth": 0.14545454545454542,
+    "metal": 0,
+    "water": 0.6212121212121212
+   },
+   "rank": [
+    "water:62.1",
+    "wood:17.3",
+    "earth:14.5",
+    "fire:6.1",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 4
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.875
+   },
+   "strength": 62,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 62.1,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.5833333333333334,
+    "siksang": 0.19,
+    "jaeseong": 0.06666666666666668,
+    "gwanseong": 0.15999999999999998,
+    "inseong": 0
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "윤하격(潤下格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   }
+  },
+  {
+   "key": "丁丑辛亥癸亥癸亥",
+   "want": "fire",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13636363636363635,
+    "fire": 0.06060606060606061,
+    "earth": 0.15454545454545454,
+    "metal": 0.15151515151515152,
+    "water": 0.49696969696969695
+   },
+   "rank": [
+    "water:49.7",
+    "earth:15.5",
+    "metal:15.2",
+    "wood:13.6",
+    "fire:6.1"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 2.85
+   },
+   "strength": 65,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 64.8,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.44666666666666666,
+    "siksang": 0.15,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0.16999999999999998,
+    "inseong": 0.16666666666666666
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "庚午乙酉庚午壬午",
+   "want": "water",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 官殺",
+    "wood|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.3181818181818182,
+    "earth": 0.10606060606060606,
+    "metal": 0.3939393939393939,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "metal:39.4",
+    "fire:31.8",
+    "wood:12.1",
+    "earth:10.6",
+    "water:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.5,
+    "water": 0
+   },
+   "strength": 50,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 50,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.3333333333333333,
+    "siksang": 0.06666666666666667,
+    "jaeseong": 0.13333333333333333,
+    "gwanseong": 0.35,
+    "inseong": 0.11666666666666667
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "辛卯乙未甲子庚午",
+   "want": "wood",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3939393939393939,
+    "fire": 0.12727272727272726,
+    "earth": 0.17575757575757575,
+    "metal": 0.12121212121212122,
+    "water": 0.18181818181818182
+   },
+   "rank": [
+    "wood:39.4",
+    "water:18.2",
+    "earth:17.6",
+    "fire:12.7",
+    "metal:12.1"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 1.25,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 58,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 57.6,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.3333333333333333,
+    "siksang": 0.13999999999999999,
+    "jaeseong": 0.19333333333333333,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.2
+   },
+   "gyeok": "정재격(正財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(58점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "壬戌甲辰甲戌丙寅",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 財星",
+    "fire|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3212121212121212,
+    "fire": 0.16666666666666666,
+    "earth": 0.3454545454545454,
+    "metal": 0.045454545454545456,
+    "water": 0.12121212121212122
+   },
+   "rank": [
+    "earth:34.5",
+    "wood:32.1",
+    "fire:16.7",
+    "water:12.1",
+    "metal:4.5"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0.8999999999999999,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 44,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 44.2,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2533333333333333,
+    "siksang": 0.18333333333333332,
+    "jaeseong": 0.37999999999999995,
+    "gwanseong": 0.05,
+    "inseong": 0.13333333333333333
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "癸未己未庚子甲申",
+   "want": "water",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "wood|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.15151515151515152,
+    "fire": 0.05454545454545454,
+    "earth": 0.35757575757575755,
+    "metal": 0.16363636363636364,
+    "water": 0.2727272727272727
+   },
+   "rank": [
+    "earth:35.8",
+    "water:27.3",
+    "metal:16.4",
+    "wood:15.2",
+    "fire:5.5"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.6,
+    "water": 0
+   },
+   "strength": 50,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 52.1,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.08,
+    "siksang": 0.3,
+    "jaeseong": 0.16666666666666666,
+    "gwanseong": 0.05999999999999999,
+    "inseong": 0.3933333333333333
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "己亥甲戌庚子丙子",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.15151515151515152,
+    "fire": 0.12121212121212122,
+    "earth": 0.22424242424242424,
+    "metal": 0.1272727272727273,
+    "water": 0.37575757575757573
+   },
+   "rank": [
+    "water:37.6",
+    "earth:22.4",
+    "wood:15.2",
+    "metal:12.7",
+    "fire:12.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.3,
+    "water": 0
+   },
+   "strength": 35,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 35.2,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.04,
+    "siksang": 0.41333333333333333,
+    "jaeseong": 0.16666666666666669,
+    "gwanseong": 0.13333333333333336,
+    "inseong": 0.2466666666666667
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "己亥丙子庚子辛巳",
+   "want": "earth",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.19393939393939394,
+    "earth": 0.09696969696969697,
+    "metal": 0.18181818181818182,
+    "water": 0.49696969696969695
+   },
+   "rank": [
+    "water:49.7",
+    "fire:19.4",
+    "metal:18.2",
+    "earth:9.7",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 1,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.25,
+    "water": 0
+   },
+   "strength": 28,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 27.9,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.1,
+    "siksang": 0.5466666666666666,
+    "jaeseong": 0.03333333333333333,
+    "gwanseong": 0.21333333333333335,
+    "inseong": 0.10666666666666667
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "丁亥丙午戊寅甲寅",
+   "want": "water",
+   "tier": "C",
+   "source": "《滴天髓闡微》(",
+   "got": "wood",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 官殺",
+    "water|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2727272727272727,
+    "fire": 0.4393939393939394,
+    "earth": 0.21515151515151515,
+    "metal": 0,
+    "water": 0.07272727272727272
+   },
+   "rank": [
+    "fire:43.9",
+    "wood:27.3",
+    "earth:21.5",
+    "water:7.3",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.025,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 65,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 65.5,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.13666666666666666,
+    "siksang": 0,
+    "jaeseong": 0.08,
+    "gwanseong": 0.3,
+    "inseong": 0.48333333333333334
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "壬午癸丑甲寅丁卯",
+   "want": "fire",
+   "tier": "B",
+   "source": "《滴天髓闡微》(",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3212121212121212,
+    "fire": 0.19696969696969696,
+    "earth": 0.203030303030303,
+    "metal": 0.06060606060606061,
+    "water": 0.2181818181818182
+   },
+   "rank": [
+    "wood:32.1",
+    "water:21.8",
+    "earth:20.3",
+    "fire:19.7",
+    "metal:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 1.65,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 54,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 53.9,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2533333333333333,
+    "siksang": 0.21666666666666667,
+    "jaeseong": 0.2233333333333333,
+    "gwanseong": 0.06666666666666667,
+    "inseong": 0.24000000000000002
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "庚辰甲申丁未丙午",
+   "want": "water",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.1643939393939394,
+    "fire": 0.21651515151515152,
+    "earth": 0.3221212121212121,
+    "metal": 0.20606060606060606,
+    "water": 0.09090909090909091
+   },
+   "rank": [
+    "earth:32.2",
+    "fire:21.7",
+    "metal:20.6",
+    "wood:16.4",
+    "water:9.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.975,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 38,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 38.1,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.1381666666666667,
+    "siksang": 0.35433333333333333,
+    "jaeseong": 0.22666666666666668,
+    "gwanseong": 0.1,
+    "inseong": 0.18083333333333335
+   },
+   "gyeok": "정재격(正財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(38점)이라 인성·비겁만 후보로 세움 — 정답은 관살"
+  },
+  {
+   "key": "丙申癸巳辛卯壬辰",
+   "want": "water",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "water|R7 調候 우선(근소)",
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.19999999999999998,
+    "fire": 0.20606060606060606,
+    "earth": 0.12727272727272726,
+    "metal": 0.22424242424242424,
+    "water": 0.24242424242424243
+   },
+   "rank": [
+    "water:24.2",
+    "metal:22.4",
+    "fire:20.6",
+    "wood:20",
+    "earth:12.7"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.1,
+    "water": 0
+   },
+   "strength": 35,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 35.2,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.14666666666666667,
+    "siksang": 0.26666666666666666,
+    "jaeseong": 0.22,
+    "gwanseong": 0.22666666666666666,
+    "inseong": 0.13999999999999999
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·수(水)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   }
+  },
+  {
+   "key": "壬寅丁未丙寅壬辰",
+   "want": "water",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "water|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2606060606060606,
+    "fire": 0.3242424242424242,
+    "earth": 0.2636363636363636,
+    "metal": 0,
+    "water": 0.15151515151515152
+   },
+   "rank": [
+    "fire:32.4",
+    "earth:26.4",
+    "wood:26.1",
+    "water:15.2",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.925,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 58,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 58.5,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.25666666666666665,
+    "siksang": 0.29,
+    "jaeseong": 0,
+    "gwanseong": 0.16666666666666666,
+    "inseong": 0.2866666666666667
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙戌丁酉乙巳戊寅",
+   "want": "water",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.16363636363636364,
+    "fire": 0.3515151515151515,
+    "earth": 0.17878787878787877,
+    "metal": 0.30606060606060603,
+    "water": 0
+   },
+   "rank": [
+    "fire:35.2",
+    "metal:30.6",
+    "earth:17.9",
+    "wood:16.4",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.6,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 16,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 16.4,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.08,
+    "siksang": 0.3866666666666667,
+    "jaeseong": 0.19666666666666668,
+    "gwanseong": 0.33666666666666667,
+    "inseong": 0
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "己酉戊辰癸酉丙辰",
+   "want": "water",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "wood",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 官殺",
+    "wood|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.038181818181818185,
+    "fire": 0.06060606060606061,
+    "earth": 0.3345454545454546,
+    "metal": 0.41212121212121217,
+    "water": 0.15454545454545454
+   },
+   "rank": [
+    "metal:41.2",
+    "earth:33.5",
+    "water:15.5",
+    "fire:6.1",
+    "wood:3.8"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 2,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0.75
+   },
+   "strength": 57,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 56.7,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.06999999999999999,
+    "siksang": 0.041999999999999996,
+    "jaeseong": 0.06666666666666665,
+    "gwanseong": 0.368,
+    "inseong": 0.4533333333333333
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(57점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "壬辰丁未辛丑甲午",
+   "want": "water",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "water",
+   "rule": "R4 身强 → 官殺",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 官殺",
+    "water|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.13939393939393938,
+    "fire": 0.24848484848484848,
+    "earth": 0.35757575757575755,
+    "metal": 0.13636363636363635,
+    "water": 0.11818181818181818
+   },
+   "rank": [
+    "earth:35.8",
+    "fire:24.8",
+    "wood:13.9",
+    "metal:13.6",
+    "water:11.8"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.375,
+    "water": 0
+   },
+   "strength": 49,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 49.4,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.05,
+    "siksang": 0.13,
+    "jaeseong": 0.15333333333333335,
+    "gwanseong": 0.2733333333333333,
+    "inseong": 0.39333333333333337
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "甲寅辛未辛未丁酉",
+   "want": "water",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 財星",
+    "fire|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2393939393939394,
+    "fire": 0.15454545454545454,
+    "earth": 0.2727272727272727,
+    "metal": 0.3333333333333333,
+    "water": 0
+   },
+   "rank": [
+    "metal:33.3",
+    "earth:27.3",
+    "wood:23.9",
+    "fire:15.5",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.75,
+    "water": 0
+   },
+   "strength": 61,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 60.6,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26666666666666666,
+    "siksang": 0,
+    "jaeseong": 0.26333333333333336,
+    "gwanseong": 0.16999999999999998,
+    "inseong": 0.3
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 water가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "辛巳乙未乙酉壬午",
+   "want": "water",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.2727272727272727,
+    "fire": 0.19999999999999998,
+    "earth": 0.1939393939393939,
+    "metal": 0.2727272727272727,
+    "water": 0.06060606060606061
+   },
+   "rank": [
+    "wood:27.3",
+    "metal:27.3",
+    "fire:20",
+    "earth:19.4",
+    "water:6.1"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0.5,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 33,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": false
+   },
+   "support": 33.3,
+   "basis": "월령실령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.2,
+    "siksang": 0.22,
+    "jaeseong": 0.21333333333333332,
+    "gwanseong": 0.3,
+    "inseong": 0.06666666666666667
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "庚子己卯癸酉辛酉",
+   "want": "metal",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2424242424242424,
+    "fire": 0,
+    "earth": 0.12121212121212122,
+    "metal": 0.42424242424242425,
+    "water": 0.21212121212121213
+   },
+   "rank": [
+    "metal:42.4",
+    "wood:24.2",
+    "water:21.2",
+    "earth:12.1",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0.75
+   },
+   "strength": 64,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 63.6,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.13333333333333333,
+    "siksang": 0.26666666666666666,
+    "jaeseong": 0,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.4666666666666667
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(64점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "乙酉丁亥丙午己丑",
+   "want": "metal",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "earth|R4 身强 → 食傷 泄秀",
+    "water|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.3484848484848485,
+    "earth": 0.21515151515151515,
+    "metal": 0.15151515151515152,
+    "water": 0.1636363636363636
+   },
+   "rank": [
+    "fire:34.8",
+    "earth:21.5",
+    "water:16.4",
+    "metal:15.2",
+    "wood:12.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.125,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 47,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 47,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2833333333333333,
+    "siksang": 0.23666666666666666,
+    "jaeseong": 0.16666666666666666,
+    "gwanseong": 0.18,
+    "inseong": 0.13333333333333333
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 4순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丁未己酉乙巳丁亥",
+   "want": "metal",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.15151515151515152,
+    "fire": 0.24848484848484848,
+    "earth": 0.2393939393939394,
+    "metal": 0.2878787878787879,
+    "water": 0.07272727272727272
+   },
+   "rank": [
+    "metal:28.8",
+    "fire:24.8",
+    "earth:23.9",
+    "wood:15.2",
+    "water:7.3"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.5,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 22,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": false
+   },
+   "support": 22.4,
+   "basis": "월령득령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.06666666666666667,
+    "siksang": 0.2733333333333333,
+    "jaeseong": 0.26333333333333336,
+    "gwanseong": 0.31666666666666665,
+    "inseong": 0.08
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(22점)이라 인성·비겁만 후보로 세움 — 정답은 관살"
+  },
+  {
+   "key": "戊寅乙丑丙申庚寅",
+   "want": "metal",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2666666666666666,
+    "fire": 0.1515151515151515,
+    "earth": 0.26969696969696966,
+    "metal": 0.23030303030303023,
+    "water": 0.0818181818181818
+   },
+   "rank": [
+    "earth:27",
+    "wood:26.7",
+    "metal:23",
+    "fire:15.2",
+    "water:8.2"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.5,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 42,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 41.8,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.06666666666666667,
+    "siksang": 0.2966666666666667,
+    "jaeseong": 0.2533333333333333,
+    "gwanseong": 0.09000000000000001,
+    "inseong": 0.29333333333333333
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙寅甲午丁酉乙巳",
+   "want": "metal",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "fire|R3 專旺·兩氣 順勢",
+    "earth|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.2545454545454546,
+    "fire": 0.4363636363636364,
+    "earth": 0.09696969696969697,
+    "metal": 0.21212121212121213,
+    "water": 0
+   },
+   "rank": [
+    "fire:43.6",
+    "wood:25.5",
+    "metal:21.2",
+    "earth:9.7",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 2.35,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 69,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 69.1,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.38,
+    "siksang": 0.10666666666666667,
+    "jaeseong": 0.23333333333333334,
+    "gwanseong": 0,
+    "inseong": 0.28
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·목(木)화(火))",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "양기",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(순세)으로 조기 확정 — 정답 metal는 후보로 세우지 않음"
+  },
+  {
+   "key": "乙酉己丑庚子壬午",
+   "want": "metal",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "fire|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.06060606060606061,
+    "fire": 0.09090909090909091,
+    "earth": 0.4224242424242425,
+    "metal": 0.24545454545454545,
+    "water": 0.1806060606060606
+   },
+   "rank": [
+    "earth:42.2",
+    "metal:24.5",
+    "water:18.1",
+    "fire:9.1",
+    "wood:6.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.25,
+    "water": 0
+   },
+   "strength": 67,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 66.8,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.16999999999999998,
+    "siksang": 0.19866666666666666,
+    "jaeseong": 0.06666666666666667,
+    "gwanseong": 0.1,
+    "inseong": 0.46466666666666673
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·토(土)금(金))",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(67점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "丁酉丙午丁丑辛亥",
+   "want": "metal",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.45454545454545453,
+    "earth": 0.18787878787878787,
+    "metal": 0.22727272727272727,
+    "water": 0.09999999999999999
+   },
+   "rank": [
+    "fire:45.5",
+    "metal:22.7",
+    "earth:18.8",
+    "water:10",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 3,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.5,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 48,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 48.5,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.4,
+    "siksang": 0.20666666666666664,
+    "jaeseong": 0.25,
+    "gwanseong": 0.11,
+    "inseong": 0.03333333333333333
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "乙巳癸未戊子癸丑",
+   "want": "metal",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 財星",
+    "wood|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.10909090909090909,
+    "earth": 0.4309090909090908,
+    "metal": 0.046969696969696974,
+    "water": 0.29181818181818187
+   },
+   "rank": [
+    "earth:43.1",
+    "water:29.2",
+    "wood:12.1",
+    "fire:10.9",
+    "metal:4.7"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 0,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.9499999999999997,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 54,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 54,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.37399999999999994,
+    "siksang": 0.051666666666666666,
+    "jaeseong": 0.321,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.11999999999999998
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "己巳丙寅甲寅乙亥",
+   "want": "metal",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.5099999999999999,
+    "fire": 0.27954545454545454,
+    "earth": 0.14015151515151514,
+    "metal": 0.030303030303030304,
+    "water": 0.04
+   },
+   "rank": [
+    "wood:51",
+    "fire:28",
+    "earth:14",
+    "water:4",
+    "metal:3"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 1,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 2.3499999999999996,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 53,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 55,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.46099999999999997,
+    "siksang": 0.3075,
+    "jaeseong": 0.15416666666666667,
+    "gwanseong": 0.03333333333333333,
+    "inseong": 0.044000000000000004
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "곡직격(曲直格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·토(土)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "辛卯辛丑丁卯癸卯",
+   "want": "metal",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "earth|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.42424242424242425,
+    "fire": 0.09090909090909091,
+    "earth": 0.14545454545454545,
+    "metal": 0.24242424242424243,
+    "water": 0.09696969696969697
+   },
+   "rank": [
+    "wood:42.4",
+    "metal:24.2",
+    "earth:14.5",
+    "water:9.7",
+    "fire:9.1"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 52,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 51.5,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0,
+    "siksang": 0.16,
+    "jaeseong": 0.26666666666666666,
+    "gwanseong": 0.10666666666666667,
+    "inseong": 0.4666666666666667
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 metal가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "庚辰甲申癸亥癸亥",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.21515151515151515,
+    "fire": 0,
+    "earth": 0.15454545454545454,
+    "metal": 0.20606060606060606,
+    "water": 0.42424242424242425
+   },
+   "rank": [
+    "water:42.4",
+    "wood:21.5",
+    "metal:20.6",
+    "earth:15.5",
+    "fire:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 2.25
+   },
+   "strength": 63,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 63,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.36666666666666664,
+    "siksang": 0.23666666666666666,
+    "jaeseong": 0,
+    "gwanseong": 0.16999999999999998,
+    "inseong": 0.22666666666666666
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙子庚子丁丑辛亥",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "level": "종격",
+   "table": [
+    "water|R2 從格(棄命從)",
+    "metal|R2b 從하는 기운을 생하는 오행"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.15151515151515152,
+    "earth": 0.12727272727272726,
+    "metal": 0.22727272727272727,
+    "water": 0.4636363636363637
+   },
+   "rank": [
+    "water:46.4",
+    "metal:22.7",
+    "fire:15.2",
+    "earth:12.7",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 2,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 18,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": false
+   },
+   "support": 18.2,
+   "basis": "월령득령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.06666666666666667,
+    "siksang": 0.13999999999999999,
+    "jaeseong": 0.25,
+    "gwanseong": 0.51,
+    "inseong": 0.03333333333333333
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(종격)으로 조기 확정 — 정답 earth는 후보로 세우지 않음"
+  },
+  {
+   "key": "戊子乙卯丁巳丁未",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "wood|R3 專旺·兩氣 順勢",
+    "fire|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.3939393939393939,
+    "fire": 0.27878787878787875,
+    "earth": 0.1606060606060606,
+    "metal": 0.045454545454545456,
+    "water": 0.1212121212121212
+   },
+   "rank": [
+    "wood:39.4",
+    "fire:27.9",
+    "earth:16.1",
+    "water:12.1",
+    "metal:4.5"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.0499999999999998,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 67,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 67.3,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.20666666666666667,
+    "siksang": 0.1766666666666667,
+    "jaeseong": 0.05,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.4333333333333334
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·목(木)화(火))",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "양기",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "metal",
+   "gyeokEl": "water",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(순세)으로 조기 확정 — 정답 earth는 후보로 세우지 않음"
+  },
+  {
+   "key": "壬子丙午乙亥丁亥",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "water|R7 調候 우선(근소)",
+    "fire|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.16666666666666666,
+    "fire": 0.36363636363636365,
+    "earth": 0.10606060606060606,
+    "metal": 0,
+    "water": 0.36363636363636365
+   },
+   "rank": [
+    "fire:36.4",
+    "water:36.4",
+    "wood:16.7",
+    "earth:10.6",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0.625,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 53,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 53,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.08333333333333333,
+    "siksang": 0.4,
+    "jaeseong": 0.11666666666666667,
+    "gwanseong": 0,
+    "inseong": 0.4
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "乙巳丁亥壬午庚戌",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.3606060606060606,
+    "earth": 0.1727272727272727,
+    "metal": 0.1090909090909091,
+    "water": 0.23636363636363636
+   },
+   "rank": [
+    "fire:36.1",
+    "water:23.6",
+    "earth:17.3",
+    "wood:12.1",
+    "metal:10.9"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.2
+   },
+   "strength": 35,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": false
+   },
+   "support": 34.5,
+   "basis": "월령실령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.16,
+    "siksang": 0.13333333333333333,
+    "jaeseong": 0.39666666666666667,
+    "gwanseong": 0.18999999999999997,
+    "inseong": 0.12000000000000001
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·목(木)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(35점)이라 인성·비겁만 후보로 세움 — 정답은 관살"
+  },
+  {
+   "key": "壬辰丁未辛丑壬辰",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "fire|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.09696969696969697,
+    "fire": 0.1575757575757576,
+    "earth": 0.39999999999999997,
+    "metal": 0.13636363636363635,
+    "water": 0.2090909090909091
+   },
+   "rank": [
+    "earth:40",
+    "water:20.9",
+    "fire:15.8",
+    "metal:13.6",
+    "wood:9.7"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 2
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.375,
+    "water": 0
+   },
+   "strength": 54,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 53.6,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.05,
+    "siksang": 0.23,
+    "jaeseong": 0.10666666666666667,
+    "gwanseong": 0.17333333333333334,
+    "inseong": 0.44
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(54점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "己亥乙亥乙丑丁亥",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "earth|R4 身强 → 財星",
+    "fire|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.3333333333333333,
+    "fire": 0.06060606060606061,
+    "earth": 0.2424242424242424,
+    "metal": 0.045454545454545456,
+    "water": 0.3181818181818182
+   },
+   "rank": [
+    "wood:33.3",
+    "water:31.8",
+    "earth:24.2",
+    "fire:6.1",
+    "metal:4.5"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 1,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 65,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 65.2,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26666666666666666,
+    "siksang": 0.06666666666666667,
+    "jaeseong": 0.26666666666666666,
+    "gwanseong": 0.05,
+    "inseong": 0.35
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "甲午丙寅乙丑癸未",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R6 中和·病藥",
+   "level": "중화",
+   "table": [
+    "metal|R6 中和·病藥",
+    "water|R6b 調候",
+    "earth|R6c 格局用"
+   ],
+   "shares": {
+    "wood": 0.32727272727272727,
+    "fire": 0.2909090909090909,
+    "earth": 0.24848484848484848,
+    "metal": 0.045454545454545456,
+    "water": 0.08787878787878788
+   },
+   "rank": [
+    "wood:32.7",
+    "fire:29.1",
+    "earth:24.8",
+    "water:8.8",
+    "metal:4.5"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 1.45,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 42,
+   "strengthLevel": "중화",
+   "sub": "중화(강)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 41.5,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26,
+    "siksang": 0.32,
+    "jaeseong": 0.2733333333333333,
+    "gwanseong": 0.05,
+    "inseong": 0.09666666666666668
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丁亥辛亥乙亥丁亥",
+   "want": "earth",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "metal|R4b 다음 후보",
+    "earth|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.25757575757575757,
+    "fire": 0.12121212121212122,
+    "earth": 0.09999999999999999,
+    "metal": 0.12121212121212122,
+    "water": 0.39999999999999997
+   },
+   "rank": [
+    "water:40",
+    "wood:25.8",
+    "fire:12.1",
+    "metal:12.1",
+    "earth:10"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 1.375,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 66,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 65.8,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.18333333333333332,
+    "siksang": 0.13333333333333333,
+    "jaeseong": 0.11,
+    "gwanseong": 0.13333333333333333,
+    "inseong": 0.44
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 earth가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙戌戊戌辛未壬辰",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "fire|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.06363636363636364,
+    "fire": 0.1787878787878788,
+    "earth": 0.5212121212121212,
+    "metal": 0.14545454545454545,
+    "water": 0.09090909090909091
+   },
+   "rank": [
+    "earth:52.1",
+    "fire:17.9",
+    "metal:14.5",
+    "water:9.1",
+    "wood:6.4"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.44999999999999996,
+    "water": 0
+   },
+   "strength": 67,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 66.7,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.05999999999999999,
+    "siksang": 0.1,
+    "jaeseong": 0.07,
+    "gwanseong": 0.19666666666666668,
+    "inseong": 0.5733333333333334
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·수(水)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 wood가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙戌庚子丁卯丙午",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "water",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "water|R4 身强 → 官殺",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.18181818181818182,
+    "fire": 0.3333333333333333,
+    "earth": 0.10303030303030303,
+    "metal": 0.13939393939393938,
+    "water": 0.2424242424242424
+   },
+   "rank": [
+    "fire:33.3",
+    "water:24.2",
+    "wood:18.2",
+    "metal:13.9",
+    "earth:10.3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 3,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 52,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 51.5,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26666666666666666,
+    "siksang": 0.11333333333333333,
+    "jaeseong": 0.15333333333333332,
+    "gwanseong": 0.26666666666666666,
+    "inseong": 0.2
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(52점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "庚午己丑壬辰甲辰",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "metal",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.10606060606060606,
+    "fire": 0.09090909090909091,
+    "earth": 0.4787878787878788,
+    "metal": 0.12121212121212122,
+    "water": 0.20303030303030303
+   },
+   "rank": [
+    "earth:47.9",
+    "water:20.3",
+    "metal:12.1",
+    "wood:10.6",
+    "fire:9.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0.925
+   },
+   "strength": 32,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 32.4,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.12333333333333334,
+    "siksang": 0.11666666666666667,
+    "jaeseong": 0.1,
+    "gwanseong": 0.5266666666666667,
+    "inseong": 0.13333333333333333
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(32점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "己未己巳庚子甲申",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "fire",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "fire|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.09090909090909091,
+    "fire": 0.1636363636363636,
+    "earth": 0.3090909090909091,
+    "metal": 0.22424242424242424,
+    "water": 0.21212121212121213
+   },
+   "rank": [
+    "earth:30.9",
+    "metal:22.4",
+    "water:21.2",
+    "fire:16.4",
+    "wood:9.1"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 2,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.1,
+    "water": 0
+   },
+   "strength": 53,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 53.3,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.14666666666666667,
+    "siksang": 0.23333333333333334,
+    "jaeseong": 0.1,
+    "gwanseong": 0.18,
+    "inseong": 0.33999999999999997
+   },
+   "gyeok": "편관격(偏官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "fire",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 wood가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丁酉丙午戊寅丁巳",
+   "want": "wood",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 食傷 泄秀",
+    "wood|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.10909090909090909,
+    "fire": 0.5424242424242424,
+    "earth": 0.19696969696969696,
+    "metal": 0.15151515151515152,
+    "water": 0
+   },
+   "rank": [
+    "fire:54.2",
+    "earth:19.7",
+    "metal:15.2",
+    "wood:10.9",
+    "water:0"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 3,
+    "earth": 1,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0.875,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 74,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 73.9,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.11666666666666667,
+    "siksang": 0.16666666666666666,
+    "jaeseong": 0,
+    "gwanseong": 0.11999999999999998,
+    "inseong": 0.5966666666666666
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종강격(從强格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 wood가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "戊午己未丙戌己亥",
+   "want": "wood",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.06363636363636364,
+    "fire": 0.2063636363636364,
+    "earth": 0.6300000000000001,
+    "metal": 0.02727272727272727,
+    "water": 0.07272727272727272
+   },
+   "rank": [
+    "earth:63",
+    "fire:20.6",
+    "water:7.3",
+    "wood:6.4",
+    "metal:2.7"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 3,
+    "metal": 0,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.425,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 27,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 27,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.127,
+    "siksang": 0.6930000000000001,
+    "jaeseong": 0.029999999999999995,
+    "gwanseong": 0.08,
+    "inseong": 0.07
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·화(火)토(土))",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   }
+  },
+  {
+   "key": "庚子己丑壬寅辛亥",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "metal|R5 身弱 → 印星",
+    "water|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.13939393939393938,
+    "fire": 0.045454545454545456,
+    "earth": 0.41030303030303034,
+    "metal": 0.15454545454545454,
+    "water": 0.2503030303030303
+   },
+   "rank": [
+    "earth:41",
+    "water:25",
+    "metal:15.5",
+    "wood:13.9",
+    "fire:4.5"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.65
+   },
+   "strength": 40,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 40.5,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.1753333333333333,
+    "siksang": 0.15333333333333332,
+    "jaeseong": 0.05,
+    "gwanseong": 0.45133333333333336,
+    "inseong": 0.16999999999999998
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(40점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "丙寅庚子壬子辛亥",
+   "want": "wood",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "metal",
+   "rule": "R2 從格(棄命從)",
+   "level": "종격",
+   "table": [
+    "water|R2 從格(棄命從)",
+    "metal|R2b 從하는 기운을 생하는 오행"
+   ],
+   "shares": {
+    "wood": 0.10303030303030303,
+    "fire": 0.09090909090909091,
+    "earth": 0.03636363636363636,
+    "metal": 0.18181818181818182,
+    "water": 0.5878787878787879
+   },
+   "rank": [
+    "water:58.8",
+    "metal:18.2",
+    "wood:10.3",
+    "fire:9.1",
+    "earth:3.6"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 3.225
+   },
+   "strength": 77,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 77,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.5466666666666666,
+    "siksang": 0.11333333333333333,
+    "jaeseong": 0.1,
+    "gwanseong": 0.04,
+    "inseong": 0.2
+   },
+   "gyeok": "양인격(羊刃格)",
+   "gyeokStatus": "파격",
+   "special": {
+    "adopted": "윤하격(潤下格)",
+    "jong": "종왕격(從旺格)",
+    "jongGrade": "성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "진성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(종격)으로 조기 확정 — 정답 wood는 후보로 세우지 않음"
+  },
+  {
+   "key": "壬寅辛亥丁巳辛亥",
+   "want": "wood",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "wood",
+   "rule": "R7 調候 우선(근소)",
+   "level": "억부",
+   "table": [
+    "fire|R7 調候 우선(근소)",
+    "wood|R5 身弱 → 印星",
+    "fire|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.16363636363636364,
+    "fire": 0.2303030303030303,
+    "earth": 0.09999999999999999,
+    "metal": 0.22727272727272727,
+    "water": 0.27878787878787875
+   },
+   "rank": [
+    "water:27.9",
+    "fire:23",
+    "metal:22.7",
+    "wood:16.4",
+    "earth:10"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 0,
+    "metal": 2,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 1.15,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 39,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 39.4,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.15333333333333332,
+    "siksang": 0.11,
+    "jaeseong": 0.25,
+    "gwanseong": 0.30666666666666664,
+    "inseong": 0.18000000000000002
+   },
+   "gyeok": "정관격(正官格)",
+   "gyeokStatus": "성립(흠 있음)",
+   "special": {
+    "adopted": "",
+    "jong": "종관격(從官格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·목(木)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "wood",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 wood가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "癸巳己未庚子甲申",
+   "want": "fire",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "water|R4 身强 → 食傷 泄秀",
+    "wood|R4b 다음 후보",
+    "fire|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.12121212121212122,
+    "fire": 0.10909090909090909,
+    "earth": 0.303030303030303,
+    "metal": 0.19393939393939394,
+    "water": 0.2727272727272727
+   },
+   "rank": [
+    "earth:30.3",
+    "water:27.3",
+    "metal:19.4",
+    "wood:12.1",
+    "fire:10.9"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 0,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0.85,
+    "water": 0
+   },
+   "strength": 48,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 49.7,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.11333333333333333,
+    "siksang": 0.3,
+    "jaeseong": 0.13333333333333333,
+    "gwanseong": 0.11999999999999998,
+    "inseong": 0.33333333333333326
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 3순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "乙丑乙酉辛巳甲午",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "wood|R4 身强 → 財星",
+    "fire|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.24242424242424243,
+    "fire": 0.19999999999999998,
+    "earth": 0.1303030303030303,
+    "metal": 0.4090909090909091,
+    "water": 0.01818181818181818
+   },
+   "rank": [
+    "metal:40.9",
+    "wood:24.2",
+    "fire:20",
+    "earth:13",
+    "water:1.8"
+   ],
+   "exposeN": {
+    "wood": 3,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 2.125,
+    "water": 0
+   },
+   "strength": 54,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 53.9,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.35,
+    "siksang": 0.02,
+    "jaeseong": 0.26666666666666666,
+    "gwanseong": 0.22,
+    "inseong": 0.14333333333333334
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丁亥壬子辛巳丁酉",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "earth",
+   "second": "metal",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "earth|R5 身弱 → 印星",
+    "metal|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.2303030303030303,
+    "earth": 0.045454545454545456,
+    "metal": 0.25757575757575757,
+    "water": 0.43636363636363634
+   },
+   "rank": [
+    "water:43.6",
+    "metal:25.8",
+    "fire:23",
+    "earth:4.5",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 1.125,
+    "water": 0
+   },
+   "strength": 30,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": false
+   },
+   "support": 30.3,
+   "basis": "월령실령 · 득지 · 실세",
+   "sipShare": {
+    "bigeop": 0.18333333333333332,
+    "siksang": 0.4799999999999999,
+    "jaeseong": 0.03333333333333333,
+    "gwanseong": 0.2533333333333333,
+    "inseong": 0.05
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "earth",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "metal",
+    "resource": "earth",
+    "output": "water",
+    "wealth": "wood",
+    "officer": "fire"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(30점)이라 인성·비겁만 후보로 세움 — 정답은 관살"
+  },
+  {
+   "key": "辛巳丁酉丙寅己丑",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "earth",
+   "rule": "R4 身强 → 財星",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 財星",
+    "earth|R4b 다음 후보",
+    "water|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.10909090909090909,
+    "fire": 0.3303030303030303,
+    "earth": 0.1787878787878788,
+    "metal": 0.36363636363636365,
+    "water": 0.01818181818181818
+   },
+   "rank": [
+    "metal:36.4",
+    "fire:33",
+    "earth:17.9",
+    "wood:10.9",
+    "water:1.8"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0.975,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 44,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 43.9,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26333333333333336,
+    "siksang": 0.19666666666666668,
+    "jaeseong": 0.4,
+    "gwanseong": 0.02,
+    "inseong": 0.11999999999999998
+   },
+   "gyeok": "정재격(正財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종재격(從財格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·수(水)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "wood",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "fire",
+    "resource": "wood",
+    "output": "earth",
+    "wealth": "metal",
+    "officer": "water"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(44점)이라 식상·재성·관살만 후보로 세움 — 정답은 비겁"
+  },
+  {
+   "key": "丁丑庚戌乙巳壬午",
+   "want": "fire",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.09090909090909091,
+    "fire": 0.3212121212121212,
+    "earth": 0.27575757575757576,
+    "metal": 0.23333333333333334,
+    "water": 0.0787878787878788
+   },
+   "rank": [
+    "fire:32.1",
+    "earth:27.6",
+    "metal:23.3",
+    "wood:9.1",
+    "water:7.9"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 17,
+   "strengthLevel": "신약",
+   "sub": "신약(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 17,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0,
+    "siksang": 0.35333333333333333,
+    "jaeseong": 0.30333333333333334,
+    "gwanseong": 0.25666666666666665,
+    "inseong": 0.08666666666666667
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "유보",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(17점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "己巳辛未乙亥丁丑",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.19696969696969696,
+    "fire": 0.16969696969696968,
+    "earth": 0.3242424242424243,
+    "metal": 0.18181818181818182,
+    "water": 0.12727272727272726
+   },
+   "rank": [
+    "earth:32.4",
+    "wood:19.7",
+    "metal:18.2",
+    "fire:17",
+    "water:12.7"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.875,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 32,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 32.4,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.11666666666666665,
+    "siksang": 0.18666666666666662,
+    "jaeseong": 0.3566666666666667,
+    "gwanseong": 0.19999999999999998,
+    "inseong": 0.13999999999999996
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 1,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(32점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "己巳癸酉戊辰丙辰",
+   "want": "fire",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "metal|R4 身强 → 食傷 泄秀",
+    "water|R4b 다음 후보",
+    "wood|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.03318181818181818,
+    "fire": 0.13333333333333333,
+    "earth": 0.30242424242424243,
+    "metal": 0.3545454545454545,
+    "water": 0.1765151515151515
+   },
+   "rank": [
+    "metal:35.5",
+    "earth:30.2",
+    "water:17.7",
+    "fire:13.3",
+    "wood:3.3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 2,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.65,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 44,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": true,
+    "se": true
+   },
+   "support": 43.6,
+   "basis": "월령실령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.23266666666666672,
+    "siksang": 0.39,
+    "jaeseong": 0.19416666666666668,
+    "gwanseong": 0.036500000000000005,
+    "inseong": 0.1466666666666667
+   },
+   "gyeok": "상관격(傷官格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": "종아격(從兒格)",
+    "jongGrade": "가성립",
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "가성립",
+     "type": "종격",
+     "hwagi": "불성립",
+     "jong": "가성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "water",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신강(44점)이라 식상·재성·관살만 후보로 세움 — 정답은 인성"
+  },
+  {
+   "key": "甲戌庚午乙亥丁丑",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "water",
+   "second": "wood",
+   "rule": "R5 身弱 → 印星",
+   "level": "억부",
+   "table": [
+    "water|R5 身弱 → 印星",
+    "wood|R5b 比劫"
+   ],
+   "shares": {
+    "wood": 0.19696969696969696,
+    "fire": 0.2727272727272727,
+    "earth": 0.23333333333333336,
+    "metal": 0.16969696969696968,
+    "water": 0.12727272727272726
+   },
+   "rank": [
+    "fire:27.3",
+    "earth:23.3",
+    "wood:19.7",
+    "metal:17",
+    "water:12.7"
+   ],
+   "exposeN": {
+    "wood": 2,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 0
+   },
+   "rootW": {
+    "wood": 0.375,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 32,
+   "strengthLevel": "신약",
+   "sub": "신약(상)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": false
+   },
+   "support": 32.4,
+   "basis": "월령실령 · 실지 · 실세",
+   "sipShare": {
+    "bigeop": 0.11666666666666665,
+    "siksang": 0.3,
+    "jaeseong": 0.25666666666666665,
+    "gwanseong": 0.18666666666666662,
+    "inseong": 0.13999999999999996
+   },
+   "gyeok": "식신격(食神格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·금(金)化)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "강약 분류 오류",
+   "errWhy": "엔진은 신약(32점)이라 인성·비겁만 후보로 세움 — 정답은 식상"
+  },
+  {
+   "key": "壬辰辛亥甲戌丙寅",
+   "want": "fire",
+   "tier": "C",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R4 身强 → 食傷 泄秀",
+   "level": "억부",
+   "table": [
+    "fire|R4 身强 → 食傷 泄秀",
+    "earth|R4b 다음 후보",
+    "metal|R4c 다음 후보"
+   ],
+   "shares": {
+    "wood": 0.2424242424242425,
+    "fire": 0.13636363636363638,
+    "earth": 0.2363636363636364,
+    "metal": 0.14848484848484853,
+    "water": 0.23636363636363641
+   },
+   "rank": [
+    "wood:24.2",
+    "water:23.6",
+    "earth:23.6",
+    "metal:14.8",
+    "fire:13.6"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 1,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 1.25,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 48,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 47.9,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.16666666666666666,
+    "siksang": 0.15,
+    "jaeseong": 0.25999999999999995,
+    "gwanseong": 0.16333333333333336,
+    "inseong": 0.26
+   },
+   "gyeok": "편인격(偏印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "불성립",
+     "type": "",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 2,
+   "johuEl": "fire",
+   "johuUrgent": true,
+   "eokbuEl": "metal",
+   "gyeokEl": "metal",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   }
+  },
+  {
+   "key": "辛亥癸巳戊午丙辰",
+   "want": "fire",
+   "tier": "A",
+   "source": "《神峰通考》(明",
+   "got": "fire",
+   "second": "earth",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "fire|R3 專旺·兩氣 順勢",
+    "earth|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.048484848484848485,
+    "fire": 0.3424242424242424,
+    "earth": 0.2636363636363636,
+    "metal": 0.12121212121212122,
+    "water": 0.22424242424242424
+   },
+   "rank": [
+    "fire:34.2",
+    "earth:26.4",
+    "water:22.4",
+    "metal:12.1",
+    "wood:4.8"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 1,
+    "earth": 1,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 1.4249999999999998,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 61,
+   "strengthLevel": "신강",
+   "sub": "신강(상)",
+   "deuk": {
+    "ryeong": true,
+    "ji": false,
+    "se": true
+   },
+   "support": 60.6,
+   "basis": "월령득령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.18999999999999997,
+    "siksang": 0.13333333333333333,
+    "jaeseong": 0.24666666666666667,
+    "gwanseong": 0.05333333333333334,
+    "inseong": 0.37666666666666665
+   },
+   "gyeok": "건록격(建祿格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "화기격(化氣格·화(火)化)",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·화(火)化)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "화기",
+     "hwagi": "유보",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 3,
+   "johuEl": "water",
+   "johuUrgent": true,
+   "eokbuEl": "water",
+   "gyeokEl": "wood",
+   "role": {
+    "my": "earth",
+    "resource": "fire",
+    "output": "metal",
+    "wealth": "water",
+    "officer": "wood"
+   }
+  },
+  {
+   "key": "丙寅壬辰甲辰丁卯",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "wood",
+   "second": "fire",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "wood|R3 專旺·兩氣 順勢",
+    "fire|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.3484848484848485,
+    "fire": 0.15151515151515152,
+    "earth": 0.2727272727272727,
+    "metal": 0,
+    "water": 0.22727272727272727
+   },
+   "rank": [
+    "wood:34.8",
+    "earth:27.3",
+    "water:22.7",
+    "fire:15.2",
+    "metal:0"
+   ],
+   "exposeN": {
+    "wood": 1,
+    "fire": 2,
+    "earth": 0,
+    "metal": 0,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 1.875,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 0
+   },
+   "strength": 58,
+   "strengthLevel": "신강",
+   "sub": "신강(하)",
+   "deuk": {
+    "ryeong": false,
+    "ji": false,
+    "se": true
+   },
+   "support": 57.6,
+   "basis": "월령실령 · 실지 · 득세",
+   "sipShare": {
+    "bigeop": 0.2833333333333333,
+    "siksang": 0.16666666666666666,
+    "jaeseong": 0.3,
+    "gwanseong": 0,
+    "inseong": 0.25
+   },
+   "gyeok": "편재격(偏財格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "곡직격(曲直格)",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "전왕",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "water",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "fire",
+   "role": {
+    "my": "wood",
+    "resource": "water",
+    "output": "fire",
+    "wealth": "earth",
+    "officer": "metal"
+   },
+   "errCat": "순위 결정 오류",
+   "errWhy": "정답 fire가 규칙표에 2순위로 있었는데 1순위로 뽑히지 않음"
+  },
+  {
+   "key": "丙子丁酉壬申辛亥",
+   "want": "fire",
+   "tier": "B",
+   "source": "《神峰通考》(明",
+   "got": "metal",
+   "second": "water",
+   "rule": "R3 專旺·兩氣 順勢",
+   "level": "순세",
+   "table": [
+    "metal|R3 專旺·兩氣 順勢",
+    "water|R3b 順勢의 泄秀"
+   ],
+   "shares": {
+    "wood": 0.030303030303030304,
+    "fire": 0.18181818181818182,
+    "earth": 0.045454545454545456,
+    "metal": 0.41212121212121205,
+    "water": 0.3303030303030303
+   },
+   "rank": [
+    "metal:41.2",
+    "water:33",
+    "fire:18.2",
+    "earth:4.5",
+    "wood:3"
+   ],
+   "exposeN": {
+    "wood": 0,
+    "fire": 2,
+    "earth": 0,
+    "metal": 1,
+    "water": 1
+   },
+   "rootW": {
+    "wood": 0,
+    "fire": 0,
+    "earth": 0,
+    "metal": 0,
+    "water": 1.725
+   },
+   "strength": 74,
+   "strengthLevel": "극신강",
+   "sub": "극신강(하)",
+   "deuk": {
+    "ryeong": true,
+    "ji": true,
+    "se": true
+   },
+   "support": 74.2,
+   "basis": "월령득령 · 득지 · 득세",
+   "sipShare": {
+    "bigeop": 0.26333333333333336,
+    "siksang": 0.03333333333333333,
+    "jaeseong": 0.2,
+    "gwanseong": 0.05,
+    "inseong": 0.45333333333333325
+   },
+   "gyeok": "정인격(正印格)",
+   "gyeokStatus": "성립",
+   "special": {
+    "adopted": "양기성상격(兩氣成象格·금(金)수(水))",
+    "jong": null,
+    "jongGrade": null,
+    "hwagi": "화기격(化氣格·목(木)化)",
+    "grade2": {
+     "adopted": "진성립",
+     "type": "양기",
+     "hwagi": "불성립",
+     "jong": "불성립",
+     "note": "종류 판정과 성립 등급 판정을 나눴습니다. 진성립만이 용신 順勢로 확정되고, 가성립·유보는 정격 후보와 병렬로만 제시됩니다."
+    }
+   },
+   "johuLevel": 0,
+   "johuEl": "fire",
+   "johuUrgent": false,
+   "eokbuEl": "fire",
+   "gyeokEl": "earth",
+   "role": {
+    "my": "water",
+    "resource": "metal",
+    "output": "wood",
+    "wealth": "fire",
+    "officer": "earth"
+   },
+   "errCat": "격국 분류 오류",
+   "errWhy": "특수격(순세)으로 조기 확정 — 정답 fire는 후보로 세우지 않음"
+  }
+ ]
+}
