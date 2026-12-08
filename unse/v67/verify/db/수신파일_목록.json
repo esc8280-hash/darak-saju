@@ -1,0 +1,96 @@
+{
+ "chat_url": "https://chatgpt.com/local/6b17c8db-11c4-83e8-add6-5e5ccc84d083",
+ "files": [
+  {
+   "file": "part01.csv",
+   "rows": 6000,
+   "bytes": 1122035
+  },
+  {
+   "file": "part02.csv",
+   "rows": 6000,
+   "bytes": 1122482
+  },
+  {
+   "file": "part03.csv",
+   "rows": 6000,
+   "bytes": 1105661
+  },
+  {
+   "file": "part04.csv",
+   "rows": 6000,
+   "bytes": 1092725
+  },
+  {
+   "file": "part05.csv",
+   "rows": 6000,
+   "bytes": 1068562
+  },
+  {
+   "file": "part06.csv",
+   "rows": 6000,
+   "bytes": 1071074
+  },
+  {
+   "file": "part07.csv",
+   "rows": 6000,
+   "bytes": 1073479
+  },
+  {
+   "file": "part08.csv",
+   "rows": 6000,
+   "bytes": 1059440
+  },
+  {
+   "file": "part09.csv",
+   "rows": 6000,
+   "bytes": 1056090
+  },
+  {
+   "file": "part10.csv",
+   "rows": 6000,
+   "bytes": 1056290
+  },
+  {
+   "file": "part11.csv",
+   "rows": 6000,
+   "bytes": 1059003
+  },
+  {
+   "file": "part12.csv",
+   "rows": 6000,
+   "bytes": 1061365
+  },
+  {
+   "file": "part13.csv",
+   "rows": 6000,
+   "bytes": 1066146
+  },
+  {
+   "file": "part14.csv",
+   "rows": 6000,
+   "bytes": 1068558
+  },
+  {
+   "file": "part15.csv",
+   "rows": 6000,
+   "bytes": 1250420
+  },
+  {
+   "file": "part16.csv",
+   "rows": 6000,
+   "bytes": 1246533
+  },
+  {
+   "file": "part17.csv",
+   "rows": 6000,
+   "bytes": 1254852
+  },
+  {
+   "file": "part18.csv",
+   "rows": 4303,
+   "bytes": 889173
+  }
+ ],
+ "rows_total": 106303
+}

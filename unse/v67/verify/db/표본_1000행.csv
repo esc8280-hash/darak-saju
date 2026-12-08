@@ -1,0 +1,1001 @@
+﻿id,name,population,occupation_stratum,analysis_weight,birth_date,death_date,birth_status,year_pillar,month_pillar,day_pillar,hour_pillar,chart_status,citizenship,birthplace,birthplace_country,evidence_level
+Q1000002,Claus Hammel,comparison,작가,2.8935458955399618,1932-12-04,1990-04-12,exact_day,壬申,辛亥,己亥,,three_pillars,독일,Q559010,독일,one_provider_exact_day
+Q1000005,Karel Matěj Čapek-Chod,comparison,작가,2.8935458955399618,1860-02-21,1927-11-03,exact_day,庚申,戊寅,乙未,,three_pillars,체코슬로바키아,Q986068,체코,one_provider_exact_day
+Q100000817,Michael Flemisch,comparison,정치인,0.2845027807234049,1873-02-03,1954-08-19,exact_day,,,丙戌,,solar_boundary,미확인,Q17339123,독일,one_provider_exact_day
+Q10000101,Eliška Hladilová,comparison,연예인,2.7030956047340404,1993-01-23,,exact_day,壬申,癸丑,甲辰,,three_pillars,체코,브르노,체코,one_provider_exact_day
+Q100001260,Henk Rigters,comparison,연예인,2.7030956047340404,1915-10-06,2001-12-10,exact_day,乙卯,乙酉,庚午,,three_pillars,네덜란드 왕국,Q33432868,네덜란드,one_provider_exact_day
+Q1000015,플로리안 자르,comparison,연예인,2.7030956047340404,1983-06-23,,exact_day,癸亥,戊午,壬午,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q1000023,Wiltraut Rupp-von Brünneck,comparison,판사,1.799820131239747,1912-08-07,1977-08-18,exact_day,壬子,,乙卯,,solar_boundary,독일,Q671474,독일,one_provider_exact_day
+Q1000034,Joseph Dienger,comparison,교직원,3.1897959607497017,1818-11-05,1894-11-27,exact_day,戊寅,壬戌,壬申,,three_pillars,독일 제국,Q1591104,독일,one_provider_exact_day
+Q1000044,Sylvia Bayr-Klimpfinger,comparison,교직원,3.1897959607497017,1907-08-01,1980-07-25,exact_day,丁未,丁未,壬午,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q1000045,Eugen Karl Brammertz,comparison,기자,2.2036822094691537,1915-04-03,1987-03-05,exact_day,乙卯,己卯,甲子,,three_pillars,독일,미확인,미확인,one_provider_exact_day
+Q1000048,Franz Zimmermann,comparison,교직원,3.1897959607497017,1891-02-15,1962-01-24,exact_day,辛卯,庚寅,壬申,,three_pillars,독일,Q1948158,독일,one_provider_exact_day
+Q100005,타데우시 보로프스키,comparison,작가,2.8935458955399618,1922-11-12,1951-07-03,exact_day,壬戌,辛亥,甲申,,three_pillars,폴란드,Q156713,우크라이나,one_provider_exact_day
+Q1000050,Mayk Bullerjahn,comparison,운동선수,0.02708660769389015,1963-11-01,,exact_day,癸卯,壬戌,戊申,,three_pillars,독일 | 동독,Q4098,독일,one_provider_exact_day
+Q1000051,조지프 C. 오머호니,comparison,기자,2.2036822094691537,1884-11-05,1962-12-01,exact_day,甲申,甲戌,己未,,three_pillars,미국,첼시,미국,multiple_providers_agree
+Q1000053,바실리 네벤자,comparison,공무원,2.074649152427906,1962-02-26,,exact_day,壬寅,壬寅,乙未,,three_pillars,러시아,Q914,러시아,one_provider_exact_day
+Q1000061,발렌틴 시모넨코,comparison,정치인,0.2845027807234049,1940-07-04,,exact_day,庚辰,壬午,戊申,,three_pillars,우크라이나,Q1874,우크라이나,one_provider_exact_day
+Q1000070,Myron V. George,comparison,경찰,2.336159549792768,1900-01-06,1972-04-11,exact_day,己亥,,己卯,,solar_boundary,미국,Q1012345,미국,multiple_providers_agree
+Q1000074,Richard Ellerkmann,comparison,공무원,2.074649152427906,1928-06-06,,exact_day,戊辰,,丁丑,,solar_boundary,독일,Q2100,독일,one_provider_exact_day
+Q1000079,Otto Arndt Liebisch,comparison,교직원,3.1897959607497017,1935-01-22,2009-04-29,exact_day,甲戌,丁丑,戊戌,,three_pillars,독일,라이프치히,독일,one_provider_exact_day
+Q1000085,Frank P. Coburn,comparison,정치인,0.2845027807234049,1858-12-06,1932-11-02,exact_day,戊午,,癸酉,,solar_boundary,미국,Q2402603,미국,multiple_providers_agree
+Q1000087,Q1000087,comparison,교직원,3.1897959607497017,1933-03-26,2017-12-02,exact_day,癸酉,乙卯,辛卯,,three_pillars,독일,브르노,체코,one_provider_exact_day
+Q100011609,Nadia Boule,comparison,연예인,2.7030956047340404,1984-10-01,,exact_day,甲子,癸酉,戊辰,,three_pillars,그리스,아테네,그리스,one_provider_exact_day
+Q1000154,"Hugh Meade Alcorn, Jr.",comparison,변호사,1.9945026619919493,1907-10-20,1992-01-13,exact_day,丁未,庚戌,壬寅,,three_pillars,미국,미국,미국,one_provider_exact_day
+Q10001579,Uladzimir Dudzitsky,comparison,작가,2.8935458955399618,1911-01-08,,exact_day,庚戌,己丑,戊寅,,three_pillars,러시아 제국 | 베네수엘라 | 소련 | 오스트란트 국가판무관부,Q6489121,벨라루스,one_provider_exact_day
+Q100016969,Nikos Rovas,comparison,운동선수,0.02708660769389015,1977-09-20,,exact_day,丁巳,己酉,庚辰,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q1000180,Thilo Koch,comparison,작가,2.8935458955399618,1920-09-20,2006-09-12,exact_day,庚申,乙酉,辛巳,,three_pillars,독일,Q1723690,독일,one_provider_exact_day
+Q1000190,Christoph Behr,comparison,운동선수,0.02708660769389015,1989-03-21,,exact_day,己巳,丁卯,庚辰,,three_pillars,독일,Q278312,독일,one_provider_exact_day
+Q1000195,Dietmar Thieser,comparison,정치인,0.2845027807234049,1952-11-27,,exact_day,壬辰,辛亥,丁丑,,three_pillars,독일,Q1491241,독일,one_provider_exact_day
+Q1000198,Richard Mademann,comparison,운동선수,0.02708660769389015,1968-04-25,,exact_day,戊申,丙辰,乙丑,,three_pillars,독일,Q4048,독일,one_provider_exact_day
+Q1000204,Renee Goddard,comparison,연예인,2.7030956047340404,1923-02-02,2025-03-12,exact_day,壬戌,癸丑,丙午,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q10002044,Lean Nielsen,comparison,작가,2.8935458955399618,1935-01-28,2000-10-02,exact_day,甲戌,丁丑,甲辰,,three_pillars,덴마크 왕국,코펜하겐,덴마크,one_provider_exact_day
+Q1000233,Louis Rühl,comparison,사업가,2.051100353875943,1871-02-15,1957-11-09,exact_day,辛未,庚寅,丁亥,,three_pillars,독일,Q3852,독일,one_provider_exact_day
+Q1000235,James P. Latta,comparison,정치인,0.2845027807234049,1844-10-31,1911-09-11,exact_day,甲辰,甲戌,甲申,,three_pillars,미국,Q725573,미국,multiple_providers_agree
+Q100023943,Marco Alia,comparison,운동선수,0.02708660769389015,2000-04-26,,exact_day,庚辰,庚辰,甲寅,,three_pillars,미확인,Q242683,이탈리아,one_provider_exact_day
+Q1000242,Karl-Heinz Singer,comparison,운동선수,0.02708660769389015,1928-03-15,2005-03-26,exact_day,戊辰,乙卯,甲寅,,three_pillars,독일 | 동독,Q2861,독일,one_provider_exact_day
+Q100025380,Kerim Çalhanoğlu,comparison,운동선수,0.02708660769389015,2002-08-26,,exact_day,壬午,戊申,丙寅,,three_pillars,독일 | 튀르키예,Q2119,독일,one_provider_exact_day
+Q1000254,Thomas A. Szlezák,comparison,교직원,3.1897959607497017,1940-07-12,2023-10-18,exact_day,庚辰,癸未,丙辰,,three_pillars,독일,부다페스트,헝가리,one_provider_exact_day
+Q100026236,Kévin Boma,comparison,운동선수,0.02708660769389015,2002-11-20,,exact_day,壬午,辛亥,壬辰,,three_pillars,토고 | 프랑스,Q6616,프랑스,one_provider_exact_day
+Q10002689,Mariusz Ziółko,comparison,교직원,3.1897959607497017,1946-09-18,,exact_day,丙戌,丁酉,乙未,,three_pillars,폴란드,함부르크,독일,one_provider_exact_day
+Q100026920,Noah Fatar,comparison,운동선수,0.02708660769389015,2002-02-15,,exact_day,壬午,壬寅,甲寅,,three_pillars,모로코 | 프랑스,Q911450,프랑스,one_provider_exact_day
+Q1000275,Miguel Molina,comparison,운동선수,0.02708660769389015,1984-07-22,,exact_day,甲子,辛未,丁巳,,three_pillars,필리핀,Q1475,필리핀,one_provider_exact_day
+Q100027694,Ismaël Sow,comparison,운동선수,0.02708660769389015,2001-02-19,,exact_day,辛巳,庚寅,癸丑,,three_pillars,프랑스,Q184023,프랑스,one_provider_exact_day
+Q100028,Jörg Hube,comparison,연예인,2.7030956047340404,1943-11-22,2009-06-19,exact_day,癸未,癸亥,甲申,,three_pillars,독일,Q16085,독일,one_provider_exact_day
+Q1000282,Wilhelm Rohwedder,comparison,정치인,0.2845027807234049,1898-08-24,1987-03-03,exact_day,戊戌,庚申,己未,,three_pillars,독일,Q669101,독일,one_provider_exact_day
+Q100029,Otto Hermann von Vietinghoff,comparison,작가,2.8935458955399618,1722-12-03,1792-06-24,exact_day,壬寅,辛亥,丁丑,,three_pillars,독일 | 러시아 제국,Q1773,라트비아,one_provider_exact_day
+Q1000296,Fred Carreiro,comparison,운동선수,0.02708660769389015,1979-08-18,,exact_day,己未,壬申,丁巳,,three_pillars,브라질,Q42800,브라질,one_provider_exact_day
+Q100029727,Logan Delaurier-Chaubet,comparison,운동선수,0.02708660769389015,2002-04-22,,exact_day,壬午,甲辰,庚申,,three_pillars,프랑스,Q1368241,프랑스,one_provider_exact_day
+Q1000309,Frank Lienert-Mondanelli,comparison,교직원,3.1897959607497017,1955-01-20,,exact_day,甲午,丁丑,辛巳,,three_pillars,독일,Q685939,독일,one_provider_exact_day
+Q1000310,Isabella Kossina,comparison,정치인,0.2845027807234049,1962-08-18,,exact_day,壬寅,戊申,戊子,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q1000314,Tom O'Donnell,comparison,기자,2.2036822094691537,1926-08-30,2020-10-08,exact_day,丙寅,丙申,辛卯,,three_pillars,아일랜드,Q104313425,아일랜드,one_provider_exact_day
+Q100031473,Amadou Traoré,comparison,운동선수,0.02708660769389015,2002-03-07,,exact_day,壬午,癸卯,甲戌,,three_pillars,기니 | 프랑스,파리,프랑스,one_provider_exact_day
+Q1000315,Wulf-Dietrich Kavasch,comparison,정치인,0.2845027807234049,1944-07-19,2021-02-08,exact_day,甲申,辛未,甲申,,three_pillars,독일,Q503837,독일,one_provider_exact_day
+Q100032165,Ottone Schanzer,comparison,작가,2.8935458955399618,1877-04-18,1956-02-02,exact_day,丁丑,甲辰,辛酉,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q1000323,Heinrich Wilhelm Lawätz,comparison,작가,2.8935458955399618,1748-04-27,1825-06-27,exact_day,戊辰,丙辰,甲寅,,three_pillars,독일,Q490457,독일,one_provider_exact_day
+Q100033333,Giulio Fanti,comparison,교직원,3.1897959607497017,1956-02-03,,exact_day,乙未,己丑,庚子,,three_pillars,이탈리아,Q617,이탈리아,one_provider_exact_day
+Q100033357,Mouhamad Lamine Doumbouya,comparison,운동선수,0.02708660769389015,2000-03-14,,exact_day,庚辰,己卯,辛未,,three_pillars,프랑스,Q504853,프랑스,one_provider_exact_day
+Q1000337,Lothar Curdt,comparison,정치인,0.2845027807234049,1928-06-08,2005-07-06,exact_day,戊辰,戊午,己卯,,three_pillars,독일,Q1991856,독일,one_provider_exact_day
+Q100034236,Yanis Saidani,comparison,운동선수,0.02708660769389015,2001-08-20,,exact_day,辛巳,丙申,乙卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100034703,Alexandre Fressange,comparison,운동선수,0.02708660769389015,2001-02-02,,exact_day,庚辰,己丑,丙申,,three_pillars,카메룬 | 프랑스,미확인,미확인,one_provider_exact_day
+Q1000348,Rainer Neu,comparison,교직원,3.1897959607497017,1950-07-18,,exact_day,庚寅,癸未,甲寅,,three_pillars,독일,Q4011,독일,one_provider_exact_day
+Q100035,Franz von Gaudy,comparison,작가,2.8935458955399618,1800-04-19,1840-02-05,exact_day,庚申,庚辰,戊寅,,three_pillars,독일,Q4024,독일,one_provider_exact_day
+Q100035544,Etienne Green,comparison,운동선수,0.02708660769389015,2000-07-19,,exact_day,庚辰,癸未,戊寅,,three_pillars,영국 | 프랑스,Q184163,영국,one_provider_exact_day
+Q1000356,Rudolf Krause,comparison,정치인,0.2845027807234049,1931-02-11,2021-06-25,exact_day,辛未,庚寅,丁酉,,three_pillars,독일,Q219382,폴란드,one_provider_exact_day
+Q100035856,Luigi Mauri,comparison,교직원,3.1897959607497017,1804-09-29,1838-11-15,exact_day,甲子,癸酉,壬午,,three_pillars,미확인,밀라노,이탈리아,one_provider_exact_day
+Q100038752,Kaan Mert Nasircilar,comparison,운동선수,0.02708660769389015,2001-05-17,,exact_day,辛巳,癸巳,庚辰,,three_pillars,튀르키예,미확인,미확인,one_provider_exact_day
+Q100038758,Louis d'Eichthal,comparison,정치인,0.2845027807234049,1837-07-28,1912-08-06,exact_day,丁酉,丁未,壬申,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q100039033,Adem Metin Türk,comparison,운동선수,0.02708660769389015,2004-01-15,,exact_day,癸未,乙丑,癸巳,,three_pillars,튀르키예,Q173545,시리아,one_provider_exact_day
+Q1000392,Gejza Ferdinandy,comparison,교직원,3.1897959607497017,1864-06-10,1924-03-15,exact_day,甲子,庚午,丙午,,three_pillars,헝가리,Q25409,슬로바키아,one_provider_exact_day
+Q1000395,György Ferdinandy,comparison,작가,2.8935458955399618,1935-10-11,2024-01-07,exact_day,乙亥,丙戌,庚申,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000401,Gyula Ferdinandy,comparison,정치인,0.2845027807234049,1873-06-01,1960-01-16,exact_day,癸酉,丁巳,甲申,,three_pillars,헝가리,Q25409,슬로바키아,one_provider_exact_day
+Q1000405,Miguel de Ferdinandy,comparison,교직원,3.1897959607497017,1912-10-05,1993-10-07,exact_day,壬子,己酉,甲寅,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000408,Larry Augustin,comparison,사업가,2.051100353875943,1962-10-10,,exact_day,壬寅,庚戌,辛巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100041077,Abdulkadir Sünger,comparison,운동선수,0.02708660769389015,2000-05-24,,exact_day,庚辰,辛巳,壬午,,three_pillars,튀르키예,Q170967 | Q1911954,튀르키예,one_provider_exact_day
+Q1000418,Dávid Ferdős,comparison,교직원,3.1897959607497017,1787-12-27,1866-11-11,exact_day,丁未,壬子,壬午,,three_pillars,헝가리,Q1176546,헝가리,one_provider_exact_day
+Q100041926,Jonathan Mendelsohn,comparison,연예인,2.7030956047340404,1980-06-19,,exact_day,庚申,壬午,癸亥,,three_pillars,미국,브루클린,미국,one_provider_exact_day
+Q1000425,Li Fei,comparison,운동선수,0.02708660769389015,1983-02-17,,exact_day,癸亥,甲寅,丙子,,three_pillars,중화인민공화국,Q11746,중화인민공화국,one_provider_exact_day
+Q100042751,Abdulkadir Tasdan,comparison,운동선수,0.02708660769389015,2003-06-18,,exact_day,癸未,戊午,壬戌,,three_pillars,튀르키예,Q2355838,튀르키예,one_provider_exact_day
+Q1000439,버드 컬런,comparison,사업가,2.051100353875943,1927-04-20,2005-07-05,exact_day,丁卯,甲辰,甲申,,three_pillars,캐나다,Q7961456,캐나다,one_provider_exact_day
+Q100044214,Hédi Bergl,comparison,교직원,3.1897959607497017,1911-09-08,1985-04-19,exact_day,辛亥,,辛巳,,solar_boundary,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000444,Hermann Klenner,comparison,정치인,0.2845027807234049,1926-01-05,,exact_day,乙丑,,甲午,,solar_boundary,독일 | 동독,Q571748,독일,one_provider_exact_day
+Q1000464,Evelin Ferencsik,comparison,운동선수,0.02708660769389015,1989-03-20,,exact_day,己巳,丁卯,己卯,,three_pillars,헝가리,Q214942,헝가리,one_provider_exact_day
+Q1000488,Gyula Ferencz,comparison,운동선수,0.02708660769389015,1937-08-20,2021-12-17,exact_day,丁丑,戊申,己卯,,three_pillars,헝가리,Q168648,헝가리,one_provider_exact_day
+Q1000489,Győző Ferencz,comparison,작가,2.8935458955399618,1954-04-04,,exact_day,甲午,,庚寅,,solar_boundary,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000491,Bud Collins,comparison,운동선수,0.02708660769389015,1929-06-17,2016-03-04,exact_day,己巳,庚午,癸巳,,three_pillars,미국,라이마,미국,one_provider_exact_day
+Q1000494,László Ferencz,comparison,교직원,3.1897959607497017,1961-09-14,,exact_day,辛丑,丁酉,庚戌,,three_pillars,루마니아,Q1090739,루마니아,one_provider_exact_day
+Q1000498,버드 그린스펀,comparison,작가,2.8935458955399618,1926-09-18,2010-12-25,exact_day,丙寅,丁酉,庚戌,,three_pillars,미국,뉴욕,미국,one_provider_exact_day
+Q1000502,버드 올슨,comparison,정치인,0.2845027807234049,1925-10-06,2002-02-14,exact_day,乙丑,乙酉,癸亥,,three_pillars,캐나다,앨버타주,캐나다,one_provider_exact_day
+Q1000503,István Ferencz S.,comparison,작가,2.8935458955399618,1945-01-01,,exact_day,甲申,丙子,庚午,,three_pillars,루마니아,Q875967,루마니아,one_provider_exact_day
+Q1000513,Anna Ferenczi,comparison,운동선수,0.02708660769389015,1972-09-23,,exact_day,壬子,己酉,丁巳,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000520,Gábor Ferenczi,comparison,교직원,3.1897959607497017,1950-05-07,,exact_day,庚寅,辛巳,壬寅,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000535,Magda Ferenczi,comparison,작가,2.8935458955399618,1890-01-11,1913-01-02,exact_day,己丑,丁丑,壬辰,,three_pillars,헝가리,Q100188,루마니아,one_provider_exact_day
+Q1000540,János Ferenczi,comparison,운동선수,0.02708660769389015,1991-04-03,,exact_day,辛未,辛卯,癸卯,,three_pillars,헝가리,데브레첸,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | 루마니아 왕국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국,one_provider_exact_day
+Q1000541,Sándor Ferenczi,comparison,과학자,2.4061510143338296,1901-08-07,1945-03-29,exact_day,辛丑,,丁巳,,solar_boundary,미확인,Q1696811,루마니아,one_provider_exact_day
+Q1000545,Friedrich von Romberg,comparison,사업가,2.051100353875943,1729-08-05,,exact_day,己酉,辛未,甲寅,,three_pillars,오스트리아령 네덜란드,Q2366330,독일,one_provider_exact_day
+Q1000551,Sári Ferenczi,comparison,작가,2.8935458955399618,1887-06-23,1952-03-08,exact_day,丁亥,丙午,己未,,three_pillars,헝가리,Q100188,루마니아,one_provider_exact_day
+Q1000559,Gyula Ferenczy,comparison,연예인,2.7030956047340404,1891-04-12,1962-02-13,exact_day,辛卯,壬辰,戊辰,,three_pillars,미확인,Q100188,루마니아,one_provider_exact_day
+Q1000561,György Ferenczy,comparison,작가,2.8935458955399618,1901-04-14,1967-04-27,exact_day,辛丑,壬辰,壬戌,,three_pillars,루마니아 | 헝가리,Q100188,루마니아,one_provider_exact_day
+Q1000563,György Ferenczy,comparison,교직원,3.1897959607497017,1902-02-08,1983-07-28,exact_day,壬寅,壬寅,壬戌,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000565,Imre Ferenczy,comparison,의료인,2.4770656775390076,1932-07-25,2023-09-01,exact_day,壬申,丁未,丁亥,,three_pillars,헝가리,Q1072301,헝가리,one_provider_exact_day
+Q1000568,Jakab Zsigmond Ferenczy,comparison,교직원,3.1897959607497017,1811-02-26,1884-05-22,exact_day,辛未,庚寅,癸未,,three_pillars,헝가리,Q426000,헝가리,one_provider_exact_day
+Q100057725,Maida Bryant,comparison,정치인,0.2845027807234049,1926-12-12,2016-04-04,exact_day,丙寅,庚子,乙亥,,three_pillars,뉴질랜드,Q5137879,뉴질랜드,one_provider_exact_day
+Q1000579,Károly Ferenczy,comparison,의료인,2.4770656775390076,1901-10-14,1972-10-03,exact_day,辛丑,戊戌,乙丑,,three_pillars,헝가리,세게드,헝가리,one_provider_exact_day
+Q1000581,Jakob Friedrich von Rösch,comparison,교직원,3.1897959607497017,1743-10-26,1841-01-08,exact_day,癸亥,壬戌,己丑,,three_pillars,독일,Q1272203,독일,one_provider_exact_day
+Q100058741,Aniello Barbati,comparison,교직원,3.1897959607497017,1824-09-04,1895-01-05,exact_day,甲申,壬申,壬寅,,three_pillars,미확인,나폴리,이탈리아,one_provider_exact_day
+Q1000591,Miklós Ferenczy,comparison,의료인,2.4770656775390076,1931-03-27,2020-12-30,exact_day,辛未,辛卯,辛巳,,three_pillars,헝가리,Q1072301,헝가리,one_provider_exact_day
+Q1000592,타이슨 퓨리,comparison,운동선수,0.02708660769389015,1988-08-12,,exact_day,戊辰,庚申,己亥,,three_pillars,영국,맨체스터,영국,one_provider_exact_day
+Q1000596,Noémi Ferenczy,comparison,교직원,3.1897959607497017,1890-06-18,1957-12-20,exact_day,庚寅,壬午,庚午,,three_pillars,헝가리,Q390798,헝가리,one_provider_exact_day
+Q1000598,Teréz Ferenczy,comparison,작가,2.8935458955399618,1823-12-17,1853-05-22,exact_day,癸未,甲子,庚辰,,three_pillars,헝가리,Q829812,슬로바키아,one_provider_exact_day
+Q1000600,고다이 도모아쓰,comparison,사업가,2.051100353875943,1836-02-12,1885-09-25,exact_day,丙申,庚寅,庚辰,,three_pillars,일본,Q15674,일본,one_provider_exact_day
+Q1000602,Zsizsi Ferenczy,comparison,연예인,2.7030956047340404,1895-01-13,1969-02-13,exact_day,甲午,丁丑,庚申,,three_pillars,루마니아,Q100188,루마니아,one_provider_exact_day
+Q1000605,Árpád Ferenczy,comparison,교직원,3.1897959607497017,1877-01-15,,exact_day,丙子,辛丑,戊子,,three_pillars,헝가리,죄르,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | Provisional Goverment of the Republic of Hungary | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 민주공화국 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국 | 헝가리 평의회 공화국,one_provider_exact_day
+Q1000608,János Ferenczi,comparison,공무원,2.074649152427906,1789-03-22,1868-04-25,exact_day,己酉,丁卯,癸丑,,three_pillars,헝가리,Q713840,루마니아,one_provider_exact_day
+Q1000619,Sonja Gerstner,comparison,작가,2.8935458955399618,1952-06-13,1971-03-08,exact_day,壬辰,丙午,庚寅,,three_pillars,동독,베를린,독일,one_provider_exact_day
+Q1000621,József Ferge,comparison,기자,2.2036822094691537,1830-03-27,1891-06-19,exact_day,庚寅,己卯,壬辰,,three_pillars,헝가리,Q514273,헝가리,one_provider_exact_day
+Q1000622,Zsuzsa Ferge,comparison,교직원,3.1897959607497017,1931-04-25,2024-04-04,exact_day,辛未,壬辰,庚戌,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1000626,야나카 히로시,comparison,연예인,2.7030956047340404,1958-03-10,,exact_day,戊戌,乙卯,丙戌,,three_pillars,일본,도쿄도,일본,one_provider_exact_day
+Q1000631,Steffen Gräbner,comparison,연예인,2.7030956047340404,1957-12-21,,exact_day,丁酉,壬子,丁卯,,three_pillars,독일,드레스덴,독일,one_provider_exact_day
+Q100063177,Raizō Kanda,comparison,사업가,2.051100353875943,1872-08-29,1934-12-08,exact_day,壬申,戊申,戊申,,three_pillars,일본,Q106836470,일본,one_provider_exact_day
+Q1000637,Oluf Borch de Schouboe,comparison,정치인,0.2845027807234049,1777-06-05,1844-12-21,exact_day,丁酉,,乙丑,,solar_boundary,노르웨이,Q26793,노르웨이,one_provider_exact_day
+Q1000643,Sámuel Ferjencsik,comparison,기자,2.2036822094691537,1793-12-04,1855-07-28,exact_day,癸丑,癸亥,辛卯,,three_pillars,헝가리,Q11874,슬로바키아,one_provider_exact_day
+Q1000644,István Ferincz,comparison,교직원,3.1897959607497017,1942-08-04,2025-10-03,exact_day,壬午,丁未,己丑,,three_pillars,헝가리,Q1089338,헝가리,one_provider_exact_day
+Q1000652,Csaba Ferkó,comparison,운동선수,0.02708660769389015,1987-07-07,,exact_day,丁卯,,丁巳,,solar_boundary,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100065715,Marco Buscovich,comparison,교직원,3.1897959607497017,1836-12-02,,exact_day,丙申,己亥,甲戌,,three_pillars,미확인,Q641,이탈리아,one_provider_exact_day
+Q100065772,Clara Benson,comparison,연예인,2.7030956047340404,2000-08-19,,exact_day,庚辰,甲申,己酉,,three_pillars,가나,Q182059,가나,one_provider_exact_day
+Q1000675,Herbert Sklenka,comparison,작가,2.8935458955399618,1958-05-28,,exact_day,戊戌,丁巳,乙巳,,three_pillars,오스트리아,Q41329,오스트리아,one_provider_exact_day
+Q1000687,Karl Otto Henseling,comparison,작가,2.8935458955399618,1945-06-26,2011-01-28,exact_day,乙酉,壬午,丙寅,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q1000698,Günther Jahn,comparison,정치인,0.2845027807234049,1930-01-09,2015-10-29,exact_day,己巳,丁丑,己未,,three_pillars,독일 | 동독,Q1729,독일,one_provider_exact_day
+Q100070570,Giuseppe Alessandri,comparison,교직원,3.1897959607497017,1894-10-26,1976-06-29,exact_day,甲午,甲戌,辛丑,,three_pillars,미확인,Q3947749,이탈리아,one_provider_exact_day
+Q100070737,Alberto Montanari,comparison,교직원,3.1897959607497017,1878-12-24,1953-02-15,exact_day,戊寅,甲子,丙子,,three_pillars,미확인,Q6761,이탈리아,one_provider_exact_day
+Q1000714,Rudolph von Holzschuher,comparison,정치인,0.2845027807234049,1777-01-22,1861-07-20,exact_day,丙申,辛丑,辛亥,,three_pillars,독일,뉘른베르크,독일,one_provider_exact_day
+Q1000716,Charles Baud,comparison,정치인,0.2845027807234049,1825-04-17,1908-12-25,exact_day,乙酉,庚辰,丁亥,,three_pillars,스위스,Q43202,스위스,one_provider_exact_day
+Q1000729,José Maria Ferreira de Castro,comparison,작가,2.8935458955399618,1898-05-24,1974-06-29,exact_day,戊戌,丁巳,丁亥,,three_pillars,포르투갈,Q18468715,포르투갈,one_provider_exact_day
+Q100073,Leberecht Migge,comparison,작가,2.8935458955399618,1881-03-20,1935-05-30,exact_day,辛巳,辛卯,癸丑,,three_pillars,독일,Q1792,폴란드,one_provider_exact_day
+Q100074360,Edouard Aujay,comparison,작가,2.8935458955399618,1898-02-22,1969-12-09,exact_day,戊戌,甲寅,丙辰,,three_pillars,프랑스,Q38380,프랑스,one_provider_exact_day
+Q1000748,Jona Mues,comparison,연예인,2.7030956047340404,1981-04-07,,exact_day,辛酉,壬辰,乙卯,,three_pillars,독일,함부르크,독일,one_provider_exact_day
+Q100077086,Ulisse Corticelli,comparison,교직원,3.1897959607497017,1821-01-30,1880-02-05,exact_day,庚辰,己丑,己酉,,three_pillars,이탈리아 왕국,Q13364,이탈리아,one_provider_exact_day
+Q100077332,Gino Tani,comparison,교직원,3.1897959607497017,1901-05-31,1987-04-04,exact_day,辛丑,癸巳,己酉,,three_pillars,이탈리아 | 이탈리아 왕국,Q159605,이탈리아,one_provider_exact_day
+Q100077443,Enrico Contessa,comparison,교직원,3.1897959607497017,1877-11-27,1948-04-28,exact_day,丁丑,辛亥,甲辰,,three_pillars,이탈리아 | 이탈리아 왕국,Q495,이탈리아,one_provider_exact_day
+Q100077655,Andrea D'Angeli,comparison,교직원,3.1897959607497017,1868-11-09,1940-10-28,exact_day,戊辰,癸亥,己亥,,three_pillars,미확인,Q617,이탈리아,one_provider_exact_day
+Q100077889,Carmelo Giacchino,comparison,교직원,3.1897959607497017,1892-02-15,1976-01-17,exact_day,壬辰,壬寅,丁丑,,three_pillars,미확인,Q481544,이탈리아,one_provider_exact_day
+Q1000788,Buddha Scheidegger,comparison,판사,1.799820131239747,1940-05-13,2020-02-26,exact_day,庚辰,辛巳,丙辰,,three_pillars,스위스,Q69612,스위스,one_provider_exact_day
+Q1000791,존 젱킨스,comparison,운동선수,0.02708660769389015,1991-03-06,,exact_day,,,乙亥,,solar_boundary,미국,Q335955,미국,one_provider_exact_day
+Q100079302,Milan Piško,comparison,운동선수,0.02708660769389015,1996-03-06,,exact_day,丙子,辛卯,壬寅,,three_pillars,체코,프라하,체코,one_provider_exact_day
+Q1000799,허버트 그린필드,comparison,정치인,0.2845027807234049,1869-11-25,1949-08-23,exact_day,己巳,乙亥,庚申,,three_pillars,캐나다,Q172157,영국,one_provider_exact_day
+Q1000800,Heinz Bierbaum,comparison,교직원,3.1897959607497017,1946-12-05,,exact_day,丙戌,己亥,癸丑,,three_pillars,독일,Q83271,독일,one_provider_exact_day
+Q1000803,Hansjörg Wyss,comparison,사업가,2.051100353875943,1935-09-19,,exact_day,乙亥,乙酉,戊戌,,three_pillars,스위스,Q70,스위스,one_provider_exact_day
+Q1000805,Johannes Ising,comparison,정치인,0.2845027807234049,1902-02-28,1971-12-06,exact_day,壬寅,壬寅,壬午,,three_pillars,독일,Q1157419,독일,one_provider_exact_day
+Q1000836,Buddhadeb Bhattacharjee,comparison,작가,2.8935458955399618,1944-03-01,2024-08-08,exact_day,甲申,丙寅,甲子,,three_pillars,영국령 인도 제국 | 인도 | 인도 자치령,Q1348,인도,one_provider_exact_day
+Q1000841,Stephen A. Northway,comparison,변호사,1.9945026619919493,1833-06-19,1898-09-08,exact_day,癸巳,戊午,壬申,,three_pillars,미국,뉴욕주,미국,multiple_providers_agree
+Q1000860,Pyotr Buslov,comparison,연예인,2.7030956047340404,1976-06-01,,exact_day,丙辰,癸巳,甲申,,three_pillars,러시아,Q4454,러시아,one_provider_exact_day
+Q1000884,Roger Morris,comparison,작가,2.8935458955399618,1960-02-10,,exact_day,庚子,戊寅,戊辰,,three_pillars,영국,맨체스터,영국,one_provider_exact_day
+Q100088655,트레이시 보아치,comparison,연예인,2.7030956047340404,1991-01-17,,exact_day,庚午,己丑,丁亥,,three_pillars,가나,가나,가나,one_provider_exact_day
+Q1000902,Imre Fest,comparison,작가,2.8935458955399618,1817-11-03,1883-03-11,exact_day,丁丑,庚戌,乙丑,,three_pillars,헝가리,Q537778,슬로바키아,one_provider_exact_day
+Q100091999,Javier Alonso Salgueiro,comparison,노동자,2.0663458110516935,1951-08-20,1989-10-04,exact_day,辛卯,丙申,壬辰,,three_pillars,스페인,Q12951303,스페인,one_provider_exact_day
+Q1000920,Gert Haendler,comparison,교직원,3.1897959607497017,1924-08-17,2019-11-28,exact_day,甲子,壬申,戊辰,,three_pillars,독일 | 동독,베를린,독일,one_provider_exact_day
+Q1000922,Andor Festetics,comparison,작가,2.8935458955399618,1857-11-26,1929-03-25,exact_day,丁巳,辛亥,戊午,,three_pillars,헝가리,Q854933,헝가리,one_provider_exact_day
+Q1000924,György Festetics,comparison,공무원,2.074649152427906,1882-09-04,1941-08-04,exact_day,壬午,戊申,丙午,,three_pillars,헝가리,Q4100,독일,one_provider_exact_day
+Q1000934,Charles Lauritsen,comparison,교직원,3.1897959607497017,1892-04-04,1968-04-13,exact_day,壬辰,,丙寅,,solar_boundary,미국,Q27678,덴마크,one_provider_exact_day
+Q1000937,György Festetics,comparison,공무원,2.074649152427906,1815-04-23,1883-02-12,exact_day,乙亥,庚辰,庚子,,three_pillars,헝가리,빈,오스트리아,one_provider_exact_day
+Q1000945,Leó Festetics,comparison,정치인,0.2845027807234049,1800-10-08,1884-11-15,exact_day,庚申,,庚午,,solar_boundary,헝가리,페치,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | Q156506 | 세르브인 크로아트인 슬로벤인 왕국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국,one_provider_exact_day
+Q1000952,Pál Festetics,comparison,정치인,0.2845027807234049,1722-12-07,1782-04-07,exact_day,壬寅,,辛巳,,solar_boundary,헝가리,Q1043606,슬로바키아,one_provider_exact_day
+Q1000953,Marie Festetics von Tolna,comparison,작가,2.8935458955399618,1839-10-20,1923-04-16,exact_day,己亥,甲戌,丙午,,three_pillars,헝가리,Q843021,헝가리,one_provider_exact_day
+Q1000955,Pál Festetics,comparison,정치인,0.2845027807234049,1841-04-25,1924-05-07,exact_day,辛丑,壬辰,己未,,three_pillars,헝가리,페슈트,헝가리,one_provider_exact_day
+Q1000957,Sándor Festetics,comparison,정치인,0.2845027807234049,1882-05-31,1956-09-12,exact_day,壬午,乙巳,庚午,,three_pillars,헝가리,Q912764,헝가리,one_provider_exact_day
+Q1000963,Gyula Szávay,comparison,작가,2.8935458955399618,1861-08-29,1935-05-01,exact_day,辛酉,丙申,庚戌,,three_pillars,헝가리,Q571136,세르비아,one_provider_exact_day
+Q1000979,György Feszt,comparison,의료인,2.4770656775390076,1889-04-13,1952-01-07,exact_day,己丑,戊辰,己未,,three_pillars,루마니아 | 헝가리,Q100188,루마니아,one_provider_exact_day
+Q1000985,Milan Pacanda,comparison,운동선수,0.02708660769389015,1978-02-28,,exact_day,戊午,甲寅,辛酉,,three_pillars,체코,Q146342,체코,one_provider_exact_day
+Q1000986,György Feszt,comparison,의료인,2.4770656775390076,1925-09-15,2019-01-17,exact_day,乙丑,乙酉,壬寅,,three_pillars,루마니아,Q100188,루마니아,one_provider_exact_day
+Q1000990,Béla Fesztbaum,comparison,연예인,2.7030956047340404,1975-01-06,,exact_day,甲寅,,壬子,,solar_boundary,헝가리,Q167109,헝가리,one_provider_exact_day
+Q1000992,László Feszt,comparison,교직원,3.1897959607497017,1930-10-17,2013-05-03,exact_day,庚午,丙戌,庚子,,three_pillars,루마니아,Q100188,루마니아,one_provider_exact_day
+Q1000999,Adolf Feszty,comparison,정치인,0.2845027807234049,1846-08-17,1900-02-26,exact_day,丙午,丙申,己卯,,three_pillars,헝가리,Q856402,슬로바키아,one_provider_exact_day
+Q1001,마하트마 간디,comparison,작가,2.8935458955399618,1869-10-02,1948-01-30,exact_day,己巳,癸酉,丙寅,,three_pillars,인도,Q6419912,인도,one_provider_exact_day
+Q1001020,Náthániel Feuer,comparison,교직원,3.1897959607497017,1844-08-24,1902-11-25,exact_day,甲辰,壬申,丙子,,three_pillars,헝가리,Q1022967,슬로바키아,one_provider_exact_day
+Q1001025,Irmgard von Witzleben,comparison,직업 미분류,1.0,1896-07-17,,exact_day,丙申,乙未,辛未,,three_pillars,독일국,Q490665,독일,one_provider_exact_day
+Q100103810,Florinel Sandu,comparison,운동선수,0.02708660769389015,2001-01-23,,exact_day,庚辰,己丑,丙戌,,three_pillars,루마니아,Q19660,루마니아,one_provider_exact_day
+Q100104168,Kanti Biswas,comparison,정치인,0.2845027807234049,1932-01-01,2016-04-27,exact_day,辛未,庚子,辛酉,,three_pillars,인도,Q2093552,방글라데시,one_provider_exact_day
+Q100104196,Vittorio Amedeo Balbo Bertone,comparison,공무원,2.074649152427906,1792-09-21,1846-02-06,exact_day,壬子,己酉,壬申,,three_pillars,미확인,Q495,이탈리아,one_provider_exact_day
+Q1001049,Ferenc Fiala,comparison,기자,2.2036822094691537,1904-12-19,1988-09-14,exact_day,甲辰,丙子,丁亥,,three_pillars,헝가리,Q100188,루마니아,one_provider_exact_day
+Q1001072,Salomo Sachs,comparison,교직원,3.1897959607497017,1772-12-22,1855-05-14,exact_day,壬辰,壬子,己未,,three_pillars,미확인,베를린,독일,one_provider_exact_day
+Q1001077,Sergey Dikovsky,comparison,작가,2.8935458955399618,1907-03-14,1940-01-06,exact_day,丁未,癸卯,壬戌,,three_pillars,러시아 사회주의 연방 소비에트 공화국 | 러시아 제국 | 소련,모스크바,러시아,one_provider_exact_day
+Q1001088,Sonia Farke,comparison,연예인,2.7030956047340404,1969-01-06,,exact_day,戊申,,辛巳,,solar_boundary,독일,Q314660,독일,one_provider_exact_day
+Q1001119,Buddy Banks,comparison,연예인,2.7030956047340404,1909-10-03,1991-09-07,exact_day,己酉,癸酉,丙申,,three_pillars,미국,댈러스,미국,one_provider_exact_day
+Q1001135,Buddy Casino,comparison,연예인,2.7030956047340404,1955-04-07,,exact_day,乙未,庚辰,戊戌,,three_pillars,독일,Q7062,독일,one_provider_exact_day
+Q1001145,La Lupa,comparison,연예인,2.7030956047340404,1947-02-09,,exact_day,丁亥,壬寅,己未,,three_pillars,스위스,Q67664,스위스,one_provider_exact_day
+Q1001149,Felix Oskar Hänichen,comparison,사업가,2.051100353875943,1865-09-21,1946-09-05,exact_day,乙丑,乙酉,甲午,,three_pillars,독일,Q1867643,독일,one_provider_exact_day
+Q100115819,Miriam Fontaine,comparison,연예인,2.7030956047340404,1988-03-30,,exact_day,戊辰,乙卯,甲申,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q1001159,Fiatau Penitala Teo,comparison,정치인,0.2845027807234049,1911-07-23,1998-11-25,exact_day,辛亥,乙未,甲午,,three_pillars,투발루,Q34126,투발루,one_provider_exact_day
+Q1001161,Johann Ehrenreich Fichtel,comparison,정치인,0.2845027807234049,1732-09-29,1795-02-04,exact_day,壬子,己酉,乙丑,,three_pillars,합스부르크 제국,브라티슬라바,슬로바키아,one_provider_exact_day
+Q100116307,Cynthia Patag,comparison,연예인,2.7030956047340404,1956-02-28,,exact_day,丙申,庚寅,乙丑,,three_pillars,필리핀,Q459787,필리핀,one_provider_exact_day
+Q1001173,Pál Ficsku,comparison,작가,2.8935458955399618,1967-01-22,2024-03-15,exact_day,丙午,辛丑,丙戌,,three_pillars,헝가리,데브레첸,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | 루마니아 왕국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국,one_provider_exact_day
+Q1001175,Buddy Elias,comparison,연예인,2.7030956047340404,1925-06-02,2015-03-16,exact_day,乙丑,辛巳,丁巳,,three_pillars,스위스,프랑크푸르트암마인,나치 독일 | 독일 | 독일 연방 | 독일국 | 동프랑크 왕국 | 바이마르 공화국 | 신성 로마 제국 | 연합군의 독일 점령 지역 | 프랑크 왕국 | 프랑크푸르트 대공국 | 프랑크푸르트 자유시 | 프로이센 왕국,one_provider_exact_day
+Q1001178,Ádám Ficsor,comparison,정치인,0.2845027807234049,1980-06-17,,exact_day,庚申,壬午,辛酉,,three_pillars,헝가리,Q102397,헝가리,one_provider_exact_day
+Q1001182,Péter Ficzere,comparison,운동선수,0.02708660769389015,1889-06-08,1938-05-24,exact_day,己丑,庚午,乙卯,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1001184,Philipp Stennert,comparison,연예인,2.7030956047340404,1975-08-25,,exact_day,乙卯,甲申,癸卯,,three_pillars,독일,Q3033,독일,one_provider_exact_day
+Q1001195,버디 지오비나조,comparison,작가,2.8935458955399618,1957-05-05,,exact_day,丁酉,,丁丑,,solar_boundary,미국,스태튼아일랜드,미국,one_provider_exact_day
+Q1001203,버디 그레코,comparison,연예인,2.7030956047340404,1926-08-14,2017-01-10,exact_day,丙寅,丙申,乙亥,,three_pillars,미국,필라델피아,미국,one_provider_exact_day
+Q1001209,Q1001209,comparison,연예인,2.7030956047340404,1919-06-18,2010-08-23,exact_day,己未,庚午,辛丑,,three_pillars,미국,Q496381,미국,one_provider_exact_day
+Q100121326,Elena Kafalieva,comparison,운동선수,0.02708660769389015,1940-12-06,,exact_day,庚辰,,癸未,,solar_boundary,불가리아,소피아,불가리아,one_provider_exact_day
+Q1001214,버디 엡슨,comparison,연예인,2.7030956047340404,1908-04-02,2003-07-06,exact_day,戊申,乙卯,丁亥,,three_pillars,미국,벨빌,미국,one_provider_exact_day
+Q1001218,Willy Meyer,comparison,운동선수,0.02708660769389015,1937-03-17,2017-06-10,exact_day,丁丑,癸卯,癸卯,,three_pillars,독일,Q7042,독일,one_provider_exact_day
+Q100122,커트 크루거,comparison,연예인,2.7030956047340404,1916-07-23,2006-07-12,exact_day,丙辰,乙未,辛酉,,three_pillars,독일 | 미국,Q612992,독일,one_provider_exact_day
+Q1001235,Buddy Leach,comparison,사업가,2.051100353875943,1934-03-30,2022-08-06,exact_day,甲戌,丁卯,庚子,,three_pillars,미국,Q2453090,미국,multiple_providers_agree
+Q1001250,Buddy Moreno,comparison,연예인,2.7030956047340404,1912-07-14,2015-11-29,exact_day,壬子,丁未,辛卯,,three_pillars,미국,로스앤젤레스,미국,one_provider_exact_day
+Q1001252,Albert Figus Illinyi,comparison,의료인,2.4770656775390076,1927-01-19,1994-01-24,exact_day,丙寅,辛丑,癸丑,,three_pillars,헝가리,Q189769,헝가리,one_provider_exact_day
+Q1001253,Leopold Eckhart,comparison,정치인,0.2845027807234049,1900-01-31,1974-11-28,exact_day,己亥,丁丑,甲辰,,three_pillars,오스트리아,Q436717,오스트리아,one_provider_exact_day
+Q1001254,Buddy Knox,comparison,연예인,2.7030956047340404,1933-07-20,1999-02-14,exact_day,癸酉,己未,丁亥,,three_pillars,미국,Q1015984,미국,one_provider_exact_day
+Q1001256,Fülöp Figyelmessy,comparison,공무원,2.074649152427906,1821-12-30,1907-07-27,exact_day,辛巳,庚子,癸未,,three_pillars,미국 | 헝가리,페슈트,헝가리,one_provider_exact_day
+Q1001257,Buddy Ogün,comparison,연예인,2.7030956047340404,1984-02-29,,exact_day,甲子,丙寅,癸巳,,three_pillars,독일,함부르크,독일,one_provider_exact_day
+Q1001260,Hans Leopold,comparison,판사,1.799820131239747,1886-03-05,,exact_day,,,甲子,,solar_boundary,독일,Q935784,폴란드 | 폴란드 왕국,one_provider_exact_day
+Q1001263,Heinrich Böse,comparison,정치인,0.2845027807234049,1889-12-07,1968-04-13,exact_day,己丑,,丁巳,,solar_boundary,독일,Q659900,독일,one_provider_exact_day
+Q1001268,Ivan Angeli,comparison,연예인,2.7030956047340404,1940-11-05,,exact_day,庚辰,丙戌,壬子,,three_pillars,이탈리아,Q13378,이탈리아,one_provider_exact_day
+Q1001271,Buddy Ratner,comparison,교직원,3.1897959607497017,1947-01-19,,exact_day,丙戌,辛丑,戊戌,,three_pillars,미국,뉴욕,미국,one_provider_exact_day
+Q1001277,Ernst Albert Fritze,comparison,의료인,2.4770656775390076,1791-07-22,1839-05-13,exact_day,辛亥,乙未,乙丑,,three_pillars,독일,Q18998,독일,one_provider_exact_day
+Q1001280,Dietrich Lohrmann,comparison,교직원,3.1897959607497017,1937-06-09,,exact_day,丁丑,丙午,丁卯,,three_pillars,독일,Q2871,독일,one_provider_exact_day
+Q1001304,플로리안 피츠,comparison,연예인,2.7030956047340404,1967-11-16,,exact_day,丁未,辛亥,甲申,,three_pillars,독일,프랑크푸르트암마인,나치 독일 | 독일 | 독일 연방 | 독일국 | 동프랑크 왕국 | 바이마르 공화국 | 신성 로마 제국 | 연합군의 독일 점령 지역 | 프랑크 왕국 | 프랑크푸르트 대공국 | 프랑크푸르트 자유시 | 프로이센 왕국,one_provider_exact_day
+Q1001311,Buddy Starcher,comparison,연예인,2.7030956047340404,1906-03-16,2001-11-02,exact_day,丙午,辛卯,己未,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q1001312,György Filip,comparison,운동선수,0.02708660769389015,1966-06-21,,exact_day,丙午,甲午,辛亥,,three_pillars,헝가리,Q748797,헝가리,one_provider_exact_day
+Q1001314,Tódor Filiczky,comparison,의료인,2.4770656775390076,1829-08-03,1882-10-02,exact_day,己丑,辛未,丙申,,three_pillars,헝가리,Q247240,슬로바키아,one_provider_exact_day
+Q1001318,Filip Pajović,comparison,운동선수,0.02708660769389015,1993-07-30,,exact_day,癸酉,己未,壬子,,three_pillars,세르비아,Q201125,Q241748 | Q701914 | Q838261 | 세르브인 크로아트인 슬로벤인 왕국 | 세르비아 | 세르비아 몬테네그로 | 오스만 제국 | 오스트리아 제국 | 유고슬라비아 사회주의 연방공화국 | 유고슬라비아 왕국 | 합스부르크 제국 | 헝가리 왕국,one_provider_exact_day
+Q1001320,Filip Lăzăreanu,comparison,운동선수,0.02708660769389015,1981-07-05,,exact_day,辛酉,甲午,甲申,,three_pillars,루마니아,Q100188,루마니아,one_provider_exact_day
+Q100132165,Q100132165,comparison,정치인,0.2845027807234049,1961-10-26,,exact_day,辛丑,戊戌,壬辰,,three_pillars,벨라루스,Q21650462,벨라루스,one_provider_exact_day
+Q1001323,Eberhard Hesse,comparison,정치인,0.2845027807234049,1911-06-28,1986-03-28,exact_day,辛亥,甲午,己巳,,three_pillars,독일,Q169492,독일,one_provider_exact_day
+Q1001328,Buddy Richard,comparison,연예인,2.7030956047340404,1943-09-21,,exact_day,癸未,辛酉,壬午,,three_pillars,칠레,Q13068 | Q23660233,칠레,one_provider_exact_day
+Q100135417,딜런 패로,comparison,작가,2.8935458955399618,1985-07-11,,exact_day,乙丑,癸未,辛亥,,three_pillars,미국,텍사스주,미국,one_provider_exact_day
+Q1001355,Ettore Tenchio,comparison,변호사,1.9945026619919493,1915-10-21,2015-04-27,exact_day,乙卯,丙戌,乙酉,,three_pillars,스위스,Q64912,스위스,one_provider_exact_day
+Q100135625,Joseph Sirois,comparison,교직원,3.1897959607497017,1881-10-02,1941-01-17,exact_day,辛巳,丁酉,己巳,,three_pillars,캐나다,Q2145,캐나다,one_provider_exact_day
+Q100136,Otto Böckel,comparison,작가,2.8935458955399618,1859-07-02,1923-09-17,exact_day,己未,庚午,辛丑,,three_pillars,독일,프랑크푸르트암마인,나치 독일 | 독일 | 독일 연방 | 독일국 | 동프랑크 왕국 | 바이마르 공화국 | 신성 로마 제국 | 연합군의 독일 점령 지역 | 프랑크 왕국 | 프랑크푸르트 대공국 | 프랑크푸르트 자유시 | 프로이센 왕국,one_provider_exact_day
+Q100136008,Q100136008,comparison,의료인,2.4770656775390076,1951-06-22,,exact_day,辛卯,甲午,癸巳,,three_pillars,벨라루스,Q20470357,벨라루스,one_provider_exact_day
+Q100136127,Gabriel Plumbuitu,comparison,운동선수,0.02708660769389015,2004-02-14,,exact_day,甲申,丙寅,癸亥,,three_pillars,루마니아,Q19660,루마니아,one_provider_exact_day
+Q1001362,버디 밴혼,comparison,연예인,2.7030956047340404,1929-08-20,2021-05-11,exact_day,己巳,壬申,丁酉,,three_pillars,미국,로스앤젤레스,미국,one_provider_exact_day
+Q100136222,Bourama Fomba,comparison,운동선수,0.02708660769389015,1999-07-10,,exact_day,己卯,辛未,癸亥,,three_pillars,말리,Q3703,말리,one_provider_exact_day
+Q100136407,Alexandre Mérieux,comparison,사업가,2.051100353875943,1974-01-15,,exact_day,癸丑,乙丑,丙辰,,three_pillars,프랑스,Q456,프랑스,one_provider_exact_day
+Q100137211,Giorgio Giorgerini,comparison,기자,2.2036822094691537,1931-05-31,2020-08-27,exact_day,辛未,癸巳,丙戌,,three_pillars,이탈리아 왕국,Q216903,이탈리아,one_provider_exact_day
+Q100137296,Beatrice Vendramin,comparison,연예인,2.7030956047340404,2000-06-15,,exact_day,庚辰,壬午,甲辰,,three_pillars,이탈리아,밀라노,이탈리아,one_provider_exact_day
+Q100137351,Jimmy Chisholm,comparison,연예인,2.7030956047340404,1956-09-16,,exact_day,丙申,丁酉,丙戌,,three_pillars,영국,Q160493,영국,one_provider_exact_day
+Q100137528,Francesco Malgeri,comparison,기자,2.2036822094691537,1900-01-13,1979-05-01,exact_day,己亥,丁丑,丙戌,,three_pillars,이탈리아 | 이탈리아 왕국,Q13666,이탈리아,one_provider_exact_day
+Q100137627,Serhii Harmash,comparison,기자,2.2036822094691537,1971-02-27,,exact_day,辛亥,庚寅,癸未,,three_pillars,소련 | 우크라이나,Q1686835,러시아 제국 | 소련 | 우크라이나,one_provider_exact_day
+Q100137671,Fotinì Peluso,comparison,연예인,2.7030956047340404,1999-01-01,,exact_day,戊寅,甲子,癸丑,,three_pillars,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100137675,Hildegarde Vermeire,comparison,운동선수,0.02708660769389015,1947-03-01,,exact_day,丁亥,壬寅,己卯,,three_pillars,벨기에,헨트,벨기에,one_provider_exact_day
+Q100137690,Q100137690,comparison,기자,2.2036822094691537,1906-02-10,1966-10-28,exact_day,丙午,庚寅,乙酉,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100137694,Christina Kyriakou,comparison,연예인,2.7030956047340404,1990-11-26,,exact_day,庚午,丁亥,乙未,,three_pillars,키프로스,Q185632,키프로스,one_provider_exact_day
+Q100137695,Gerda Schouten,comparison,운동선수,0.02708660769389015,1950-12-23,2018-07-12,exact_day,庚寅,戊子,壬辰,,three_pillars,네덜란드 왕국,암스테르담,네덜란드,one_provider_exact_day
+Q100137741,Iren Gal,comparison,운동선수,0.02708660769389015,1950-12-08,,exact_day,庚寅,,丁丑,,solar_boundary,세르비아 | 유고슬라비아,Q55630,세르비아,one_provider_exact_day
+Q100137795,Frank J. Taylor,comparison,정치인,0.2845027807234049,1884-03-15,1958-05-08,exact_day,甲申,丁卯,甲子,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100137836,Mirjana Maksimović,comparison,운동선수,0.02708660769389015,1954-03-07,,exact_day,甲午,丁卯,壬戌,,three_pillars,세르비아 | 유고슬라비아,Q59473,세르비아,one_provider_exact_day
+Q100137878,Dan Nanoveanu,comparison,연예인,2.7030956047340404,1949-04-06,,exact_day,己丑,戊辰,丙寅,,three_pillars,루마니아,Q19660,루마니아,one_provider_exact_day
+Q100137928,James R. Allaben,comparison,정치인,0.2845027807234049,1823-10-20,1893-09-14,exact_day,癸未,壬戌,壬午,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100137930,Camille de Roddaz,comparison,작가,2.8935458955399618,1845-04-07,1896-06-08,exact_day,乙巳,庚辰,壬戌,,three_pillars,프랑스,Q167152,프랑스,one_provider_exact_day
+Q100138047,Imre Görög,comparison,교직원,3.1897959607497017,1882-12-26,1974-11-16,exact_day,壬午,壬子,己亥,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100138094,Alain Harf,comparison,연구원,3.4159157122206163,1946-12-15,2003-07-08,exact_day,丙戌,庚子,癸亥,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q100138105,Chocolate da Bahia,comparison,연예인,2.7030956047340404,1943-08-30,,exact_day,癸未,庚申,庚申,,three_pillars,브라질,사우바도르,브라질,one_provider_exact_day
+Q100138109,Felipe Martinez Carbonell,comparison,작가,2.8935458955399618,1990-10-21,,exact_day,庚午,丙戌,己未,,three_pillars,아르헨티나,Q52535,아르헨티나,one_provider_exact_day
+Q100138117,Howard A. Knutson,comparison,변호사,1.9945026619919493,1929-05-16,2006-10-01,exact_day,己巳,己巳,辛酉,,three_pillars,미국,Q34144,미국,one_provider_exact_day
+Q100138120,Bharati Harish Dangre,comparison,판사,1.799820131239747,1968-05-10,,exact_day,戊申,丁巳,庚辰,,three_pillars,인도,미확인,미확인,one_provider_exact_day
+Q100138140,Yakolo Indimi,comparison,사업가,2.051100353875943,1977-03-19,,exact_day,丁巳,癸卯,乙亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100138241,카랭 세레스,comparison,작가,2.8935458955399618,1967-02-07,,exact_day,丁未,壬寅,壬寅,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q100138374,Vittoria Gassman,comparison,의료인,2.4770656775390076,1953-02-14,,exact_day,癸巳,甲寅,丙申,,three_pillars,미국,로스앤젤레스,미국,one_provider_exact_day
+Q100138413,Ioustina Matsiasek,comparison,연예인,2.7030956047340404,1988-10-30,,exact_day,戊辰,壬戌,戊午,,three_pillars,그리스,미확인,미확인,one_provider_exact_day
+Q100138424,Pierre Robert Vigneron,comparison,교직원,3.1897959607497017,1897-01-19,1975-04-08,exact_day,丙申,辛丑,丁丑,,three_pillars,프랑스,Q134346,프랑스,one_provider_exact_day
+Q100138487,Daniel Grimshaw,comparison,운동선수,0.02708660769389015,1985-09-03,,exact_day,乙丑,甲申,乙巳,,three_pillars,영국,미확인,미확인,one_provider_exact_day
+Q100138645,Zdeněk Sobotka,comparison,사업가,2.051100353875943,1973-07-26,,exact_day,癸丑,己未,癸亥,,three_pillars,체코,미확인,미확인,one_provider_exact_day
+Q100138675,Sigismondo Savona,comparison,정치인,0.2845027807234049,1835-03-12,1908-07-24,exact_day,乙未,己卯,癸卯,,three_pillars,Crown Colony of Malta,Q23800,몰타,one_provider_exact_day
+Q100138685,Tylan Grant,comparison,연예인,2.7030956047340404,2002-10-09,,exact_day,壬午,,庚戌,,solar_boundary,영국,런던,영국,one_provider_exact_day
+Q100138716,Adalberto Steeger Schaeffer,comparison,의료인,2.4770656775390076,1903-08-22,,exact_day,癸卯,庚申,壬午,,three_pillars,미확인,Q36214,칠레,one_provider_exact_day
+Q100138818,Angelo Bottagisio,comparison,의료인,2.4770656775390076,1842-09-04,1925-09-04,exact_day,壬寅,戊申,丙子,,three_pillars,이탈리아 왕국,Q2028,이탈리아,one_provider_exact_day
+Q100139176,Renato Gavarini,comparison,연예인,2.7030956047340404,1919-09-02,2003-04-20,exact_day,己未,壬申,丁巳,,three_pillars,이탈리아 왕국,Q2683,이탈리아,one_provider_exact_day
+Q100139283,Mario Giobbe,comparison,작가,2.8935458955399618,1863-10-13,1906-10-12,exact_day,癸亥,壬戌,乙巳,,three_pillars,이탈리아 왕국,나폴리,이탈리아,one_provider_exact_day
+Q100139321,Guido Laccetti,comparison,교직원,3.1897959607497017,1879-10-01,1943-10-08,exact_day,己卯,癸酉,丁巳,,three_pillars,미확인,나폴리,이탈리아,one_provider_exact_day
+Q100139454,Alberto Donaudy,comparison,작가,2.8935458955399618,1880-11-04,1941-10-13,exact_day,庚辰,丙戌,丁酉,,three_pillars,이탈리아 왕국,팔레르모,이탈리아,one_provider_exact_day
+Q100139464,Stephan Anstötz,comparison,판사,1.799820131239747,1976-06-09,,exact_day,丙辰,甲午,壬辰,,three_pillars,미확인,Q3764,독일,one_provider_exact_day
+Q100139483,Paolo Maggi,comparison,교직원,3.1897959607497017,1850-09-04,1928-12-02,exact_day,庚戌,甲申,戊午,,three_pillars,미확인,Q40854,이탈리아,one_provider_exact_day
+Q100139495,Nicolò Massa,comparison,작가,2.8935458955399618,1854-10-26,1894-01-24,exact_day,甲寅,甲戌,辛未,,three_pillars,이탈리아 왕국,Q270570,이탈리아,one_provider_exact_day
+Q100139526,Carlo Sessa,comparison,교직원,3.1897959607497017,1843-01-30,1919-12-29,exact_day,壬寅,癸丑,甲辰,,three_pillars,미확인,Q13495,이탈리아,one_provider_exact_day
+Q100139645,Sheila Goold,comparison,연예인,2.7030956047340404,1963-12-16,2017-07-09,exact_day,癸卯,甲子,癸巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100139668,René Durand,comparison,연예인,2.7030956047340404,1927-06-13,2013-01-17,exact_day,丁卯,丙午,戊寅,,three_pillars,프랑스,Q456,프랑스,one_provider_exact_day
+Q100139685,John W. Garver,comparison,교직원,3.1897959607497017,1946-01-27,,exact_day,乙酉,己丑,辛丑,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100139783,Archimede Montanelli,comparison,교직원,3.1897959607497017,1848-03-06,1932-11-06,exact_day,,,丙午,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100140,Karl Theophil Fries,comparison,교직원,3.1897959607497017,1875-03-13,1962-09-06,exact_day,乙亥,己卯,甲戌,,three_pillars,독일,Q627351,독일,one_provider_exact_day
+Q100140007,Georg Weise,comparison,정치인,0.2845027807234049,1870-04-17,1945-12-31,exact_day,庚午,庚辰,癸未,,three_pillars,미확인,베를린,독일,one_provider_exact_day
+Q100140725,Q100140725,comparison,연예인,2.7030956047340404,1943-05-31,2004-08-29,exact_day,癸未,丁巳,己丑,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100140924,David Patrick Geary,comparison,교직원,3.1897959607497017,1928-05-20,2014-02-22,exact_day,戊辰,丁巳,庚申,,three_pillars,미국,밀워키,미국,one_provider_exact_day
+Q100140986,Davi Machado dos Santos Araújo,comparison,운동선수,0.02708660769389015,1999-03-20,,exact_day,己卯,丁卯,辛未,,three_pillars,브라질,Q1755739,브라질,one_provider_exact_day
+Q100142,Fritz Köster,comparison,작가,2.8935458955399618,1855-02-02,,exact_day,甲寅,丁丑,庚戌,,three_pillars,독일,Q565492,독일,one_provider_exact_day
+Q100142215,Mikitko syn Alexeev,comparison,유튜버,1.9759643649696075,1997-08-21,,exact_day,丁丑,戊申,乙未,,three_pillars,러시아,모스크바,러시아,one_provider_exact_day
+Q100142328,Q100142328,comparison,연예인,2.7030956047340404,1962-09-23,,exact_day,壬寅,己酉,甲子,,three_pillars,미국 | 튀르키예,일리노이주,미국,one_provider_exact_day
+Q1001426,Tamás Filó,comparison,운동선수,0.02708660769389015,1979-12-06,,exact_day,己未,乙亥,丁未,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100144340,Axel Arendrup,comparison,운동선수,0.02708660769389015,1876-06-25,1896-04-05,exact_day,丙子,甲午,甲子,,three_pillars,덴마크 왕국,Q85,이집트,one_provider_exact_day
+Q100144345,Alejandro Marcos López,comparison,운동선수,0.02708660769389015,2000-02-29,,exact_day,庚辰,戊寅,丁巳,,three_pillars,스페인,Q15468,스페인,one_provider_exact_day
+Q100144347,Elena Ilieva,comparison,운동선수,0.02708660769389015,1950-07-08,,exact_day,庚寅,,甲辰,,solar_boundary,불가리아,Q459,불가리아,one_provider_exact_day
+Q100144349,Armin Hodžić,comparison,운동선수,0.02708660769389015,2000-02-29,,exact_day,庚辰,戊寅,丁巳,,three_pillars,보스니아 헤르체고비나,Q174684,보스니아 헤르체고비나,one_provider_exact_day
+Q100144350,니콜라 작송,comparison,운동선수,0.02708660769389015,2001-06-20,,exact_day,辛巳,甲午,甲寅,,three_pillars,세네갈,세네갈,세네갈,one_provider_exact_day
+Q100144352,Isa Chiroma,comparison,교직원,3.1897959607497017,1963-04-13,,exact_day,癸卯,丙辰,丙戌,,three_pillars,나이지리아,Q1951627,나이지리아,one_provider_exact_day
+Q100144356,Alessia Scortechini,comparison,운동선수,0.02708660769389015,1997-02-11,,exact_day,丁丑,壬寅,甲申,,three_pillars,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100144362,Mackye Townsend-West,comparison,운동선수,0.02708660769389015,2003-08-01,,exact_day,癸未,己未,丙午,,three_pillars,미확인,잉글랜드,영국,one_provider_exact_day
+Q100144382,Hans-Jürgen Mühle,comparison,사업가,2.051100353875943,1941-09-22,,exact_day,辛巳,丁酉,癸酉,,three_pillars,동독,Q387396,폴란드,one_provider_exact_day
+Q100144388,Lilija Jankova,comparison,운동선수,0.02708660769389015,1951-03-24,,exact_day,辛卯,辛卯,癸亥,,three_pillars,불가리아,Q185289,Q121932 | Q147909 | Q815731 | 불가리아 | 오스만 제국,one_provider_exact_day
+Q100144391,Nathalia Batista,comparison,기자,2.2036822094691537,1984-08-08,,exact_day,甲子,壬申,甲戌,,three_pillars,브라질,상파울루,브라질,one_provider_exact_day
+Q100144423,Sonja Simova,comparison,운동선수,0.02708660769389015,1951-01-18,,exact_day,庚寅,己丑,戊午,,three_pillars,불가리아,Q132395,불가리아,one_provider_exact_day
+Q100144430,Ondrej Štefánik,comparison,작가,2.8935458955399618,1978-08-29,,exact_day,戊午,庚申,癸亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100144433,Victor Torp,comparison,운동선수,0.02708660769389015,1999-07-30,,exact_day,己卯,辛未,癸未,,three_pillars,덴마크 왕국,Q502632,덴마크,one_provider_exact_day
+Q100144436,Sven Hedén,comparison,사업가,2.051100353875943,1882-02-12,1941-08-30,exact_day,壬午,壬寅,壬午,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100144477,Sylvie Franzen,comparison,운동선수,0.02708660769389015,1950-07-11,,exact_day,庚寅,癸未,丁未,,three_pillars,네덜란드 왕국,Q26421,네덜란드,one_provider_exact_day
+Q100144486,Élise Ventre,comparison,연예인,2.7030956047340404,1973-01-12,2020-10-05,exact_day,壬子,癸丑,戊申,,three_pillars,프랑스,Q234743,프랑스,one_provider_exact_day
+Q100144489,Aniko Deak,comparison,운동선수,0.02708660769389015,1950-10-11,,exact_day,庚寅,丙戌,己卯,,three_pillars,루마니아,Q173591,루마니아,one_provider_exact_day
+Q100144493,Miguel Rodríguez Vidal,comparison,운동선수,0.02708660769389015,2003-04-29,,exact_day,癸未,丙辰,壬申,,three_pillars,스페인,Q833032,스페인,one_provider_exact_day
+Q1001445,Budislav Vukas,comparison,교직원,3.1897959607497017,1938-01-01,2023-03-30,exact_day,丁丑,壬子,癸巳,,three_pillars,크로아티아,Q1647,크로아티아,one_provider_exact_day
+Q100144510,Q100144510,comparison,기자,2.2036822094691537,1937-12-20,2008-06-23,exact_day,丁丑,壬子,辛巳,,three_pillars,러시아,Q16104127,러시아,one_provider_exact_day
+Q100144511,Pedro Albert Lasierra,comparison,의료인,2.4770656775390076,1924-06-03,2012-07-15,exact_day,甲子,己巳,癸丑,,three_pillars,스페인,미확인,미확인,one_provider_exact_day
+Q100144515,Karin Aichhorn,comparison,운동선수,0.02708660769389015,1950-03-23,,exact_day,庚寅,己卯,丁巳,,three_pillars,오스트리아,Q34713,오스트리아,one_provider_exact_day
+Q100144527,Mateo Bonafonte Nogués,comparison,의료인,2.4770656775390076,1863-09-21,,exact_day,癸亥,辛酉,癸未,,three_pillars,스페인,미확인,미확인,one_provider_exact_day
+Q100144532,Richard Bauer,comparison,교직원,3.1897959607497017,1879-04-12,1959-09-03,exact_day,己卯,戊辰,乙丑,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100144533,Johanna-Leontina Aspeslagh,comparison,운동선수,0.02708660769389015,1952-01-18,,exact_day,辛卯,辛丑,癸亥,,three_pillars,벨기에,Q328104,벨기에,one_provider_exact_day
+Q100144538,José Antonio Borrás Juan,comparison,의료인,2.4770656775390076,1890-01-17,,exact_day,己丑,丁丑,戊戌,,three_pillars,스페인,미확인,미확인,one_provider_exact_day
+Q100144545,Edgar-Yves,comparison,연예인,2.7030956047340404,1987-06-11,,exact_day,丁卯,丙午,辛卯,,three_pillars,베냉 | 프랑스,미확인,미확인,one_provider_exact_day
+Q100144570,Emil Suter,comparison,교직원,3.1897959607497017,1875-11-15,1944-06-29,exact_day,乙亥,丁亥,辛巳,,three_pillars,스위스,Q66256,스위스,one_provider_exact_day
+Q100144588,Q100144588,comparison,교직원,3.1897959607497017,1924-07-08,1950-03-11,exact_day,甲子,,戊子,,solar_boundary,미국,Q655006,미국,one_provider_exact_day
+Q100144592,Christian Wüster,comparison,작가,2.8935458955399618,1984-10-03,,exact_day,甲子,癸酉,庚午,,three_pillars,독일,Q3097,독일,one_provider_exact_day
+Q100144596,Eugenia Salcu,comparison,운동선수,0.02708660769389015,1950-07-02,,exact_day,庚寅,壬午,戊戌,,three_pillars,루마니아,미확인,미확인,one_provider_exact_day
+Q100144646,Caroline Manning Cunningham,comparison,교직원,3.1897959607497017,1925-01-18,2020-03-23,exact_day,甲子,丁丑,壬寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100144659,Ecaterina Vig,comparison,운동선수,0.02708660769389015,1950-03-31,,exact_day,庚寅,己卯,乙丑,,three_pillars,루마니아,Q16439834,루마니아,one_provider_exact_day
+Q100144689,Lenka Trajkovski,comparison,운동선수,0.02708660769389015,1950-09-02,,exact_day,庚寅,甲申,庚子,,three_pillars,세르비아 | 유고슬라비아,Q131127,보스니아 헤르체고비나,one_provider_exact_day
+Q100144691,Doug Cole,comparison,교직원,3.1897959607497017,1938-12-09,1997-08-18,exact_day,戊寅,甲子,乙亥,,three_pillars,미확인,Q14713806,미국,one_provider_exact_day
+Q100144694,William Edmund Brewster,comparison,사업가,2.051100353875943,1858-09-01,1945-12-07,exact_day,戊午,庚申,丁酉,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q1001447,Gábor Financsek,comparison,운동선수,0.02708660769389015,1985-08-27,,exact_day,乙丑,甲申,戊戌,,three_pillars,헝가리,페치,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | Q156506 | 세르브인 크로아트인 슬로벤인 왕국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국,one_provider_exact_day
+Q100144721,Gordana Janjić,comparison,운동선수,0.02708660769389015,1952-01-22,2022-02-19,exact_day,辛卯,辛丑,丁卯,,three_pillars,세르비아 | 유고슬라비아,Q131127,보스니아 헤르체고비나,one_provider_exact_day
+Q100144733,Édouard Romberg,comparison,작가,2.8935458955399618,1817-09-24,1899-09-24,exact_day,丁丑,己酉,乙酉,,three_pillars,벨기에,암스테르담,네덜란드,one_provider_exact_day
+Q100144734,Carl Friedrich Vollertsen,comparison,정치인,0.2845027807234049,1792-01-24,1850-09-29,exact_day,辛亥,辛丑,辛未,,three_pillars,미확인,Q558446,독일,one_provider_exact_day
+Q100144745,Priya Blackburn,comparison,연예인,2.7030956047340404,1995-10-12,,exact_day,乙亥,丙戌,丙子,,three_pillars,영국,Q211907,영국,one_provider_exact_day
+Q100144762,Snežana Šipka,comparison,운동선수,0.02708660769389015,1950-11-03,,exact_day,庚寅,丙戌,壬寅,,three_pillars,세르비아 | 유고슬라비아,Q131127,보스니아 헤르체고비나,one_provider_exact_day
+Q100144776,Edmond Leplae,comparison,공무원,2.074649152427906,1868-09-13,1941-02-02,exact_day,戊辰,辛酉,壬寅,,three_pillars,벨기에,Q506707,벨기에,one_provider_exact_day
+Q100144787,Bradley Webb,comparison,운동선수,0.02708660769389015,2001-06-09,,exact_day,辛巳,甲午,癸卯,,three_pillars,미확인,Q3532,영국,one_provider_exact_day
+Q100144808,Mukunda Behari Mullick,comparison,변호사,1.9945026619919493,1888-12-27,1974-08-04,exact_day,戊子,甲子,壬申,,three_pillars,미확인,Q2605671,방글라데시,one_provider_exact_day
+Q100144813,Colette Herzog,comparison,연예인,2.7030956047340404,1923-10-25,1986-07-06,exact_day,癸亥,壬戌,辛未,,three_pillars,프랑스,스트라스부르,프랑스,one_provider_exact_day
+Q100144832,Wojciech Jarochowski,comparison,교직원,3.1897959607497017,1846-06-19,,exact_day,丙午,甲午,庚辰,,three_pillars,미확인,포즈난,폴란드,one_provider_exact_day
+Q100144862,Józef Hube,comparison,작가,2.8935458955399618,1804-03-19,1891-08-09,exact_day,甲子,丁卯,戊辰,,three_pillars,폴란드,바르샤바,폴란드,one_provider_exact_day
+Q100144880,Antoni Witold Miller,comparison,기자,2.2036822094691537,1869-06-23,,exact_day,己巳,庚午,乙酉,,three_pillars,미확인,Q102217,벨라루스,one_provider_exact_day
+Q100145033,Kazimierz Napoleon Królikowski,comparison,연예인,2.7030956047340404,1850-12-28,1896-07-18,exact_day,庚戌,戊子,癸丑,,three_pillars,미확인,크라쿠프,폴란드,one_provider_exact_day
+Q100145182,Manos Venieris,comparison,작가,2.8935458955399618,1947-11-04,2020-09-07,exact_day,丁亥,庚戌,丁亥,,three_pillars,그리스,Q985462,그리스,one_provider_exact_day
+Q100145325,Roy E. Gilbreath,comparison,의료인,2.4770656775390076,1953-10-06,,exact_day,癸巳,辛酉,庚寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100145615,Denka Katić,comparison,운동선수,0.02708660769389015,1953-02-22,,exact_day,癸巳,甲寅,甲辰,,three_pillars,세르비아 | 유고슬라비아,Q1663,크로아티아,one_provider_exact_day
+Q100145700,Brian Musonda,comparison,운동선수,0.02708660769389015,1982-06-25,,exact_day,壬戌,丙午,己卯,,three_pillars,잠비아,Q431533,잠비아,one_provider_exact_day
+Q100145708,Shaft Katuka,comparison,운동선수,0.02708660769389015,1979-03-31,,exact_day,己未,丁卯,丁酉,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100145712,Owen Kaposa,comparison,운동선수,0.02708660769389015,1983-08-26,,exact_day,癸亥,庚申,丙戌,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100145729,Perphias Malekano,comparison,운동선수,0.02708660769389015,1986-02-02,,exact_day,乙丑,己丑,丁丑,,three_pillars,미확인,미확인,미확인,wikipedia_date_also_present
+Q100145740,Steward Chikandiwa,comparison,운동선수,0.02708660769389015,1984-09-09,,exact_day,甲子,癸酉,丙午,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100145754,Niamh Blackshaw,comparison,연예인,2.7030956047340404,1999-11-19,,exact_day,己卯,乙亥,乙亥,,three_pillars,미확인,Q184579,영국,one_provider_exact_day
+Q100145756,Shy Kumwenda,comparison,운동선수,0.02708660769389015,1978-10-24,,exact_day,戊午,壬戌,己未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100145759,Moffat Mtonga,comparison,운동선수,0.02708660769389015,1983-04-10,,exact_day,癸亥,丙辰,戊辰,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100145767,Wubetu Abate,comparison,운동선수,0.02708660769389015,1966-08-20,,exact_day,丙午,丙申,辛亥,,three_pillars,미확인,에티오피아,에티오피아,one_provider_exact_day
+Q100145815,Maria Meijll,comparison,운동선수,0.02708660769389015,1950-09-03,,exact_day,庚寅,甲申,辛丑,,three_pillars,네덜란드 왕국,암스테르담,네덜란드,one_provider_exact_day
+Q100145817,Androniki Drakou,comparison,의료인,2.4770656775390076,1965-12-09,,exact_day,乙巳,戊子,丁酉,,three_pillars,그리스,미확인,미확인,one_provider_exact_day
+Q100145874,Margreet van Putten,comparison,운동선수,0.02708660769389015,1953-08-09,,exact_day,癸巳,庚申,壬辰,,three_pillars,네덜란드 왕국,Q272272,벨기에,one_provider_exact_day
+Q100145917,Tahir Mamman,comparison,정치인,0.2845027807234049,1954-07-07,,exact_day,甲午,,甲子,,solar_boundary,나이지리아,Q6837873,나이지리아,one_provider_exact_day
+Q100145930,Petra van der Burg,comparison,운동선수,0.02708660769389015,1950-05-24,,exact_day,庚寅,辛巳,己未,,three_pillars,네덜란드 왕국,Q282461,네덜란드,one_provider_exact_day
+Q100145932,Alexandre Raymond,comparison,작가,2.8935458955399618,1872-01-22,1941-05-16,exact_day,辛未,辛丑,戊辰,,three_pillars,프랑스,Q16869,튀르키예,one_provider_exact_day
+Q100145947,Jackson Rodríguez Perlaza,comparison,운동선수,0.02708660769389015,1998-10-07,,exact_day,戊寅,,丁亥,,solar_boundary,에콰도르,Q149955,에콰도르,one_provider_exact_day
+Q100145948,Ida Vonkennel-Wachter,comparison,의료인,2.4770656775390076,1891-03-16,,exact_day,辛卯,辛卯,辛丑,,three_pillars,미확인,Q589515,독일,one_provider_exact_day
+Q100145961,Marja Kooiman,comparison,운동선수,0.02708660769389015,1954-02-19,,exact_day,甲午,丙寅,丙午,,three_pillars,네덜란드 왕국,Q795623,네덜란드,one_provider_exact_day
+Q100146028,Johann Baptist Weiß,comparison,교직원,3.1897959607497017,1813-05-14,1850-07-10,exact_day,癸酉,丁巳,辛亥,,three_pillars,오스트리아 제국,Q675816,오스트리아,one_provider_exact_day
+Q100146037,Caroline Côté,comparison,작가,2.8935458955399618,1986-09-11,,exact_day,丙寅,丁酉,戊午,,three_pillars,캐나다,미확인,미확인,one_provider_exact_day
+Q100146048,Brigitta Suchanek,comparison,운동선수,0.02708660769389015,1953-11-04,,exact_day,癸巳,壬戌,己未,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100146053,Monica Ptacnik,comparison,운동선수,0.02708660769389015,1953-04-16,,exact_day,癸巳,丙辰,丁酉,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100146057,Gabriela Trmal,comparison,운동선수,0.02708660769389015,1952-09-14,,exact_day,壬辰,己酉,癸亥,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100146064,Elisabeth Mayrhofer,comparison,운동선수,0.02708660769389015,1953-08-11,,exact_day,癸巳,庚申,甲午,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100146113,캐럴라인 레빗,comparison,기자,2.2036822094691537,1997-08-24,,exact_day,丁丑,戊申,戊戌,,three_pillars,미국,Q3349760,미국,one_provider_exact_day
+Q100146114,Derrick Kabwe,comparison,운동선수,0.02708660769389015,1983-10-29,,exact_day,癸亥,壬戌,庚寅,,three_pillars,미확인,Q854109,잠비아,one_provider_exact_day
+Q100146116,Ben Mwanza,comparison,운동선수,0.02708660769389015,1984-05-22,,exact_day,甲子,己巳,丙辰,,three_pillars,미확인,Q854109,잠비아,one_provider_exact_day
+Q100146121,Hayden Cann,comparison,운동선수,0.02708660769389015,2003-10-01,,exact_day,癸未,辛酉,丁未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146123,Brian Chewe,comparison,운동선수,0.02708660769389015,1993-06-28,,exact_day,癸酉,戊午,庚辰,,three_pillars,미확인,Q993200,잠비아,one_provider_exact_day
+Q100146125,John Mwengani,comparison,운동선수,0.02708660769389015,1994-12-30,,exact_day,甲戌,丙子,庚寅,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100146128,Masauso Zimba,comparison,운동선수,0.02708660769389015,1992-06-11,,exact_day,壬申,丙午,戊午,,three_pillars,미확인,Q854109,잠비아,one_provider_exact_day
+Q100146129,Maria Lansink,comparison,운동선수,0.02708660769389015,1957-07-01,,exact_day,丁酉,丙午,甲戌,,three_pillars,네덜란드 왕국,Q10023,네덜란드,one_provider_exact_day
+Q100146131,Charles Muntanga,comparison,운동선수,0.02708660769389015,1997-07-21,,exact_day,丁丑,丁未,甲子,,three_pillars,잠비아,Q1436787,잠비아,one_provider_exact_day
+Q100146132,Kebson Kamanga,comparison,운동선수,0.02708660769389015,1997-06-16,,exact_day,丁丑,丙午,己丑,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100146135,Eric William Chomba,comparison,운동선수,0.02708660769389015,1988-06-11,,exact_day,戊辰,戊午,丁酉,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100146137,James Beckerley,comparison,과학자,2.4061510143338296,1915-02-27,2006-04-18,exact_day,乙卯,戊寅,己丑,,three_pillars,미국,시카고,미국,one_provider_exact_day
+Q100146141,Keegan Phiri,comparison,운동선수,0.02708660769389015,1983-09-09,,exact_day,癸亥,辛酉,庚子,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100146142,Judge Mkandawire,comparison,운동선수,0.02708660769389015,1986-11-25,,exact_day,丙寅,己亥,癸酉,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100146192,H. T. J. Coleman,comparison,교직원,3.1897959607497017,1872-01-20,1964-06-09,exact_day,辛未,辛丑,丙寅,,three_pillars,캐나다,Q381803,캐나다,one_provider_exact_day
+Q100146225,Sylvia de Leon Chalreo,comparison,작가,2.8935458955399618,1905-04-11,1991-06-24,exact_day,乙巳,庚辰,庚辰,,three_pillars,브라질,리우데자네이루,브라질,one_provider_exact_day
+Q100146231,Rufus Coleman,comparison,교직원,3.1897959607497017,1886-06-19,1975-01-22,exact_day,丙戌,甲午,庚戌,,three_pillars,캐나다,Q4797728,캐나다,one_provider_exact_day
+Q100146281,Kathy Iandoli,comparison,작가,2.8935458955399618,1978-02-24,,exact_day,戊午,甲寅,丁巳,,three_pillars,미국,뉴저지주,미국,one_provider_exact_day
+Q100146286,Bryce Hamilton,comparison,운동선수,0.02708660769389015,2000-11-10,,exact_day,庚辰,丁亥,壬申,,three_pillars,미국,패서디나,미국,one_provider_exact_day
+Q100146287,Reggie Dupree,comparison,운동선수,0.02708660769389015,1987-10-12,,exact_day,丁卯,庚戌,甲午,,three_pillars,미확인,미국,미국,one_provider_exact_day
+Q100146289,Kyran Lofthouse,comparison,운동선수,0.02708660769389015,2000-09-15,,exact_day,庚辰,乙酉,丙子,,three_pillars,미확인,Q34217,영국,one_provider_exact_day
+Q100146291,Boris Gutin,comparison,정치인,0.2845027807234049,1953-09-02,,exact_day,癸巳,庚申,丙辰,,three_pillars,미확인,Q4176817,러시아,one_provider_exact_day
+Q100146297,Vânia de Marchi,comparison,운동선수,0.02708660769389015,1956-09-10,,exact_day,丙申,丁酉,庚辰,,three_pillars,브라질,상파울루,브라질,one_provider_exact_day
+Q100146346,Aarón Rey,comparison,운동선수,0.02708660769389015,1998-05-19,,exact_day,戊寅,丁巳,丙寅,,three_pillars,스페인,페롤,스페인,one_provider_exact_day
+Q100146353,Camilo Sánchez,comparison,운동선수,0.02708660769389015,1997-08-30,,exact_day,丁丑,戊申,甲辰,,three_pillars,미확인,벨리즈,벨리즈,one_provider_exact_day
+Q100146359,Diego Cor,comparison,운동선수,0.02708660769389015,2000-07-06,,exact_day,庚辰,,乙丑,,solar_boundary,우루과이,Q855645,우루과이,one_provider_exact_day
+Q100146363,Fábio Baptista,comparison,운동선수,0.02708660769389015,2001-03-29,,exact_day,辛巳,辛卯,辛卯,,three_pillars,포르투갈,Q597,포르투갈,one_provider_exact_day
+Q100146365,Hu Xingyu,comparison,운동선수,0.02708660769389015,2001-07-21,,exact_day,辛巳,乙未,乙酉,,three_pillars,중화인민공화국,Q713691,중화인민공화국,one_provider_exact_day
+Q100146366,Ismaeel Buba Ahmed,comparison,정치인,0.2845027807234049,1980-03-18,,exact_day,庚申,己卯,庚寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146368,Jean-Claude Kassi Brou,comparison,공무원,2.074649152427906,1953-02-01,,exact_day,壬辰,癸丑,癸未,,three_pillars,코트디부아르,미확인,미확인,one_provider_exact_day
+Q100146376,Li Xingqi,comparison,운동선수,0.02708660769389015,2000-08-02,,exact_day,庚辰,癸未,壬辰,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146378,Marcelo Garcés,comparison,운동선수,0.02708660769389015,2000-06-08,,exact_day,庚辰,壬午,丁酉,,three_pillars,페루,리마,페루,one_provider_exact_day
+Q100146380,Mohammad Mashayekh,comparison,운동선수,0.02708660769389015,1998-02-24,,exact_day,戊寅,甲寅,壬寅,,three_pillars,미확인,Q158928,이란,one_provider_exact_day
+Q100146381,Mohamed Aissa Meddeb,comparison,작가,2.8935458955399618,1966-10-10,,exact_day,丙午,戊戌,壬寅,,three_pillars,튀니지,Q27241,튀니지,one_provider_exact_day
+Q100146386,Omar El Kurdi,comparison,운동선수,0.02708660769389015,1992-10-19,,exact_day,壬申,庚戌,戊辰,,three_pillars,레바논,Q3820,레바논,one_provider_exact_day
+Q100146388,Prince Moncrieffe,comparison,운동선수,0.02708660769389015,1977-02-27,,exact_day,丁巳,壬寅,乙卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146390,Reuben Ogbonnaya,comparison,운동선수,0.02708660769389015,1989-06-10,,exact_day,己巳,庚午,辛丑,,three_pillars,나이지리아,미확인,미확인,one_provider_exact_day
+Q100146433,Michael Elechi,comparison,운동선수,0.02708660769389015,2001-10-10,,exact_day,辛巳,戊戌,丙午,,three_pillars,미확인,Q189960,영국,one_provider_exact_day
+Q100146437,Billy Layton,comparison,운동선수,0.02708660769389015,1882-06-28,,exact_day,壬午,丙午,戊戌,,three_pillars,미확인,Q201970,영국,one_provider_exact_day
+Q100146449,Gene Johns,comparison,정치인,0.2845027807234049,1927-10-06,1984-08-11,exact_day,丁卯,己酉,癸酉,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100146456,José Ramón Ávalos Navarrete,comparison,정치인,0.2845027807234049,1935-01-02,2021-07-05,exact_day,甲戌,丙子,戊寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146488,Per Hedenius,comparison,의료인,2.4770656775390076,1906-09-14,1981-01-07,exact_day,丙午,丁酉,辛酉,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100146494,Edibe Gölgeli,comparison,정치인,0.2845027807234049,1978-06-14,,exact_day,戊午,戊午,丁未,,three_pillars,스위스,Q78,스위스,one_provider_exact_day
+Q100146522,Arthur Veysey,comparison,운동선수,0.02708660769389015,1881-02-06,,exact_day,辛巳,庚寅,辛未,,three_pillars,미확인,Q5105176,영국,one_provider_exact_day
+Q100146524,Kieran Phillips,comparison,운동선수,0.02708660769389015,2002-08-13,,exact_day,壬午,戊申,癸丑,,three_pillars,영국,Q23154,영국,one_provider_exact_day
+Q100146531,David Hurst Knott,comparison,정치인,0.2845027807234049,1879-10-22,1954-05-04,exact_day,己卯,甲戌,戊寅,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100146532,Eddie Lee,comparison,연예인,2.7030956047340404,1899-07-28,1979-08-20,exact_day,己亥,辛未,丁酉,,three_pillars,미국,로스앤젤레스,미국,one_provider_exact_day
+Q100146533,Edwards W. Fiske,comparison,정치인,0.2845027807234049,1805-06-30,1874-08-19,exact_day,乙丑,壬午,丙辰,,three_pillars,미국,Q2560349,미국,one_provider_exact_day
+Q100146535,Frank M. Jones,comparison,정치인,0.2845027807234049,1847-11-18,1922-01-28,exact_day,丁未,辛亥,丁巳,,three_pillars,미국,Q20880867,미국,one_provider_exact_day
+Q100146539,Jacobus Bruyn,comparison,정치인,0.2845027807234049,1707-01-07,1781-04-26,exact_day,丙戌,辛丑,戊子,,three_pillars,미확인,Q3072037,미국,one_provider_exact_day
+Q100146541,John T. Gorman,comparison,정치인,0.2845027807234049,1856-10-20,1926-05-01,exact_day,丙辰,戊戌,丙子,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100146549,Rudolf Arn,comparison,운동선수,0.02708660769389015,1935-11-01,,exact_day,乙亥,丙戌,辛巳,,three_pillars,스위스,Q69168,스위스,one_provider_exact_day
+Q100146550,Sarah Corbin Robert,comparison,작가,2.8935458955399618,1886-08-26,1972-05-01,exact_day,丙戌,丙申,戊午,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100146555,William E. McCormick,comparison,정치인,0.2845027807234049,1831-04-17,1900-03-12,exact_day,辛卯,壬辰,戊午,,three_pillars,미국,Q217346,미국,one_provider_exact_day
+Q100146609,Peeter Laredei,comparison,교직원,3.1897959607497017,1911-12-25,2005-04-25,exact_day,辛亥,庚子,己巳,,three_pillars,에스토니아,미확인,미확인,one_provider_exact_day
+Q100146612,Celai West,comparison,연예인,2.7030956047340404,2008-03-28,,exact_day,戊子,乙卯,丁卯,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100146617,Esther Morales,comparison,사업가,2.051100353875943,1949-11-13,2020-08-16,exact_day,己丑,乙亥,丁未,,three_pillars,볼리비아,Q2030852,볼리비아,one_provider_exact_day
+Q100146628,Marjorie Thomson,comparison,연예인,2.7030956047340404,1913-10-13,2012-03-10,exact_day,癸丑,壬戌,丁卯,,three_pillars,그레이트브리튼 아일랜드 연합왕국 | 영국,글래스고,영국,one_provider_exact_day
+Q100146652,Nicolás Quagliata,comparison,운동선수,0.02708660769389015,1999-06-05,,exact_day,己卯,,戊子,,solar_boundary,우루과이,몬테비데오,우루과이,one_provider_exact_day
+Q100146654,Dalia Ziada,comparison,작가,2.8935458955399618,1982-01-02,,exact_day,辛酉,庚子,乙酉,,three_pillars,이집트,Q85,이집트,one_provider_exact_day
+Q100146659,Stone Ishimaru,comparison,교직원,3.1897959607497017,1923-05-09,2018-09-10,exact_day,癸亥,丁巳,壬午,,three_pillars,미국,Q495369,미국,one_provider_exact_day
+Q100146670,스기우라 겐조,comparison,의료인,2.4770656775390076,1866-09-18,1933-08-15,exact_day,丙寅,丁酉,丙申,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q100146694,Rodrigo Mena,comparison,정치인,0.2845027807234049,1966-06-29,,exact_day,丙午,甲午,己未,,three_pillars,에콰도르,Q7910637,에콰도르,one_provider_exact_day
+Q1001471,Kálmán Fink Forgács,comparison,연예인,2.7030956047340404,1921-10-04,1986-02-24,exact_day,辛酉,丁酉,庚子,,three_pillars,헝가리,세게드,헝가리,one_provider_exact_day
+Q1001472,Jusztin János Fink,comparison,교직원,3.1897959607497017,1801-04-26,1875-03-05,exact_day,辛酉,壬辰,庚寅,,three_pillars,헝가리,Q168648,헝가리,one_provider_exact_day
+Q1001475,József Finkei,comparison,교직원,3.1897959607497017,1824-01-07,1872-12-20,exact_day,癸未,乙丑,辛丑,,three_pillars,헝가리,Q925896,헝가리,one_provider_exact_day
+Q100147557,Bohdan Ruban,comparison,연예인,2.7030956047340404,1993-01-07,,exact_day,壬申,癸丑,戊子,,three_pillars,우크라이나,Q157835,우크라이나,one_provider_exact_day
+Q1001477,Pál Finkei,comparison,교직원,3.1897959607497017,1820-12-30,1872-12-26,exact_day,庚辰,戊子,戊寅,,three_pillars,헝가리,Q925896,헝가리,one_provider_exact_day
+Q100147817,Sumitra Kulkarni,comparison,정치인,0.2845027807234049,1929-10-05,,exact_day,己巳,癸酉,癸未,,three_pillars,영국령 인도 제국 | 인도 | 인도 자치령,Q1410702,인도,one_provider_exact_day
+Q100147881,Q100147881,comparison,교직원,3.1897959607497017,1941-01-01,,exact_day,庚辰,戊子,己酉,,three_pillars,러시아 | 소련,Q887,러시아,one_provider_exact_day
+Q100147969,Thea Christodoulidou,comparison,연예인,2.7030956047340404,1970-11-24,,exact_day,庚戌,丁亥,戊申,,three_pillars,키프로스,Q180918,키프로스,one_provider_exact_day
+Q1001480,Ferenc Finkey,comparison,검사,2.296085656626056,1870-01-30,1949-01-23,exact_day,己巳,丁丑,丙寅,,three_pillars,헝가리,Q668318,헝가리,one_provider_exact_day
+Q100148019,Wanda Bendjelloul,comparison,기자,2.2036822094691537,1975-09-10,,exact_day,乙卯,乙酉,己未,,three_pillars,스웨덴,Q18289737,스웨덴,one_provider_exact_day
+Q100148045,James Ewing,comparison,정치인,0.2845027807234049,1775-12-05,1853-11-29,exact_day,乙未,丁亥,丁巳,,three_pillars,미확인,글래스고,영국,one_provider_exact_day
+Q100148202,Nasty Sozonik,comparison,연예인,2.7030956047340404,1994-08-31,,exact_day,甲戌,壬申,己丑,,three_pillars,러시아,Q6066,러시아,one_provider_exact_day
+Q100148219,Jeanté Godlock,comparison,연예인,2.7030956047340404,1988-04-24,,exact_day,戊辰,丙辰,己酉,,three_pillars,미국,로스앤젤레스,미국,one_provider_exact_day
+Q100148223,Nakai Takawira,comparison,연예인,2.7030956047340404,2010-01-06,,exact_day,己丑,,丙辰,,solar_boundary,캐나다,몬트리올,캐나다,one_provider_exact_day
+Q100148224,줄리어스 테넌,comparison,연예인,2.7030956047340404,1953-12-24,,exact_day,癸巳,甲子,己酉,,three_pillars,미국,Q110426,미국,one_provider_exact_day
+Q100148244,Erik Samuel Ödmann,comparison,작가,2.8935458955399618,1786-10-27,1845-09-17,exact_day,丙午,戊戌,丙子,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100148268,Alévy,comparison,작가,2.8935458955399618,1859-10-24,1940-08-11,exact_day,己未,甲戌,乙未,,three_pillars,프랑스,Q2845762,프랑스,one_provider_exact_day
+Q100148277,Ramón Domínguez Veiga,comparison,작가,2.8935458955399618,1970-10-07,,exact_day,庚戌,乙酉,庚申,,three_pillars,스페인,페롤,스페인,one_provider_exact_day
+Q100148298,George Cabell,comparison,의료인,2.4770656775390076,1774-10-05,1827-02-22,exact_day,甲午,癸酉,辛亥,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100148299,Nicholas Cabell Sr,comparison,정치인,0.2845027807234049,1750-10-29,1803-08-18,exact_day,庚午,丙戌,己巳,,three_pillars,미확인,Q506191,미국,one_provider_exact_day
+Q100148864,Giulio Tanara,comparison,교직원,3.1897959607497017,1847-10-02,1931-03-16,exact_day,丁未,己酉,庚午,,three_pillars,이탈리아 왕국,Q2028,이탈리아,one_provider_exact_day
+Q100148950,Giuseppe Zecchillo,comparison,연예인,2.7030956047340404,1929-12-18,2011-11-24,exact_day,己巳,丙子,丁酉,,three_pillars,이탈리아 왕국,상파울루,브라질,one_provider_exact_day
+Q100149035,Agide Tedoldi,comparison,교직원,3.1897959607497017,1887-04-16,,exact_day,丁亥,甲辰,辛亥,,three_pillars,이탈리아 | 이탈리아 왕국,Q6259,이탈리아,one_provider_exact_day
+Q100149037,Gaetano Brizzi,comparison,교직원,3.1897959607497017,1804-07-17,1876-07-08,exact_day,甲子,辛未,戊辰,,three_pillars,미확인,볼로냐,이탈리아,one_provider_exact_day
+Q100149038,Giulio Massimo Scalinger,comparison,작가,2.8935458955399618,1857-10-30,1907-08-26,exact_day,丁巳,庚戌,辛卯,,three_pillars,이탈리아 왕국,나폴리,이탈리아,one_provider_exact_day
+Q100149059,Bayo Akinfemi,comparison,연예인,2.7030956047340404,1969-10-03,,exact_day,己酉,癸酉,辛亥,,three_pillars,미확인,Q763595,나이지리아,one_provider_exact_day
+Q1001491,핀 칼비크,comparison,연예인,2.7030956047340404,1947-04-30,,exact_day,丁亥,甲辰,己卯,,three_pillars,노르웨이,Q1820866,노르웨이,one_provider_exact_day
+Q100149149,Luigi Cicconi,comparison,작가,2.8935458955399618,1804-12-12,1856-05-25,exact_day,甲子,丙子,丙申,,three_pillars,교황령,Q59297,이탈리아,one_provider_exact_day
+Q100149156,모리모토 나기사,comparison,연예인,2.7030956047340404,1992-01-01,,exact_day,辛未,庚子,丙子,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q100149235,Giovanni Battista Croff,comparison,교직원,3.1897959607497017,1802-12-02,,exact_day,壬戌,辛亥,乙亥,,three_pillars,미확인,밀라노,이탈리아,one_provider_exact_day
+Q100149278,Brian Fennelly,comparison,교직원,3.1897959607497017,1937-08-14,2015-06-17,exact_day,丁丑,戊申,癸酉,,three_pillars,미국,킹스턴,미국,one_provider_exact_day
+Q100149282,Pio Di Pietro,comparison,교직원,3.1897959607497017,1862-08-03,1939-10-24,exact_day,壬戌,丁未,己丑,,three_pillars,이탈리아 왕국,로마,이탈리아,one_provider_exact_day
+Q100149285,Zafer Aktaş,comparison,운동선수,0.02708660769389015,1976-11-10,,exact_day,丙辰,己亥,丙寅,,three_pillars,튀르키예,미확인,미확인,one_provider_exact_day
+Q100149335,Nóra Molnár G.,comparison,연예인,2.7030956047340404,1992-09-14,,exact_day,壬申,己酉,癸巳,,three_pillars,세르비아 | 헝가리,Q571136,세르비아,one_provider_exact_day
+Q100149427,Claire Saillard,comparison,연구원,3.4159157122206163,1969-05-30,,exact_day,己酉,己巳,乙巳,,three_pillars,프랑스,미확인,미확인,one_provider_exact_day
+Q100149428,Hadi Özdemir,comparison,운동선수,0.02708660769389015,1983-10-11,,exact_day,癸亥,壬戌,壬申,,three_pillars,튀르키예,Q107401,튀르키예,one_provider_exact_day
+Q100149476,Håkon Stavrum,comparison,운동선수,0.02708660769389015,1998-08-05,,exact_day,戊寅,己未,甲申,,three_pillars,노르웨이,오슬로,노르웨이,one_provider_exact_day
+Q100149495,Josepha Walter,comparison,연예인,2.7030956047340404,1996-12-25,,exact_day,丙子,庚子,丙申,,three_pillars,독일,Q2742,독일,one_provider_exact_day
+Q100149703,Jameel Neptune,comparison,운동선수,0.02708660769389015,1993-07-19,,exact_day,癸酉,己未,辛丑,,three_pillars,미확인,Q39178,트리니다드 토바고,one_provider_exact_day
+Q100149705,Isaiah García,comparison,운동선수,0.02708660769389015,1998-04-22,,exact_day,戊寅,丙辰,己亥,,three_pillars,미확인,Q1023712,트리니다드 토바고,one_provider_exact_day
+Q100149711,Ross Forte,comparison,연예인,2.7030956047340404,1989-08-21,,exact_day,己巳,壬申,癸丑,,three_pillars,미확인,캔자스시티,미국,one_provider_exact_day
+Q100149713,Canyon Prince,comparison,연예인,2.7030956047340404,1977-12-14,,exact_day,丁巳,壬子,乙巳,,three_pillars,미국,녹스빌,미국,one_provider_exact_day
+Q100149962,Emil Schuler,comparison,정치인,0.2845027807234049,1888-03-23,1955-06-20,exact_day,戊子,乙卯,癸巳,,three_pillars,미확인,Q228211,독일,one_provider_exact_day
+Q100150853,Ibrahim Al-Dandan,comparison,운동선수,0.02708660769389015,2001-05-08,,exact_day,辛巳,癸巳,辛未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100150916,Aybar Zhaksylykov,comparison,운동선수,0.02708660769389015,1997-07-24,,exact_day,丁丑,丁未,丁卯,,three_pillars,카자흐스탄,Q4076856,카자흐스탄,one_provider_exact_day
+Q100150943,Josiane Boutet,comparison,연구원,3.4159157122206163,1947-03-16,,exact_day,丁亥,癸卯,甲午,,three_pillars,프랑스,미확인,미확인,one_provider_exact_day
+Q1001510,Finnbogi Arge,comparison,사업가,2.051100353875943,1955-09-06,,exact_day,乙未,甲申,庚午,,three_pillars,덴마크 왕국,Q10704,Q4628,one_provider_exact_day
+Q100151409,Alfons Krause,comparison,과학자,2.4061510143338296,1895-11-06,1972-02-11,exact_day,乙未,丙戌,丁巳,,three_pillars,폴란드,Q1005414,폴란드,one_provider_exact_day
+Q100151427,Marina Marazza,comparison,작가,2.8935458955399618,1957-07-06,,exact_day,丁酉,,己卯,,solar_boundary,이탈리아,밀라노,이탈리아,one_provider_exact_day
+Q100151434,Sandra Kooij,comparison,교직원,3.1897959607497017,1958-12-24,,exact_day,戊戌,甲子,乙亥,,three_pillars,네덜란드 왕국,미확인,미확인,one_provider_exact_day
+Q100151554,Tatyana Vlasova,comparison,연예인,2.7030956047340404,1943-01-05,,exact_day,壬午,,癸亥,,solar_boundary,러시아 | 소련,미확인,미확인,one_provider_exact_day
+Q100151573,Porpora Marcasciano,comparison,작가,2.8935458955399618,1957-09-15,,exact_day,丁酉,己酉,庚寅,,three_pillars,이탈리아,Q55954,이탈리아,one_provider_exact_day
+Q100151584,Abdullah Al-Awass,comparison,운동선수,0.02708660769389015,1995-03-10,,exact_day,乙亥,己卯,庚子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100151609,Hugo Benitez,comparison,운동선수,0.02708660769389015,2001-01-20,,exact_day,庚辰,己丑,癸未,,three_pillars,프랑스,Q1350694,프랑스,one_provider_exact_day
+Q100151669,Q100151669,comparison,작가,2.8935458955399618,1885-11-18,1942-06-18,exact_day,乙酉,丁亥,丁丑,,three_pillars,미확인,Q378120,체코,one_provider_exact_day
+Q100151771,Florian Gless,comparison,기자,2.2036822094691537,1968-03-05,,exact_day,,,甲戌,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100151781,Kristjan Pelt,comparison,운동선수,0.02708660769389015,2001-07-12,,exact_day,辛巳,乙未,丙子,,three_pillars,에스토니아,탈린,에스토니아,one_provider_exact_day
+Q100151786,Mark Lepik,comparison,운동선수,0.02708660769389015,2000-09-10,,exact_day,庚辰,乙酉,辛未,,three_pillars,에스토니아,탈린,에스토니아,one_provider_exact_day
+Q100151797,Timothé Rupil,comparison,운동선수,0.02708660769389015,2003-06-12,,exact_day,癸未,戊午,丙辰,,three_pillars,룩셈부르크,Q1842,룩셈부르크,one_provider_exact_day
+Q100151801,Giacomo Conti,comparison,운동선수,0.02708660769389015,1999-07-21,,exact_day,己卯,辛未,甲戌,,three_pillars,산마리노,산마리노,산마리노,one_provider_exact_day
+Q100151810,Luca Nanni,comparison,운동선수,0.02708660769389015,1995-01-30,,exact_day,甲戌,丁丑,辛酉,,three_pillars,산마리노,미확인,미확인,one_provider_exact_day
+Q100151816,Samir Arab,comparison,운동선수,0.02708660769389015,1994-03-25,,exact_day,甲戌,丁卯,庚戌,,three_pillars,몰타,몰타,몰타,one_provider_exact_day
+Q100151824,기티스 파울라우스카스,comparison,운동선수,0.02708660769389015,1999-09-27,,exact_day,己卯,癸酉,壬午,,three_pillars,리투아니아,빌뉴스,리투아니아,one_provider_exact_day
+Q100151842,Q100151842,comparison,공무원,2.074649152427906,1952-12-01,,exact_day,壬辰,辛亥,辛巳,,three_pillars,팔레스타인,Q2503295,팔레스타인,one_provider_exact_day
+Q100151864,Q100151864,comparison,공무원,2.074649152427906,1952-12-29,,exact_day,壬辰,壬子,己酉,,three_pillars,팔레스타인,Q430776,이스라엘,one_provider_exact_day
+Q100151884,Kai Fotheringham,comparison,운동선수,0.02708660769389015,2003-04-18,,exact_day,癸未,丙辰,辛酉,,three_pillars,영국,Q1389537,영국,one_provider_exact_day
+Q100151888,Darren Watson,comparison,운동선수,0.02708660769389015,2003-08-10,,exact_day,癸未,庚申,乙卯,,three_pillars,미확인,Q201149,영국,one_provider_exact_day
+Q100151903,Max Johnston,comparison,운동선수,0.02708660769389015,2003-12-26,,exact_day,癸未,甲子,癸酉,,three_pillars,영국,Q171866,영국,one_provider_exact_day
+Q100151907,Logan Ross,comparison,운동선수,0.02708660769389015,2004-01-01,,exact_day,癸未,甲子,己卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100151908,Harwood Lawrence Childs,comparison,교직원,3.1897959607497017,1898-05-01,1972-06-08,exact_day,戊戌,丙辰,甲子,,three_pillars,미국,Q3448132,미국,one_provider_exact_day
+Q100151956,Michael O'Connor,comparison,운동선수,0.02708660769389015,1998-07-31,,exact_day,戊寅,己未,己卯,,three_pillars,영국,미확인,미확인,one_provider_exact_day
+Q100151988,Käthe Bosse,comparison,직업 미분류,1.0,1886-02-12,1944-12-16,exact_day,丙戌,庚寅,癸卯,,three_pillars,나치 독일 | 프로이센 왕국,Q6837,독일,one_provider_exact_day
+Q100152008,Carlos Rojas,comparison,교직원,3.1897959607497017,1970-06-05,,exact_day,庚戌,,丙辰,,solar_boundary,미국,애틀랜타,미국,one_provider_exact_day
+Q100152019,Adolphine Warncke,comparison,교직원,3.1897959607497017,1813-04-29,1859-12-10,exact_day,癸酉,丙辰,丙申,,three_pillars,노르웨이,오슬로,노르웨이,one_provider_exact_day
+Q100152060,Naboth Hedin,comparison,기자,2.2036822094691537,1884-07-19,1973-11-26,exact_day,甲申,辛未,庚午,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100152080,Klaus Klock,comparison,운동선수,0.02708660769389015,1965-12-02,,exact_day,乙巳,丁亥,庚寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100152085,Felix Lampert,comparison,연예인,2.7030956047340404,1982-12-30,,exact_day,壬戌,壬子,丁亥,,three_pillars,동독,드레스덴,독일,one_provider_exact_day
+Q100152097,Beatriz Eugenia De La Garza,comparison,작가,2.8935458955399618,1943-10-13,,exact_day,癸未,壬戌,甲辰,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100152138,Kim Foltz,comparison,기자,2.2036822094691537,1948-08-29,1993-01-28,exact_day,戊子,庚申,丙戌,,three_pillars,미국,솔트레이크시티,미국,one_provider_exact_day
+Q100152216,Tautvydas Karvelis,comparison,연구원,3.4159157122206163,1987-04-16,,exact_day,丁卯,甲辰,乙未,,three_pillars,미확인,빌뉴스,리투아니아,one_provider_exact_day
+Q100152224,James N. Baker,comparison,기자,2.2036822094691537,1946-09-04,1995-01-07,exact_day,丙戌,丙申,辛巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100152286,Marina Calabró,comparison,기자,2.2036822094691537,1973-12-13,,exact_day,癸丑,甲子,癸未,,three_pillars,아르헨티나,부에노스아이레스,아르헨티나,one_provider_exact_day
+Q100152293,Caroline Amelia Smith De Windt,comparison,작가,2.8935458955399618,1795-01-27,1852-07-28,exact_day,甲寅,丁丑,庚寅,,three_pillars,미국,뉴욕주,미국,one_provider_exact_day
+Q100152297,Franz Xaver Suter,comparison,판사,1.799820131239747,1802-12-24,1886-04-18,exact_day,壬戌,壬子,丁酉,,three_pillars,스위스,Q64372,스위스,one_provider_exact_day
+Q100152310,Rita DiMartino,comparison,정치인,0.2845027807234049,1937-03-07,,exact_day,丁丑,癸卯,癸巳,,three_pillars,미국,Q771572,미국,one_provider_exact_day
+Q100152356,모리야 마쓰노스케,comparison,사업가,2.051100353875943,1877-02-16,1951-12-23,exact_day,丁丑,壬寅,庚申,,three_pillars,일본 | 일본 제국,Q661038,일본,one_provider_exact_day
+Q100152366,Sadio Camara,comparison,정치인,0.2845027807234049,1979-03-22,2026-04-25,exact_day,己未,丁卯,戊子,,three_pillars,말리,Q771251,말리,one_provider_exact_day
+Q100152426,Flip Kobler,comparison,연예인,2.7030956047340404,1967-05-10,,exact_day,丁未,乙巳,甲戌,,three_pillars,미국,미니애폴리스,미국,one_provider_exact_day
+Q100152453,Hashim Muhammad al-Shakhs,comparison,작가,2.8935458955399618,1957-09-12,,exact_day,丁酉,己酉,丁亥,,three_pillars,사우디아라비아,Q4702412,사우디아라비아,one_provider_exact_day
+Q100152550,Tom Rogers,comparison,작가,2.8935458955399618,1989-12-09,,exact_day,己巳,丙子,癸卯,,three_pillars,미국,Q483916,미국,one_provider_exact_day
+Q100152601,Fatou Haidara,comparison,정치인,0.2845027807234049,1962-08-16,,exact_day,壬寅,戊申,丙戌,,three_pillars,말리,미확인,미확인,one_provider_exact_day
+Q100152638,Alfred Götzl,comparison,교직원,3.1897959607497017,1873-12-01,1946-01-21,exact_day,癸酉,癸亥,丁亥,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100152656,Hans Königstein,comparison,교직원,3.1897959607497017,1878-09-02,1954-03-27,exact_day,戊寅,庚申,癸未,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100152668,Heinrich Lehndorff,comparison,교직원,3.1897959607497017,1877-05-26,1965-09-17,exact_day,丁丑,乙巳,己亥,,three_pillars,미확인,빈,오스트리아,one_provider_exact_day
+Q100152678,Gladys Quander Tancil,comparison,공무원,2.074649152427906,1921-01-31,2002-11-05,exact_day,庚申,己丑,甲午,,three_pillars,미국,워싱턴 D.C.,미국,one_provider_exact_day
+Q100152703,Ahmed Nuhu Bamalli,comparison,공무원,2.074649152427906,1966-06-08,,exact_day,丙午,甲午,戊戌,,three_pillars,나이지리아,Q147975,나이지리아,one_provider_exact_day
+Q100152705,Thomas Oldenburg,comparison,운동선수,0.02708660769389015,1965-08-25,,exact_day,乙巳,甲申,辛亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100152745,Hugo Rosendorff,comparison,직업 미분류,1.0,1880-04-18,1944-05-15,exact_day,庚辰,庚辰,丁丑,,three_pillars,독일국,Q52900,폴란드,one_provider_exact_day
+Q100152749,Hertha Rosendorff,comparison,직업 미분류,1.0,1882-02-20,1942-10-07,exact_day,壬午,壬寅,庚寅,,three_pillars,독일국,함부르크,독일,one_provider_exact_day
+Q100152786,Biel Rossell Pelfort,comparison,연예인,2.7030956047340404,2004-06-30,,exact_day,甲申,庚午,庚辰,,three_pillars,스페인,Q15950,스페인,one_provider_exact_day
+Q100152806,Hans Abels,comparison,교직원,3.1897959607497017,1873-02-18,1942-11-26,exact_day,癸酉,甲寅,辛丑,,three_pillars,미확인,빈,오스트리아,one_provider_exact_day
+Q100152839,Rosemary Thomas,comparison,교직원,3.1897959607497017,1901-02-16,1961-04-07,exact_day,辛丑,庚寅,乙丑,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100152956,Irén Bartos,comparison,교직원,3.1897959607497017,1917-12-15,1981-02-18,exact_day,丁巳,壬子,辛卯,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100153037,Rosalinda Guillén,comparison,노동자,2.0663458110516935,1951-12-28,,exact_day,辛卯,庚子,壬寅,,three_pillars,미국,Q974187 | 텍사스주,미국,one_provider_exact_day
+Q100153071,Ciara Charteris,comparison,연예인,2.7030956047340404,1995-08-03,,exact_day,乙亥,癸未,丙寅,,three_pillars,영국,Q34647,남아프리카 공화국,one_provider_exact_day
+Q100153256,Paul Blatt,comparison,의료인,2.4770656775390076,1889-03-14,,exact_day,己丑,丁卯,己丑,,three_pillars,미국 | 시스라이타니아 | 오스트리아,빈,오스트리아,one_provider_exact_day
+Q100153298,Lise Busk-Jensen,comparison,작가,2.8935458955399618,1944-11-01,,exact_day,甲申,甲戌,己巳,,three_pillars,덴마크 왕국,코펜하겐,덴마크,one_provider_exact_day
+Q100153350,Andrzej Kowalski,comparison,직업 미분류,1.0,1929-08-31,2021-03-06,exact_day,己巳,壬申,戊申,,three_pillars,폴란드,바르샤바,폴란드,one_provider_exact_day
+Q100153357,Andrzej Kowalski,comparison,작가,2.8935458955399618,1981-09-14,,exact_day,辛酉,丁酉,乙未,,three_pillars,폴란드,Q250485,폴란드,one_provider_exact_day
+Q100153462,Jonas Carlquist,comparison,연구원,3.4159157122206163,1961-10-11,,exact_day,辛丑,戊戌,丁丑,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100153616,Arthur Wells French,comparison,작가,2.8935458955399618,1846-01-19,1916-01-27,exact_day,乙巳,己丑,己酉,,three_pillars,미국,Q2446258,미국,one_provider_exact_day
+Q100153899,Daniel Danelius,comparison,교직원,3.1897959607497017,1789-06-01,1872-06-20,exact_day,己酉,己巳,甲子,,three_pillars,스웨덴,Q18334839,스웨덴,one_provider_exact_day
+Q100153910,Frank J. Blatt,comparison,교직원,3.1897959607497017,1924-05-01,,exact_day,甲子,戊辰,庚辰,,three_pillars,미국 | 오스트리아,빈,오스트리아,one_provider_exact_day
+Q100153927,김해연,korean,연예인,0.16769994118643897,1998-08-31,,exact_day,戊寅,庚申,庚戌,,three_pillars,대한민국,전주시,대한민국,one_provider_exact_day
+Q100153961,Vincenz Christian Prinz Auersperg,comparison,정치인,0.2845027807234049,1813-08-11,1880-02-06,exact_day,癸酉,庚申,庚辰,,three_pillars,시스라이타니아,프라하,체코,one_provider_exact_day
+Q100153984,Jenny Hamrin,comparison,교직원,3.1897959607497017,1862-01-26,1932-03-17,exact_day,辛酉,辛丑,庚辰,,three_pillars,스웨덴,Q18334316,스웨덴,one_provider_exact_day
+Q100153985,Taffee Tanimoto,comparison,교직원,3.1897959607497017,1917-12-15,1998-12-11,exact_day,丁巳,壬子,辛卯,,three_pillars,미확인,고베시,일본,one_provider_exact_day
+Q100154,Emmy Klieneberger-Nobel,comparison,교직원,3.1897959607497017,1892-02-25,1985-09-11,exact_day,壬辰,壬寅,丁亥,,three_pillars,그레이트브리튼 아일랜드 연합왕국 | 독일 | 영국,프랑크푸르트암마인,나치 독일 | 독일 | 독일 연방 | 독일국 | 동프랑크 왕국 | 바이마르 공화국 | 신성 로마 제국 | 연합군의 독일 점령 지역 | 프랑크 왕국 | 프랑크푸르트 대공국 | 프랑크푸르트 자유시 | 프로이센 왕국,one_provider_exact_day
+Q100154010,Sham Raj II,comparison,정치인,0.2845027807234049,1898-08-15,1987-06-10,exact_day,戊戌,庚申,庚戌,,three_pillars,미확인,Q1361,인도,one_provider_exact_day
+Q100154334,Biagio Iacovelli,comparison,작가,2.8935458955399618,1992-05-29,,exact_day,壬申,乙巳,乙巳,,three_pillars,이탈리아,Q52597,이탈리아,one_provider_exact_day
+Q100154369,Geseko von Lüpke,comparison,작가,2.8935458955399618,1958-06-07,,exact_day,戊戌,戊午,乙卯,,three_pillars,독일,Q16003,독일,one_provider_exact_day
+Q100154374,John Herman Rice,comparison,작가,2.8935458955399618,1876-04-28,,exact_day,丙子,壬辰,丙寅,,three_pillars,그레이트브리튼 아일랜드 연합왕국 | 아일랜드 | 아일랜드 자유국,Q680220,아일랜드,one_provider_exact_day
+Q100154426,Viktor Uchasev,comparison,정치인,0.2845027807234049,1947-12-11,,exact_day,丁亥,壬子,甲子,,three_pillars,러시아,Q4188210,러시아,one_provider_exact_day
+Q100154436,Ali Al Haj,comparison,운동선수,0.02708660769389015,2001-02-02,,exact_day,庚辰,己丑,丙申,,three_pillars,레바논,Q3820,레바논,one_provider_exact_day
+Q100154868,Marie-Françoise Allain,comparison,기자,2.2036822094691537,1945-06-19,2025-12-13,exact_day,乙酉,壬午,己未,,three_pillars,프랑스,Q191066,프랑스,one_provider_exact_day
+Q100154933,Thomas R. Sinclair,comparison,교직원,3.1897959607497017,1944-08-04,,exact_day,甲申,辛未,庚子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100155186,Oleg Utkin,comparison,정치인,0.2845027807234049,1952-06-08,2025-12-26,exact_day,壬辰,丙午,乙酉,,three_pillars,러시아,미확인,미확인,one_provider_exact_day
+Q100155245,Albert Reyes,comparison,운동선수,0.02708660769389015,1996-03-24,,exact_day,丙子,辛卯,庚申,,three_pillars,안도라,Q24286,안도라,one_provider_exact_day
+Q100155274,Nick Luna,comparison,정치인,0.2845027807234049,1987-07-15,,exact_day,丁卯,丁未,乙丑,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100155418,Karl Eisinger,comparison,의료인,2.4770656775390076,1895-05-24,,exact_day,乙未,辛巳,辛未,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100156014,George Halpern,comparison,과학자,2.4061510143338296,1902-05-11,1989-11-28,exact_day,壬寅,乙巳,甲午,,three_pillars,미확인,크라쿠프,폴란드,one_provider_exact_day
+Q100156193,Laurence Henry Millener,comparison,교직원,3.1897959607497017,1914-04-01,,exact_day,甲寅,丁卯,丁巳,,three_pillars,뉴질랜드,Q37100,뉴질랜드,one_provider_exact_day
+Q100156206,Rodney Grahame,comparison,의료인,2.4770656775390076,1932-02-25,2026-03-29,exact_day,壬申,壬寅,丙辰,,three_pillars,영국,미확인,미확인,one_provider_exact_day
+Q100156210,Eugenio Chemp,comparison,운동선수,0.02708660769389015,1916-02-18,1995-02-04,exact_day,丙辰,庚寅,乙酉,,three_pillars,러시아 제국 | 브라질,키이우,우크라이나,one_provider_exact_day
+Q100156228,Q100156228,comparison,작가,2.8935458955399618,1873-01-17,1957-10-28,exact_day,壬申,癸丑,己巳,,three_pillars,프랑스,Q819875,프랑스,one_provider_exact_day
+Q100156250,Natanael Guzmán,comparison,운동선수,0.02708660769389015,1999-08-11,,exact_day,己卯,壬申,乙未,,three_pillars,아르헨티나,Q6162298,아르헨티나,one_provider_exact_day
+Q100156263,Giancarlo Martini,comparison,연예인,2.7030956047340404,1963-10-14,,exact_day,癸卯,壬戌,庚寅,,three_pillars,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100156267,Aurora Giovinazzo,comparison,연예인,2.7030956047340404,2002-04-18,,exact_day,壬午,甲辰,丙辰,,three_pillars,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100156846,Enrico Le Donne,comparison,연구원,3.4159157122206163,1981-10-09,,exact_day,辛酉,,庚申,,solar_boundary,이탈리아,Q13666,이탈리아,one_provider_exact_day
+Q100156872,Ryan Haywood,comparison,연예인,2.7030956047340404,1980-12-06,,exact_day,庚申,,癸丑,,solar_boundary,미확인,콜럼버스,미국,one_provider_exact_day
+Q100157043,Nityananda Nayak,comparison,작가,2.8935458955399618,1940-08-12,,exact_day,庚辰,甲申,丁亥,,three_pillars,인도,미확인,미확인,one_provider_exact_day
+Q100157056,Q100157056,comparison,공무원,2.074649152427906,1936-07-20,2000-03-15,exact_day,丙子,乙未,癸卯,,three_pillars,이스라엘,Q41621,이스라엘,one_provider_exact_day
+Q100157214,William Beaumont Badnall,comparison,변호사,1.9945026619919493,1823-10-07,1901-05-31,exact_day,癸未,辛酉,己巳,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100157315,Ding Jing,comparison,교직원,3.1897959607497017,1924-07-22,2013-02-17,exact_day,甲子,辛未,壬寅,,three_pillars,중화민국 대륙 시기 | 중화인민공화국,미확인,미확인,one_provider_exact_day
+Q100157364,MRG,comparison,연예인,2.7030956047340404,1998-01-10,,exact_day,丁丑,癸丑,丁巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q1001575,Géza Finszter,comparison,교직원,3.1897959607497017,1945-05-19,,exact_day,乙酉,辛巳,戊子,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100157883,Philippe Dompeyre,comparison,교직원,3.1897959607497017,1960-11-15,,exact_day,庚子,丁亥,丁未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100157905,Raúl Yager,comparison,정치인,0.2845027807234049,1944-07-20,1983-04-29,exact_day,甲申,辛未,乙酉,,three_pillars,아르헨티나,Q44244,아르헨티나,one_provider_exact_day
+Q100158009,Natalia M. King,comparison,연예인,2.7030956047340404,1969-07-19,,exact_day,己酉,辛未,乙未,,three_pillars,미국,브루클린,미국,one_provider_exact_day
+Q100158039,Yusuf ibn Rashed Al Sheikh Mubarak,comparison,교직원,3.1897959607497017,1900-12-21,1995-07-30,exact_day,庚子,戊子,戊辰,,three_pillars,네지드 술탄국 | 네지드-헤자즈 왕국 | 사우디아라비아,Q227509,이라크,one_provider_exact_day
+Q100158083,Robert Lenk,comparison,교직원,3.1897959607497017,1885-06-14,1966-08-18,exact_day,乙酉,壬午,庚子,,three_pillars,시스라이타니아 | 오스트리아 | 이스라엘,Q662985,체코,one_provider_exact_day
+Q100158230,Albert Müller-Deham,comparison,의료인,2.4770656775390076,1881-07-19,1971-07-25,exact_day,辛巳,乙未,甲寅,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100158500,Rudolf Neurath,comparison,교직원,3.1897959607497017,1869-02-17,1947-10-14,exact_day,己巳,丙寅,己卯,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100158620,Sigmund Stark,comparison,사업가,2.051100353875943,1863-05-11,1943-05-24,exact_day,癸亥,丁巳,庚午,,three_pillars,오스트리아-헝가리 제국 | 체코슬로바키아,Q246098,체코,one_provider_exact_day
+Q100158634,Zbigniew Kupcewicz,comparison,운동선수,0.02708660769389015,1952-04-30,,exact_day,壬辰,甲辰,丙午,,three_pillars,미확인,Q1792,폴란드,one_provider_exact_day
+Q100158637,Aleksander Kupcewicz,comparison,운동선수,0.02708660769389015,1923-04-01,1983-10-25,exact_day,癸亥,乙卯,甲辰,,three_pillars,폴란드,Q237655,벨라루스,one_provider_exact_day
+Q100158674,Jasnih Daya,comparison,정치인,0.2845027807234049,1974-09-14,,exact_day,甲寅,癸酉,戊午,,three_pillars,말레이시아,Q1895616,말레이시아,one_provider_exact_day
+Q100158700,Wetrom Bahanda,comparison,정치인,0.2845027807234049,1969-05-24,,exact_day,己酉,己巳,己亥,,three_pillars,말레이시아,Q1011913,말레이시아,one_provider_exact_day
+Q100158712,Abidin Madingkir,comparison,정치인,0.2845027807234049,1953-11-28,,exact_day,癸巳,癸亥,癸未,,three_pillars,말레이시아,Q1185989,말레이시아,one_provider_exact_day
+Q100158749,Nabil Bechaouch,comparison,운동선수,0.02708660769389015,1970-01-22,2020-10-07,exact_day,己酉,丁丑,壬寅,,three_pillars,튀니지,Q627487,튀니지,one_provider_exact_day
+Q100158789,Marc Bariteau,comparison,교직원,3.1897959607497017,1930-08-10,2000-04-12,exact_day,庚午,甲申,壬辰,,three_pillars,프랑스,Q7880,프랑스,one_provider_exact_day
+Q100158797,Andreas Wilkens,comparison,교직원,3.1897959607497017,1957-08-19,,exact_day,丁酉,戊申,癸亥,,three_pillars,미확인,하노버,독일,one_provider_exact_day
+Q100158825,Chiraphong Raksongkham,comparison,운동선수,0.02708660769389015,2001-06-19,,exact_day,辛巳,甲午,癸丑,,three_pillars,미확인,Q1367916,태국,one_provider_exact_day
+Q100159290,Lorna Shaughnessy,comparison,교직원,3.1897959607497017,1961-01-31,,exact_day,庚子,己丑,甲子,,three_pillars,영국,Q10686,영국,one_provider_exact_day
+Q1001593,Gerő Finta,comparison,작가,2.8935458955399618,1889-12-31,1981-07-05,exact_day,己丑,丙子,辛巳,,three_pillars,루마니아 | 헝가리,Q1007278,루마니아,one_provider_exact_day
+Q100159334,Robert Gertsert,comparison,직업 미분류,1.0,1921-01-01,1945-02-20,exact_day,庚申,戊子,甲子,,three_pillars,미확인,벨기에,벨기에,one_provider_exact_day
+Q100159342,Louisa Mignone,comparison,연예인,2.7030956047340404,1983-07-26,,exact_day,癸亥,己未,乙卯,,three_pillars,오스트레일리아,애들레이드,오스트레일리아,one_provider_exact_day
+Q100159379,Herbert Edmeston Watson,comparison,과학자,2.4061510143338296,1886-05-17,1886-09-24,exact_day,丙戌,癸巳,丁丑,,three_pillars,그레이트브리튼 아일랜드 연합왕국,미확인,미확인,one_provider_exact_day
+Q100159381,Victor Cherner,comparison,교직원,3.1897959607497017,1941-10-29,,exact_day,辛巳,戊戌,庚戌,,three_pillars,프랑스,미확인,미확인,one_provider_exact_day
+Q100159414,Q100159414,comparison,연예인,2.7030956047340404,1978-12-13,,exact_day,戊午,甲子,己酉,,three_pillars,이스라엘,Q208725,이스라엘,one_provider_exact_day
+Q100159428,Roby Rogiers,comparison,운동선수,0.02708660769389015,1997-06-14,,exact_day,丁丑,丙午,丁亥,,three_pillars,벨기에,안트베르펜,벨기에,one_provider_exact_day
+Q100159466,Q100159466,comparison,정치인,0.2845027807234049,1970-03-24,,exact_day,庚戌,己卯,癸卯,,three_pillars,키르기스스탄,Q755014,키르기스스탄,one_provider_exact_day
+Q100159474,Hans Werner Lampe,comparison,직업 미분류,1.0,1911-07-12,1983-04-01,exact_day,辛亥,乙未,癸未,,three_pillars,나치 독일,Q123511,폴란드 | 폴란드 왕국,one_provider_exact_day
+Q1001595,Károly Finta,comparison,운동선수,0.02708660769389015,1914-06-11,1972-06-17,exact_day,甲寅,庚午,戊辰,,three_pillars,헝가리,Q543263,헝가리,one_provider_exact_day
+Q100159740,Vrenz Bleijenbergh,comparison,운동선수,0.02708660769389015,2000-10-14,,exact_day,庚辰,丙戌,乙巳,,three_pillars,벨기에,Q693513,벨기에,one_provider_exact_day
+Q100160111,Eugen August Meinel,comparison,의료인,2.4770656775390076,1819-03-21,1852-05-09,exact_day,己卯,丁卯,戊子,,three_pillars,미확인,Q252772,독일,one_provider_exact_day
+Q1001603,Zoltán Finta,comparison,작가,2.8935458955399618,1896-04-07,1947-10-06,exact_day,丙申,壬辰,庚寅,,three_pillars,헝가리,Q1092889,루마니아,one_provider_exact_day
+Q100160543,Tonia Bern,comparison,작가,2.8935458955399618,1936-11-15,,exact_day,丙子,己亥,辛丑,,three_pillars,미확인,벨기에,벨기에,one_provider_exact_day
+Q1001609,Henrik Finály,comparison,교직원,3.1897959607497017,1825-01-16,1898-02-13,exact_day,甲申,丁丑,丙辰,,three_pillars,오스트리아 제국 | 오스트리아-헝가리 제국,Q292927,헝가리,one_provider_exact_day
+Q1001611,Ernő Fináczy,comparison,교직원,3.1897959607497017,1860-05-10,1935-02-26,exact_day,庚申,辛巳,甲寅,,three_pillars,헝가리,Q193478,헝가리,one_provider_exact_day
+Q1001629,Fiorenzo Toso,comparison,교직원,3.1897959607497017,1962-02-20,2022-09-24,exact_day,壬寅,壬寅,己丑,,three_pillars,이탈리아,Q265257,이탈리아,one_provider_exact_day
+Q100163409,Aleksi Makharashvili,comparison,의료인,2.4770656775390076,1970-04-28,2020-09-04,exact_day,庚戌,庚辰,戊寅,,three_pillars,소련 | 조지아,Q994,조지아,one_provider_exact_day
+Q100163497,Limus Jury,comparison,정치인,0.2845027807234049,1961-07-24,,exact_day,辛丑,乙未,戊午,,three_pillars,말레이시아,Q813370,말레이시아,one_provider_exact_day
+Q100163518,시드니 마이어,comparison,연예인,2.7030956047340404,1995-09-15,,exact_day,乙亥,乙酉,己酉,,three_pillars,캐나다,런던,캐나다,one_provider_exact_day
+Q100163576,Vasyl Slobodian,comparison,작가,2.8935458955399618,1951-09-28,,exact_day,辛卯,丁酉,辛未,,three_pillars,우크라이나,르비우,Q104863335 | Q1108445 | Q1649871 | Q577867 | Q696908 | 소련 | 오스트리아 제국 | 오스트리아-헝가리 제국 | 우크라이나 | 폴란드 제2공화국 | 폴란드-리투아니아 | 합스부르크 제국,one_provider_exact_day
+Q100164617,Szilvia Vetter,comparison,변호사,1.9945026619919493,1983-08-06,,exact_day,癸亥,己未,丙寅,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1001652,Mátyás Firtl,comparison,정치인,0.2845027807234049,1949-10-30,,exact_day,己丑,甲戌,癸巳,,three_pillars,헝가리,Q168648,헝가리,one_provider_exact_day
+Q100165249,Jacques English,comparison,교직원,3.1897959607497017,1937-05-07,2015-12-04,exact_day,丁丑,乙巳,甲午,,three_pillars,미확인,Q38380,프랑스,one_provider_exact_day
+Q100165433,Ruslan Neshcheret,comparison,운동선수,0.02708660769389015,2002-01-22,,exact_day,辛巳,辛丑,庚寅,,three_pillars,우크라이나,Q146456,우크라이나,one_provider_exact_day
+Q100165441,Christine Wirz-von Planta,comparison,정치인,0.2845027807234049,1944-03-26,,exact_day,甲申,丁卯,己丑,,three_pillars,스위스,Q70,스위스,one_provider_exact_day
+Q100165481,Josh Ramsey,comparison,운동선수,0.02708660769389015,2002-08-22,,exact_day,壬午,戊申,壬戌,,three_pillars,미국,플레이노,미국,one_provider_exact_day
+Q100165494,Egidio Tari,comparison,연예인,2.7030956047340404,1968-01-08,,exact_day,丁未,癸丑,丁丑,,three_pillars,캐나다,토론토,캐나다,one_provider_exact_day
+Q100165496,Andrew Siegel,comparison,연구원,3.4159157122206163,1950-01-06,,exact_day,己丑,,辛丑,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100165507,Bob McLaren,comparison,운동선수,0.02708660769389015,1874-08-20,,exact_day,甲戌,壬申,己酉,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100165514,Virgil Thérésin,comparison,운동선수,0.02708660769389015,1999-01-20,,exact_day,戊寅,乙丑,壬申,,three_pillars,프랑스,Q193929,프랑스,one_provider_exact_day
+Q100165542,Antonis Martis,comparison,운동선수,0.02708660769389015,2000-09-08,,exact_day,庚辰,乙酉,己巳,,three_pillars,오스트레일리아 | 키프로스,Q570146,키프로스,one_provider_exact_day
+Q100165549,Roberto Lepetit,comparison,과학자,2.4061510143338296,1865-06-02,1928-03-27,exact_day,乙丑,辛巳,癸卯,,three_pillars,이탈리아 왕국,Q78,스위스,one_provider_exact_day
+Q100165560,Sunday Odeh,comparison,운동선수,0.02708660769389015,2000-01-19,,exact_day,己卯,丁丑,丙子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100165566,Victor Dawa,comparison,운동선수,0.02708660769389015,2000-01-26,,exact_day,己卯,丁丑,癸未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100165673,Alfred Brown Osgood,comparison,정치인,0.2845027807234049,1843-07-16,,exact_day,癸卯,己未,辛卯,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100165681,Michel Janse,comparison,연예인,2.7030956047340404,1997-03-19,,exact_day,丁丑,癸卯,庚申,,three_pillars,미국,Q890296,미국,one_provider_exact_day
+Q100165768,칼 메조콘,comparison,연예인,2.7030956047340404,1958-10-20,,exact_day,戊戌,壬戌,庚午,,three_pillars,미국,브린마,미국,one_provider_exact_day
+Q100165773,Kaj Klitgaard,comparison,작가,2.8935458955399618,1888-05-19,1953-12-31,exact_day,戊子,丁巳,庚寅,,three_pillars,덴마크 왕국 | 미국,Q30096,덴마크,one_provider_exact_day
+Q100165783,Suzanne Kabok,comparison,교직원,3.1897959607497017,1962-03-07,2014-08-18,exact_day,壬寅,癸卯,甲辰,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q100165799,Marisa Figurato,comparison,작가,2.8935458955399618,1952-01-27,,exact_day,辛卯,辛丑,壬申,,three_pillars,이탈리아,나폴리,이탈리아,one_provider_exact_day
+Q100165812,도미니크 듀버네이,comparison,연예인,2.7030956047340404,1989-04-20,,exact_day,己巳,戊辰,庚戌,,three_pillars,미국,뉴올리언스,미국,one_provider_exact_day
+Q100165817,Friedrich Rampold,comparison,의료인,2.4770656775390076,1800-04-20,1852-07-28,exact_day,庚申,庚辰,己卯,,three_pillars,미확인,Q509666,독일,one_provider_exact_day
+Q100165907,Cristian Galas,comparison,운동선수,0.02708660769389015,1993-02-15,,exact_day,癸酉,甲寅,丁卯,,three_pillars,스페인,Q1637512,스페인,one_provider_exact_day
+Q100165974,Robert Tawik,comparison,정치인,0.2845027807234049,1963-09-01,,exact_day,癸卯,庚申,丁未,,three_pillars,말레이시아,Q989233,말레이시아,one_provider_exact_day
+Q100166226,Samuel R. M. Reynolds,comparison,의료인,2.4770656775390076,1903-12-09,1982-09-25,exact_day,癸卯,甲子,辛未,,three_pillars,미국,Q1182014,미국,one_provider_exact_day
+Q100166248,코가 사토루,comparison,정치인,0.2845027807234049,1904-08-08,1997-05-05,exact_day,甲辰,,甲戌,,solar_boundary,일본 | 일본 제국,Q209766,일본,one_provider_exact_day
+Q100166274,Q100166274,comparison,운동선수,0.02708660769389015,1937-08-01,,exact_day,丁丑,丁未,庚申,,three_pillars,소련,Q911,러시아,one_provider_exact_day
+Q100166287,Tommy Rodway,comparison,운동선수,0.02708660769389015,1879-01-06,,exact_day,戊寅,,己丑,,solar_boundary,미확인,Q213832,영국,one_provider_exact_day
+Q100166306,Q100166306,comparison,작가,2.8935458955399618,1883-05-20,,exact_day,癸未,丁巳,甲子,,three_pillars,오스트리아,파리,프랑스,one_provider_exact_day
+Q100166308,Brandon Pursall,comparison,운동선수,0.02708660769389015,2004-04-16,,exact_day,甲申,戊辰,乙丑,,three_pillars,미확인,Q2146886,영국,one_provider_exact_day
+Q100166309,Jens Thiele,comparison,운동선수,0.02708660769389015,1980-10-17,,exact_day,庚申,丙戌,癸亥,,three_pillars,미확인,함부르크,독일,one_provider_exact_day
+Q100166313,Tom Clinch,comparison,운동선수,0.02708660769389015,1874-07-26,,exact_day,甲戌,辛未,甲申,,three_pillars,미확인,Q659803,영국,one_provider_exact_day
+Q100166318,Ben Craythorne,comparison,운동선수,0.02708660769389015,1882-01-21,,exact_day,辛巳,辛丑,庚申,,three_pillars,그레이트브리튼 아일랜드 연합왕국 | 영국,Q649838,영국,one_provider_exact_day
+Q100166320,A. E. Sunderland,comparison,정치인,0.2845027807234049,1866-10-05,1940-09-03,exact_day,丙寅,丁酉,癸丑,,three_pillars,미확인,Q3708933,미국,one_provider_exact_day
+Q100166323,Renuka Das Bhalerao,comparison,정치인,0.2845027807234049,1765-07-01,1822-05-28,exact_day,乙酉,壬午,戊子,,three_pillars,미확인,Q1361,인도,one_provider_exact_day
+Q100166324,Chandan Achar,comparison,연예인,2.7030956047340404,1993-08-02,,exact_day,癸酉,己未,乙卯,,three_pillars,인도,Q2237155,인도,one_provider_exact_day
+Q100166357,Tivadar Bársony,comparison,의료인,2.4770656775390076,1887-02-07,1942-11-23,exact_day,丁亥,壬寅,癸卯,,three_pillars,헝가리 왕국,부다페스트,헝가리,one_provider_exact_day
+Q100166390,"Mark Baring, 8th Baron Ashburton",comparison,사업가,2.051100353875943,1958-08-07,,exact_day,戊戌,,丙辰,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100166405,Will Butler,comparison,운동선수,0.02708660769389015,1996-12-23,,exact_day,丙子,庚子,甲午,,three_pillars,자메이카,Q1473663,자메이카,one_provider_exact_day
+Q100166410,Anne Schmidt-Riou,comparison,공무원,2.074649152427906,1963-05-21,,exact_day,癸卯,丁巳,甲子,,three_pillars,프랑스,미확인,미확인,one_provider_exact_day
+Q100166427,Amir Bageria,comparison,연예인,2.7030956047340404,2000-10-25,,exact_day,庚辰,丙戌,丙辰,,three_pillars,캐나다,미시소거,캐나다,one_provider_exact_day
+Q100166431,Elkan Baggott,comparison,운동선수,0.02708660769389015,2002-10-23,,exact_day,壬午,庚戌,甲子,,three_pillars,미확인,방콕,꼰바웅 왕조 | 라타나코신 왕국 | 아유타야 왕조 | 태국 | 톤부리 왕조,one_provider_exact_day
+Q100166435,Stanley Banda,comparison,운동선수,0.02708660769389015,1983-06-05,,exact_day,癸亥,,甲子,,solar_boundary,미확인,Q3881,잠비아,one_provider_exact_day
+Q100166444,Nick Bätzner,comparison,운동선수,0.02708660769389015,2000-03-15,,exact_day,庚辰,己卯,壬申,,three_pillars,독일,Q622,독일,one_provider_exact_day
+Q100166465,Shai Buzaglo,comparison,교직원,3.1897959607497017,1980-07-25,,exact_day,庚申,癸未,己亥,,three_pillars,이스라엘,Q60956,이스라엘,one_provider_exact_day
+Q100166467,Tevfik Akdamar,comparison,운동선수,0.02708660769389015,1994-10-25,,exact_day,甲戌,甲戌,甲申,,three_pillars,튀르키예,Q217720,튀르키예,one_provider_exact_day
+Q100166482,Blake Francis,comparison,운동선수,0.02708660769389015,1998-01-03,,exact_day,丁丑,壬子,庚戌,,three_pillars,미국,Q1373962,미국,one_provider_exact_day
+Q100166511,Guy Gibson Campbell,comparison,의료인,2.4770656775390076,1890-08-06,1957-12-02,exact_day,庚寅,癸未,己未,,three_pillars,미국,Q1183134,미국,one_provider_exact_day
+Q100166532,Edoardo Colombo,comparison,운동선수,0.02708660769389015,2001-01-24,,exact_day,庚辰,己丑,丁亥,,three_pillars,이탈리아,Q13364,이탈리아,one_provider_exact_day
+Q100166584,Steliyan Dobrev,comparison,운동선수,0.02708660769389015,2003-11-12,,exact_day,癸未,癸亥,己丑,,three_pillars,미확인,Q326312,불가리아,one_provider_exact_day
+Q100166607,Teddy Emberton,comparison,운동선수,0.02708660769389015,1884-06-23,,exact_day,甲申,庚午,甲辰,,three_pillars,미확인,Q784389,영국,one_provider_exact_day
+Q100166628,Dshon Forbes,comparison,운동선수,0.02708660769389015,1997-07-09,,exact_day,丁丑,丁未,壬子,,three_pillars,미확인,Q885996,니카라과,one_provider_exact_day
+Q100166635,Willis Furtado,comparison,운동선수,0.02708660769389015,1997-09-04,,exact_day,丁丑,戊申,己酉,,three_pillars,카보베르데,Q193877,프랑스,one_provider_exact_day
+Q100166647,Pierre Pelen,comparison,공무원,2.074649152427906,1911-10-16,1993-06-06,exact_day,辛亥,戊戌,己未,,three_pillars,프랑스,Q456,프랑스,one_provider_exact_day
+Q100166651,Grant Golden,comparison,운동선수,0.02708660769389015,1998-01-15,,exact_day,丁丑,癸丑,壬戌,,three_pillars,미국,리치먼드,미국,one_provider_exact_day
+Q1001667,Alajos Fischer,comparison,교직원,3.1897959607497017,1954-01-10,,exact_day,癸巳,乙丑,丙寅,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100166701,Roanne Ho,comparison,운동선수,0.02708660769389015,1992-10-27,,exact_day,壬申,庚戌,丙子,,three_pillars,오스트레일리아,싱가포르,싱가포르,one_provider_exact_day
+Q100166707,Jiří Denner,comparison,사업가,2.051100353875943,1986-06-10,,exact_day,丙寅,甲午,乙酉,,three_pillars,체코,미확인,미확인,one_provider_exact_day
+Q100166719,Kenichi Kiyomiya,comparison,운동선수,0.02708660769389015,1967-11-01,,exact_day,丁未,庚戌,己巳,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100166723,Andrian Kraev,comparison,운동선수,0.02708660769389015,1999-02-14,,exact_day,己卯,丙寅,丁酉,,three_pillars,불가리아,Q189502,불가리아,one_provider_exact_day
+Q100166741,Khumoetsile Kufigwa,comparison,운동선수,0.02708660769389015,1990-12-31,,exact_day,庚午,戊子,庚午,,three_pillars,보츠와나,Q855634,보츠와나,one_provider_exact_day
+Q100167252,Tshepo Liphoko,comparison,운동선수,0.02708660769389015,1995-02-21,,exact_day,乙亥,戊寅,癸未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100167950,Beatrice Lumpkin,comparison,작가,2.8935458955399618,1918-08-03,2026-06-15,exact_day,戊午,己未,壬午,,three_pillars,미국,브롱크스,미국,one_provider_exact_day
+Q100168290,Rostand Junior M'baï,comparison,운동선수,0.02708660769389015,1995-07-01,,exact_day,乙亥,壬午,癸巳,,three_pillars,미확인,Q3808,카메룬,one_provider_exact_day
+Q100169285,Robert M. Winglee,comparison,교직원,3.1897959607497017,1958-05-10,2020-12-24,exact_day,戊戌,丁巳,丁亥,,three_pillars,미국,시드니,오스트레일리아,one_provider_exact_day
+Q100169968,Eli Matalon,comparison,사업가,2.051100353875943,1924-01-09,1999-10-31,exact_day,癸亥,乙丑,丁亥,,three_pillars,미확인,킹스턴,자메이카,one_provider_exact_day
+Q100170262,Agripa Mbewe,comparison,운동선수,0.02708660769389015,1987-01-30,,exact_day,丙寅,辛丑,己卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q1001705,József Fischer,comparison,정치인,0.2845027807234049,1901-04-12,1995-02-23,exact_day,辛丑,壬辰,庚申,,three_pillars,미국 | 헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100171353,Godairone Modingwane,comparison,운동선수,0.02708660769389015,1996-06-26,,exact_day,丙子,甲午,甲午,,three_pillars,보츠와나,미확인,미확인,one_provider_exact_day
+Q1001715,Lajos Fischer,comparison,운동선수,0.02708660769389015,1902-04-07,1978-01-01,exact_day,壬寅,甲辰,庚申,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1001716,Leopold Fischer,comparison,교직원,3.1897959607497017,1703-03-28,,exact_day,癸未,乙卯,丁亥,,three_pillars,합스부르크 제국,빈,오스트리아,one_provider_exact_day
+Q1001718,László Fischer,comparison,운동선수,0.02708660769389015,1956-04-17,,exact_day,丙申,壬辰,甲寅,,three_pillars,헝가리,Q755681,헝가리,one_provider_exact_day
+Q1001724,Buell Neidlinger,comparison,교직원,3.1897959607497017,1936-03-02,2018-03-16,exact_day,丙子,庚寅,癸未,,three_pillars,미국,뉴욕,미국,one_provider_exact_day
+Q100172537,Bobby Muir,comparison,운동선수,0.02708660769389015,1876-09-23,,exact_day,丙子,丁酉,甲午,,three_pillars,미확인,Q576562,영국,one_provider_exact_day
+Q100173296,Haruo Nakano,comparison,운동선수,0.02708660769389015,1965-02-20,,exact_day,乙巳,戊寅,乙巳,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100173679,Jimmy Ndhlovu,comparison,운동선수,0.02708660769389015,1992-12-18,,exact_day,壬申,壬子,戊辰,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q1001737,Ágoston Fischer,comparison,기자,2.2036822094691537,1819-01-20,1873-08-25,exact_day,戊寅,乙丑,戊子,,three_pillars,헝가리,Q607625,헝가리,one_provider_exact_day
+Q100173812,Allen Ndodole,comparison,운동선수,0.02708660769389015,1996-02-04,,exact_day,,,辛未,,solar_boundary,미확인,Q170711,보츠와나,one_provider_exact_day
+Q100173920,Lawrence Nduga,comparison,운동선수,0.02708660769389015,1995-12-22,,exact_day,乙亥,戊子,丁亥,,three_pillars,우간다,Q3894,우간다,one_provider_exact_day
+Q1001740,Ignác Vilmos Fischhof,comparison,의료인,2.4770656775390076,1814-09-07,1897-06-17,exact_day,甲戌,,壬子,,solar_boundary,헝가리,Q292927,헝가리,one_provider_exact_day
+Q100174748,Stanley Nshimbi,comparison,운동선수,0.02708660769389015,1992-08-19,,exact_day,壬申,戊申,丁卯,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q1001748,Ferenc Fister,comparison,운동선수,0.02708660769389015,1940-02-23,,exact_day,庚辰,戊寅,丙申,,three_pillars,헝가리,Q130212,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | Provisional Goverment of the Republic of Hungary | Q2899771 | 오스만 제국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 민주공화국 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국 | 헝가리 평의회 공화국,one_provider_exact_day
+Q100175,릴리 슈바이거,comparison,연예인,2.7030956047340404,1998-07-17,,exact_day,戊寅,己未,乙丑,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q100175124,Olatunde Ojo,comparison,공무원,2.074649152427906,1963-02-14,,exact_day,癸卯,甲寅,戊子,,three_pillars,나이지리아,Q3845161,나이지리아,one_provider_exact_day
+Q100175521,Shigeru Ota,comparison,운동선수,0.02708660769389015,1967-01-08,,exact_day,丙午,辛丑,壬申,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q1001756,József Fitos,comparison,운동선수,0.02708660769389015,1959-11-04,2022-12-23,exact_day,己亥,甲戌,庚寅,,three_pillars,헝가리,Q1072337,헝가리,wikipedia_date_also_present
+Q100176,Adelbert Mühlschlegel,comparison,의료인,2.4770656775390076,1897-06-16,1980-07-29,exact_day,丁酉,丙午,乙巳,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q1001760,László Fitos,comparison,운동선수,0.02708660769389015,1987-02-27,,exact_day,丁卯,壬寅,丁未,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1001764,Pál Fitos,comparison,교직원,3.1897959607497017,1789-06-05,1854-01-24,exact_day,己酉,,戊辰,,solar_boundary,헝가리 왕국,Q480421,헝가리,one_provider_exact_day
+Q100177343,Guillermina Grant,comparison,운동선수,0.02708660769389015,2002-06-02,,exact_day,壬午,乙巳,辛丑,,three_pillars,우루과이,몬테비데오,우루과이,one_provider_exact_day
+Q1001774,Jenő Fitz,comparison,교직원,3.1897959607497017,1921-02-05,2011-11-09,exact_day,辛酉,庚寅,己亥,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100177400,Hassan Pinto,comparison,운동선수,0.02708660769389015,1997-07-29,,exact_day,丁丑,丁未,壬申,,three_pillars,미국,더럼,미국,one_provider_exact_day
+Q100177573,Anton Salman,comparison,변호사,1.9945026619919493,1957-12-01,,exact_day,丁酉,辛亥,丁未,,three_pillars,팔레스타인,Q5776,팔레스타인,one_provider_exact_day
+Q100177674,Lawrence Pondani,comparison,운동선수,0.02708660769389015,1986-09-27,,exact_day,丙寅,丁酉,甲戌,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100178,Heinrich Lilienfein,comparison,작가,2.8935458955399618,1879-11-20,1952-12-20,exact_day,己卯,乙亥,丁未,,three_pillars,독일,슈투트가르트,독일,one_provider_exact_day
+Q100178644,Norbert Haslhofer,comparison,판사,1.799820131239747,1965-08-26,,exact_day,乙巳,甲申,壬子,,three_pillars,오스트리아,Q41329,오스트리아,one_provider_exact_day
+Q100178804,Ray Lopez,comparison,정치인,0.2845027807234049,1949-12-05,,exact_day,己丑,乙亥,己巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100179055,Rebecca Kislak,comparison,정치인,0.2845027807234049,1972-03-07,,exact_day,壬子,癸卯,丁酉,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100179340,David S. Prowitt,comparison,기자,2.2036822094691537,1934-05-29,2008-04-12,exact_day,甲戌,己巳,庚子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100181,Günter Deckert,comparison,정치인,0.2845027807234049,1940-01-09,2022-03-31,exact_day,己卯,丁丑,辛亥,,three_pillars,독일,하이델베르크,독일,one_provider_exact_day
+Q100181826,George H. Greenberg,comparison,의료인,2.4770656775390076,1940-09-16,1994-03-10,exact_day,庚辰,乙酉,壬戌,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100182455,Brendan Schoonbaert,comparison,운동선수,0.02708660769389015,2000-05-09,,exact_day,庚辰,辛巳,丁卯,,three_pillars,벨기에,벨기에,벨기에,one_provider_exact_day
+Q1001835,Ferenc Fiáth,comparison,정치인,0.2845027807234049,1815-09-21,1885-02-19,exact_day,乙亥,乙酉,辛未,,three_pillars,헝가리,Q554974,헝가리,one_provider_exact_day
+Q1001838,Pál Fiáth,comparison,정치인,0.2845027807234049,1850-03-25,1935-10-22,exact_day,庚戌,己卯,乙亥,,three_pillars,헝가리,Q26805207,헝가리,one_provider_exact_day
+Q1001839,프랑수아 부르기뇽,comparison,연구원,3.4159157122206163,1945-05-22,,exact_day,乙酉,辛巳,辛卯,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q1001841,Miklós Fiáth,comparison,정치인,0.2845027807234049,1879-12-06,1947-11-28,exact_day,己卯,,癸亥,,solar_boundary,헝가리,Q554974,헝가리,one_provider_exact_day
+Q1001842,Tibor Fiáth,comparison,정치인,0.2845027807234049,1883-04-09,1944-03-22,exact_day,癸未,丙辰,癸未,,three_pillars,헝가리,Q554974,헝가리,one_provider_exact_day
+Q100184304,Jamie Soule,comparison,운동선수,0.02708660769389015,2000-09-05,,exact_day,庚辰,甲申,丙寅,,three_pillars,영국,Q206988,영국,one_provider_exact_day
+Q1001845,Károly Fiók,comparison,교직원,3.1897959607497017,1857-04-29,1915-05-21,exact_day,丁巳,甲辰,丁亥,,three_pillars,헝가리,Q754725,루마니아,one_provider_exact_day
+Q100185168,Walter Tarplin,comparison,운동선수,0.02708660769389015,1879-03-30,,exact_day,己卯,丁卯,壬子,,three_pillars,미확인,Q7542788,영국,one_provider_exact_day
+Q100185348,Dylan Tavares,comparison,운동선수,0.02708660769389015,1996-08-30,,exact_day,丙子,丙申,己亥,,three_pillars,카보베르데,Q71,스위스,one_provider_exact_day
+Q100185621,Luka Tembo,comparison,운동선수,0.02708660769389015,1989-09-25,,exact_day,己巳,癸酉,戊子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q1001867,표도르 스트라빈스키,comparison,연예인,2.7030956047340404,1843-06-20,1902-12-04,exact_day,癸卯,戊午,乙丑,,three_pillars,러시아 제국,Q108199763,벨라루스,one_provider_exact_day
+Q100187429,Petre Varodi,comparison,운동선수,0.02708660769389015,1949-02-18,,exact_day,己丑,丙寅,己卯,,three_pillars,미확인,Q572478,루마니아,one_provider_exact_day
+Q100188065,Vinicius Zanocelo,comparison,운동선수,0.02708660769389015,2001-01-30,,exact_day,庚辰,己丑,癸巳,,three_pillars,브라질,Q191652,브라질,one_provider_exact_day
+Q100188116,Louise L. Greenhouse,comparison,의료인,2.4770656775390076,1930-09-06,2002-09-12,exact_day,庚午,甲申,己未,,three_pillars,미확인,Q1913925,미국,one_provider_exact_day
+Q100188138,Allan Viral,comparison,운동선수,0.02708660769389015,2001-12-03,,exact_day,辛巳,己亥,庚子,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q1001884,Dong Sy Nguyen,comparison,정치인,0.2845027807234049,1923-03-01,2019-04-04,exact_day,癸亥,甲寅,癸酉,,three_pillars,베트남,Q23533,베트남,one_provider_exact_day
+Q100189870,Yakub Khan,comparison,정치인,0.2845027807234049,1962-11-24,,exact_day,壬寅,辛亥,丙寅,,three_pillars,말레이시아,Q1797941,말레이시아,one_provider_exact_day
+Q1001899,우에무라 슈,comparison,사업가,2.051100353875943,1928-06-19,2007-12-29,exact_day,戊辰,戊午,庚寅,,three_pillars,일본 | 일본 제국,도쿄도,일본,one_provider_exact_day
+Q100190490,Joseph Zimba,comparison,운동선수,0.02708660769389015,1988-08-01,,exact_day,戊辰,己未,戊子,,three_pillars,미확인,Q3881,잠비아,one_provider_exact_day
+Q100190732,Abner Acuña,comparison,운동선수,0.02708660769389015,1997-03-05,,exact_day,,,丙午,,solar_boundary,미확인,Q477580,니카라과,one_provider_exact_day
+Q1001910,버프 백웰,comparison,연예인,2.7030956047340404,1970-01-10,,exact_day,己酉,丁丑,庚寅,,three_pillars,미국,매리에타,미국,one_provider_exact_day
+Q1001923,Endre Flatt,comparison,정치인,0.2845027807234049,1817-06-14,1885-10-20,exact_day,丁丑,丙午,癸卯,,three_pillars,헝가리,Q55630,세르비아,one_provider_exact_day
+Q100192781,Anuja Prabhudessai,comparison,판사,1.799820131239747,1962-02-08,,exact_day,壬寅,壬寅,丁丑,,three_pillars,인도,미확인,미확인,one_provider_exact_day
+Q100193554,Jafry Arifin,comparison,정치인,0.2845027807234049,1963-10-26,,exact_day,癸卯,壬戌,壬寅,,three_pillars,말레이시아,Q6433805,말레이시아,one_provider_exact_day
+Q100193930,Jennie Wheatley,comparison,작가,2.8935458955399618,1939-06-24,2023-10-05,exact_day,己卯,庚午,壬辰,,three_pillars,미확인,Q827604,영국,one_provider_exact_day
+Q100194041,Jordan Firstman,comparison,작가,2.8935458955399618,1991-07-08,,exact_day,辛未,,己卯,,solar_boundary,미국,Q18438,미국,one_provider_exact_day
+Q100194327,Bernhard Awolin,comparison,정치인,0.2845027807234049,1869-08-21,1940-12-08,exact_day,己巳,壬申,甲申,,three_pillars,미확인,Q643668,독일,one_provider_exact_day
+Q100195226,Richard O. Hart,comparison,사업가,2.051100353875943,1927-12-13,2018-03-12,exact_day,丁卯,壬子,辛巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100195394,Shahelmey Yahya,comparison,정치인,0.2845027807234049,1973-02-19,,exact_day,癸丑,甲寅,丙戌,,three_pillars,말레이시아,Q1011949,말레이시아,one_provider_exact_day
+Q100195977,Óscar Barrós,comparison,정치인,0.2845027807234049,1875-06-09,,exact_day,乙亥,壬午,壬寅,,three_pillars,페루,Q105037,페루,one_provider_exact_day
+Q1001961,Frigyes Fleischer,comparison,의료인,2.4770656775390076,1813-01-03,1890-01-07,exact_day,壬申,壬子,庚子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100196270,Ellen Gottschalk Roy,comparison,작가,2.8935458955399618,1904-08-15,1960-12-13,exact_day,甲辰,壬申,辛巳,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q1001967,József Fleischer,comparison,교직원,3.1897959607497017,1829-06-22,1877-05-23,exact_day,己丑,庚午,甲寅,,three_pillars,헝가리,Q465312,슬로바키아,one_provider_exact_day
+Q100196767,Elemér Bársony,comparison,기자,2.2036822094691537,1879-01-28,1938-05-02,exact_day,戊寅,乙丑,辛亥,,three_pillars,헝가리 왕국,부다페스트,헝가리,one_provider_exact_day
+Q100197288,Oli Coker,comparison,운동선수,0.02708660769389015,2003-03-09,,exact_day,癸未,乙卯,辛巳,,three_pillars,미확인,Q203995,영국,one_provider_exact_day
+Q1001977,János Fleischhacker,comparison,교직원,3.1897959607497017,1740-03-20,1803-01-17,exact_day,庚申,己卯,甲午,,three_pillars,헝가리,Q754773,슬로바키아,one_provider_exact_day
+Q10019781,덴도 아라타,comparison,작가,2.8935458955399618,1960-05-08,,exact_day,庚子,辛巳,丙申,,three_pillars,일본,Q200022,일본,one_provider_exact_day
+Q100197993,Walter L. Durack,comparison,판사,1.799820131239747,1857-07-09,1918-12-14,exact_day,丁巳,丁未,戊戌,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100198209,Martin Rodrigo Gill,comparison,정치인,0.2845027807234049,1973-06-30,,exact_day,癸丑,戊午,丁酉,,three_pillars,아르헨티나,Q2525523,아르헨티나,one_provider_exact_day
+Q1001984,Sándor Fleischmann,comparison,기자,2.2036822094691537,1862-02-06,1916-11-12,exact_day,壬戌,壬寅,辛卯,,three_pillars,헝가리 왕국,Q660435,루마니아,one_provider_exact_day
+Q100198627,Barbara Ehardt,comparison,정치인,0.2845027807234049,1964-02-29,,exact_day,甲辰,丙寅,戊申,,three_pillars,미국,Q496360,미국,one_provider_exact_day
+Q100198798,Courtney Howard,comparison,의료인,2.4770656775390076,1978-11-07,,exact_day,戊午,,癸酉,,solar_boundary,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100199140,Johnnie Frierson,comparison,연예인,2.7030956047340404,1945-06-25,2010-04-20,exact_day,乙酉,壬午,乙丑,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100199327,Mario Sánchez Franco,comparison,운동선수,0.02708660769389015,1993-02-11,,exact_day,癸酉,甲寅,癸亥,,three_pillars,스페인,Q12225,스페인,one_provider_exact_day
+Q100199907,Raúl Correia Mendes,comparison,기자,2.2036822094691537,1949-09-03,,exact_day,己丑,壬申,丙申,,three_pillars,앙골라,Q3897,앙골라,one_provider_exact_day
+Q100200,Norbert Buske,comparison,교직원,3.1897959607497017,1936-01-02,2023-10-20,exact_day,乙亥,戊子,癸未,,three_pillars,독일 | 동독,Q50960,독일,one_provider_exact_day
+Q100200384,Thomas J. Cox,comparison,정치인,0.2845027807234049,1876-10-01,1930-11-23,exact_day,丙子,丁酉,壬寅,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q1002014,József Fligl,comparison,작가,2.8935458955399618,1802-04-09,,exact_day,壬戌,甲辰,戊寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100202,Josef Jarolin,comparison,직업 미분류,1.0,1904-03-06,1946-05-28,exact_day,,,己亥,,solar_boundary,나치 독일 | 독일 제국 | 바이마르 공화국,Q253496,독일,one_provider_exact_day
+Q100202921,James V. Mangano,comparison,정치인,0.2845027807234049,1905-11-21,1988-10-28,exact_day,乙巳,丁亥,甲子,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100204,Maximilian Du Prel,comparison,작가,2.8935458955399618,1904-05-07,1945-07-04,exact_day,甲辰,己巳,辛丑,,three_pillars,독일,뮌헨,독일,one_provider_exact_day
+Q100204380,Charles Samuel Bagot,comparison,변호사,1.9945026619919493,1828-03-06,,exact_day,,,辛酉,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100205,Jakob Graf zu Eltz,comparison,교직원,3.1897959607497017,1921-09-22,2006-02-10,exact_day,辛酉,丁酉,戊子,,three_pillars,독일 | 크로아티아,Q508414,독일,one_provider_exact_day
+Q1002064,János Fliszár,comparison,교직원,3.1897959607497017,1856-06-21,1947-06-21,exact_day,丙辰,甲午,乙亥,,three_pillars,오스트리아-헝가리 제국 | 유고슬라비아 왕국,Q902369,슬로베니아,one_provider_exact_day
+Q100206855,Petar Petković,comparison,정치인,0.2845027807234049,1980-07-12,,exact_day,庚申,癸未,丙戌,,three_pillars,세르비아,Q144495,세르비아,one_provider_exact_day
+Q100207,Marie Luise Droop,comparison,작가,2.8935458955399618,1890-01-15,1959-08-22,exact_day,己丑,丁丑,丙申,,three_pillars,독일,슈체친,폴란드,one_provider_exact_day
+Q100207604,Otto Brüshafer,comparison,정치인,0.2845027807234049,1885-12-03,,exact_day,乙酉,丁亥,壬辰,,three_pillars,미확인,Q835800,독일,one_provider_exact_day
+Q100207853,Paul Burchard,comparison,정치인,0.2845027807234049,1862-07-13,,exact_day,壬戌,丁未,戊辰,,three_pillars,미확인,Q50953,독일,one_provider_exact_day
+Q100208,Josef Waitzer,comparison,정치인,0.2845027807234049,1884-05-01,1966-03-28,exact_day,甲申,戊辰,辛亥,,three_pillars,독일,뮌헨,독일,one_provider_exact_day
+Q1002095,Florian Aaron,comparison,교직원,3.1897959607497017,1805-01-21,1887-07-12,exact_day,甲子,丁丑,丙子,,three_pillars,루마니아,Q822093,루마니아,one_provider_exact_day
+Q100210668,Boris Kayser,comparison,과학자,2.4061510143338296,1938-06-02,2024-04-14,exact_day,戊寅,丁巳,乙丑,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100210733,John P. Foreyt,comparison,연구원,3.4159157122206163,1943-04-06,,exact_day,癸未,,甲午,,solar_boundary,미확인,미확인,미확인,one_provider_exact_day
+Q100210902,Oren Arnold,comparison,작가,2.8935458955399618,1900-07-20,1980-08-30,exact_day,庚子,癸未,甲午,,three_pillars,미확인,Q6863780,미국,wikipedia_date_also_present
+Q1002119,Florin Iaru,comparison,작가,2.8935458955399618,1954-05-24,,exact_day,甲午,己巳,庚辰,,three_pillars,루마니아,Q19660,루마니아,one_provider_exact_day
+Q100212,Peter Kramer,comparison,교직원,3.1897959607497017,1933-03-16,2026-04-23,exact_day,癸酉,乙卯,辛巳,,three_pillars,독일,Q40623,독일,one_provider_exact_day
+Q1002121,Florin Răducu,comparison,운동선수,0.02708660769389015,1970-08-05,,exact_day,庚戌,癸未,丁巳,,three_pillars,루마니아,Q209929,루마니아,one_provider_exact_day
+Q1002127,Florina Ilis,comparison,작가,2.8935458955399618,1968-08-26,,exact_day,戊申,庚申,戊辰,,three_pillars,루마니아,Q16425680,루마니아,one_provider_exact_day
+Q100213,Otto Friedrich August Meinardus,comparison,교직원,3.1897959607497017,1925-09-29,2005-09-18,exact_day,乙丑,乙酉,丙辰,,three_pillars,독일,함부르크,독일,one_provider_exact_day
+Q100213872,Thomas A. Goddard,comparison,사업가,2.051100353875943,1811-05-30,1868-07-16,exact_day,辛未,癸巳,丙辰,,three_pillars,미국,보스턴,미국,one_provider_exact_day
+Q100214,위르겐 W. 팔터,comparison,교직원,3.1897959607497017,1944-01-22,,exact_day,癸未,乙丑,乙酉,,three_pillars,독일,Q524407,독일,one_provider_exact_day
+Q100214528,Mahdi Parsafar,comparison,운동선수,0.02708660769389015,1981-01-24,,exact_day,庚申,己丑,壬寅,,three_pillars,미확인,카타르,카타르,one_provider_exact_day
+Q100215403,Cristina Treves,comparison,과학자,2.4061510143338296,1942-10-02,,exact_day,壬午,己酉,戊子,,three_pillars,이탈리아,미확인,미확인,one_provider_exact_day
+Q100215767,Issa N'Diaye,comparison,정치인,0.2845027807234049,1948-10-18,2024-11-30,exact_day,戊子,壬戌,丙子,,three_pillars,말리,Q325164,말리,one_provider_exact_day
+Q100216,Willi Kalender,comparison,교직원,3.1897959607497017,1949-08-01,2024-10-20,exact_day,己丑,辛未,癸亥,,three_pillars,독일,Q2100725,독일,one_provider_exact_day
+Q1002173,Hubert Schulte,comparison,정치인,0.2845027807234049,1945-01-08,,exact_day,甲申,丁丑,丁丑,,three_pillars,독일,Q4086,독일,one_provider_exact_day
+Q100217565,Carlos León Alvarado,comparison,작가,2.8935458955399618,1916-06-02,1988-09-19,exact_day,丙辰,癸巳,庚午,,three_pillars,칠레,Q3871,칠레,one_provider_exact_day
+Q100217709,Philippe Schweizer,comparison,작가,2.8935458955399618,1956-05-18,,exact_day,丙申,癸巳,乙酉,,three_pillars,스위스,미확인,미확인,one_provider_exact_day
+Q1002179,John Foster McCreight,comparison,변호사,1.9945026619919493,1827-09-03,1913-11-18,exact_day,丁亥,戊申,丙辰,,three_pillars,오스트레일리아 | 캐나다,Q4376916,영국,one_provider_exact_day
+Q100218,마르티나 붕게,comparison,교직원,3.1897959607497017,1951-05-18,2022-05-01,exact_day,辛卯,癸巳,戊午,,three_pillars,독일,라이프치히,독일,one_provider_exact_day
+Q1002184,Félix Somló,comparison,교직원,3.1897959607497017,1873-07-21,1920-09-28,exact_day,癸酉,己未,甲戌,,three_pillars,헝가리,브라티슬라바,슬로바키아,one_provider_exact_day
+Q1002186,Flávio da Silva Pim,comparison,운동선수,0.02708660769389015,1974-01-04,,exact_day,癸丑,甲子,乙巳,,three_pillars,브라질,브라질,브라질,one_provider_exact_day
+Q100219,Wilhelm Hennis,comparison,교직원,3.1897959607497017,1923-02-18,,exact_day,癸亥,甲寅,壬戌,,three_pillars,독일,Q3185,독일,one_provider_exact_day
+Q100220,수잔 커밍스,comparison,연예인,2.7030956047340404,1930-07-10,2016-12-03,exact_day,庚午,癸未,辛酉,,three_pillars,미국 | 바이마르 공화국,바이에른주,독일,one_provider_exact_day
+Q1002200,Ferenc Flór,comparison,의료인,2.4770656775390076,1809-10-10,1871-07-07,exact_day,己巳,甲戌,己未,,three_pillars,헝가리,Q93358,루마니아,one_provider_exact_day
+Q1002204,Ferenc Flóra,comparison,기자,2.2036822094691537,1820-09-24,1889-07-09,exact_day,庚辰,乙酉,辛丑,,three_pillars,헝가리,Q93358,루마니아,one_provider_exact_day
+Q1002219,Tibor Flórián,comparison,작가,2.8935458955399618,1908-04-12,1986-03-06,exact_day,戊申,丙辰,丁酉,,three_pillars,루마니아 | 헝가리,Q208110,슬로바키아,one_provider_exact_day
+Q100222366,Đorđe Pantelić,comparison,운동선수,0.02708660769389015,1999-11-29,,exact_day,己卯,乙亥,乙酉,,three_pillars,미확인,Q322828,보스니아 헤르체고비나,one_provider_exact_day
+Q100223,Mojo Mendiola,comparison,기자,2.2036822094691537,1954-01-12,2017-10-20,exact_day,癸巳,乙丑,戊辰,,three_pillars,독일,Q14929,독일,one_provider_exact_day
+Q100223530,Jean La Rode,comparison,작가,2.8935458955399618,1853-08-05,1922-01-09,exact_day,癸丑,己未,甲辰,,three_pillars,프랑스,Q79815,프랑스,one_provider_exact_day
+Q100223754,비제이 아트루리,comparison,교직원,3.1897959607497017,1956-05-31,,exact_day,丙申,癸巳,戊戌,,three_pillars,인도,인도,인도,one_provider_exact_day
+Q100223838,Q100223838,comparison,정치인,0.2845027807234049,1931-11-15,2020-05-30,exact_day,辛未,己亥,甲戌,,three_pillars,스페인,Q961807,스페인,one_provider_exact_day
+Q100224,Ralph Morgenstern,comparison,연예인,2.7030956047340404,1955-10-03,,exact_day,乙未,乙酉,丁酉,,three_pillars,독일,Q2899,독일,one_provider_exact_day
+Q1002250,던컨 홀데인,comparison,교직원,3.1897959607497017,1951-09-14,,exact_day,辛卯,丁酉,丁巳,,three_pillars,슬로베니아 | 영국,런던,영국,multiple_providers_agree
+Q1002257,András Fodor,comparison,작가,2.8935458955399618,1929-02-27,1997-06-27,exact_day,己巳,丙寅,癸卯,,three_pillars,헝가리,Q1104312,헝가리,one_provider_exact_day
+Q100226,옌스페터 베른트,comparison,운동선수,0.02708660769389015,1963-08-17,,exact_day,癸卯,庚申,壬辰,,three_pillars,독일 | 동독 | 미국 | 서독,Q1711,독일,one_provider_exact_day
+Q1002263,Annamária Fodor,comparison,연예인,2.7030956047340404,1980-09-17,,exact_day,庚申,乙酉,癸巳,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100226899,Francesca Barberini,comparison,방송인,2.141018260384723,1972-02-04,,exact_day,,,乙丑,,solar_boundary,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100226976,W. H. G. Bagshawe,comparison,변호사,1.9945026619919493,1825-08-18,1901-11-04,exact_day,乙酉,甲申,庚寅,,three_pillars,그레이트브리튼 아일랜드 연합왕국,Q150120,영국,one_provider_exact_day
+Q1002271,Balázs Fodor,comparison,작가,2.8935458955399618,1896-04-24,,exact_day,丙申,壬辰,丁未,,three_pillars,미확인,Q713903,루마니아,one_provider_exact_day
+Q1002278,Erzsébet Fodor,comparison,운동선수,0.02708660769389015,1971-02-26,,exact_day,辛亥,庚寅,壬午,,three_pillars,헝가리,5329c11969dacadba8b26d930783feed,미확인,one_provider_exact_day
+Q1002280,Ernő Fodor,comparison,기자,2.2036822094691537,1906-06-01,1977-04-05,exact_day,丙午,癸巳,丙子,,three_pillars,루마니아,르비우,Q104863335 | Q1108445 | Q1649871 | Q577867 | Q696908 | 소련 | 오스트리아 제국 | 오스트리아-헝가리 제국 | 우크라이나 | 폴란드 제2공화국 | 폴란드-리투아니아 | 합스부르크 제국,one_provider_exact_day
+Q100228149,Grażyna Ignaczak-Bandych,comparison,교직원,3.1897959607497017,1963-05-01,,exact_day,癸卯,丙辰,甲辰,,three_pillars,폴란드,Q730944,폴란드,one_provider_exact_day
+Q1002283,Ferenc Fodor,comparison,교직원,3.1897959607497017,1887-03-05,1962-05-23,exact_day,,,己巳,,solar_boundary,헝가리,Q1093201,루마니아,one_provider_exact_day
+Q1002287,Gerzson Fodor,comparison,교직원,3.1897959607497017,1763-07-26,1835-02-06,exact_day,癸未,己未,壬寅,,three_pillars,헝가리,Q944327,헝가리,one_provider_exact_day
+Q100229,Richard G. Salomon,comparison,교직원,3.1897959607497017,1884-04-22,1966-02-03,exact_day,甲申,戊辰,壬寅,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q1002290,주바치 료지,comparison,사업가,2.051100353875943,1947-09-04,,exact_day,丁亥,戊申,丙戌,,three_pillars,일본,Q47896,일본,one_provider_exact_day
+Q1002295,Gábor Fodor,comparison,정치인,0.2845027807234049,1962-09-27,,exact_day,壬寅,己酉,戊辰,,three_pillars,헝가리,Q209983,헝가리,one_provider_exact_day
+Q100229849,Alice Afra de Carvalho,comparison,교직원,3.1897959607497017,1898-05-24,,exact_day,戊戌,丁巳,丁亥,,three_pillars,브라질,Q168888,브라질,one_provider_exact_day
+Q100230,Ludger Kühnhardt,comparison,교직원,3.1897959607497017,1958-06-04,,exact_day,戊戌,丁巳,壬子,,three_pillars,독일,Q2742,독일,one_provider_exact_day
+Q1002303,Imre Fodor,comparison,운동선수,0.02708660769389015,1963-03-16,1999-04-09,exact_day,癸卯,乙卯,戊午,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100230379,Alfred L. Woods,comparison,교직원,3.1897959607497017,1944-02-29,2018-01-16,exact_day,甲申,丙寅,癸亥,,three_pillars,미확인,Q79584,미국,one_provider_exact_day
+Q100230392,Alissa Filoramo,comparison,연예인,2.7030956047340404,1986-04-21,,exact_day,丙寅,壬辰,乙未,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100230395,William Reynolds Beal,comparison,연예인,2.7030956047340404,1914-01-01,1995-12-17,exact_day,癸丑,甲子,丁亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100230401,Nikolaus Gatter,comparison,작가,2.8935458955399618,1955-10-10,,exact_day,乙未,丙戌,甲辰,,three_pillars,미확인,쾰른,독일,one_provider_exact_day
+Q100230402,Ludwig Deike,comparison,정치인,0.2845027807234049,1869-04-08,1945-12-22,exact_day,己巳,戊辰,己巳,,three_pillars,미확인,함부르크,독일,one_provider_exact_day
+Q100230413,Doris Jadan,comparison,작가,2.8935458955399618,1925-06-18,2004-12-20,exact_day,乙丑,壬午,癸酉,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100230434,Andrey Knorr,comparison,정치인,0.2845027807234049,1957-05-11,,exact_day,丁酉,乙巳,癸未,,three_pillars,러시아,Q24684121,러시아,one_provider_exact_day
+Q100230441,Etna Velarde,comparison,작가,2.8935458955399618,1940-08-12,2014-02-21,exact_day,庚辰,甲申,丁亥,,three_pillars,페루,리마,페루,one_provider_exact_day
+Q1002305,Irén Fodor,comparison,기자,2.2036822094691537,1931-01-10,,exact_day,庚午,己丑,乙丑,,three_pillars,루마니아,Q716431,루마니아,one_provider_exact_day
+Q100230897,Piotr Karpuś,comparison,교직원,3.1897959607497017,1947-05-04,,exact_day,丁亥,甲辰,癸未,,three_pillars,폴란드,미확인,미확인,one_provider_exact_day
+Q100230925,Vít Vomáčka,comparison,정치인,0.2845027807234049,1960-01-17,,exact_day,己亥,丁丑,甲辰,,three_pillars,체코,Q740863,체코,one_provider_exact_day
+Q100230958,Q100230958,comparison,기자,2.2036822094691537,1954-08-13,,exact_day,甲午,壬申,辛丑,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100230985,Domenico Stinellis,comparison,기자,2.2036822094691537,1963-01-16,,exact_day,壬寅,癸丑,己未,,three_pillars,이탈리아,로마,이탈리아,one_provider_exact_day
+Q100231,Walter Weizel,comparison,교직원,3.1897959607497017,1901-08-01,1982-08-06,exact_day,辛丑,乙未,辛亥,,three_pillars,독일,Q240283,독일,one_provider_exact_day
+Q100231023,Elena Zamora O'Shea,comparison,교직원,3.1897959607497017,1880-07-21,1951-03-23,exact_day,庚辰,癸未,辛亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100231025,George M. Reynolds,comparison,사업가,2.051100353875943,1862-06-11,1935-12-19,exact_day,壬戌,丙午,丙申,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100231037,Cameron O'Donnell,comparison,운동선수,0.02708660769389015,2001-09-29,,exact_day,辛巳,丁酉,乙未,,three_pillars,미확인,스코틀랜드,영국,one_provider_exact_day
+Q100231051,Steven Goh,comparison,운동선수,0.02708660769389015,1988-06-13,,exact_day,戊辰,戊午,己亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q1002311,István Fodor,comparison,정치인,0.2845027807234049,1945-03-02,,exact_day,乙酉,戊寅,庚午,,three_pillars,헝가리,Q520019,헝가리,one_provider_exact_day
+Q100231156,Q100231156,comparison,작가,2.8935458955399618,1859-09-28,1931-06-18,exact_day,己未,癸酉,己巳,,three_pillars,미국,빅스버그,미국,one_provider_exact_day
+Q100231161,에마 우르타도,comparison,작가,2.8935458955399618,1907-09-08,1974-06-02,exact_day,丁未,,庚申,,solar_boundary,멕시코,Q408187,멕시코,one_provider_exact_day
+Q100231213,Elaine Shannon,comparison,기자,2.2036822094691537,1946-11-16,,exact_day,丙戌,己亥,甲午,,three_pillars,미확인,게인즈빌,미국,one_provider_exact_day
+Q100231258,Jackson Murphy,comparison,연예인,2.7030956047340404,1991-09-27,,exact_day,辛未,丁酉,庚子,,three_pillars,미국,피츠버그,미국,one_provider_exact_day
+Q1002314,István Fodor,comparison,기자,2.2036822094691537,1893-09-29,1961-11-05,exact_day,癸巳,辛酉,己巳,,three_pillars,미확인,Q210796,슬로바키아,one_provider_exact_day
+Q100231517,Q100231517,comparison,의료인,2.4770656775390076,1929-11-03,2020-09-22,exact_day,己巳,甲戌,壬子,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q1002319,János Fodor,comparison,교직원,3.1897959607497017,1953-11-04,,exact_day,癸巳,壬戌,己未,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100232,Tamara Bach,comparison,작가,2.8935458955399618,1976-01-18,,exact_day,乙卯,己丑,己巳,,three_pillars,독일,Q16026,독일,one_provider_exact_day
+Q1002325,József Fodor,comparison,기자,2.2036822094691537,1907-11-28,1990-01-13,exact_day,丁未,辛亥,辛巳,,three_pillars,미확인,Q1043606,슬로바키아,one_provider_exact_day
+Q1002328,József Fodor,comparison,작가,2.8935458955399618,1898-04-22,1973-10-07,exact_day,戊戌,丙辰,乙卯,,three_pillars,헝가리,Q1093266,루마니아,one_provider_exact_day
+Q100232970,Emil Epstein,comparison,교직원,3.1897959607497017,1875-08-19,1951-02-25,exact_day,乙亥,甲申,癸丑,,three_pillars,시스라이타니아 | 오스트리아,빈,오스트리아,one_provider_exact_day
+Q100232991,Siegmund Erdheim,comparison,의료인,2.4770656775390076,1868-11-22,1945-04-08,exact_day,戊辰,癸亥,壬子,,three_pillars,시스라이타니아 | 오스트리아,Q204475,세르비아,one_provider_exact_day
+Q100232996,Walter Fleischmann,comparison,의료인,2.4770656775390076,1896-12-10,1979-03-19,exact_day,丙申,庚子,丁酉,,three_pillars,미확인,빈,오스트리아,one_provider_exact_day
+Q100233,Udo Weilacher,comparison,교직원,3.1897959607497017,1963-03-04,,exact_day,癸卯,甲寅,丙午,,three_pillars,독일,Q3758,독일,one_provider_exact_day
+Q100233007,Valentin Hammerschlag,comparison,과학자,2.4061510143338296,1909-01-31,1975-10-13,exact_day,戊申,乙丑,辛卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233096,Olav Molberg,comparison,정치인,0.2845027807234049,1909-09-23,1974-11-12,exact_day,己酉,癸酉,丙戌,,three_pillars,노르웨이,Q16897281,노르웨이,one_provider_exact_day
+Q1002332,József Fodor,comparison,교직원,3.1897959607497017,1843-07-16,1901-03-20,exact_day,癸卯,己未,辛卯,,three_pillars,헝가리,Q262993,헝가리,one_provider_exact_day
+Q100233318,Bjarki Steinn Bjarkason,comparison,운동선수,0.02708660769389015,2000-05-11,,exact_day,庚辰,辛巳,己巳,,three_pillars,아이슬란드,레이캬비크,아이슬란드,one_provider_exact_day
+Q100233320,Kelvin John,comparison,운동선수,0.02708660769389015,2003-06-10,,exact_day,癸未,戊午,甲寅,,three_pillars,탄자니아,Q243319,탄자니아,one_provider_exact_day
+Q1002335,Katalin Fodor,comparison,운동선수,0.02708660769389015,1966-04-26,,exact_day,丙午,壬辰,乙卯,,three_pillars,헝가리,9b8c354147e313d3646330ef2db6b378,미확인,one_provider_exact_day
+Q100233515,프레셔스 총,comparison,연예인,2.7030956047340404,1968-03-25,,exact_day,戊申,乙卯,甲午,,three_pillars,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100233521,Younes Masoudi,comparison,운동선수,0.02708660769389015,1981-04-13,,exact_day,辛酉,壬辰,辛酉,,three_pillars,미확인,Q317946,이란,one_provider_exact_day
+Q100233523,패리스 총,comparison,연예인,2.7030956047340404,1974-09-08,,exact_day,甲寅,,壬子,,solar_boundary,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100233525,Conrado Federico Asenjo,comparison,교직원,3.1897959607497017,1908-12-06,1989-09-20,exact_day,戊申,,乙未,,solar_boundary,미국,산후안,미국,one_provider_exact_day
+Q100233526,Jack Cardinal,comparison,연예인,2.7030956047340404,2005-08-01,,exact_day,乙酉,癸未,丁巳,,three_pillars,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100233536,Mary Faith McAdoo Bush,comparison,작가,2.8935458955399618,1920-04-06,1988-11-14,exact_day,庚申,庚辰,甲午,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100233537,Gibberish Chong,comparison,연예인,2.7030956047340404,1981-07-10,,exact_day,辛酉,乙未,己丑,,three_pillars,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100233540,Hendrus Anding,comparison,정치인,0.2845027807234049,1971-07-09,,exact_day,辛亥,乙未,乙未,,three_pillars,말레이시아,Q1011913,말레이시아,one_provider_exact_day
+Q100233542,James Ratib,comparison,정치인,0.2845027807234049,1966-10-07,,exact_day,丙午,丁酉,己亥,,three_pillars,말레이시아,Q816235,말레이시아,one_provider_exact_day
+Q100233613,Encarnación Pinedo,comparison,작가,2.8935458955399618,1848-05-21,1902-04-09,exact_day,戊申,丁巳,壬戌,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233633,Mohd. Tamin Zainal,comparison,정치인,0.2845027807234049,1970-01-30,,exact_day,己酉,丁丑,庚戌,,three_pillars,말레이시아,Q2530553,영국,one_provider_exact_day
+Q100233641,Chamsuddeen Shoteng,comparison,운동선수,0.02708660769389015,1996-10-30,,exact_day,丙子,戊戌,庚子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233643,Muhammadnasay Kolaeh,comparison,운동선수,0.02708660769389015,2000-03-19,,exact_day,庚辰,己卯,丙子,,three_pillars,미확인,Q1025966,태국,one_provider_exact_day
+Q100233649,Fatoumata Sylla,comparison,변호사,1.9945026619919493,1954-12-11,,exact_day,甲午,丙子,辛丑,,three_pillars,말리,Q333476,말리,one_provider_exact_day
+Q100233656,Anne-Marie Vinay,comparison,교직원,3.1897959607497017,1954-03-15,,exact_day,甲午,丁卯,庚午,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233714,Maïga Zeïnab Mint Youba,comparison,의료인,2.4770656775390076,1955-11-30,,exact_day,乙未,丁亥,乙未,,three_pillars,말리,Q2548982,말리,one_provider_exact_day
+Q100233715,Kamala Balakrishnan,comparison,교직원,3.1897959607497017,1930-01-16,2018-08-07,exact_day,己巳,丁丑,丙寅,,three_pillars,인도,미확인,미확인,one_provider_exact_day
+Q100233723,Chaloempat Ploywanrattana,comparison,운동선수,0.02708660769389015,1999-06-06,,exact_day,己卯,,己丑,,solar_boundary,태국,미확인,미확인,one_provider_exact_day
+Q100233725,Chokchai Sukthed,comparison,운동선수,0.02708660769389015,1990-05-08,,exact_day,庚午,辛巳,癸酉,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233807,Michael McLendon,comparison,사업가,2.051100353875943,1963-11-14,,exact_day,癸卯,癸亥,辛酉,,three_pillars,미국,댈러스,미국,one_provider_exact_day
+Q100233809,Hicham Miftah,comparison,운동선수,0.02708660769389015,1980-06-03,,exact_day,庚申,辛巳,丁未,,three_pillars,이탈리아,모로코,모로코,one_provider_exact_day
+Q100233824,Arnont Pumsiri,comparison,운동선수,0.02708660769389015,1998-12-07,,exact_day,戊寅,,戊子,,solar_boundary,미확인,태국,태국,one_provider_exact_day
+Q100233825,Aorachun Changmoung,comparison,운동선수,0.02708660769389015,2000-08-24,,exact_day,庚辰,甲申,甲寅,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233826,Adtaphol Chaikol,comparison,운동선수,0.02708660769389015,1998-09-23,,exact_day,戊寅,辛酉,癸酉,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233832,Husein Jachjasaputra,comparison,정치인,0.2845027807234049,1945-01-07,2007-03-23,exact_day,甲申,丁丑,丙子,,three_pillars,인도네시아,Q10389,인도네시아,one_provider_exact_day
+Q100233849,Àlex Lliteras,comparison,기자,2.2036822094691537,1961-06-12,2020-10-07,exact_day,辛丑,甲午,丙子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233881,Sumeth Saenbut,comparison,운동선수,0.02708660769389015,2001-10-05,,exact_day,辛巳,丁酉,辛丑,,three_pillars,미확인,Q876526,태국,one_provider_exact_day
+Q100233882,Anurak Komonchit,comparison,운동선수,0.02708660769389015,1987-04-20,,exact_day,丁卯,甲辰,己亥,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100233886,Mikhail Orlov,comparison,연예인,2.7030956047340404,1923-02-05,2005-11-22,exact_day,,,己酉,,solar_boundary,러시아 | 소련,모스크바,러시아,one_provider_exact_day
+Q1002339,Lajos Fodor,comparison,공무원,2.074649152427906,1947-07-27,,exact_day,丁亥,丁未,丁未,,three_pillars,헝가리,데브레첸,Kingdom of Hungary | Kingdom of Hungary (1000–1301) | 루마니아 왕국 | 오스트리아-헝가리 제국 | 헝가리 | 헝가리 왕국 | 헝가리 인민공화국 | 헝가리 제2공화국,one_provider_exact_day
+Q100233966,Victor Daniel Camacaro Cordero,comparison,연예인,2.7030956047340404,2002-05-15,,exact_day,壬午,乙巳,癸未,,three_pillars,베네수엘라,카라카스,베네수엘라,one_provider_exact_day
+Q100233973,Neal Sako,comparison,운동선수,0.02708660769389015,1998-08-13,,exact_day,戊寅,庚申,壬辰,,three_pillars,프랑스,Q687036,프랑스,one_provider_exact_day
+Q100233995,Samad Jambri,comparison,정치인,0.2845027807234049,1973-09-10,,exact_day,癸丑,辛酉,己酉,,three_pillars,말레이시아,Q816235,말레이시아,one_provider_exact_day
+Q100233996,Mohamad Hamsan Awang Supian,comparison,정치인,0.2845027807234049,1959-10-06,2025-01-18,exact_day,己亥,癸酉,辛酉,,three_pillars,말레이시아,Q137203,말레이시아,one_provider_exact_day
+Q100234,Marion Schick,comparison,교직원,3.1897959607497017,1958-09-05,,exact_day,戊戌,庚申,乙酉,,three_pillars,독일,Q504746,독일,one_provider_exact_day
+Q100234010,Arturo Gutiérrez de Terán,comparison,정치인,0.2845027807234049,1942-01-31,,exact_day,辛巳,辛丑,甲申,,three_pillars,스페인,Q816249,스페인,one_provider_exact_day
+Q100234020,Christian Zander,comparison,정치인,0.2845027807234049,1978-04-29,,exact_day,戊午,丙辰,辛酉,,three_pillars,미확인,베를린,독일,one_provider_exact_day
+Q100234021,Herbert Wolf,comparison,교직원,3.1897959607497017,1930-11-10,2017-02-18,exact_day,庚午,丁亥,甲子,,three_pillars,미확인,드레스덴,독일,one_provider_exact_day
+Q100234022,Heinrich Becker,comparison,정치인,0.2845027807234049,1863-06-23,,exact_day,癸亥,戊午,癸丑,,three_pillars,미확인,Q691821,독일,one_provider_exact_day
+Q100234023,William Cohn,comparison,정치인,0.2845027807234049,1866-04-26,1943-02-25,exact_day,丙寅,壬辰,辛未,,three_pillars,미확인,Q53773,독일,one_provider_exact_day
+Q100234047,John Dranow,comparison,작가,2.8935458955399618,1948-12-29,2019-11-01,exact_day,戊子,甲子,戊子,,three_pillars,미국,뉴어크 | 퍼세이익,미국,one_provider_exact_day
+Q100234056,Tony Washington,comparison,운동선수,0.02708660769389015,1993-12-21,,exact_day,癸酉,甲子,丙子,,three_pillars,미국,디트로이트,미국,one_provider_exact_day
+Q100234143,Ödön Galamb,comparison,교직원,3.1897959607497017,1888-06-05,1945-01-15,exact_day,戊子,,丁未,,solar_boundary,헝가리,Q632080,헝가리,one_provider_exact_day
+Q100234469,Joniston Bangkuai,comparison,정치인,0.2845027807234049,1962-04-17,,exact_day,壬寅,甲辰,乙酉,,three_pillars,말레이시아,Q1895616,말레이시아,one_provider_exact_day
+Q100234483,Harun Durabi,comparison,정치인,0.2845027807234049,1963-11-01,,exact_day,癸卯,壬戌,戊申,,three_pillars,말레이시아,Q1230025,말레이시아,one_provider_exact_day
+Q100234611,Q100234611,comparison,교직원,3.1897959607497017,1914-09-11,2006-09-28,exact_day,甲寅,癸酉,庚子,,three_pillars,소련,미확인,미확인,one_provider_exact_day
+Q100234663,Henri Benoît,comparison,과학자,2.4061510143338296,1921-07-11,2009-03-23,exact_day,辛酉,乙未,乙亥,,three_pillars,프랑스,몽펠리에,프랑스,one_provider_exact_day
+Q100234687,Adalbert Pamperl,comparison,공무원,2.074649152427906,1886-10-15,1967-03-12,exact_day,丙戌,戊戌,戊申,,three_pillars,시스라이타니아 | 오스트리아,Q654014,오스트리아,one_provider_exact_day
+Q100234689,Nariman Abdulmutalibov,comparison,정치인,0.2845027807234049,1968-10-26,,exact_day,戊申,壬戌,己巳,,three_pillars,러시아 | 소련,Q5168,러시아,one_provider_exact_day
+Q100234691,Erkan Yılmaz,comparison,운동선수,0.02708660769389015,1997-12-03,,exact_day,丁丑,辛亥,己卯,,three_pillars,튀르키예,Q194146,튀르키예,one_provider_exact_day
+Q100234694,Franck Brinsolaro,comparison,경찰,2.336159549792768,1966-01-11,2015-01-07,exact_day,乙巳,己丑,庚午,,three_pillars,프랑스,Q44160,프랑스,one_provider_exact_day
+Q100234706,Lothar Kleim,comparison,운동선수,0.02708660769389015,1936-10-27,,exact_day,丙子,戊戌,壬午,,three_pillars,독일,미확인,미확인,one_provider_exact_day
+Q100234762,Gerhard Pankotsch,comparison,운동선수,0.02708660769389015,1949-01-31,,exact_day,戊子,乙丑,辛酉,,three_pillars,미확인,Q289283,독일,one_provider_exact_day
+Q100234776,Q100234776,comparison,운동선수,0.02708660769389015,1931-11-14,1994-04-07,exact_day,辛未,己亥,癸酉,,three_pillars,미확인,Q1056036,러시아,one_provider_exact_day
+Q100234931,Arnold Klíčník,comparison,사업가,2.051100353875943,1857-07-08,1935-05-15,exact_day,丁巳,丁未,丁酉,,three_pillars,오스트리아-헝가리 제국 | 체코슬로바키아,Q218535,체코,one_provider_exact_day
+Q100234942,Susana Cabrera,comparison,연예인,2.7030956047340404,1924-11-24,1996-06-21,exact_day,甲子,乙亥,丁未,,three_pillars,멕시코,멕시코시티,멕시코,one_provider_exact_day
+Q100234947,Hanao,comparison,유튜버,1.9759643649696075,1992-08-15,,exact_day,壬申,戊申,癸亥,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q100234952,Agda Haglund,comparison,작가,2.8935458955399618,1890-04-21,1969-02-22,exact_day,庚寅,庚辰,壬申,,three_pillars,스웨덴,Q10602808,스웨덴,one_provider_exact_day
+Q100234958,Dengan,comparison,유튜버,1.9759643649696075,1993-02-10,,exact_day,癸酉,甲寅,壬戌,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q100234968,Eric Boakye,comparison,운동선수,0.02708660769389015,1999-11-19,,exact_day,己卯,乙亥,乙亥,,three_pillars,미확인,Q182059,가나,one_provider_exact_day
+Q100234972,Eric McGill,comparison,운동선수,0.02708660769389015,1996-12-22,,exact_day,丙子,庚子,癸巳,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100235012,Vuk Mirčetić,comparison,정치인,0.2845027807234049,1989-01-05,,exact_day,戊辰,,乙丑,,solar_boundary,세르비아,Q3711,세르비아,one_provider_exact_day
+Q100235014,Yaoki Ishii,comparison,운동선수,0.02708660769389015,1977-04-29,,exact_day,丁巳,甲辰,丙辰,,three_pillars,일본,Q387365,일본,one_provider_exact_day
+Q100235032,Uwe Ebert,comparison,운동선수,0.02708660769389015,1945-03-06,,exact_day,,,甲戌,,solar_boundary,미확인,Q3185,독일,one_provider_exact_day
+Q100235037,Julita Mojungki,comparison,정치인,0.2845027807234049,1971-01-08,,exact_day,庚戌,己丑,癸巳,,three_pillars,말레이시아,Q23041,말레이시아,one_provider_exact_day
+Q100235050,Roberto Heydrich,comparison,사업가,2.051100353875943,1896-09-11,1947-02-02,exact_day,丙申,丁酉,丁卯,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100235077,Sam Modonpour,comparison,사업가,2.051100353875943,1976-04-06,,exact_day,丙辰,壬辰,戊子,,three_pillars,이란,테헤란,이란,one_provider_exact_day
+Q100235093,Felix Reach,comparison,의료인,2.4770656775390076,1872-11-24,1943-03-28,exact_day,壬申,辛亥,乙亥,,three_pillars,시스라이타니아 | 오스트리아,프라하,체코,one_provider_exact_day
+Q100235096,Q100235096,comparison,의료인,2.4770656775390076,1965-12-29,,exact_day,乙巳,戊子,丁巳,,three_pillars,벨라루스,Q102217,벨라루스,one_provider_exact_day
+Q100235161,Alfred Saxl,comparison,의료인,2.4770656775390076,1877-12-12,1962-03-12,exact_day,丁丑,壬子,己未,,three_pillars,시스라이타니아 | 오스트리아,빈,오스트리아,one_provider_exact_day
+Q100235207,Ernst Gold,comparison,교직원,3.1897959607497017,1891-07-12,1967-01-11,exact_day,辛卯,乙未,己亥,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100235229,Emil Žák,comparison,의료인,2.4770656775390076,1877-01-28,1949-03-02,exact_day,丙子,辛丑,辛丑,,three_pillars,미국 | 시스라이타니아 | 오스트리아,브르노,체코,one_provider_exact_day
+Q100235232,Joseph Johnson III,comparison,과학자,2.4061510143338296,1940-05-26,2017-06-25,exact_day,庚辰,辛巳,己巳,,three_pillars,미국,내슈빌,미국,one_provider_exact_day
+Q100235258,Ruddy Awah,comparison,정치인,0.2845027807234049,1969-01-02,,exact_day,戊申,甲子,丁丑,,three_pillars,말레이시아,Q2097180,말레이시아,one_provider_exact_day
+Q100235262,Flovia Ng,comparison,정치인,0.2845027807234049,1968-10-24,,exact_day,戊申,壬戌,丁卯,,three_pillars,말레이시아,Q1615862,말레이시아,one_provider_exact_day
+Q100235270,Rudolf Ocskay,comparison,정치인,0.2845027807234049,1814-09-12,1904-02-10,exact_day,甲戌,癸酉,丁巳,,three_pillars,헝가리,Q1070573,슬로바키아,one_provider_exact_day
+Q100235317,Gilles Laflamme,comparison,교직원,3.1897959607497017,1941-09-16,,exact_day,辛巳,丁酉,丁卯,,three_pillars,캐나다,미확인,미확인,one_provider_exact_day
+Q100235331,Antonio Lagana,comparison,교직원,3.1897959607497017,1946-07-22,,exact_day,丙戌,乙未,丁酉,,three_pillars,캐나다,미확인,미확인,one_provider_exact_day
+Q100235352,Álvaro Martín,comparison,운동선수,0.02708660769389015,2001-01-15,,exact_day,庚辰,己丑,戊寅,,three_pillars,스페인,마드리드,스페인,one_provider_exact_day
+Q100235375,James H. Rupp,comparison,사업가,2.051100353875943,1918-05-17,1998-09-30,exact_day,戊午,丁巳,甲子,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100235410,Andi Muhammad Suryandy Bandy,comparison,정치인,0.2845027807234049,1981-06-29,,exact_day,辛酉,甲午,戊寅,,three_pillars,말레이시아,Q995163,말레이시아,one_provider_exact_day
+Q100235414,Anaïs Rizzo,comparison,연예인,2.7030956047340404,1997-05-11,,exact_day,丁丑,乙巳,癸丑,,three_pillars,이탈리아,Q13360,이탈리아,one_provider_exact_day
+Q100235500,Q100235500,comparison,작가,2.8935458955399618,1941-01-16,2017-05-06,exact_day,庚辰,己丑,甲子,,three_pillars,미확인,미확인,미확인,one_provider_exact_day
+Q100235506,Q100235506,comparison,정치인,0.2845027807234049,1966-03-23,,exact_day,丙午,辛卯,辛巳,,three_pillars,벨라루스,Q4326571,벨라루스,one_provider_exact_day
+Q100235645,Nada Boustani,comparison,정치인,0.2845027807234049,1983-01-27,,exact_day,壬戌,癸丑,乙卯,,three_pillars,레바논,Q2828132,레바논,one_provider_exact_day
+Q100235657,Ricardo Rosario,comparison,변호사,1.9945026619919493,1958-10-15,,exact_day,戊戌,壬戌,乙丑,,three_pillars,미확인,Q1475,필리핀,one_provider_exact_day
+Q100235669,Ernst Albihn,comparison,운동선수,0.02708660769389015,1892-03-11,1944-09-06,exact_day,壬辰,癸卯,壬寅,,three_pillars,스웨덴,Q25724,스웨덴,one_provider_exact_day
+Q1002357,Eva Jancak,comparison,작가,2.8935458955399618,1953-11-09,2024-03-28,exact_day,癸巳,癸亥,甲子,,three_pillars,오스트리아,빈,오스트리아,one_provider_exact_day
+Q100235779,김종철,korean,정치인,0.49517005401109654,1970-10-15,,exact_day,庚戌,丙戌,戊辰,,three_pillars,대한민국,이촌동,대한민국,one_provider_exact_day
+Q100235794,Bart van Tiggelen,comparison,과학자,2.4061510143338296,1965-06-26,2025-12-20,exact_day,乙巳,壬午,辛亥,,three_pillars,미확인,Q478036,네덜란드,one_provider_exact_day
+Q100235795,Mario Dahm,comparison,정치인,0.2845027807234049,1989-08-17,,exact_day,己巳,壬申,己酉,,three_pillars,독일,본,독일,one_provider_exact_day
+Q1002358,Tamás Fodor,comparison,연예인,2.7030956047340404,1942-09-03,,exact_day,壬午,戊申,己未,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100235800,Guillaume Silvy,comparison,변호사,1.9945026619919493,1857-08-14,1919-08-18,exact_day,丁巳,戊申,甲戌,,three_pillars,프랑스,파리,프랑스,one_provider_exact_day
+Q100236,Jan Koemmet,comparison,교직원,3.1897959607497017,1961-08-18,,exact_day,辛丑,丙申,癸未,,three_pillars,독일,Q2942,독일,one_provider_exact_day
+Q100236315,Peter Baykov,comparison,연예인,2.7030956047340404,1998-03-21,,exact_day,戊寅,乙卯,丁卯,,three_pillars,불가리아,소피아,불가리아,one_provider_exact_day
+Q1002366,Zsóka Fodor,comparison,연예인,2.7030956047340404,1942-05-28,,exact_day,壬午,乙巳,辛巳,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1002367,Ármin Fodor,comparison,판사,1.799820131239747,1862-01-27,1944-02-23,exact_day,辛酉,辛丑,辛巳,,three_pillars,헝가리,Q460925,슬로바키아,one_provider_exact_day
+Q100237,Susanne Stichler,comparison,방송인,2.141018260384723,1969-08-17,,exact_day,己酉,壬申,甲子,,three_pillars,독일,카를스루에,독일,one_provider_exact_day
+Q1002370,Ákos Fodor,comparison,작가,2.8935458955399618,1945-05-17,2015-02-21,exact_day,乙酉,辛巳,丙戌,,three_pillars,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q100237345,Hande Sarıoğlu,comparison,방송인,2.141018260384723,1988-09-19,,exact_day,戊辰,辛酉,丁丑,,three_pillars,튀르키예,Q610268,튀르키예,one_provider_exact_day
+Q100238,안드레아스 베셀스,comparison,운동선수,0.02708660769389015,1964-07-06,,exact_day,甲辰,,丙辰,,solar_boundary,독일,Q243177,독일,one_provider_exact_day
+Q100238182,Alexander Varakin,comparison,운동선수,0.02708660769389015,1996-02-17,,exact_day,丙子,庚寅,甲申,,three_pillars,카자흐스탄,Q162548,카자흐스탄,one_provider_exact_day
+Q100238280,Christoffer Carlsen,comparison,운동선수,0.02708660769389015,1992-05-06,,exact_day,壬申,乙巳,壬午,,three_pillars,스웨덴,미확인,미확인,one_provider_exact_day
+Q100238519,Kosuke Matsui,comparison,운동선수,0.02708660769389015,1994-03-28,,exact_day,甲戌,丁卯,癸丑,,three_pillars,일본,미확인,미확인,one_provider_exact_day
+Q100239999,Jon Onye Lockard,comparison,교직원,3.1897959607497017,1932-01-25,2015-03-25,exact_day,辛未,辛丑,乙酉,,three_pillars,미국,디트로이트,미국,one_provider_exact_day
+Q100240004,Robert Lynch,comparison,작가,2.8935458955399618,1947-09-14,1989-03-13,exact_day,丁亥,己酉,丙申,,three_pillars,미확인,Q509910,미국,one_provider_exact_day
+Q100240522,Jacobo Vidal Franquet,comparison,교직원,3.1897959607497017,1976-12-29,,exact_day,丙辰,庚子,乙卯,,three_pillars,스페인,Q12812,스페인,one_provider_exact_day
+Q100240809,Kyla Matthews,comparison,연예인,2.7030956047340404,2004-09-23,,exact_day,甲申,癸酉,乙巳,,three_pillars,캐나다,밴쿠버,캐나다,one_provider_exact_day
+Q100241,Thomas Duis,comparison,교직원,3.1897959607497017,1958-08-21,,exact_day,戊戌,庚申,庚午,,three_pillars,독일,프랑크푸르트암마인,나치 독일 | 독일 | 독일 연방 | 독일국 | 동프랑크 왕국 | 바이마르 공화국 | 신성 로마 제국 | 연합군의 독일 점령 지역 | 프랑크 왕국 | 프랑크푸르트 대공국 | 프랑크푸르트 자유시 | 프로이센 왕국,one_provider_exact_day
+Q1002411,István Fogarasi,comparison,교직원,3.1897959607497017,1800-04-08,1878-04-26,exact_day,庚申,庚辰,丁卯,,three_pillars,미확인,Q100188,루마니아,one_provider_exact_day
+Q100242033,Patrick Berger,comparison,기자,2.2036822094691537,1992-07-20,,exact_day,壬申,丁未,丁酉,,three_pillars,미확인,Q382481,독일,one_provider_exact_day
+Q1002422,József Fogarasi Pap,comparison,교직원,3.1897959607497017,1744-06-26,1784-12-17,exact_day,甲子,庚午,癸巳,,three_pillars,헝가리,Q262472,루마니아,one_provider_exact_day
+Q100243,Wolfgang Schäfer,comparison,교직원,3.1897959607497017,1945-04-07,,exact_day,乙酉,庚辰,丙午,,three_pillars,독일,Q528062,독일,one_provider_exact_day
+Q100243004,Manuella Ollo,comparison,사업가,2.051100353875943,1985-08-16,,exact_day,乙丑,甲申,丁亥,,three_pillars,코트디부아르,Q493643,코트디부아르,one_provider_exact_day
+Q100243105,Alberto Elduque,comparison,교직원,3.1897959607497017,1960-10-06,,exact_day,庚子,乙酉,丁卯,,three_pillars,스페인,사라고사,스페인,one_provider_exact_day
+Q100243106,Marcelo Flores,comparison,운동선수,0.02708660769389015,2003-10-01,,exact_day,癸未,辛酉,丁未,,three_pillars,멕시코 | 캐나다,Q3103735,캐나다,one_provider_exact_day
+Q100243159,Mitchell Hoog,comparison,연예인,2.7030956047340404,1999-03-22,,exact_day,己卯,丁卯,癸酉,,three_pillars,미국,포트콜린스,미국,one_provider_exact_day
+Q100243211,Jordan Goodwin,comparison,운동선수,0.02708660769389015,1998-10-23,,exact_day,戊寅,壬戌,癸卯,,three_pillars,미국,Q575110,미국,one_provider_exact_day
+Q100243356,Alberto Espínola,comparison,운동선수,0.02708660769389015,1991-02-08,,exact_day,辛未,庚寅,己酉,,three_pillars,미확인,Q135939,파라과이,one_provider_exact_day
+Q100243372,Thanawat Suengchitthawon,comparison,운동선수,0.02708660769389015,2000-01-08,,exact_day,己卯,丁丑,乙丑,,three_pillars,태국 | 프랑스,Q978805,태국,one_provider_exact_day
+Q100243998,Alice Rinell Hermansson,comparison,연구원,3.4159157122206163,1931-02-20,,exact_day,辛未,庚寅,丙午,,three_pillars,스웨덴,Q170322,중화인민공화국,one_provider_exact_day
+Q100244237,Alberto Marsal,comparison,의료인,2.4770656775390076,1901-06-04,,exact_day,辛丑,癸巳,癸丑,,three_pillars,아르헨티나,Q828955,스페인,one_provider_exact_day
+Q100245,Johannes Gillhoff,comparison,교직원,3.1897959607497017,1861-05-24,1930-01-16,exact_day,辛酉,癸巳,癸酉,,three_pillars,독일,Q14548972,독일,one_provider_exact_day
+Q100245440,Katie Williams,comparison,작가,2.8935458955399618,1978-08-14,,exact_day,戊午,庚申,戊申,,three_pillars,미국,미확인,미확인,one_provider_exact_day
+Q100245719,Savino Savini,comparison,정치인,0.2845027807234049,1813-10-01,1859-09-05,exact_day,癸酉,辛酉,辛未,,three_pillars,교황령,볼로냐,이탈리아,one_provider_exact_day
+Q100245779,Stathis Papadionysiou,comparison,운동선수,0.02708660769389015,1992-09-15,,exact_day,壬申,己酉,甲午,,three_pillars,그리스,Q992348,그리스,one_provider_exact_day
+Q100246,Richard Laqueur,comparison,교직원,3.1897959607497017,1881-03-27,1959-11-25,exact_day,辛巳,辛卯,庚申,,three_pillars,독일,스트라스부르,프랑스,one_provider_exact_day
+Q1002462,Katalin Fogl,comparison,운동선수,0.02708660769389015,1983-11-07,,exact_day,癸亥,,己亥,,solar_boundary,헝가리,부다페스트,헝가리,one_provider_exact_day
+Q1002463,József Fogl,comparison,운동선수,0.02708660769389015,1897-08-14,1971-02-06,exact_day,丁酉,戊申,甲辰,,three_pillars,헝가리,Q12816920,헝가리,one_provider_exact_day
+Q100246716,Nabin Rabha,comparison,운동선수,0.02708660769389015,1996-12-11,,exact_day,丙子,庚子,壬午,,three_pillars,미확인,Q1195,인도,one_provider_exact_day
+Q100247,Sammy Drechsel,comparison,연예인,2.7030956047340404,1925-04-25,1986-01-19,exact_day,乙丑,庚辰,己卯,,three_pillars,독일,베를린,독일,one_provider_exact_day
+Q100248,Vincent Lange,comparison,연예인,2.7030956047340404,1974-06-15,,exact_day,甲寅,庚午,丁亥,,three_pillars,독일,Q56037,동독,one_provider_exact_day
+Q1002484,Kristóf Fogolyán,comparison,의료인,2.4770656775390076,1878-06-03,1954-04-22,exact_day,戊寅,丁巳,壬子,,three_pillars,미확인,Q202362,루마니아,one_provider_exact_day
+Q100248430,Shakuntala Bhagat,comparison,교직원,3.1897959607497017,1933-02-06,2012-10-14,exact_day,癸酉,甲寅,癸卯,,three_pillars,인도,Q1156,인도,one_provider_exact_day
+Q100248474,Arthur Arent,comparison,작가,2.8935458955399618,1904-09-29,1972-05-18,exact_day,甲辰,癸酉,丙寅,,three_pillars,미국,저지시티,미국,one_provider_exact_day
+Q100248723,Darko Madjarovski,comparison,운동선수,0.02708660769389015,1983-06-17,,exact_day,癸亥,戊午,丙子,,three_pillars,미확인,Q3711,세르비아,one_provider_exact_day
+Q100248761,Elise Fincke,comparison,교직원,3.1897959607497017,1872-04-25,1948-08-14,exact_day,壬申,甲辰,壬寅,,three_pillars,독일,Q7030,독일,one_provider_exact_day

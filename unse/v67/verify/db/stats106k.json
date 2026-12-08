@@ -1,0 +1,408 @@
+{
+ "files": [
+  {
+   "file": "part01.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part02.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part03.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part04.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part05.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part06.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part07.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part08.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part09.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part10.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part11.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part12.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part13.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part14.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part15.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part16.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part17.csv",
+   "rows": 6000
+  },
+  {
+   "file": "part18.csv",
+   "rows": 4303
+  }
+ ],
+ "rows_total": 106303,
+ "columns": [
+  "id",
+  "name",
+  "population",
+  "occupation_stratum",
+  "analysis_weight",
+  "birth_date",
+  "death_date",
+  "birth_status",
+  "year_pillar",
+  "month_pillar",
+  "day_pillar",
+  "hour_pillar",
+  "chart_status",
+  "citizenship",
+  "birthplace",
+  "birthplace_country",
+  "evidence_level"
+ ],
+ "unique_ids": 106303,
+ "duplicate_id_count": 0,
+ "duplicate_rows_extra": 0,
+ "filled": {
+  "id": 106303,
+  "name": 106303,
+  "population": 106303,
+  "occupation_stratum": 106303,
+  "analysis_weight": 106303,
+  "birth_date": 105152,
+  "death_date": 29905,
+  "birth_status": 106303,
+  "year_pillar": 103868,
+  "month_pillar": 97642,
+  "day_pillar": 105152,
+  "hour_pillar": 0,
+  "chart_status": 105152,
+  "citizenship": 106303,
+  "birthplace": 106303,
+  "birthplace_country": 106303,
+  "evidence_level": 106303
+ },
+ "populations": {
+  "comparison": 65834,
+  "korean": 40469
+ },
+ "chart_status": {
+  "three_pillars": 97642,
+  "solar_boundary": 7510,
+  "": 1151
+ },
+ "birth_status": {
+  "exact_day": 105152,
+  "conflict": 1151
+ },
+ "evidence_level": {
+  "one_provider_exact_day": 84508,
+  "multiple_providers_agree": 20571,
+  "wikipedia_date_also_present": 73,
+  "unresolved": 1151
+ },
+ "occupation_stratum_top": [
+  [
+   "운동선수",
+   37889
+  ],
+  [
+   "정치인",
+   16700
+  ],
+  [
+   "연예인",
+   13139
+  ],
+  [
+   "직업 미분류",
+   10155
+  ],
+  [
+   "방송인",
+   2566
+  ],
+  [
+   "사업가",
+   2505
+  ],
+  [
+   "변호사",
+   2198
+  ],
+  [
+   "판사",
+   2194
+  ],
+  [
+   "작가",
+   2180
+  ],
+  [
+   "기자",
+   2083
+  ],
+  [
+   "공무원",
+   2020
+  ],
+  [
+   "유튜버",
+   1964
+  ],
+  [
+   "노동자",
+   1794
+  ],
+  [
+   "과학자",
+   1661
+  ],
+  [
+   "의료인",
+   1609
+  ],
+  [
+   "검사",
+   1594
+  ],
+  [
+   "경찰",
+   1585
+  ],
+  [
+   "교직원",
+   1343
+  ],
+  [
+   "연구원",
+   1124
+  ]
+ ],
+ "occupation_stratum_kinds": 19,
+ "citizenship_top": [
+  [
+   "대한민국",
+   38878
+  ],
+  [
+   "미국",
+   32967
+  ],
+  [
+   "미확인",
+   9774
+  ],
+  [
+   "브라질",
+   2414
+  ],
+  [
+   "독일",
+   1907
+  ],
+  [
+   "영국",
+   1433
+  ],
+  [
+   "프랑스",
+   1084
+  ],
+  [
+   "헝가리",
+   849
+  ],
+  [
+   "일본",
+   804
+  ],
+  [
+   "도미니카 공화국",
+   756
+  ],
+  [
+   "대한민국 | 일제강점기",
+   713
+  ],
+  [
+   "폴란드",
+   556
+  ],
+  [
+   "스페인",
+   526
+  ],
+  [
+   "베네수엘라",
+   464
+  ],
+  [
+   "네덜란드 왕국",
+   445
+  ],
+  [
+   "포르투갈",
+   439
+  ],
+  [
+   "캐나다",
+   392
+  ],
+  [
+   "이탈리아",
+   383
+  ],
+  [
+   "스웨덴",
+   371
+  ],
+  [
+   "오스트리아",
+   337
+  ]
+ ],
+ "citizenship_kinds": 1022,
+ "birth_year": {
+  "n": 105152,
+  "min": 1700,
+  "max": 2025,
+  "decades": {
+   "1700": 21,
+   "1710": 18,
+   "1720": 41,
+   "1730": 70,
+   "1740": 133,
+   "1750": 233,
+   "1760": 358,
+   "1770": 401,
+   "1780": 582,
+   "1790": 677,
+   "1800": 941,
+   "1810": 1087,
+   "1820": 1173,
+   "1830": 1186,
+   "1840": 1398,
+   "1850": 1897,
+   "1860": 2781,
+   "1870": 3185,
+   "1880": 3446,
+   "1890": 4220,
+   "1900": 4170,
+   "1910": 4345,
+   "1920": 4477,
+   "1930": 4677,
+   "1940": 6209,
+   "1950": 7693,
+   "1960": 9338,
+   "1970": 9545,
+   "1980": 12847,
+   "1990": 13302,
+   "2000": 4523,
+   "2010": 177,
+   "2020": 1
+  }
+ },
+ "athlete_rows": 37889,
+ "athlete_share_pct": 35.64,
+ "death_known": 29905,
+ "hour_pillar_filled": 0,
+ "pillar_check": {
+  "candidates_with_three_pillars": 97642,
+  "sampled": 15000,
+  "checked": 15000,
+  "year_match": 15000,
+  "month_match": 15000,
+  "day_match": 15000,
+  "all_match": 15000,
+  "year_pct": 100.0,
+  "month_pct": 100.0,
+  "day_pct": 100.0,
+  "all_pct": 100.0,
+  "by_month": {
+   "1": {
+    "n": 1375,
+    "all_pct": 100.0
+   },
+   "2": {
+    "n": 1238,
+    "all_pct": 100.0
+   },
+   "3": {
+    "n": 1332,
+    "all_pct": 100.0
+   },
+   "4": {
+    "n": 1235,
+    "all_pct": 100.0
+   },
+   "5": {
+    "n": 1267,
+    "all_pct": 100.0
+   },
+   "6": {
+    "n": 1148,
+    "all_pct": 100.0
+   },
+   "7": {
+    "n": 1195,
+    "all_pct": 100.0
+   },
+   "8": {
+    "n": 1350,
+    "all_pct": 100.0
+   },
+   "9": {
+    "n": 1257,
+    "all_pct": 100.0
+   },
+   "10": {
+    "n": 1220,
+    "all_pct": 100.0
+   },
+   "11": {
+    "n": 1155,
+    "all_pct": 100.0
+   },
+   "12": {
+    "n": 1228,
+    "all_pct": 100.0
+   }
+  },
+  "mismatch_examples": [],
+  "assumption": "출생 시각이 없어 월주·연주는 그날 12:00(정오) 기준으로 계산. 절입일 출생은 오전·오후에 따라 월주가 갈릴 수 있음."
+ }
+}

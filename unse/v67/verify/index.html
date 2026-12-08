@@ -1,0 +1,161 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>다락 운세감정 v67 beta — 10만 명 DB 검증 성적서</title><style>
+:root{--ink:#1c1917;--mut:#57534e;--line:#e7e1d5;--acc:#b45309;--bg:#fffdf9}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f1e8;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:14px}
+header{background:linear-gradient(135deg,#b45309,#7c2d12);color:#fff;border-radius:18px;padding:18px}
+header h1{margin:0 0 4px;font-size:20px;line-height:1.35}
+header p{margin:2px 0;font-size:12.5px;opacity:.95}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+h2{font-size:16px;margin:2px 0 8px;color:var(--acc)}
+h3{font-size:14px;margin:12px 0 4px}
+p,li{font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:11.5px;margin:6px 0}
+th,td{border-bottom:1px solid var(--line);padding:4px 3px;text-align:left;vertical-align:top}
+th{background:#fdf1e0;color:#7c2d12}
+td.n,th.n{text-align:right;white-space:nowrap}
+.kpi{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.kpi div{flex:1 1 150px;background:#fdf1e0;border-radius:12px;padding:8px 10px}
+.kpi b{display:block;font-size:18px;color:#7c2d12}
+.kpi span{font-size:11.5px;color:var(--mut)}
+.bad{color:#b91c1c;font-weight:800}
+.good{color:#0f766e;font-weight:800}
+.note{font-size:11.5px;color:var(--mut)}
+code{background:#f1ece1;padding:1px 4px;border-radius:4px;font-size:11px;word-break:break-all}
+a{color:#7c2d12}
+</style></head><body><div class="wrap">
+<header>
+  <h1>다락(多樂) 운세감정 v67 beta — 10만 명 공개 인물 DB 검증 성적서</h1>
+  <p>위키데이터·Lahman 기반 106,303명 DB를 직접 받아 전수 집계 · 만세력 전수 재계산</p>
+  <p>작성 2026-12-08 · 시험판 전용(운영판 승격 없음) · 풀이 규칙은 v66.1과 동일</p>
+  <p><a href="../" style="color:#ffe6c7">← v67 앱으로 돌아가기</a> · <a href="../../" style="color:#ffe6c7">운영판(v66.1)</a></p>
+</header>
+
+<div class="card">
+  <h2>0. 한눈에</h2>
+  <div class="kpi">
+    <div><b>106,303행</b><span>내가 직접 센 전체 행 수(중복 0)</span></div>
+    <div><b>97,642 / 97,642</b><span>연·월·일주 전수 재계산 일치(100.0000%)</span></div>
+    <div><b>0명</b><span>출생 시각(시주)이 있는 인물</span></div>
+    <div><b>35.64%</b><span>운동선수 비중(야구 22,712명)</span></div>
+  </div>
+  <p><strong>결론부터.</strong> 이 DB는 <strong>가짜로 지어낸 표가 아니라 위키데이터·Lahman에서 뽑은 실존 인물</strong>이고,
+  그 안의 <strong>만세력(연주·월주·일주)은 다락 엔진과 전수 100% 똑같이 계산</strong>돼 있었습니다.
+  다만 <strong>출생 시각이 없어 시주가 없고, 운동선수가 35.64%로 몰려 있으며, 생애 사건 기록이 거의 없습니다.</strong>
+  그래서 이 자료는 <strong>적중률 시험지가 아니라 만세력 검산대</strong>로 씁니다. 이번 판에서 풀이 규칙은 한 줄도 바꾸지 않았습니다.</p>
+</div>
+
+<div class="card">
+  <h2>1. 무엇을 받았나 — 출처와 대화</h2>
+  <ul>
+    <li>받은 곳: ChatGPT <strong>Codex 작업</strong> “공개 인물 데이터베이스 구축” — <a href="https://chatgpt.com/local/6b17c8db-11c4-83e8-add6-5e5ccc84d083">대화 열기</a></li>
+    <li>원래 링크(엑셀 106,303명 · ZIP)는 <code>preview.chatgpt.site</code> 로그인 벽에 막혀(HTTP 401) 받을 수 없었고, 대신 <strong>6,000행씩 나눈 CSV 18개</strong>와 <strong>데이터 안내문</strong>을 받았습니다.</li>
+    <li>안내문에 적힌 출처: <strong>위키데이터</strong>(국적 P27 · 출생지 P19 · Baseball Reference 선수 ID P1825) + <strong>Lahman 야구 선수 공개 자료</strong>. 야구 선수 22,712명과 위키데이터 인물 5,122명을 새로 더해 78,469 → 106,303명으로 늘린 자료입니다.</li>
+    <li>같은 DB의 SQLite는 표 22개·뷰 2개이고, 핵심 행 수는 <code>person</code> 106,303 · <code>chart</code> 105,152 · <code>event</code> 285,864 · <code>source</code> 322,936 · <code>life_fact</code> 85,055 입니다(앱 대화에 적힌 값을 그대로 옮김).</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>2. 내가 직접 센 숫자 (파이썬으로 전수 집계)</h2>
+  <table>
+    <tr><th>항목</th><th class="n">값</th><th>비고</th></tr>
+    <tr><td>전체 행 수</td><td class="n"><strong>106,303</strong></td><td>18개 파일 합계, 머리글 제외</td></tr>
+    <tr><td>고유 인물(ID)</td><td class="n">106,303</td><td>중복 ID <strong>0건</strong></td></tr>
+    <tr><td>한국 핵심 표본</td><td class="n">40,469</td><td>korean</td></tr>
+    <tr><td>국제 비교 표본</td><td class="n">65,834</td><td>comparison</td></tr>
+    <tr><td>연·월·일주 모두 산정</td><td class="n">97,642</td><td>three_pillars</td></tr>
+    <tr><td>절기 경계라 월주 비움</td><td class="n">7,510</td><td>solar_boundary</td></tr>
+    <tr><td>생년월일 출처 충돌로 명식 보류</td><td class="n">1,151</td><td>conflict</td></tr>
+    <tr><td>출생 시각(시주) 있음</td><td class="n bad">0</td><td>hour_pillar 채워진 행 0</td></tr>
+    <tr><td>사망일 기록</td><td class="n">29,905</td><td>28.1%</td></tr>
+    <tr><td>운동선수</td><td class="n">37,889</td><td>35.64%</td></tr>
+    <tr><td>생년 분포</td><td class="n">1700~2025</td><td>1900년대 4,170 · 1910년대 4,345 · 1920년대 4,477 · 1930년대 4,677 · 1940년대 6,209 · 1950년대 7,693 · 1960년대 9,338 · 1970년대 9,545 · 1980년대 12,847 · 1990년대 13,302 · 2000년대 4,523 · 2010년대 177 · 2020년대 1</td></tr>
+    <tr><td>국적 종류</td><td class="n">1,022</td><td>1위 대한민국 38,878 · 미국 32,967</td></tr>
+  </table>
+  <h3>날짜 근거 수준</h3>
+  <table>
+    <tr><th>구분</th><th class="n">행 수</th><th>뜻</th></tr>
+    <tr><td>one_provider_exact_day</td><td class="n">84,508</td><td>한 출처의 일 단위 날짜</td></tr>
+    <tr><td>multiple_providers_agree</td><td class="n">20,571</td><td>복수 출처 일치</td></tr>
+    <tr><td>wikipedia_date_also_present</td><td class="n">73</td><td>위키백과 날짜도 있음</td></tr>
+    <tr><td>unresolved</td><td class="n">1,151</td><td>출처 충돌 → 명식 보류</td></tr>
+  </table>
+  <h3>직업군 상위 (19종)</h3>
+  <table><tr><th>직업군</th><th class="n">행 수</th><th class="n">비중</th></tr><tr><td>운동선수</td><td class="n">37,889</td><td class="n">35.64%</td></tr>
+<tr><td>정치인</td><td class="n">16,700</td><td class="n">15.71%</td></tr>
+<tr><td>연예인</td><td class="n">13,139</td><td class="n">12.36%</td></tr>
+<tr><td>직업 미분류</td><td class="n">10,155</td><td class="n">9.55%</td></tr>
+<tr><td>방송인</td><td class="n">2,566</td><td class="n">2.41%</td></tr>
+<tr><td>사업가</td><td class="n">2,505</td><td class="n">2.36%</td></tr>
+<tr><td>변호사</td><td class="n">2,198</td><td class="n">2.07%</td></tr>
+<tr><td>판사</td><td class="n">2,194</td><td class="n">2.06%</td></tr>
+<tr><td>작가</td><td class="n">2,180</td><td class="n">2.05%</td></tr>
+<tr><td>기자</td><td class="n">2,083</td><td class="n">1.96%</td></tr>
+<tr><td>공무원</td><td class="n">2,020</td><td class="n">1.90%</td></tr>
+<tr><td>유튜버</td><td class="n">1,964</td><td class="n">1.85%</td></tr></table>
+</div>
+
+<div class="card">
+  <h2>3. 만세력 전수 대조 — 100.0000%</h2>
+  <p>DB의 연주·월주·일주를 <strong>다락 v66.1 엔진으로 다시 계산</strong>해 한 행씩 비교했습니다.
+  비교 대상은 세 기둥이 모두 있는 <strong>97,642행 전수</strong>입니다(표본 추출 아님).</p>
+  <div class="kpi">
+    <div><b>97,642 / 97,642</b><span>삼주 완전 일치 · 불일치 0건</span></div>
+    <div><b>100.0%</b><span>1월·2월 입춘 경계 포함 전 월 100%</span></div>
+    <div><b>3,000 / 3,000</b><span>절기 경계 행 일주(연주 2,489/2,489)</span></div>
+  </div>
+  <p class="note">계산 가정: 출생 시각이 없어 연주·월주는 그날 정오(12:00) 기준으로 계산했습니다. 절입일 출생은 오전·오후에 따라 월주가 갈릴 수 있는데,
+  원본 DB도 그런 날은 월주를 비워 두었습니다(7,510행). 비워 둔 판단 자체가 정직한 처리입니다.</p>
+  <p class="note">참고로 별도로 받은 ‘분석 표본 CSV’ 7,497행(고유 7,406명)도 전수 100% 일치했습니다.</p>
+</div>
+
+<div class="card">
+  <h2>4. 실존 인물인가 — 위키데이터 직접 대조</h2>
+  <p>무작위로 고른 표본 6명의 QID를 위키데이터 API로 직접 조회했습니다.</p>
+  <table><tr><th>ID</th><th>DB 이름</th><th>생년월일</th><th>대조</th><th>위키데이터 설명</th></tr><tr><td><code>Q101064924</code></td><td>Zsolt András Varga</td><td>1968-06-20</td><td class="">일치</td><td class="note">헝가리 대법원장</td></tr>
+<tr><td><code>Q103604698</code></td><td>Jay N. Lerner</td><td>1963-10-22</td><td class="">일치</td><td class="note">미국 변호사</td></tr>
+<tr><td><code>Q100989589</code></td><td>José María Félez Carreras</td><td>1932-03-30</td><td class="">일치</td><td class="note">스페인 검사</td></tr>
+<tr><td><code>Q104530428</code></td><td>Leo Emanuel Anton Grund</td><td>1882-05-04</td><td class="">일치</td><td class="note">체코 브르노 검사</td></tr>
+<tr><td><code>Q105982872</code></td><td>Johan Steengracht</td><td>1727-04-30</td><td class="">일치</td><td class="note">네덜란드 귀족</td></tr>
+<tr><td><code>Q106777210</code></td><td>Q106777210</td><td>1924-08-31</td><td class="bad">항목 삭제</td><td class="note">위키데이터에서 삭제·비공개</td></tr></table>
+  <p class="note">6명 중 5명은 이름·생년월일이 그대로 일치했고, 1명은 위키데이터에서 삭제·비공개된 항목이라 DB가 이름 대신 ID를 넣어 두었습니다.
+  즉 <strong>지어낸 이름이 아니라 실제 공개 인물</strong>이고, 대부분은 정치인·판사·검사·야구 선수 같은 <strong>무명 공개 인물</strong>입니다.</p>
+</div>
+
+<div class="card">
+  <h2>5. 이 DB로 ‘적중률 95%’를 말할 수 없는 이유</h2>
+  <ul>
+    <li><strong>시주가 없습니다.</strong> 106,303명 전원 시주 공란 — 네 기둥 중 하나가 빠진 명식으로는 전통 명리의 절반을 못 씁니다.</li>
+    <li><strong>운동선수가 35.64%</strong>입니다(야구 22,712명). 직업 분포가 실제 인구와 다릅니다.</li>
+    <li><strong>생애 사건 기록이 희소</strong>합니다. 안내문·대화 기준 사고 기록 104명, 생전 질병 기록 6명 수준이고, “사건 미확인”은 “사건 없음”과 다릅니다.</li>
+    <li><strong>정답지가 아닙니다.</strong> 안내문에도 “95%는 연구 목표이며 이번 확대본에서 새 정확도 시험을 하지 않았다”고 적혀 있습니다.</li>
+    <li><strong>날짜 충돌 1,151행</strong>, <strong>절기 경계 7,510행</strong>은 명식을 비워 두었습니다.</li>
+  </ul>
+  <p>그래서 v67은 이 DB를 <strong>‘만세력이 맞게 계산되는지 검산하는 자료’</strong>로만 반영했습니다. 사주 풀이의 적중률 주장에는 쓰지 않습니다.</p>
+</div>
+
+<div class="card">
+  <h2>6. v67에서 바꾼 것 / 안 바꾼 것</h2>
+  <table>
+    <tr><th>구분</th><th>내용</th></tr>
+    <tr><td><strong>바꾼 것</strong></td><td>앱 첫 화면에 이 검증 카드와 성적서 링크 추가, 버전 표기를 v67 시험판으로 변경</td></tr>
+    <tr><td><strong>안 바꾼 것</strong></td><td>풀이 규칙·점수식·용신 판정·5장부 판정 — <strong>v66.1과 계산이 완전히 같습니다</strong></td></tr>
+    <tr><td>이유</td><td>이 DB에는 정답(실제 삶의 결과)이 거의 없어, 엔진을 손대면 근거 없는 과적합이 됩니다. 검증된 근거가 쌓인 뒤에만 규칙을 바꿉니다.</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>7. 재현 방법 (누구나 같은 숫자를 낼 수 있게)</h2>
+  <ul>
+    <li>받은 CSV 18개: <code>downloads/part01.csv … part18.csv</code> (6,000행 ×17 + 4,303행)</li>
+    <li>집계·대조 스크립트: <a href="./db/build_stats.py">build_stats.py</a>, <a href="./db/probe_pillars.py">probe_pillars.py</a></li>
+    <li>집계 원본: <a href="./db/stats106k.json">stats106k.json</a> · 수신 파일 목록: <a href="./db/수신파일_목록.json">수신파일_목록.json</a></li>
+    <li>안내문 원문: <a href="./db/데이터_안내.md">데이터_안내.md</a> · 표본 1,000행: <a href="./db/표본_1000행.csv">표본_1000행.csv</a></li>
+  </ul>
+  <p class="note">집계는 파이썬 csv 모듈로 전 행을 읽어 세었고, 만세력 대조는 다락 v66.1 엔진의 <code>getMonthPillarForDate</code>·<code>getDayPillar</code>를 그대로 호출해 비교했습니다.</p>
+</div>
+
+<p class="note" style="text-align:center;margin:16px 0 24px">다락(多樂) 운세감정 v67 시험판 · 2026-12-08 · 제작 乙相</p>
+</div></body></html>
