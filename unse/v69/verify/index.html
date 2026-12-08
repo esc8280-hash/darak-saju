@@ -1,0 +1,168 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>다락 운세감정 v69 beta — 교차검증 반영 시험 성적서</title>
+<style>
+:root{--ink:#1c1917;--mut:#57534e;--line:#e7e1d5;--acc:#0f766e;--bg:#fffdf9}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f1e8;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;font-size:15px}
+.wrap{max-width:800px;margin:0 auto;padding:14px}
+header{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;border-radius:18px;padding:18px}
+header h1{margin:0 0 4px;font-size:21px;line-height:1.35}
+header p{margin:2px 0;font-size:13.5px;opacity:.95}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+h2{font-size:17px;margin:2px 0 8px;color:var(--acc)}
+h3{font-size:15px;margin:14px 0 4px}
+p,li{font-size:14.5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0}
+th,td{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left;vertical-align:top}
+th{background:#e6f2ef;color:#134e4a}
+td.n,th.n{text-align:right;white-space:nowrap}
+.kpi{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.kpi div{flex:1 1 150px;background:#e6f2ef;border-radius:12px;padding:8px 10px}
+.kpi b{display:block;font-size:19px;color:#134e4a}
+.kpi span{font-size:12.5px;color:var(--mut)}
+.bad{color:#b91c1c;font-weight:800}
+.good{color:#0f766e;font-weight:800}
+.note{font-size:13px;color:var(--mut)}
+code{background:#f1ece1;padding:1px 4px;border-radius:4px;font-size:12.5px;word-break:break-all}
+a{color:#134e4a}
+ul{padding-left:20px}
+</style></head><body><div class="wrap">
+<header>
+  <h1>다락(多樂) 운세감정 v69 beta — 교차검증 반영 시험 성적서</h1>
+  <p>ChatGPT·제미나이 교차검증(v68 보고서 §6 P1~P4)을 실제로 구현하고, 실제로 돌려 확인한 기록</p>
+  <p>작성 2026-12-09 · 시험판이며 운영판(/unse/)은 그대로입니다</p>
+  <p><a href="../" style="color:#ccfbf1">← v69 앱 열기</a> · <a href="../../" style="color:#ccfbf1">운영판(v67)</a></p>
+</header>
+
+<div class="card">
+  <h2>0. 한눈에</h2>
+  <div class="kpi">
+    <div><b>1,480,432 B</b><span>v69 파일 크기 · md5 f0661163…</span></div>
+    <div><b>0건</b><span>모순 30케이스 자동 점검</span></div>
+    <div><b>0건</b><span>Q&amp;A 82문항 답변 실패</span></div>
+    <div><b>0건</b><span>운영판·v49~v68 변경</span></div>
+  </div>
+  <p><strong>결론부터.</strong> 구조와 표현은 실제로 바뀌었습니다. 그러나 <strong>적중률이 올랐다는 증거는 없습니다.</strong> 새 블라인드 8명 성격을 제가 채점하니 <strong>43.8%</strong>로 v68(56.2%)보다 <span class="bad">낮았습니다</span>. v68의 56.2%는 “상황에 따라 오르내립니다”라는 <strong>반박할 수 없는 문장</strong>이 7명에게 나와 받은 점수였습니다. 판별력을 높이면 틀린 문장이 드러나 점수가 떨어져 보입니다. 이 차이를 개선이라 부르지 않습니다.</p>
+</div>
+
+<div class="card">
+  <h2>1. 무엇을 고쳤나 (P1~P4)</h2>
+  <table>
+    <tr><th>항목</th><th>v68</th><th>v69</th></tr>
+    <tr><td>성격 8영역 점수</td><td>기준 20 + 위 1.8·아래 1.1 배율 + 32~92 클램프</td><td><strong>6,947명 경험분포 백분위</strong></td></tr>
+    <tr><td>중간 문장</td><td>“상황에 따라 오르내립니다” 8영역 전부</td><td><strong>폐지</strong> · 상위 2·하위 2만 서술</td></tr>
+    <tr><td>배우자</td><td>사별형·만혼형·변동형 단정 라벨</td><td><strong>삭제</strong> · 마찰−완충 순점수 3.5 + 독립신호 2개 → 관계 경향 2개(60/40)</td></tr>
+    <tr><td>5장부</td><td>강제 순위 보정(floorByCause) + 1~5순위 표시</td><td><strong>보정 삭제</strong> · 원인 ID·원인군 상한·기저선 센터링 · <strong>3구간</strong>(상대적 주의/보통/양호)</td></tr>
+    <tr><td>본문·Q&amp;A</td><td>각자 계산</td><td><strong>단일 판정 객체(deepFreeze)</strong> 하나만 읽음 · 의도 분류 점수제</td></tr>
+    <tr><td>기타</td><td>길일에 “병원 초진”</td><td>병원 항목 제거 + “진료는 의학적 필요로” 문구 고정 · 10~13px 글씨 13.5~15.5px로</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>2. 성격 8영역 — 실측</h2>
+  <table>
+    <tr><th>지표</th><th class="n">v68</th><th class="n">v69</th></tr>
+    <tr><td>43~71점(중간) 비율 · 표본 6,947명</td><td class="n">43.6%</td><td class="n good">14.3%</td></tr>
+    <tr><td>영역별 표준편차</td><td class="n">5.4~12.0</td><td class="n">28.8~28.9</td></tr>
+    <tr><td>사람당 문장 수</td><td class="n">8.0</td><td class="n good">2.94</td></tr>
+    <tr><td>프로파일 평균거리</td><td class="n">11.0</td><td class="n">37.4</td></tr>
+  </table>
+  <p class="note">※ 표준편차·거리 증가는 <strong>정보가 늘었다는 뜻이 아닙니다.</strong> 백분위는 분포를 균등하게 펴는 변환이라 수치가 커지는 것이 당연합니다. 실제로 달라진 것은 중간 문장이 사라져 <strong>문장이 반박 가능해졌다</strong>는 점입니다(ChatGPT·제미나이 공통 지적: “점수 폭 확대 ≠ 판별력”).</p>
+</div>
+
+<div class="card">
+  <h2>3. 배우자 — 단정 라벨이 사라진 결과 (기존 8명)</h2>
+  <table>
+    <tr><th>인물</th><th>v68 라벨</th><th>v69 경향</th><th class="n">마찰 순점수</th></tr>
+    <tr><td>이청준(부부 유지)</td><td class="bad">인연이 갈리는 변동형</td><td>상호 배려 60 · 정서적 협력 40</td><td class="n">+1.0</td></tr>
+    <tr><td>신해철(금슬 좋음)</td><td class="bad">인연이 갈리는 변동형</td><td>자율성 존중 60 · 정서적 협력 40</td><td class="n">+1.0</td></tr>
+    <tr><td>장영희(독신)</td><td>배우자와 권위·나이 차이형</td><td>의사결정 조율 60 · 상호 배려 40</td><td class="n">−2.1</td></tr>
+    <tr><td>최종현</td><td>양보와 소통이 필요한 형</td><td>상호 배려 60 · 정서적 협력 40</td><td class="n">−1.5</td></tr>
+  </table>
+  <p class="note">오판(변동형)은 사라졌습니다. 대신 <strong>8명 중 6명이 ‘상호 배려·정서적 협력’으로 모이는 변별력 손실</strong>이 남았습니다.</p>
+</div>
+
+<div class="card">
+  <h2>4. 5장부 — 6모델 비교와 채택</h2>
+  <table>
+    <tr><th>모델</th><th class="n">목</th><th class="n">화</th><th class="n">토</th><th class="n">금</th><th class="n">수</th><th class="n">최대 쏠림</th></tr>
+    <tr><td>A v68(강제 보정)</td><td class="n">12.6</td><td class="n">15.8</td><td class="n">27.8</td><td class="n">19.5</td><td class="n">24.3</td><td class="n">27.8</td></tr>
+    <tr><td>B 보정 삭제</td><td class="n">11.9</td><td class="n">16.6</td><td class="n">28.2</td><td class="n">18.4</td><td class="n">25.0</td><td class="n">28.2</td></tr>
+    <tr><td>C + 중복 제거</td><td class="n">12.1</td><td class="n">16.3</td><td class="n">28.4</td><td class="n">18.3</td><td class="n">24.9</td><td class="n">28.4</td></tr>
+    <tr><td>D + 원인군 상한</td><td class="n">17.6</td><td class="n">29.4</td><td class="n">17.4</td><td class="n">19.0</td><td class="n">16.6</td><td class="n">29.4</td></tr>
+    <tr><td>E + 기저선 센터링</td><td class="n">22.1</td><td class="n">22.2</td><td class="n">20.3</td><td class="n">21.3</td><td class="n">14.0</td><td class="n">22.2</td></tr>
+    <tr><td><strong>F + 가중 재조정(채택)</strong></td><td class="n">16.9</td><td class="n">20.9</td><td class="n">19.3</td><td class="n">20.0</td><td class="n">22.8</td><td class="n good">22.8</td></tr>
+  </table>
+  <p><strong>정정.</strong> v67 보고서의 “1순위 간·담 3/8 쏠림”은 <strong>재현되지 않습니다.</strong> v68 엔진으로 8명을 다시 돌리면 1순위는 화 4·금 2·수 2이고 간·담 1순위는 0명, 표본 6,947명에서도 목은 12.6%로 가장 낮았습니다. 실제 문제는 <strong>강제 보정</strong>과 <strong>토 쏠림(27.8%)</strong>이었습니다.</p>
+  <p class="note">화면은 이제 순위가 아니라 3구간입니다 — 상대적 주의(지수 60↑) / 보통(42~60) / 양호(42↓). “전통 명리 분류일 뿐 실제 질병 가능성·수명이 아닙니다”를 카드에 고정했습니다.</p>
+</div>
+
+<div class="card">
+  <h2>5. 새 블라인드 8명 (1906~1930년생 · 이번에 처음 쓰는 인물)</h2>
+  <table>
+    <tr><th>인물</th><th>생년월일</th><th>성격 상위</th><th>성격 하위</th><th>5장부 상대적 주의</th></tr>
+    <tr><td>김유정</td><td>1908-02-12</td><td>—</td><td>갈등·책임감</td><td>간·폐</td></tr>
+    <tr><td>박목월</td><td>1915-01-06</td><td>—</td><td>변화·사교성</td><td>신장·심장·폐·위장</td></tr>
+    <tr><td>조지훈</td><td>1920-12-03</td><td>분석 81</td><td>독립성·주도성</td><td>—</td></tr>
+    <tr><td>김수영</td><td>1921-11-27</td><td>책임감 72</td><td>독립성 14</td><td>간</td></tr>
+    <tr><td>김춘수</td><td>1922-11-25</td><td>—</td><td>분석·책임감</td><td>간</td></tr>
+    <tr><td>신동엽</td><td>1930-08-18</td><td>주도성 84·변화 84</td><td>—</td><td>간·폐</td></tr>
+    <tr><td>강경애</td><td>1906-04-20</td><td>사교성 86·변화 86</td><td>—</td><td>간</td></tr>
+    <tr><td>윤동주</td><td>1917-12-30</td><td>갈등 97·주도성 94</td><td>사교성 22·변화 24</td><td>심장</td></tr>
+  </table>
+  <p><strong>성격 채점(공개 생애 대조):</strong> 완전 1(신동엽) · 부분 5 · 불일치 2(김수영 독립성, 김춘수 분석) → <strong>43.8%</strong>.</p>
+  <p><strong>5장부:</strong> 사인이 장기 질환으로 공개된 2명(김유정 폐결핵, 신동엽 간암) <strong>2/2 적중</strong>. 나머지 6명은 노환·사고·옥사라 채점하지 않았습니다(–).</p>
+  <p><strong>배우자:</strong> 8명 모두 혼인 기록이 분명하지 않아 채점하지 않았습니다(–). 맞히지 못한 항목을 맞은 것으로 세지 않았습니다.</p>
+  <p class="note">서정주는 한국어 위키 1915-05-18, 영어 위키 1915-05-08로 <strong>8일이 어긋나 후보에서 뺐습니다</strong>(대신 윤동주). 1906~1930년생이라 아시아경제 정통사주가 “입력한 정보를 다시 확인해주세요”로 거부해, <strong>새 8명은 다락만 측정</strong>했습니다.</p>
+</div>
+
+<div class="card">
+  <h2>6. 유명 사이트 비교 (기존 8명, v67 측정분)</h2>
+  <table>
+    <tr><th>사이트</th><th class="n">성격</th><th class="n">배우자</th><th class="n">건강</th><th class="n">종합</th></tr>
+    <tr><td>아시아경제 정통사주</td><td class="n">62.5%</td><td class="n">57.1%</td><td class="n">64.3%</td><td class="n">60.4%</td></tr>
+    <tr><td>사주몽서</td><td class="n">68.8%</td><td class="n">–</td><td class="n">–</td><td class="n">43.8%</td></tr>
+    <tr><td>다락 v68</td><td class="n">56.2%</td><td class="n">31.2%</td><td class="n">42.9%</td><td class="n">35.9%</td></tr>
+    <tr><td>운세의신</td><td class="n">50.0%</td><td class="n">42.9%</td><td class="n">21.4%</td><td class="n">35.0%</td></tr>
+    <tr><td><strong>다락 v69(새 잣대)</strong></td><td class="n good">62.5%</td><td class="n good">62.5%</td><td class="n good">57.1%</td><td class="n">–</td></tr>
+  </table>
+  <p class="note">v69 수치는 제가 새 잣대로 다시 채점한 것이라 사이트 수치와 완전히 같은 조건은 아닙니다. 성격은 아시아경제와 같고 사주몽서보다 낮습니다 — <strong>여전히 1위가 아닙니다.</strong></p>
+</div>
+
+<div class="card">
+  <h2>7. 자동 점검 결과</h2>
+  <ul>
+    <li><strong>모순 30케이스</strong>(8명 + 시주 미상 16명 + 절입 경계 6명): 판정 객체 동결, 성격 하이라이트 2개 이하, 5장부 구간=점수, 금지 문구, Q&amp;A↔본문 일치, 시주 미상 유보 — <strong>문제 0 · 경고 0</strong></li>
+    <li><strong>Q&amp;A 82문항 스윕</strong>(용어 72 + 분야·연도·한계 질문): <strong>답변 실패 0</strong></li>
+    <li><strong>화면 렌더</strong>: 8명 × (핵심요약·성격·직업·5장부·배우자·원국병증) 렌더 오류 0</li>
+    <li><strong>실서버</strong>: HTTP 200, 배포본 md5가 작업 사본과 일치, 390px·데스크톱 실화면 확인</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>8. 한계 — 거짓 없이</h2>
+  <ol>
+    <li><strong>적중률이 올랐다는 증거가 없습니다.</strong> 새 블라인드 8명 성격 43.8%는 v68보다 낮습니다. 문장이 반박 가능해진 탓도 있지만, <strong>김수영 독립성 14·김춘수 분석 17처럼 확신 있게 틀리는 문장</strong>은 실제 결함입니다.</li>
+    <li>배우자 경향이 한쪽(상호 배려·정서적 협력)으로 모입니다 — 변별력 손실.</li>
+    <li>5장부는 실제 질병을 맞히는 도구가 아닙니다. 7명 채점은 사후에 고른 표본입니다.</li>
+    <li>표본은 6,947명(1920~2000년생)이며 시주 없이 만든 분포입니다.</li>
+    <li>성격 채점은 제 주관 1인 채점입니다(평가자 간 κ 없음).</li>
+    <li>새 블라인드 8명은 사이트와 동일 조건 비교를 못 했습니다.</li>
+  </ol>
+  <p class="note">v67 보고서의 “간·담 3/8 쏠림”은 이번 실측에서 재현되지 않아 <strong>사실과 다름</strong>으로 정정합니다.</p>
+</div>
+
+<div class="card">
+  <h2>9. 보호·파일</h2>
+  <ul>
+    <li>시험판 <code>darak-saju/unse/v69/index.html</code> · md5 <code>f0661163aecc78de194fef0663318b39</code> · 1,480,432 B</li>
+    <li>백업 <code>downloads/다락운세감정-2026-12-09-v68_v69작업전백업.html</code> (v68과 동일 md5 <code>9913205…</code>)</li>
+    <li><strong>운영판(v67)·v49~v68 무변경</strong> — 작업 전후 md5 전수 대조, 변경 0건</li>
+    <li>실측 자료·스크립트 <code>work-v69/</code> · 보고서 <code>deliverables/darak-unse-2026-12-09/v69-RND-적중률향상-보고서.md</code></li>
+    <li><strong>운영판 승격은 하지 않았습니다</strong> — 주인님 승인 전입니다.</li>
+  </ul>
+</div>
+
+<p class="note" style="text-align:center;margin:18px 0">多樂 命理 · 2026-12-09 · 이 성적서는 시험판 기록입니다.</p>
+</div></body></html>

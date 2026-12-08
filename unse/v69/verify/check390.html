@@ -43,6 +43,11 @@ fr.addEventListener('load', () => {
       } else if (target === 'qa') {
         const card = d.getElementById('qaCard');
         if (card) w.scrollTo(0, card.getBoundingClientRect().top + w.scrollY - 10);
+        await wait(400);
+        const btn = [...d.querySelectorAll('button')].find(b => b.textContent.includes('건강'));
+        if (btn) { btn.click(); await wait(1500); }
+        const ans = d.getElementById('qaAnswerBox') || d.querySelector('.qa-a-title');
+        if (ans) w.scrollTo(0, ans.getBoundingClientRect().top + w.scrollY - 10);
       }
       await wait(500);
       document.title = 'ready:' + target;
