@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>390px 확인용 틀</title>
+<style>html,body{margin:0;padding:0;background:#dddddd}iframe{width:390px;height:900px;border:0;background:#fff;display:block}</style>
+</head><body>
+<iframe id="f" src="./index.html"></iframe>
+<script>
+/* 운영판을 390px 폭 안에 띄워 지인A(1952-10-29 남) 분석까지 자동 실행하는 임시 확인용 틀. 확인 후 삭제한다. */
+var f = document.getElementById('f');
+f.addEventListener('load', function () {
+  var d = f.contentDocument, w = f.contentWindow;
+  function step(fn, ms) { setTimeout(fn, ms); }
+  step(function () {
+    var p = d.getElementById('passcodeInput');
+    if (p) { p.value = '2465'; d.getElementById('unlockBtn').click(); }
+    step(function () {
+      var u = d.getElementById('userName');
+      if (!u) return;
+      u.value = '지인A';
+      d.getElementById('birthYear').value = '1952';
+      d.getElementById('birthMonth').value = '10';
+      d.getElementById('birthDay').value = '29';
+      d.getElementById('birthHour').value = '-1';
+      var g = d.querySelector('#genderGroup button[data-val="M"]');
+      if (g) g.click();
+      d.getElementById('analyzeBtn').click();
+      step(function () {
+        var box = d.getElementById('organPriorityBox');
+        if (box) box.scrollIntoView({ block: 'start' });
+        document.title = 'ready';
+      }, 4500);
+    }, 1500);
+  }, 1500);
+});
+</script>
+</body></html>
