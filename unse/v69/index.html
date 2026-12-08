@@ -10572,7 +10572,7 @@
       if (cold) care.push('아침 공복에 미지근한 물 한 잔과 반신욕으로 하체를 데우십시오');
       if (nOf('wood') <= 1) care.push('눈이 뻑뻑하거나 옆구리가 결리면 간 기능·담도 검사를 함께 받으십시오');
       if (nOf('earth') <= 1) care.push('기름진 음식과 늦은 야식을 줄이고, 식후 20분은 걸으십시오');
-      care.push('증상이 없어도 6개월~1년에 한 번, 위 1·2순위 장부는 영상·내시경으로 확인하십시오');
+      care.push('증상이 없어도 6개월~1년에 한 번, 위쪽에서 상대적 주의로 나온 장부는 영상·내시경으로 확인하십시오(병명 진단이 아닌 참고)');
       care.push('잠은 밤 11시 이전에 들고, 혈압약을 먹고 있다면 임의로 끊지 말고 아침저녁으로 재어 기록하십시오');
       return { list: arr, brief, detail, alerts, rows, care, top: arr[0],
         baseline: BASE69, sd: SD69, diseaseIds: diseaseIds,
@@ -12752,7 +12752,7 @@
           ${cd.organMatrix ? `<div id="organPriorityBox" class="rounded-xl bg-[#fff8f6] border border-[#f2c6c2] p-3">
             <div class="font-extrabold text-[#b71c1c] mb-1.5">• 5장부(五臟腑) 오행 균형 참고 — 순위가 아니라 구간입니다</div>
             <div class="space-y-1">${((a.verdict && a.verdict.organs.rows.length) ? a.verdict.organs.rows : cd.organMatrix.rows).map(o => `<div><strong>${o.organ}</strong> <span class="text-[#b71c1c] font-black">${o.band}</span> <span class="text-[#57534e] text-[13px]">(지수 ${Math.round(o.score)})</span> — <span class="text-[#44403c]">${o.why}</span></div>`).join('')}</div>
-            <div class="text-[13px] text-[#44403c] font-bold mt-1.5 leading-relaxed">(목=간·담·신경 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·림프 / 금=폐·대장·호흡기 / 수=신장·방광·생식기 — 다섯 장부의 오행 불균형 신호를 비중으로 본 값입니다. <strong>전통 명리 분류일 뿐 실제 질병 가능성·수명이 아닙니다.</strong>)</div>
+            <div class="text-[13px] text-[#44403c] font-bold mt-1.5 leading-relaxed">(목=간·담·신경 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·림프 / 금=폐·대장·호흡기 / 수=신장·방광·생식기 — 다섯 장부의 오행 불균형 신호를 표본 평균과 견준 표준화 지수(50=보통)로 본 값입니다. <strong>전통 명리 분류일 뿐 실제 질병 가능성·수명이 아닙니다.</strong>)</div>
           </div>
           <div id="organCareBox" class="rounded-xl bg-[#f2f7f4] border border-[#bcd8c7] p-3">
             <div class="font-extrabold text-[#14532d] mb-1.5">• 생활 주의점 — 오늘부터 지킬 것</div>
