@@ -1,6 +1,6 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>다락 운세감정 v67 beta — 10만 명 DB 검증 성적서</title><style>
+<title>다락 운세감정 v67 — 10만 명 DB 검증 성적서</title><style>
 :root{--ink:#1c1917;--mut:#57534e;--line:#e7e1d5;--acc:#b45309;--bg:#fffdf9}
 *{box-sizing:border-box}
 body{margin:0;background:#f5f1e8;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65}
@@ -27,10 +27,10 @@ code{background:#f1ece1;padding:1px 4px;border-radius:4px;font-size:11px;word-br
 a{color:#7c2d12}
 </style></head><body><div class="wrap">
 <header>
-  <h1>다락(多樂) 운세감정 v67 beta — 10만 명 공개 인물 DB 검증 성적서</h1>
+  <h1>다락(多樂) 운세감정 v67 — 10만 명 공개 인물 DB 검증 성적서</h1>
   <p>위키데이터·Lahman 기반 106,303명 DB를 직접 받아 전수 집계 · 만세력 전수 재계산</p>
-  <p>작성 2026-12-08 · 시험판 전용(운영판 승격 없음) · 풀이 규칙은 v66.1과 동일</p>
-  <p><a href="../" style="color:#ffe6c7">← v67 앱으로 돌아가기</a> · <a href="../../" style="color:#ffe6c7">운영판(v66.1)</a></p>
+  <p>작성 2026-12-08 · 2026-12-08 운영판 승격(이 v67이 /unse/ 운영판) · 풀이 규칙은 v66.1과 동일</p>
+  <p><a href="../" style="color:#ffe6c7">← v67 앱(/unse/v67/ 시험판)으로</a> · <a href="../../" style="color:#ffe6c7">운영판(/unse/)</a></p>
 </header>
 
 <div class="card">
@@ -140,14 +140,46 @@ a{color:#7c2d12}
   <h2>6. v67에서 바꾼 것 / 안 바꾼 것</h2>
   <table>
     <tr><th>구분</th><th>내용</th></tr>
-    <tr><td><strong>바꾼 것</strong></td><td>앱 첫 화면에 이 검증 카드와 성적서 링크 추가, 버전 표기를 v67 시험판으로 변경</td></tr>
+    <tr><td><strong>바꾼 것</strong></td><td>앱 첫 화면에 이 검증 카드와 성적서 링크 추가, 버전 표기를 v67 운영판으로 변경, 7장에 한국인 40,469명 심층 분석 추가</td></tr>
     <tr><td><strong>안 바꾼 것</strong></td><td>풀이 규칙·점수식·용신 판정·5장부 판정 — <strong>v66.1과 계산이 완전히 같습니다</strong></td></tr>
     <tr><td>이유</td><td>이 DB에는 정답(실제 삶의 결과)이 거의 없어, 엔진을 손대면 근거 없는 과적합이 됩니다. 검증된 근거가 쌓인 뒤에만 규칙을 바꿉니다.</td></tr>
   </table>
 </div>
 
 <div class="card">
-  <h2>7. 재현 방법 (누구나 같은 숫자를 낼 수 있게)</h2>
+  <h2>7. 한국인 40,469명 심층 분석 — 직업군별로 사주가 다른가</h2>
+  <p>한국 핵심 표본 <strong>40,469명</strong> 가운데 <strong>삼주가 완비되고 엔진·DB가 100% 일치한 1900년 이후 출생 37,054명</strong>을 대상으로, 직업군(운동선수·연예인·정치인·작가·방송인·사업가·기자·변호사·기타 등 10군)과 사주 구조(강약·격국·용신·조후·일간·최다십성)가 실제로 연결되는지 카이제곱·순열검정·교차검증으로 직접 측정했습니다.</p>
+  <div class="kpi">
+    <div><b>V=0.015~0.021</b><span>강약·격국·용신·십성 효과크기(0에 가까움)</span></div>
+    <div><b>p=0.32~0.99</b><span>출생연대 고정 순열검정(직업과 무관)</span></div>
+    <div><b>33.65%</b><span>사주만으로 직업 맞히기 정확도(최빈직업 기준선 33.86%보다 낮음)</span></div>
+    <div><b>40.13%</b><span>달력 특징(월·연대·일)만 쓸 때 정확도</span></div>
+  </div>
+  <table>
+    <tr><th>사주 특징</th><th class="n">카이제곱 X²</th><th class="n">p값</th><th class="n">효과크기 V</th><th class="n">출생연대 고정 순열 p</th><th class="n">출생월 고정 순열 p</th></tr>
+    <tr><td>강약(5단계)</td><td class="n">36.6</td><td class="n">0.442</td><td class="n">0.016</td><td class="n">0.49</td><td class="n">0.46</td></tr>
+    <tr><td>격국(8군)</td><td class="n">66.0</td><td class="n">0.375</td><td class="n">0.016</td><td class="n">0.32</td><td class="n">0.56</td></tr>
+    <tr><td>용신(5행)</td><td class="n">62.7</td><td class="n">0.004</td><td class="n">0.021</td><td class="n">0.012</td><td class="n good">0.73</td></tr>
+    <tr><td>조후(계절)</td><td class="n">145.7</td><td class="n">7e-27</td><td class="n">0.063</td><td class="n">0.001</td><td class="n good">0.14</td></tr>
+    <tr><td>일간 오행</td><td class="n">59.5</td><td class="n">0.008</td><td class="n">0.020</td><td class="n">0.004</td><td class="n">0.005</td></tr>
+    <tr><td>최다 십성</td><td class="n">33.7</td><td class="n">0.577</td><td class="n">0.015</td><td class="n">0.52</td><td class="n">0.58</td></tr>
+  </table>
+  <p><strong>읽는 법.</strong> 표본이 3.7만 명이라 아주 작은 차이도 '유의'해 보입니다. 그래서 효과크기 V(0.05 미만이면 무시할 수준)와 순열검정을 함께 봤습니다. 조후(계절)·용신이 유의해 보인 것은 <strong>출생 월 편중</strong> 때문이며, 같은 달 안에서만 섞으면 신호가 사라집니다(조후 0.14 · 용신 0.73). 일간 오행의 남은 미세한 신호(V=0.020)는 <strong>생년월일을 무의미하게 다시 부호화해도 나오는 크기</strong>입니다(출생일 % 5 → V=0.026, p=1e-7).</p>
+  <table>
+    <tr><th>비교(강약)</th><th class="n">인원</th><th class="n">X²</th><th class="n">p값</th><th class="n">V</th><th class="n">연대 고정 순열 p</th></tr>
+    <tr><td>운동선수 vs 연예인</td><td class="n">23,460</td><td class="n">6.7</td><td class="n">0.15</td><td class="n">0.017</td><td class="n">0.21</td></tr>
+    <tr><td>운동선수 vs 정치인</td><td class="n">16,130</td><td class="n">2.9</td><td class="n">0.58</td><td class="n">0.013</td><td class="n">0.69</td></tr>
+    <tr><td>연예인 vs 정치인</td><td class="n">14,500</td><td class="n">5.9</td><td class="n">0.21</td><td class="n">0.020</td><td class="n">0.21</td></tr>
+    <tr><td>정치인 vs 법조(변호사·판사·검사)</td><td class="n">4,134</td><td class="n">3.9</td><td class="n">0.42</td><td class="n">0.031</td><td class="n">0.44</td></tr>
+    <tr><td>법조 vs 학자·교육</td><td class="n">943</td><td class="n">2.5</td><td class="n">0.65</td><td class="n">0.051</td><td class="n">0.65</td></tr>
+  </table>
+  <p><strong>실제로 갈리는 것은 태어난 달입니다.</strong> 운동선수는 1~3월 출생 28.9%·10~12월 19.0%(3월 11.6%, 12월 6.1%)로, 학교 입학 기준(1월 1일)에 따른 <strong>상대연령효과</strong>가 그대로 보입니다. 조후·용신이 직업군마다 달라 보이던 것도 이 월 편중 때문입니다.</p>
+  <p class="note">표본 한계: 시주 0명(전원 출생시각 미상) · 운동선수 33.6% 편중 · 생애 사건 정답지 없음 · 설계 가중치는 소수 직업군이 최대 99배 복제되는 유사반복이 생겨 p값을 쓰지 않았습니다(비가중 인원 기준). 1900년 이전 출생 402명은 앱 입력 범위(1900~2040년)를 벗어나 제외했습니다.</p>
+  <p class="note">전체 보고서(표·수치·재현 방법 전부): <a href="./db/한국인40469-심층분석.md">한국인 40,469명 심층분석.md</a></p>
+</div>
+
+<div class="card">
+  <h2>8. 재현 방법 (누구나 같은 숫자를 낼 수 있게)</h2>
   <ul>
     <li>받은 CSV 18개: <code>downloads/part01.csv … part18.csv</code> (6,000행 ×17 + 4,303행)</li>
     <li>집계·대조 스크립트: <a href="./db/build_stats.py">build_stats.py</a>, <a href="./db/probe_pillars.py">probe_pillars.py</a></li>
@@ -157,5 +189,5 @@ a{color:#7c2d12}
   <p class="note">집계는 파이썬 csv 모듈로 전 행을 읽어 세었고, 만세력 대조는 다락 v66.1 엔진의 <code>getMonthPillarForDate</code>·<code>getDayPillar</code>를 그대로 호출해 비교했습니다.</p>
 </div>
 
-<p class="note" style="text-align:center;margin:16px 0 24px">다락(多樂) 운세감정 v67 시험판 · 2026-12-08 · 제작 乙相</p>
+<p class="note" style="text-align:center;margin:16px 0 24px">다락(多樂) 운세감정 v67 운영판 · 2026-12-08 · 제작 乙相</p>
 </div></body></html>
