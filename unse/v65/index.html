@@ -2787,7 +2787,7 @@
       const ymd = year * 10000 + month * 100 + day;
       const era = ymd < 19080401 ? '1908년 이전 지방평균시' : (((ymd >= 19080401 && ymd < 19120101) || (ymd >= 19540321 && ymd < 19610810)) ? '동경 127.5도 표준시' : '동경 135도 표준시');
       const mean = getSolarOffsetFor(lon, year, month, day, false);
-      let t = `${era} · 경도 ${lon}° 평균태양시 ${mean}분`;
+      let t = `${era} · 경도 ${Number(lon).toFixed(2)}° 평균태양시 ${mean}분`;
       if (useTrue && ymd >= 19080401) t += ` · 균시차 ${equationOfTime(year, month, day) > 0 ? '+' : ''}${equationOfTime(year, month, day)}분`;
       return t;
     }
