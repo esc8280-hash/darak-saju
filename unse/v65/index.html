@@ -834,63 +834,15 @@
         <!-- [0-A2] v43 개인 맞춤 보정 — 내가 겪은 해 -->
         <section id="calCard" class="hanji-card bg-[#f7fbf8] border-[3px] border-[#14532d] rounded-3xl p-4 sm:p-5 shadow-md no-print">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-[#d8e8de]">
-            <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#14532d]">🎯 내가 겪은 해로 개인 맞춤 보정하기</h2>
-            <button type="button" id="calOpenBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#14532d] text-white text-[14px] sm:text-base font-black shadow-sm">🎯 내가 겪은 해로 보정하기</button>
+            <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#14532d]">🎯 내 삶의 궤적 — 겪은 해로 내 사주 다시 맞추기</h2>
+            <button type="button" id="calOpenBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#14532d] text-white text-[14px] sm:text-base font-black shadow-sm">🎯 내 삶의 궤적 적기</button>
           </div>
-          <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-2">큰일을 겪으신 해(수술·관재·이혼·큰 재물·사고 등)를 <strong>1~3개</strong> 골라 주시면, 그 해에 <strong>실제로 강하게 걸린 기운</strong>을 계산해 다가올 고비 연도·대운 주의도·건강 장기 순서를 <strong>내 사주에 맞게 다시 매깁니다.</strong></p>
+          <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-2">지나온 삶에서 <strong>크게 겪으신 해</strong>(수술·직장 변동·결혼·이사·큰 재물·사별 등)를 <strong>최대 10개</strong>까지 적어 주시면, 그해에 <strong>실제로 강하게 걸린 기운</strong>을 계산해 다가올 고비 연도·대운 주의도·건강 장기 순서를 <strong>내 사주에 맞게 다시 매기고</strong>, 적어 주신 해를 <strong>시간순 요약표</strong>로 한눈에 보여 드립니다.</p>
           <div id="calBody" class="hidden">
-            <div class="space-y-2 mb-2">
-              <div class="p-2.5 rounded-xl bg-white border border-[#d8e8de]">
-                <div class="text-[12.5px] font-black text-[#14532d] mb-1">1) 겪은 해와 그때의 일</div>
-                <div class="grid grid-cols-1 gap-1.5">
-                  <select id="calYear1" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]"></select>
-                  <select id="calType1" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">
-                    <option value="">그때 겪은 일 선택</option>
-                    <option value="health">수술·큰 병(건강)</option>
-                    <option value="career">관재·직장 변동(해고·소송·이동)</option>
-                    <option value="relation">이혼·관계 변동(별거·파혼·가족 갈등)</option>
-                    <option value="wealth">큰 재물·성취(사업 성공·큰 수입)</option>
-                    <option value="accident">사고·이동(교통사고·이사·유학)</option>
-                    <option value="loss">큰 슬픔·별세(가까운 이와 사별)</option>
-                    <option value="other">기타 큰 변화</option>
-                    <option value="calm">무사건·평온했던 해(큰일 없이 지나감)</option>
-                  </select>
-                </div>
-              </div>
-              <div class="p-2.5 rounded-xl bg-white border border-[#d8e8de]">
-                <div class="text-[12.5px] font-black text-[#14532d] mb-1">2) 두 번째 해 (없으면 비워 두세요)</div>
-                <div class="grid grid-cols-1 gap-1.5">
-                  <select id="calYear2" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]"></select>
-                  <select id="calType2" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">
-                    <option value="">그때 겪은 일 선택</option>
-                    <option value="health">수술·큰 병(건강)</option>
-                    <option value="career">관재·직장 변동(해고·소송·이동)</option>
-                    <option value="relation">이혼·관계 변동(별거·파혼·가족 갈등)</option>
-                    <option value="wealth">큰 재물·성취(사업 성공·큰 수입)</option>
-                    <option value="accident">사고·이동(교통사고·이사·유학)</option>
-                    <option value="loss">큰 슬픔·별세(가까운 이와 사별)</option>
-                    <option value="other">기타 큰 변화</option>
-                    <option value="calm">무사건·평온했던 해(큰일 없이 지나감)</option>
-                  </select>
-                </div>
-              </div>
-              <div class="p-2.5 rounded-xl bg-white border border-[#d8e8de]">
-                <div class="text-[12.5px] font-black text-[#14532d] mb-1">3) 세 번째 해 (없으면 비워 두세요)</div>
-                <div class="grid grid-cols-1 gap-1.5">
-                  <select id="calYear3" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]"></select>
-                  <select id="calType3" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">
-                    <option value="">그때 겪은 일 선택</option>
-                    <option value="health">수술·큰 병(건강)</option>
-                    <option value="career">관재·직장 변동(해고·소송·이동)</option>
-                    <option value="relation">이혼·관계 변동(별거·파혼·가족 갈등)</option>
-                    <option value="wealth">큰 재물·성취(사업 성공·큰 수입)</option>
-                    <option value="accident">사고·이동(교통사고·이사·유학)</option>
-                    <option value="loss">큰 슬픔·별세(가까운 이와 사별)</option>
-                    <option value="other">기타 큰 변화</option>
-                    <option value="calm">무사건·평온했던 해(큰일 없이 지나감)</option>
-                  </select>
-                </div>
-              </div>
+            <div id="calRows" class="space-y-2 mb-2"></div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <button type="button" id="calAddRowBtn" class="min-h-12 px-3 py-2 rounded-xl bg-white border-2 border-[#14532d] text-[#14532d] text-[14px] font-black">➕ 해 추가</button>
+              <span id="calRowHint" class="text-[12px] font-bold text-[#57534e]">지금 3개 적었습니다 (최대 10개).</span>
             </div>
             <label class="flex items-start gap-2 p-2.5 mb-2 rounded-xl bg-[#fff8e1] border border-[#e0b752] cursor-pointer">
               <input type="checkbox" id="calOptIn" class="mt-1 w-5 h-5 shrink-0" />
@@ -10108,7 +10060,7 @@
 
     /* ══════════════════════════════════════════════════════════════════════════
        v43 ③ '내가 겪은 해' 기반 개인 맞춤 보정
-       입력: 과거 1~3개 해 + 그때 겪은 일의 종류.
+       입력: 과거 1~10개 해 + 그때 겪은 일의 종류 + 체감 강도.
        그 해에 실제로 강하게 걸린 신호(충·형·기신·교운기·합거·기운소진)와
        그 해·대운의 오행을 학습해, 같은 신호가 다시 오는 해의 순서를 다시 매긴다.
        ══════════════════════════════════════════════════════════════════════════ */
@@ -10123,11 +10075,22 @@
       { key: 'wealth', label: '큰 재물·성취(사업 성공·큰 수입)', field: 'wealth', sig: ['yongYear', 'jaeseong', 'hap'], el: true, positive: true },
       { key: 'accident', label: '사고·이동(교통사고·이사·유학)', field: 'accident', sig: ['chungDay', 'chungMonth', 'gyoun', 'yeokma'], el: true },
       { key: 'loss', label: '큰 슬픔·이별(가까운 이와의 사별)', field: 'family', sig: ['chungYear', 'chungMonth', 'gisin'], el: false },
-      { key: 'other', label: '기타 큰 변화', field: 'general', sig: ['chungDay', 'chungMonth', 'gyoun', 'hapGeop'], el: false }
+      { key: 'other', label: '기타 큰 변화', field: 'general', sig: ['chungDay', 'chungMonth', 'gyoun', 'hapGeop'], el: false },
+      /* v65.1 삶의 궤적 확장 — 사건 종류를 8종에서 15종으로 넓혔다.
+         성취·경사는 positive(고비 순위를 낮춤), 손실·구설은 부정(고비 순위를 올림),
+         은퇴·전환기는 neutral(점수에는 넣지 않고 요약표의 패턴에만 남김)로 둔다.
+         기존 8종의 key·field는 그대로 두어 저장된 기존 입력과 계산이 깨지지 않는다. */
+      { key: 'study', label: '학업·시험·합격(입학·고시·자격)', field: 'study', sig: ['yongYear', 'hap', 'gwan'], el: false, positive: true },
+      { key: 'promotion', label: '취업·승진·창업(개업·직위 취임)', field: 'career', sig: ['yongYear', 'gwan', 'gyoun'], el: false, positive: true },
+      { key: 'marriage', label: '결혼·출산·집안 경사', field: 'family', sig: ['hap', 'dohwa', 'yongYear'], el: false, positive: true },
+      { key: 'realestate', label: '부동산·이사·매매(내 집·상가·토지)', field: 'wealth', sig: ['jaeseong', 'hap', 'yongYear'], el: true, positive: true },
+      { key: 'invest_loss', label: '투자 손실·사기·금전 파동', field: 'wealth', sig: ['gisin', 'hapGeop', 'chungMonth'], el: true },
+      { key: 'dispute', label: '소송·구설·오해', field: 'dispute', sig: ['chungDay', 'hyeong', 'gwan'], el: false },
+      { key: 'retirement', label: '은퇴·전환기(삶의 방향이 바뀐 해)', field: 'transition', sig: ['gyoun', 'hapGeop', 'yongBreak'], el: false, neutral: true }
     ];
     /* v52: 보정 사건을 분야로 나눈다. 재물·건강·인간관계·직업·가족의 신호가 서로 섞이지 않게
        분야별로 따로 세고, 장부(장기) 보정에는 건강·사고 분야만 쓴다. */
-    const CAL_FIELD_LABEL = { health: '건강', wealth: '재물', relation: '인간관계', career: '직업', family: '가족', accident: '사고·이동', general: '기타' };
+    const CAL_FIELD_LABEL = { health: '건강', wealth: '재물', relation: '인간관계', career: '직업', family: '가족', accident: '사고·이동', general: '기타', study: '학업', dispute: '구설', transition: '전환기' };
     const CAL_SIG_LABEL = {
       chungDay: '일지·일간 정면 충', chungMonth: '월지 충', chungYear: '년지 충',
       hyeong: '일지·월지 형', gisin: '기신 오행 겹침', yongBreak: '기운 소진',
@@ -10135,6 +10098,18 @@
       jaeseong: '재성 세운', hap: '원국과 합', yongYear: '용신·희신 세운',
       dohwa: '도화 기운', yeokma: '역마 기운'
     };
+    /* v65.1 삶의 궤적 — 화면에 보이는 사건 이름(이모지)과 체감 강도 가중치 */
+    const CAL_TYPE_EMOJI = {
+      calm: '🕊', health: '🏥', career: '🔀', relation: '💔', wealth: '💰', accident: '🚗', loss: '🕯', other: '✳️',
+      study: '🎓', promotion: '💼', marriage: '💍', realestate: '🏠', invest_loss: '📉', dispute: '⚖️', retirement: '🌱'
+    };
+    const CAL_STRENGTH = { high: { label: '매우 큼', w: 1.5 }, mid: { label: '보통', w: 1.0 }, low: { label: '작음', w: 0.6 } };
+    function calStrengthLabel(k) { return (CAL_STRENGTH[k] || CAL_STRENGTH.mid).label; }
+    function calTypeText(k) {
+      const d = CAL_TYPE_DEFS.find(x => x.key === k);
+      const e = CAL_TYPE_EMOJI[k] || '';
+      return (e ? e + ' ' : '') + (d ? d.label : k);
+    }
 
     function calYearSignals(a, year) {
       const ys = ((year - 4) % 10 + 10) % 10;
@@ -10251,6 +10226,8 @@
         const n = _polCount[pol] || 0;
         _polCount[pol] = n + 1;
         ev._w = (n === 0) ? 1 : (n === 1 ? 0.5 : 0.3);
+        /* v65.1 체감 강도 — 매우 큼 1.5배 · 보통 1배 · 작음 0.6배 (신호별 상한 CAL_CAP.perSig 안에서만 작동) */
+        ev._w = Math.round(ev._w * ((CAL_STRENGTH[ev.strength] || CAL_STRENGTH.mid).w) * 1000) / 1000;
       });
       const events = Object.keys(_byKey).map(k => _byKey[k]).sort((x, y) => (x.year - y.year) || ((x.month || 0) - (y.month || 0)));
       /* v54 ⑨⑩ 실험 보정(C안): 오래된 사건은 현재 체질·처지를 덜 대표하므로 최근 사건에 더 무게를 준다.
@@ -10278,7 +10255,7 @@
         else if (ev.month && ev.month === baseNow.month && ev.day && ev.day <= baseNow.day) phase = 'past';
         else if (ev.month) phase = 'future';
         else { phase = 'pending'; pendingDate++; }
-        const baseRow = { year: ev.year, month: ev.month || 0, day: ev.day || 0, type: def.key, typeLabel: def.label, field: ev.field, fieldLabel: CAL_FIELD_LABEL[ev.field] || '기타', positive: !!def.positive, calm: !!def.calm, phase, weight: ev._w || 1 };
+        const baseRow = { year: ev.year, month: ev.month || 0, day: ev.day || 0, type: def.key, typeLabel: def.label, field: ev.field, fieldLabel: CAL_FIELD_LABEL[ev.field] || '기타', positive: !!def.positive, calm: !!def.calm, neutral: !!def.neutral, strength: ev.strength || 'mid', phase, weight: ev._w || 1 };
         if (phase === 'pending') {
           rows.push(Object.assign({ sy, credited: [], elMap: {}, fallback: false, ignored: true, ignoreReason: '발생일 미상(올해)' }, baseRow));
           return;
@@ -10317,10 +10294,12 @@
         }
         const w = (ev._w || 1) * 1.0; /* v53: 방향은 같게, 같은 해·분야 중복 사건은 나눠서 */
         credited.forEach(k => {
+          if (def.neutral) return; /* v65.1 은퇴·전환기는 어느 쪽 점수도 올리지 않는다 */
           if (def.positive) posSig[k] = (posSig[k] || 0) + w;
           else negSig[k] = (negSig[k] || 0) + (fallback ? 0.6 : w);
         });
         Object.keys(elMap).forEach(el => {
+          if (def.neutral) return; /* v65.1 전환기 — 오행 가중도 건드리지 않는다 */
           if (def.positive) posEl[el] = (posEl[el] || 0) + 0.8 * Math.min(2, elMap[el]);
           else negEl[el] = (negEl[el] || 0) + 0.8 * Math.min(2, elMap[el]);
           /* 장기(장부) 보정은 건강·사고 분야 사건만 반영한다 — 재물 사건으로 장부를 흔들지 않는다 */
@@ -11067,29 +11046,83 @@
     /* (이중 저장을 막기 위해 자동 바인딩은 쓰지 않는다. 위 onclick이 유일한 연결이다.) */
 
     /* ── 개인 보정 UI ──────────────────────────────────────────────────────── */
+    /* ── v65.1 삶의 궤적 — 해를 최대 10개까지 적는 동적 행 ────────────────────
+       기존 고정 3행의 ID(calYear1~3 / calType1~3)를 그대로 1~3번 행에 쓴다.
+       행을 더하면 calYear4~10 이 붙으므로, 기존 계산·테스트 코드와 호환된다. */
     let calYearFilledFor = null;
-    function fillCalYearSelects(a) {
-      if (calYearFilledFor === a.birthYear) return;
+    let calRowCount = 3;
+    const CAL_MAX_ROWS = 10;
+
+    function calYearOptionsHtml(a, idx) {
       const lo = Math.max(1900, a.birthYear);
       const hi = getBaseCurrentYear();
-      ['calYear1', 'calYear2', 'calYear3'].forEach((id, idx) => {
-        const selEl = document.getElementById(id);
-        if (!selEl) return;
-        selEl.innerHTML = '';
-        const o0 = document.createElement('option');
-        o0.value = '';
-        o0.textContent = idx === 0 ? '겪은 해 선택' : '선택 안 함';
-        selEl.appendChild(o0);
-        for (let y = hi; y >= lo; y--) {
-          const ys = ((y - 4) % 10 + 10) % 10;
-          const yb = ((y - 4) % 12 + 12) % 12;
-          const o = document.createElement('option');
-          o.value = String(y);
-          o.textContent = `${y}년 (${STEMS_KOR[ys]}${BRANCHES_KOR[yb]} · ${y - a.birthYear + 1}세)`;
-          selEl.appendChild(o);
-        }
+      let html = `<option value="">${idx === 0 ? '겪은 해 선택' : '선택 안 함'}</option>`;
+      for (let y = hi; y >= lo; y--) {
+        const ys = ((y - 4) % 10 + 10) % 10;
+        const yb = ((y - 4) % 12 + 12) % 12;
+        html += `<option value="${y}">${y}년 (${STEMS_KOR[ys]}${BRANCHES_KOR[yb]} · ${y - a.birthYear + 1}세)</option>`;
+      }
+      return html;
+    }
+    function calTypeOptionsHtml() {
+      return '<option value="">그때 겪은 일 선택</option>'
+        + CAL_TYPE_DEFS.map(d => `<option value="${d.key}">${calTypeText(d.key)}</option>`).join('');
+    }
+    function calStrengthOptionsHtml() {
+      return Object.keys(CAL_STRENGTH).map(k =>
+        `<option value="${k}"${k === 'mid' ? ' selected' : ''}>체감 강도: ${CAL_STRENGTH[k].label}</option>`).join('');
+    }
+    function calRowHtml(a, i) {
+      return `<div class="p-2.5 rounded-xl bg-white border border-[#d8e8de]" data-cal-row="${i}">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <div class="text-[12.5px] font-black text-[#14532d]">${i + 1}) 겪은 해와 그때의 일</div>
+          ${i >= 3 ? `<button type="button" class="text-[11.5px] font-black px-2 py-1 rounded-lg bg-[#fff5f4] border border-[#f2c6c2] text-[#b71c1c]" data-cal-del="${i}">지우기</button>` : ''}
+        </div>
+        <div class="grid grid-cols-1 gap-1.5">
+          <select id="calYear${i + 1}" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">${calYearOptionsHtml(a, i)}</select>
+          <select id="calType${i + 1}" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">${calTypeOptionsHtml()}</select>
+          <select id="calStrength${i + 1}" class="h-12 w-full px-2 rounded-xl border border-[#c8b99e] bg-white text-[14px] font-bold text-[#1c1917]">${calStrengthOptionsHtml()}</select>
+        </div>
+      </div>`;
+    }
+    function calReadRowValues() {
+      const out = [];
+      for (let i = 1; i <= calRowCount; i++) {
+        const yEl = document.getElementById('calYear' + i);
+        if (!yEl) continue;
+        const tEl = document.getElementById('calType' + i);
+        const sEl = document.getElementById('calStrength' + i);
+        out.push({ year: yEl.value, type: (tEl && tEl.value) || '', strength: (sEl && sEl.value) || 'mid' });
+      }
+      return out;
+    }
+    function renderCalRows(a, keep) {
+      const host = document.getElementById('calRows');
+      if (!host) return;
+      const prev = keep || calReadRowValues();
+      let html = '';
+      for (let i = 0; i < calRowCount; i++) html += calRowHtml(a, i);
+      host.innerHTML = html;
+      prev.forEach((v, i) => {
+        const yEl = document.getElementById('calYear' + (i + 1));
+        const tEl = document.getElementById('calType' + (i + 1));
+        const sEl = document.getElementById('calStrength' + (i + 1));
+        if (yEl && v.year) yEl.value = v.year;
+        if (tEl && v.type) tEl.value = v.type;
+        if (sEl && v.strength) sEl.value = v.strength;
       });
+      const hint = document.getElementById('calRowHint');
+      if (hint) hint.textContent = `지금 ${calRowCount}개 적었습니다 (최대 ${CAL_MAX_ROWS}개).`;
+      const addBtn = document.getElementById('calAddRowBtn');
+      if (addBtn) {
+        addBtn.disabled = calRowCount >= CAL_MAX_ROWS;
+        addBtn.textContent = calRowCount >= CAL_MAX_ROWS ? '최대 10개까지 적을 수 있습니다' : '➕ 해 추가';
+      }
+    }
+    function fillCalYearSelects(a) {
+      if (calYearFilledFor === a.birthYear) return;
       calYearFilledFor = a.birthYear;
+      renderCalRows(a, null);
     }
 
     function renderCalibrationSection(a) {
@@ -11099,7 +11132,7 @@
       const openBtn = document.getElementById('calOpenBtn');
       if (openBtn) {
         const cb = document.getElementById('calBody');
-        openBtn.textContent = (cb && !cb.classList.contains('hidden')) ? '닫기' : '🎯 내가 겪은 해로 보정하기';
+        openBtn.textContent = (cb && !cb.classList.contains('hidden')) ? '닫기' : '🎯 내 삶의 궤적 적기';
       }
       const pc = a.personalCal;
       if (!pc || !pc.events || !pc.events.length) {
@@ -11156,7 +11189,71 @@
         `<span class="inline-block text-[11.5px] font-extrabold px-2 py-0.5 rounded bg-white border ${o.calRank <= 2 ? 'border-[#b71c1c] text-[#b71c1c]' : 'border-[#dcd0bc] text-[#44403c]'} mr-1 mb-1">${o.calRank}순위 ${o.organ}${o.calBoost ? ` (${o.calBoost >= 0 ? '+' : ''}${o.calBoost})` : ''}</span>`
       ).join('') : '';
 
+      /* ── v65.1 내 삶의 궤적 요약표 — 적어 주신 해를 시간순으로 한 표에 모은다 ── */
+      const trajSorted = pc.rows.slice().sort((x, y) => (x.year - y.year) || ((x.month || 0) - (y.month || 0)));
+      const trajSigCount = {};
+      const trajElCount = {};
+      trajSorted.forEach(r => {
+        (r.credited || []).forEach(k => { (trajSigCount[k] = trajSigCount[k] || []).push(r.year); });
+        Object.keys(r.elMap || {}).forEach(el => { (trajElCount[el] = trajElCount[el] || []).push(r.year); });
+      });
+      const trajRepSig = Object.keys(trajSigCount).filter(k => trajSigCount[k].length >= 2).sort((x, y) => trajSigCount[y].length - trajSigCount[x].length);
+      const trajRepEl = Object.keys(trajElCount).filter(k => trajElCount[k].length >= 2).sort((x, y) => trajElCount[y].length - trajElCount[x].length);
+      const trajPos = trajSorted.filter(r => r.positive && !r.ignored).length;
+      const trajNeg = trajSorted.filter(r => !r.positive && !r.calm && !r.neutral && !r.ignored).length;
+      const trajCalm = trajSorted.filter(r => r.calm).length;
+      const trajNeutral = trajSorted.filter(r => r.neutral).length;
+      const trajRowHtml = trajSorted.map(r => {
+        const sy = r.sy || {};
+        const dwTxt = (sy.dw && sy.dw.stem !== undefined) ? `${STEMS_KOR[sy.dw.stem]}${BRANCHES_KOR[sy.dw.branch]}(${sy.dw.startAge}~${sy.dw.endAge}세)` : '—';
+        const elTxt = `${EL_SHORT[sy.elS] || '—'}·${EL_SHORT[sy.elB] || '—'}${sy.elDwS ? ' / 대운 ' + EL_SHORT[sy.elDwS] + '·' + EL_SHORT[sy.elDwB] : ''}`;
+        const isYong = (sy.elB === a.yongsinEl || sy.elS === a.yongsinEl || sy.elB === a.huisinEl || sy.elS === a.huisinEl);
+        const isGi = (sy.elB === a.gisinEl || sy.elS === a.gisinEl);
+        const yongTxt = isYong ? '<strong class="text-[#14532d]">용신·희신</strong>' : (isGi ? '<strong class="text-[#b71c1c]">기신</strong>' : '—');
+        const sigTxt = (r.credited && r.credited.length)
+          ? r.credited.map(k => CAL_SIG_LABEL[k] || k).join(' · ')
+          : (r.calm ? '충형·기신 신호 없던 해' : (r.ignored ? (r.ignoreReason || '학습 제외') : '뚜렷한 신호 없음'));
+        const phaseTxt = r.ignored ? '학습 제외' : (r.phase === 'past' ? '지난 해' : '앞으로');
+        const toneCls = r.positive ? 'text-[#14532d]' : (r.calm || r.neutral ? 'text-[#57534e]' : 'text-[#b71c1c]');
+        return `<tr class="align-top">
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6] font-black whitespace-nowrap">${r.year}년</td>
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6] whitespace-nowrap">${sy.age}세 · ${sy.ganji || '—'}</td>
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6] ${toneCls} font-bold">${calTypeText(r.type)}<span class="block text-[10.5px] font-black text-[#57534e]">체감 ${calStrengthLabel(r.strength)} · ${phaseTxt}</span></td>
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6] whitespace-nowrap">${dwTxt}</td>
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6] whitespace-nowrap">${elTxt}</td>
+          <td class="py-1.5 pr-1.5 border-b border-[#efe2c6]">${yongTxt}</td>
+          <td class="py-1.5 border-b border-[#efe2c6]">${sigTxt}</td>
+        </tr>`;
+      }).join('');
+      const trajPatternHtml = `
+        <div class="mt-2 pt-2 border-t border-dashed border-[#d9c8a4] text-[12px] sm:text-[13px] font-bold text-[#1c1917]">
+          <div class="font-black text-[#14532d] mb-0.5">🔁 공통으로 되풀이된 패턴</div>
+          <div>· 가장 자주 겹친 신호: ${trajRepSig.length ? trajRepSig.slice(0, 3).map(k => `<strong>${CAL_SIG_LABEL[k] || k}</strong> ${trajSigCount[k].length}회(${trajSigCount[k].join('·')}년)`).join(' / ') : '두 번 이상 겹친 신호는 아직 없습니다.'}</div>
+          <div>· 자주 되풀이된 오행: ${trajRepEl.length ? trajRepEl.slice(0, 3).map(el => `<strong>${EL_NAME[el] || el}</strong> ${trajElCount[el].length}회(${trajElCount[el].join('·')}년)`).join(' / ') : '한 해에서만 나온 오행뿐입니다.'}</div>
+          <div>· 적어 주신 해의 성격: 성취·경사 <strong>${trajPos}건</strong> · 손실·고비 <strong>${trajNeg}건</strong> · 평온 <strong>${trajCalm}건</strong> · 전환기 <strong>${trajNeutral}건</strong></div>
+          <div class="text-[11.5px] text-[#57534e] mt-0.5">※ 되풀이된 신호·오행이 다시 오는 해를 먼저 살피라는 뜻입니다. 한 해의 일로 사람이나 체질을 단정하지 않습니다.</div>
+        </div>`;
+      const trajHtml = `<div class="p-3.5 rounded-2xl bg-[#fffdf9] border-2 border-[#14532d] mb-2.5 text-sm">
+        <div class="font-black text-[#14532d] mb-1">🗺 내 삶의 궤적 요약표 — 적어 주신 ${pc.rows.length}개 해 (시간순)</div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-[11.5px] sm:text-[12.5px] text-[#1c1917] border-collapse">
+            <thead><tr class="text-[#57534e] text-left">
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">해</th>
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">나이·간지</th>
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">그때의 일</th>
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">대운</th>
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">그해 오행</th>
+              <th class="py-1 pr-1.5 border-b-2 border-[#dcd0bc]">용신·기신</th>
+              <th class="py-1 border-b-2 border-[#dcd0bc]">걸린 충·형·신호</th>
+            </tr></thead>
+            <tbody>${trajRowHtml}</tbody>
+          </table>
+        </div>
+        ${trajPatternHtml}
+      </div>`;
+
       box.innerHTML = `
+        ${trajHtml}
         <div class="p-3.5 rounded-2xl bg-[#f2f7f4] border-2 border-[#9bc3ac] mb-2.5 text-sm">
           <div class="font-black text-[#14532d] mb-1">✅ 보정이 반영되었습니다 — 입력하신 해의 신호를 학습했습니다</div>
           <div class="text-[12.5px] mb-1">지난 해 ${pc.pastCount}건은 <strong>사후 설명</strong>(이미 지나간 해를 되짚어 보는 용도)으로만 학습하고, 앞으로의 해 ${pc.futureCount}건은 <strong>예측 참고</strong>로 따로 둡니다.${pc.ignoredFuture ? ` 아직 오지 않은 해 ${pc.ignoredFuture}건은 '겪은 일'이 아니므로 학습에서 제외했습니다.` : ''}${pc.dedupYears ? ` 같은 해에 넣으신 사건 ${pc.dedupYears}건은 한 번으로 합쳤습니다.` : ''}${pc.calmCount ? ` 무사건 해 ${pc.calmCount}건은 '신호가 와도 사건이 없던 해'로 반영했습니다.` : ''}</div>
@@ -11195,7 +11292,7 @@
         openBtn.addEventListener('click', () => {
           const isHidden = body.classList.contains('hidden');
           body.classList.toggle('hidden');
-          openBtn.textContent = isHidden ? '닫기' : '🎯 내가 겪은 해로 보정하기';
+          openBtn.textContent = isHidden ? '닫기' : '🎯 내 삶의 궤적 적기';
         });
       }
       const optInEl = document.getElementById('calOptIn');
@@ -11205,6 +11302,25 @@
           try { localStorage.setItem('darak_unse_cal_optin', optInEl.checked ? '1' : '0'); } catch (e) {}
         });
       } catch (e) {}
+      const addRowBtn = document.getElementById('calAddRowBtn');
+      if (addRowBtn) addRowBtn.addEventListener('click', () => {
+        if (!currentAnalysis) { showToast('먼저 사주 분석을 실행해 주세요.'); return; }
+        if (calRowCount >= CAL_MAX_ROWS) { showToast('해는 최대 10개까지 적을 수 있습니다.'); return; }
+        const keep = calReadRowValues();
+        calRowCount++;
+        renderCalRows(currentAnalysis, keep);
+        showToast(`${calRowCount}번째 해를 적을 칸을 열었습니다.`);
+      });
+      const rowsHost = document.getElementById('calRows');
+      if (rowsHost) rowsHost.addEventListener('click', (ev) => {
+        const btn = ev.target && ev.target.closest ? ev.target.closest('[data-cal-del]') : null;
+        if (!btn) return;
+        const idx = parseInt(btn.getAttribute('data-cal-del'), 10);
+        if (!(idx >= 3) || !currentAnalysis) return;
+        const keep = calReadRowValues().filter((v, i) => i !== idx);
+        calRowCount = Math.max(3, calRowCount - 1);
+        renderCalRows(currentAnalysis, keep);
+      });
       const applyBtn = document.getElementById('calApplyBtn');
       if (applyBtn) applyBtn.addEventListener('click', () => {
         if (!currentAnalysis) { showToast('먼저 사주 분석을 실행해 주세요.'); return; }
@@ -11213,13 +11329,16 @@
           return;
         }
         const events = [];
-        [1, 2, 3].forEach(i => {
+        const rowN = Math.max(3, calRowCount);
+        for (let i = 1; i <= rowN; i++) {
           const yEl = document.getElementById('calYear' + i);
           const tEl = document.getElementById('calType' + i);
+          const sEl = document.getElementById('calStrength' + i);
           const y = parseInt((yEl && yEl.value) || '', 10);
           const t = (tEl && tEl.value) || '';
-          if (y && t) events.push({ year: y, type: t });
-        });
+          const st = (sEl && sEl.value) || 'mid';
+          if (y && t) events.push({ year: y, type: t, strength: st });
+        }
         if (!events.length) { showToast('겪으신 해와 그때의 일을 하나 이상 골라 주세요.'); return; }
         const bad = events.find(e => e.year < currentAnalysis.birthYear || e.year > getBaseCurrentYear());
         if (bad) { showToast(`태어난 해(${currentAnalysis.birthYear})부터 올해 사이의 연도만 넣을 수 있습니다.`); return; }
@@ -11227,7 +11346,7 @@
         renderCoreSummary(currentAnalysis);
         renderCoreBlueprint(currentAnalysis);
         renderCalibrationSection(currentAnalysis);
-        showToast('겪으신 해를 반영해 고비 연도와 대운 주의도를 다시 매겼습니다.');
+        showToast(`${events.length}개 해를 반영해 삶의 궤적 요약표와 고비 연도를 다시 매겼습니다.`);
         const r = document.getElementById('calResultBox');
         if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth' });
       });
@@ -11235,10 +11354,12 @@
       if (resetBtn) resetBtn.addEventListener('click', () => {
         if (!currentAnalysis) return;
         currentAnalysis.personalCal = null;
+        calRowCount = 3;
+        renderCalRows(currentAnalysis, []);
         renderCoreSummary(currentAnalysis);
         renderCoreBlueprint(currentAnalysis);
         renderCalibrationSection(currentAnalysis);
-        showToast('개인 보정을 지우고 기본 판독으로 돌아왔습니다.');
+        showToast('삶의 궤적 입력과 보정을 지우고 기본 판독으로 돌아왔습니다.');
       });
     }
 
