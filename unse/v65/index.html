@@ -6169,7 +6169,7 @@
         if (regionUnknown) {
           timeDetailNote += ` · 출생지 미상 → 서울(경도 ${BIRTH_REGION_DEFAULT_LON}°)로 가정해 계산했습니다(경도 1도당 4분 차이, 시진 경계에 가까우면 시주가 달라질 수 있음)`;
         } else if (birthRegionName) {
-          timeDetailNote += ` · 출생지 ${birthRegionName} · 경도 ${birthLon}°`;
+          timeDetailNote += ` · 출생지 ${birthRegionName} · 경도 ${Number(birthLon).toFixed(2)}°`;
         }
         const termClock = (effectiveHour >= 0)
           ? addMinutesToYmd(year, month, day, effectiveHour, effectiveMinute, eraTermShift)
