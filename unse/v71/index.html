@@ -13066,11 +13066,11 @@
             <span class="text-[12.5px] font-black text-[#7c2d12] whitespace-nowrap">${Math.round(d.score)}점 · ${d.band}</span>
           </div>
           <div class="text-[14px] text-[#1c1917] mt-1 leading-relaxed"><strong>평소</strong> — ${d.surface}</div>
-          <div class="text-[14px] text-[#9a3412] mt-0.5 leading-relaxed"><strong>압박을 받으면</strong> — ${d.shadow}</div>
+          <div class="text-[14px] text-[#9a3412] mt-0.5 leading-relaxed"><strong>몰릴 때</strong> — ${d.shadow}</div>
         </div>`;
         const allCards = p8.domains.map(card).join('');
         p8Box.innerHTML = `<div class="text-base font-black text-[#1e3a5f] mb-1">성격 8영역 — 여덟 가지 결을 하나씩</div>
-          <div class="text-[13.5px] text-[#57534e] font-bold mb-2 leading-relaxed">점수는 여덟 영역 안에서의 상대 위치입니다(50이 균형). <strong>가장 두드러진 영역</strong>은 ${p8.top.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}, <strong>상대적으로 낮은 영역</strong>은 ${p8.bottom.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}입니다. 영역마다 <strong>평소의 모습</strong>과 <strong>몰릴 때의 모습</strong>을 함께 적었습니다 — 한쪽만 맞으면 반쪽이고, 두 얼굴이 다 맞아야 그 사람입니다.</div>
+          <div class="text-[13.5px] text-[#57534e] font-bold mb-2 leading-relaxed">점수는 여덟 영역 안에서의 상대 위치입니다(50이 균형). <strong>점수가 가장 높은 영역</strong>은 ${p8.top.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}, <strong>상대적으로 낮은 영역</strong>은 ${p8.bottom.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}입니다. 영역마다 <strong>평소의 모습</strong>과 <strong>몰릴 때의 모습</strong>을 함께 적었습니다 — 한쪽만 맞으면 반쪽이고, 두 얼굴이 다 맞아야 그 사람입니다.</div>
           <div class="grid grid-cols-2 gap-1.5 mb-2">${axisHtml}</div>
           <div class="space-y-1.5">${allCards}</div>
           <div class="text-[12.5px] text-[#78716c] mt-1 leading-relaxed">${p8.note}</div>`;
