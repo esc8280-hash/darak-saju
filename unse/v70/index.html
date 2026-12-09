@@ -12108,7 +12108,9 @@
         if (!h || h.w <= 0) return;
         const add = Math.min(15, Math.round(h.w * 4));
         if (!add) return;
-        o.score = Math.max(2, Math.min(98, o.score + add));
+        /* 지수는 정수로 맞춘다 — 화면에 60으로 보이는데 '보통'(60 미만)으로 나오는
+           반올림 불일치를 없애기 위해서다. */
+        o.score = Math.max(2, Math.min(98, Math.round(o.score + add)));
         const __tagTxt = h.tags.join('·');
         o.why.unshift(`겪으신 ${h.years.join('·')}년의 ${__tagTxt}${josaKo(__tagTxt, 'subj')} 이 장부에 닿음 — 실제 궤적 반영(+${add})`);
         applied.push({ el: o.el, organ: o.organ, add, years: h.years });
