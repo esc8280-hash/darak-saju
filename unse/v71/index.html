@@ -12252,11 +12252,15 @@
       const host = document.getElementById('calNoChangeBox');
       if (!host) return;
       const rows = (infer.ranking || []).slice(0, 3).map((r, i) =>
-        `<div class="flex items-center justify-between gap-2 py-0.5"><span class="text-[12.5px] font-extrabold">${i + 1}위 ${trajElChip(r.el)}</span><span class="text-[12px] font-black">${r.fit.rate}% (${r.fit.hit}/${r.fit.tested})</span></div>`).join('');
+        `<div class="flex items-center justify-between gap-2 py-0.5"><span class="text-[12.5px] font-extrabold">${i + 1}위 ${trajElChip(r.el)}${r.chart ? ' <span class="text-[11px] font-black text-[#14532d]">(지금 화면)</span>' : ''}</span><span class="text-[12px] font-black">${r.fit.rate}% (${r.fit.hit}/${r.fit.tested})</span></div>`).join('');
+      const topRow = (infer.ranking || [])[0] || null;
+      const chartRow = (infer.ranking || []).filter(r => r.chart)[0] || topRow;
       host.innerHTML = `<div class="p-3.5 rounded-2xl bg-[#fffdf9] border-2 border-[#14532d] text-sm">
         <div class="font-black text-[#14532d] text-[15px] mb-1">${mode === 'noGain' ? '✅ 바꿔도 더 맞지 않아 그대로 두었습니다' : '✅ 지금 쓰는 판독이 적어 주신 삶과 가장 잘 맞습니다 — 바꾸지 않았습니다'}</div>
         <div class="text-[12.5px] font-bold text-[#1c1917] mb-1">${mode === 'noGain'
-          ? `적어 주신 ${infer.after.tested}건을 채점해 보니, 가장 나은 후보(${EL_NAME[infer.best.el]})도 <strong>${trajRateText(infer.after)}</strong>로 지금 화면의 <strong>${trajRateText(infer.before)}</strong>보다 나아지지 않았습니다. 그래서 본문·세운·5장부를 바꾸지 않았습니다.`
+          ? (topRow && chartRow && topRow.el !== chartRow.el
+            ? `적어 주신 ${infer.after.tested}건을 채점해 보니, 가장 나은 후보(${EL_NAME[topRow.el]})가 <strong>${trajRateText(topRow.fit)}</strong>로 지금 화면(${EL_NAME[chartRow.el]} ${trajRateText(chartRow.fit)})보다 <strong>${topRow.fit.rate - chartRow.fit.rate}%p</strong> 나을 뿐입니다. 5개 후보 중 하나를 고르는 우연과 구분되지 않아(바꾸는 문턱 12%p·1건) <strong>바꾸지 않았습니다.</strong>`
+            : `적어 주신 ${infer.after.tested}건을 채점해 보니, 지금 화면의 <strong>${EL_NAME[chartRow ? chartRow.el : infer.best.el]}</strong>가 <strong>${trajRateText(infer.before)}</strong>로 가장 높았습니다. 다른 오행으로 바꾸면 오히려 설명이 줄어듭니다. 그래서 바꾸지 않았습니다.`)
           : `적어 주신 ${infer.after.tested}건을 채점해 보니, 지금 쓰는 <strong>${EL_NAME[infer.best.el]}</strong> 용신이 <strong>${trajRateText(infer.after)}</strong>로 가장 높았습니다. 다른 오행으로 바꾸면 오히려 설명이 줄어듭니다.`}</div>
         <div class="mb-1">${rows}</div>
         ${infer.loo ? `<div class="text-[11.5px] font-bold text-[#3730a3]">🧪 하나씩 빼고 다시 골라 맞히기 — 원래 공식 ${infer.loo.hitChart}/${infer.loo.tested} · 이 방법 ${infer.loo.hitProc}/${infer.loo.tested}</div>` : ''}
