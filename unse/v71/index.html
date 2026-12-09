@@ -13040,10 +13040,10 @@
             const nameKo = { wood: '목(木)', fire: '화(火)', earth: '토(土)', metal: '금(金)', water: '수(水)' };
             const rows2 = y62.table.slice(0, 5).map((r, i) => `<tr class="${i === 0 ? 'font-black' : ''}"><td class="py-1 pr-2">${i + 1}순위</td><td class="py-1 pr-2">${nameKo[r.el] || r.el}</td><td class="py-1 text-[11px]">${r.rule} — ${r.why}</td></tr>`).join('');
             return `<div class="mb-2 pb-2 border-b border-[#dcd0bc]">
-              <div class="text-sm font-black text-[#1c1917]">v63 다중 후보 경쟁 — 후보별 근거 점수</div>
+              <div class="text-sm font-black text-[#1c1917]">v63 다중 후보 경쟁 — 후보별 근거 점수 <span class="text-[11px] font-bold text-[#9a3412]">(참고 · 계산에는 쓰지 않음)</span></div>
               <div class="text-xs text-[#57534e] mt-1">1순위: <strong>${nameKo[y62.primary] || '—'}</strong>${y62.secondary ? ` · 2순위: <strong>${nameKo[y62.secondary]}</strong>` : ''} · 결의 계층: <strong>${y62.level === 'gate' ? '특수격 게이트' : (y62.level === 'johu' ? '조후 우선' : (y62.level === 'gyeok' ? '격국 구응' : '억부 규칙표'))}</strong> · 조후 시급도: <strong>${y61.johuLevel !== undefined ? y61.johuLevel : '—'}/3</strong></div>
               <table class="w-full text-xs mt-1"><tbody>${rows2}</tbody></table>
-              <div class="text-[10px] text-[#78716c] mt-1">순세·억부·병약·조후·격국 다섯 해석이 각각 후보를 내고 근거 점수로 경쟁합니다. 조기 확정으로 후보를 지우지 않으며, 1·2위가 근소하면 복수 후보로 표시합니다. 점수 가중치는 개발 표본 실험값입니다.</div>
+              <div class="text-[10px] text-[#78716c] mt-1">순세·억부·병약·조후·격국 다섯 해석이 각각 후보를 내고 근거 점수로 경쟁합니다. 조기 확정으로 후보를 지우지 않으며, 1·2위가 근소하면 복수 후보로 표시합니다. 점수 가중치는 개발 표본 실험값입니다. <strong>이 표의 억부용·조후용은 3계층의 자체 구현이라 본문의 1차 억부·조후 값과 다를 수 있습니다 — 본문·세운·5장부·Q&amp;A는 위의 대표 용신 하나만 씁니다.</strong></div>
             </div>`;
           })()}
           <table class="w-full text-xs"><tbody>${rows}</tbody></table>
