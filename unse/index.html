@@ -12563,7 +12563,7 @@
       const sumHost = document.getElementById('elimSummaryLine');
       if (sumHost) {
         const excl = (E.excluded || []).map(x => EL_NAME[x.el] || x.el).join('·') || '없음';
-        sumHost.innerHTML = `한 줄 요약 — 일간이 <strong>${E.mode}</strong>이라 <strong>${excl}</strong>${josaKo(excl, 'obj')} 지우고, 남긴 후보는 <strong>${EL_NAME[E.adopted] || E.adopted}</strong>입니다`;
+        sumHost.innerHTML = `한 줄 요약 — 일간 세기는 <strong>${E.mode}</strong> · 지운 기운 <strong>${excl}</strong> · 남긴 후보 <strong>${EL_NAME[E.adopted] || E.adopted}</strong>`;
       }
       const modeColor = E.mode === '신약' || E.mode === '극신약' ? 'text-[#0d47a1]'
         : (E.mode === '중화' ? 'text-[#14532d]' : (E.mode === '전왕' || E.mode === '종격' ? 'text-[#991b1b]' : 'text-[#b45309]'));
