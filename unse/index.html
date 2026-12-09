@@ -1,6 +1,6 @@
 <!-- 다락(多樂) 운세감정 v70 beta(시험판) · 2026-12-09 · v70: 과거 궤적 기반 셀프 적중률 재보정 시험판 — ① 겪은 해(좋았던 해·힘들었던 해·수술·사고)의 세운·대운 오행을 채점해 용신·희신·기신을 실제 삶에 맞게 역추정 ② 그 궤적만으로 12시진을 돌려 태어난 시진 후보 1~2개를 자동 추천·원클릭 적용 ③ 보정 즉시 핵심 요약·2026·2027 세운·대운·5장부·제5부 Q&A까지 buildVerdict 단일 판정으로 재계산하고 보정 전/후 과거 일치율을 나란히 표시, [원래 계산으로 되돌리기] ④ 제4부와 제5부 사이에 [안 맞는 부분, 내 과거 궤적으로 다시 맞추기] 바로가기 배치. 사주 계산 엔진(만세력·원국)은 v69와 같다. -->
 <!-- 다락(多樂) 운세감정 v69 beta(시험판) · 2026-12-09 · v69: ChatGPT·제미나이 교차검증(v68 보고서 §6)을 실제로 반영한 적중률 향상 시험판 — ① 성격 8영역을 70,000명 경험분포 백분위로 바꾸고 중간 문장을 없앰(상위 2·하위 2만 서술) ② 배우자 사별형·만혼형·변동형 단정 라벨 폐지, 마찰−완충 순점수와 관계 경향 2개(60/40)만 표시 ③ 5장부 강제 순위 보정(floorByCause) 삭제, 병증 ID·원인군 상한·오행 기저선 센터링, 화면은 순위 대신 3구간 ④ 본문·Q&A가 같은 단일 판정 객체(deepFreeze)만 읽게 하고 모순 30케이스 자동 점검 · v68 기록: v68: 💬 내 사주 맞춤 Q&A 상담실(결과 말미·제5부) — 추천 질문 12종 + 자유 질문 의도 분류 + 명리 용어·고전·원리 사전 72항목(설기·적천수·궁통보감·통관·원진·공망·천을귀인 등) + 전반 감정 종합 답변. 방금 계산한 그 사람의 원국·강약·격국·용신·5장부·대운·세운 값만 인용해 답한다. 질문·답변은 브라우저 메모리 안에서만 만들고 외부 전송·복사·서버 저장 0건. 사주 계산 엔진과 10만 명 DB 검증은 v67과 같다(계산 로직 무변경). · v67 기록: v67: 10만 명 공개 인물 DB(위키데이터·Lahman) 106,303명을 직접 내려받아 전수 집계하고, 다락 만세력으로 연·월·일주를 전수 재계산해 97,642/97,642 = 100.0000% 일치를 확인. 이번 판은 풀이 규칙을 바꾸지 않고 검증 근거만 더한 시험판(v66.1과 계산 동일) · v66.1: 5장부 병증 지목 보정(제목이 지목한 피해 장부가 순위에서 밀리지 않게 — 한 장부 지목은 2순위, 두 장부 지목(화염토조)은 3순위 안 보증. 조토매금인데 폐가 꼴찌이던 모순 해소, 1순위 분포는 v66과 동일) · v66: 성격 8영역 보완 경로 재계산(한 십성 결핍에 따른 과도한 감점 완화) · 5장부 가중 균형(화 쏠림 완화, 제목이 지목한 장부 반영) · 주의 연도 표현 완화 · v65 기록: v62: 신규 봉인 106기·용신 소거법 2.0(규칙표 결의)·조후 3단계·일진 정규화 판정 · v61 기록: v60 beta · 2026-12-07 · v60: 용신 6대 방법 후보·판단 유보 엔진, 지지육합화 10요소·중복세력이동 방지, 신강신약 5단계 기준 사전확정, 일진 점수·판정 분리, 잔존 오류 제거, 새 독립표본 봉인 · v58 특수격(化氣格·從格·專旺·兩氣)에 v59 지지 육합화(地支六合化) 정식 판별·경계 완충(히스테리시스)·연속 가중 반영 추가 · v57 소거법+고전 명조 · v56 3계층/4학파/혼동행렬 통합 / v57 기록: 제7차 독립 감사 12개 항목 반영 · 3계층 엔진(DL1 만세력 / DL2 순수 원국 / DL3 시공간) · Path B 달력 역산 제거 · 구조적 성패·구응 판정 · 학파별 결론 분리 · 결합모델 A~G 실험 · 긍정·부정 분리 혼동행렬 · 미래 예측 버튼 · 봉인 블라인드 150기 / 이전 v55 기록: · 오행 4방향 상수 분리 · 단일 감정 엔진 · 간지 8글자(Path B) · 격국 정교화 · 비순환 혼동행렬 ①1910-01-27 음양력 null 수정(1909 음력표 추가) ②입력 구분(실제 감정/구조 시험)과 출생 이전 날짜 차단 ③시주·서머타임 경계 독립 기준(tzdata) 대조 ④절입 1초·1분·5분·30분 경계 시험 ⑤계층 조건부+클램핑+완충 혼합형 엔진(D안) ⑥경계일(판단 유보) 배지 ⑦4대 모델 독립 판별 트리(A 격국/B 억부/C 조후/D 조건부 메타) ⑧불일치 원인 5종 자동 분류 ⑨개인 보정 LOO·인물·시간순 교차 검증 ⑩과적합 미입증 시 실험 기능(Opt-in) 격리 ⑪고전 원전 대조·3분할 블라인드 ⑫사용자 해시 복합 키·최초 예측 원본 불변·정밀 혼동행렬 -->
-<!-- 다락(多樂) 운세감정 v71 운영판 · 2026-12-09 · v71: v67의 또렷한 서술을 바탕으로 ① 화면 대표 용신과 세운·5장부에 쓰이던 용신을 하나로 맞춤(19명 실측에서 계산 변경안과 성적이 같아 계산은 그대로 두고 화면·문구를 일치) ② 성격 8영역을 v69의 '상위 2·하위 2' 백분위 깎기에서 v67의 여덟 영역 두 얼굴 서술로 되살림 ③ 배우자운의 '자율성 존중'·'독립성 존중'·'마찰−완충 순점수' 같은 내부 라벨·수식을 없애고 배우자 성향·잘 맞는 유형·조심할 점·조심할 시기로 다시 씀 ④ v68 Q&A 상담실·v70 과거 궤적 재보정을 그대로 통합. 만세력·원국 계산은 v70과 같다. -->
+<!-- 다락(多樂) 운세감정 v71 운영판 · 2026-12-09 · v71: v67의 또렷한 서술을 바탕으로 ① 화면 대표 용신과 세운·5장부에 쓰이던 용신을 하나로 맞춤(19명 실측에서 계산 변경안과 성적이 같아 계산은 그대로 두고 화면·문구를 일치) ② 성격 8영역을 v69의 '상위 2·하위 2' 백분위 깎기에서 v67의 여덟 영역 두 얼굴 서술로 되살림 ③ 배우자운의 '자율성 존중'·'독립성 존중'·'마찰−완충 순점수' 같은 내부 라벨·수식을 없애고 배우자 성향·잘 맞는 유형·조심할 점·조심할 시기로 다시 씀 ④ v68 Q&A 상담실·v70 과거 궤적 재보정을 그대로 통합. 만세력·원국 계산은 v70과 같다. ⑤ 2026-12-09 저녁: 화면 위아래로 흩어져 있던 '내 삶의 궤적' 카드를 제4부와 제5부 사이 한 곳으로 통합하고, 중복되던 '안 맞는 부분, 내 과거 궤적으로 다시 맞추기' 바로가기 카드를 없앰. -->
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -707,7 +707,7 @@
           </div>
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
             <div class="font-black text-[#fbe7a1] mb-0.5">3단계 · 7대 분야·달력·용어 설명</div>
-            <p class="opacity-95 leading-snug"><strong>제2부 7대 분야 명인</strong>·<strong>제3부 길·중립·주의일 달력</strong>을 본 뒤, 맨 아래 <strong>제4부 용어 설명</strong>에서 어려운 말을 찾아 읽습니다.</p>
+            <p class="opacity-95 leading-snug"><strong>제2부 7대 분야 명인</strong>·<strong>제3부 길·중립·주의일 달력</strong>을 본 뒤, <strong>제4부 용어 설명</strong>에서 어려운 말을 찾아 읽습니다.</p>
           </div>
         </div>
 
@@ -742,7 +742,7 @@
         <!-- 제4부 용어 설명 한 줄 안내 -->
         <div class="mt-2.5 p-3 rounded-2xl bg-[#fff8e1] text-[#1c1917] border-2 border-[#e0b752] text-xs sm:text-sm leading-relaxed">
           <span class="font-black text-[#c62828]">📖 제4부 · 사주·운세 주요 용어 설명</span>
-          <span class="font-bold"> — 12운성(장생~양), 상생·상극, 육충·삼형·자형처럼 풀이에 나오는 어려운 말을 <strong>맨 아래 제4부</strong>에서 쉬운 우리말로 확인하실 수 있습니다.</span>
+          <span class="font-bold"> — 12운성(장생~양), 상생·상극, 육충·삼형·자형처럼 풀이에 나오는 어려운 말을 <strong>제4부</strong>에서 쉬운 우리말로 확인하실 수 있습니다.</span>
         </div>
 
         <!-- 참고용 성격·전문가 상담 안내 -->
@@ -1002,39 +1002,6 @@
           </details>
         </section>
 
-        <!-- [0-A2] v43 개인 맞춤 보정 — 내가 겪은 해 -->
-        <section id="calCard" class="hanji-card bg-[#f7fbf8] border-[3px] border-[#14532d] rounded-3xl p-4 sm:p-5 shadow-md no-print">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-[#d8e8de]">
-            <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#14532d]">🎯 내 삶의 궤적 — 겪은 해로 내 사주 다시 맞추기</h2>
-            <button type="button" id="calOpenBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#14532d] text-white text-[14px] sm:text-base font-black shadow-sm">🎯 내 삶의 궤적 적기</button>
-          </div>
-          <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-2">지나온 삶에서 <strong>크게 겪으신 해</strong>(수술·직장 변동·결혼·이사·큰 재물·사별 등)를 <strong>최대 10개</strong>까지 적어 주시면, 그해에 <strong>실제로 강하게 걸린 기운</strong>을 계산해 다가올 주의 연도·대운 주의도·건강 장기 순서를 <strong>내 사주에 맞게 다시 매기고</strong>, 적어 주신 해를 <strong>시간순 요약표</strong>로 한눈에 보여 드립니다.</p>
-          <div id="calBody" class="hidden">
-            <div class="p-3 mb-2 rounded-xl bg-[#fff8e1] border-2 border-[#e0b752] text-[12.5px] sm:text-[13.5px] font-bold text-[#78350f] leading-relaxed">
-              🎯 이제 <strong>체크 없이 바로</strong> 쓸 수 있습니다. <strong>좋았던 해</strong>(승진·성공·큰 재물·경사)와 <strong>힘들었던 해</strong>(수술·큰 병·사고·이별)를 <strong>2개 이상</strong> 적고 아래 붉은 버튼을 누르면, 그 해의 세운·대운 오행을 채점해 <strong>용신·희신·기신을 내 삶에 맞게 다시 추정</strong>하고 핵심 요약·2026·2027 세운·대운·5장부·제5부 Q&amp;A를 그 자리에서 다시 계산합니다. 언제든 <strong>[원래 계산으로 되돌리기]</strong>로 복구됩니다.
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2">
-              <button type="button" id="calQuickGoodBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#f0fdf4] border-2 border-[#14532d] text-[#14532d] text-[14px] font-black">➕ 좋았던 해 적기</button>
-              <button type="button" id="calQuickBadBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#fff5f4] border-2 border-[#b71c1c] text-[#b71c1c] text-[14px] font-black">➕ 힘들었던 해·수술·사고 적기</button>
-            </div>
-            <div id="calRows" class="space-y-2 mb-2"></div>
-            <div class="flex flex-wrap items-center gap-2 mb-2">
-              <button type="button" id="calAddRowBtn" class="min-h-12 px-3 py-2 rounded-xl bg-white border-2 border-[#14532d] text-[#14532d] text-[14px] font-black">➕ 해 추가</button>
-              <span id="calRowHint" class="text-[12px] font-bold text-[#57534e]">지금 3개 적었습니다 (최대 10개).</span>
-            </div>
-            <div class="flex flex-wrap gap-2 mb-1">
-              <button type="button" id="calApplyBtn" class="flex-1 min-h-14 py-3 rounded-xl bg-[#b71c1c] text-white text-[16px] sm:text-[17px] font-black shadow-md">🎯 이 해들로 내 사주 다시 맞추기</button>
-              <button type="button" id="calResetBtn" class="min-h-14 py-3 px-4 rounded-xl bg-white border border-[#c8b99e] text-[14px] font-extrabold text-[#44403c]">지우기</button>
-            </div>
-            <div class="p-2.5 mt-2 rounded-xl bg-white border border-[#9bc3ac]">
-              <button type="button" id="calHourFindBtn" class="w-full min-h-12 px-3 py-2 rounded-xl bg-[#102a2e] text-[#fbe7a1] text-[14px] font-black">🕰️ 이 궤적으로 태어난 시진도 함께 찾기</button>
-              <p class="text-[11.5px] font-bold text-[#57534e] mt-1 leading-relaxed">태어난 시각을 모르실 때, 적어 주신 해들로 12시진을 하나씩 계산해 가장 잘 맞는 시진 후보 1~2개를 찾아 드립니다.</p>
-              <div id="calHourResult" class="mt-1.5"></div>
-            </div>
-          </div>
-          <div id="calNoChangeBox" class="mt-2"></div>
-          <div id="calResultBox" class="mt-2 text-sm text-[#1c1917] leading-relaxed"></div>
-        </section>
 
         <!-- [0-B] v39 태어난 시간 역추정 도우미 (시간 미상일 때만 열림) -->
         <section id="hourFinderBox" class="hidden hanji-card bg-[#fffdf9] border-2 border-[#102a2e] rounded-3xl p-4 sm:p-5 shadow-md no-print">
@@ -1978,16 +1945,41 @@
           </p>
         </section>
 
-        <!-- v70 ④ 제4부와 제5부 사이 — 결과를 다 읽고 '내 사주랑 다른데?' 싶을 때 바로 보정으로 -->
-        <section id="trajShortcut" class="hanji-card bg-[#f0fdf4] border-[3px] border-[#14532d] rounded-3xl p-4 sm:p-5 shadow-md no-print">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#14532d]">🎯 안 맞는 부분, 내 과거 궤적으로 다시 맞추기</h2>
-            <span class="text-[11px] font-black px-2.5 py-1 rounded-full bg-[#14532d] text-white">제4부 → 제5부 사이</span>
+        <!-- v72 2026-12-09 통합: '내 삶의 궤적'(겪은 해 보정) 카드를 제4부와 제5부 사이 한 곳에만 둔다 -->
+        <section id="calCard" class="hanji-card bg-[#f7fbf8] border-[3px] border-[#14532d] rounded-3xl p-4 sm:p-5 shadow-md no-print">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-[#d8e8de]">
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#14532d]">🎯 내 삶의 궤적 — 겪은 해로 내 사주 다시 맞추기</h2>
+              <span class="text-[11px] font-black px-2.5 py-1 rounded-full bg-[#14532d] text-white">제4부 → 제5부 사이</span>
+            </div>
+            <button type="button" id="calOpenBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#14532d] text-white text-[14px] sm:text-base font-black shadow-sm">🎯 내 삶의 궤적 적기</button>
           </div>
-          <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mt-1.5">
-            여기까지 읽으시고 <strong>&ldquo;내 사주랑 좀 다른데?&rdquo;</strong> 싶으시면, 실제로 <strong>좋았던 해와 힘들었던 해</strong>를 적어 주십시오. 그 해에 실제로 들어온 기운을 채점해 <strong>용신·기신을 내 삶에 맞게 다시 추정</strong>하고, 핵심 요약·2026·2027 세운·5장부·아래 Q&amp;A까지 다시 계산합니다. <strong>원래 계산으로 되돌리기</strong>도 언제든 됩니다.
-          </p>
-          <button type="button" class="w-full min-h-14 py-3 mt-2.5 rounded-2xl bg-[#b71c1c] text-white font-black text-[16px] sm:text-[17px] shadow-md active:scale-[0.99]" onclick="trajOpenCalCard()">🎯 내 과거 궤적으로 다시 맞추기 (여기를 누르면 입력 칸이 열립니다)</button>
+          <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-2">여기까지 읽으시고 <strong>&ldquo;내 사주랑 좀 다른데?&rdquo;</strong> 싶으시면, 지나온 삶에서 <strong>크게 겪으신 해</strong>(수술·직장 변동·결혼·이사·큰 재물·사별 등)를 <strong>최대 10개</strong>까지 적어 주십시오. 그해에 <strong>실제로 강하게 걸린 기운</strong>을 계산해 다가올 주의 연도·대운 주의도·건강 장기 순서를 <strong>내 사주에 맞게 다시 매기고</strong>, 적어 주신 해를 <strong>시간순 요약표</strong>로 한눈에 보여 드립니다.</p>
+          <div id="calBody" class="hidden">
+            <div class="p-3 mb-2 rounded-xl bg-[#fff8e1] border-2 border-[#e0b752] text-[12.5px] sm:text-[13.5px] font-bold text-[#78350f] leading-relaxed">
+              🎯 이제 <strong>체크 없이 바로</strong> 쓸 수 있습니다. <strong>좋았던 해</strong>(승진·성공·큰 재물·경사)와 <strong>힘들었던 해</strong>(수술·큰 병·사고·이별)를 <strong>2개 이상</strong> 적고 아래 붉은 버튼을 누르면, 그 해의 세운·대운 오행을 채점해 <strong>용신·희신·기신을 내 삶에 맞게 다시 추정</strong>하고 핵심 요약·2026·2027 세운·대운·5장부·제5부 Q&amp;A를 그 자리에서 다시 계산합니다. 언제든 <strong>[원래 계산으로 되돌리기]</strong>로 복구됩니다.
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2">
+              <button type="button" id="calQuickGoodBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#f0fdf4] border-2 border-[#14532d] text-[#14532d] text-[14px] font-black">➕ 좋았던 해 적기</button>
+              <button type="button" id="calQuickBadBtn" class="min-h-12 px-3 py-2 rounded-xl bg-[#fff5f4] border-2 border-[#b71c1c] text-[#b71c1c] text-[14px] font-black">➕ 힘들었던 해·수술·사고 적기</button>
+            </div>
+            <div id="calRows" class="space-y-2 mb-2"></div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <button type="button" id="calAddRowBtn" class="min-h-12 px-3 py-2 rounded-xl bg-white border-2 border-[#14532d] text-[#14532d] text-[14px] font-black">➕ 해 추가</button>
+              <span id="calRowHint" class="text-[12px] font-bold text-[#57534e]">지금 3개 적었습니다 (최대 10개).</span>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-1">
+              <button type="button" id="calApplyBtn" class="flex-1 min-h-14 py-3 rounded-xl bg-[#b71c1c] text-white text-[16px] sm:text-[17px] font-black shadow-md">🎯 이 해들로 내 사주 다시 맞추기</button>
+              <button type="button" id="calResetBtn" class="min-h-14 py-3 px-4 rounded-xl bg-white border border-[#c8b99e] text-[14px] font-extrabold text-[#44403c]">지우기</button>
+            </div>
+            <div class="p-2.5 mt-2 rounded-xl bg-white border border-[#9bc3ac]">
+              <button type="button" id="calHourFindBtn" class="w-full min-h-12 px-3 py-2 rounded-xl bg-[#102a2e] text-[#fbe7a1] text-[14px] font-black">🕰️ 이 궤적으로 태어난 시진도 함께 찾기</button>
+              <p class="text-[11.5px] font-bold text-[#57534e] mt-1 leading-relaxed">태어난 시각을 모르실 때, 적어 주신 해들로 12시진을 하나씩 계산해 가장 잘 맞는 시진 후보 1~2개를 찾아 드립니다.</p>
+              <div id="calHourResult" class="mt-1.5"></div>
+            </div>
+          </div>
+          <div id="calNoChangeBox" class="mt-2"></div>
+          <div id="calResultBox" class="mt-2 text-sm text-[#1c1917] leading-relaxed"></div>
         </section>
 
         <!-- [0-Z] v68 제5부 · 💬 내 사주 맞춤 Q&A 상담실 (결과 말미) -->
@@ -9735,7 +9727,7 @@
           <span class="shrink-0 w-7 h-7 rounded-full bg-[#1e40af] text-white text-sm font-black flex items-center justify-center">3</span>
           <div><span class="text-[#1e40af]">올해·내년 핵심</span> — <strong>${curYear.year}년은 [${curYear.grade}]</strong>, <strong>${nextYear.year}년은 [${nextYear.grade}]</strong>입니다. ${isCaution ? '올해는 새 판을 벼리기보다 몸과 기존 자산을 지키고, 큰 계약·이동은 검증을 거쳐 결정하십시오.' : '올해는 기운이 열리는 해이니 미뤄 둔 일을 실속 있게 진행하되, 과한 확장은 내년 흐름을 보고 정하십시오.'} ${nextCaution ? `내년(${nextYear.year})은 마찰이 잡히는 해라 미리 건강 검진과 문서 점검을 해 두면 좋습니다.` : `내년(${nextYear.year})까지 기운이 이어지니 올해 시작한 일을 내년에 매듭지으면 실속이 남습니다.`}</div>
         </div>
-        <p class="text-[11px] sm:text-xs font-bold text-[#57534e] pt-1">※ 아래로 내리시면 🎯 개인 맞춤 보정 · 원국표 · 🧭 인성(성격·성품) 카드 · 제0부(병증·급소) · 제1부(대운·세운) · 제2부(7대 분야) · 제3부(길일 달력) · 제4부(용어 설명)가 차례대로 이어집니다.</p>
+        <p class="text-[11px] sm:text-xs font-bold text-[#57534e] pt-1">※ 아래로 내리시면 🧭 3계층 원국 판정 · 사주 원국표(안에 🧭 인성 카드) · 제0부(병증·급소) · 제1부(대운·세운) · 제2부(7대 분야) · 제3부(길일 달력) · 제4부(용어 설명) · 🎯 내 삶의 궤적(겪은 해로 다시 맞추기) · 💬 제5부 Q&amp;A 상담실이 차례대로 이어집니다.</p>
       `;
     }
 
