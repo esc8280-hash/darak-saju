@@ -5698,7 +5698,7 @@
       const spouseEvidence = [`일지 배우자궁 ${BRANCHES[dBranch]}(${BRANCHES_FULL[dBranch]}) · 본기 ${getSipsung(dStem, getBranchMainStem(dBranch))} · 12운성 ${dUnseong}`];
       if (isDayChung) spouseEvidence.push(`일지 충 ${dayChungRels.map(r => r.label).join(', ')} — 부딪힘이 잦은 근거`);
       if (dayHyeongRels.length) spouseEvidence.push(`일지 형 ${dayHyeongRels.map(r => r.label).join(', ')} — 같은 결끼리 부딪히는 근거`);
-      if (dayLightRels.length) spouseEvidence.push(`일지 ${dayLightRels.map(r => r.type + '(' + r.label + ')').join(', ')} — 서운함이 쌓이기 쉬운 근거`);
+      if (dayLightRels.length) spouseEvidence.push(`일지 ${dayLightRels.map(r => r.type + ' ' + r.label).join(', ')} — 서운함이 쌓이기 쉬운 근거`);
       if (isDayHap) spouseEvidence.push(`일지 합 ${dayHapRels.map(r => r.label).join(', ')} — 정이 깊게 얽히는 근거`);
       if (spouseStarInDay) spouseEvidence.push(`배우자성(${gender === 'M' ? '재성' : '관성'})이 일지 본기에 자리함 — 생활을 함께 꾸리는 근거`);
       if (isSpouseMuddy) spouseEvidence.push(`${gender === 'M' ? '정재·편재' : '정관·편관'}가 함께 있어 배우자상이 둘로 섞임 — 나이·지위 차이의 근거`);
