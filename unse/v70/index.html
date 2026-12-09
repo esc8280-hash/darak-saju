@@ -12391,6 +12391,18 @@
           </tbody>
         </table>
         <div class="text-[12px] font-bold text-[#44403c] mb-1">· 고른 이유: 적어 주신 해 ${st.after.tested}건 가운데 <strong>${st.after.hit}건</strong>을 설명하는 <strong>${EL_NAME[st.best.el]}</strong> 기운을 용신으로 잡았습니다(희신 ${EL_NAME[st.best.set.huisinEl]}, 기신 ${EL_NAME[st.best.set.gisinEl]}).</div>
+        ${(() => {
+          const per = (st.after.per || []).filter(p => !p.skipped);
+          const good = per.filter(p => trajIsGood(p.type) && p.ok);
+          const bad = per.filter(p => { const d = trajTypeDef(p.type); return d && !d.positive && !d.calm && !d.neutral && p.ok; });
+          const elTxt = (p, k) => {
+            const arr = (p.prof && p.prof[k]) ? p.prof[k] : [];
+            return arr.slice(0, 2).join('·');
+          };
+          const goodTxt = good.length ? good.map(p => `${p.year}년(${elTxt(p, 'yongWhere') || '용신'})`).join(' · ') : '없음';
+          const badTxt = bad.length ? bad.map(p => `${p.year}년(${elTxt(p, 'giWhere') || (p.prof && p.prof.stressWhy && p.prof.stressWhy.length ? p.prof.stressWhy[0] : '충형')})`).join(' · ') : '없음';
+          return `<div class="text-[12px] font-bold text-[#14532d] mb-1">· 내 삶으로 본 결 — <strong>풀린 해</strong>: ${goodTxt} / <strong>막힌·다친 해</strong>: ${badTxt}</div>`;
+        })()}
         <div class="text-[12px] font-bold text-[#44403c] mb-1">· 후보 비교(같은 해들로 채점): </div>
         <div class="mb-1.5">${rankRows}</div>
         <div class="text-[12px] font-bold text-[#44403c] mb-1">· 해마다 맞았는지:</div>
