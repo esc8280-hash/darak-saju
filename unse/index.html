@@ -992,10 +992,6 @@
             <span class="text-[11px] sm:text-xs font-extrabold text-[#7c2d12]">바쁘시면 이 세 줄만 읽으셔도 됩니다</span>
           </div>
           <div id="coreSummaryLines" class="space-y-2 text-[14.5px] sm:text-base text-[#1c1917] font-bold leading-relaxed"></div>
-          <div class="mt-3.5 pt-3 border-t-2 border-dashed border-[#e4cfa2] no-print">
-            <button type="button" id="qaJumpBtn" class="w-full min-h-14 py-3 rounded-2xl bg-[#0f766e] text-white font-black text-[17px] shadow-md active:scale-[0.99] flex items-center justify-center gap-2">💬 마지막 Q&amp;A 상담실로 바로 가기</button>
-            <p class="text-[12px] font-bold text-[#57534e] mt-1.5 text-center leading-snug">결과를 다 보신 뒤 맨 아래에서 궁금한 점을 물어보십시오 · 질문은 밖으로 보내지 않습니다</p>
-          </div>
         </section>
 
         <!-- [0-B] v56 3계층 원국 판정 -->
@@ -16016,15 +16012,6 @@
           if (!currentAnalysis) { showToast('먼저 사주를 계산해 주십시오.'); return; }
           qaGreeting(currentAnalysis);
           showToast('대화를 비웠습니다. 새로 물어보십시오.');
-        });
-      }
-      const jump = document.getElementById('qaJumpBtn');
-      if (jump) {
-        jump.addEventListener('click', () => {
-          const box = document.getElementById('qaCard');
-          if (!box) return;
-          box.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          setTimeout(() => { const i = document.getElementById('qaInput'); if (i) i.focus({ preventScroll: true }); }, 500);
         });
       }
     }
