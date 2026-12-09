@@ -1,6 +1,6 @@
 <!-- 다락(多樂) 운세감정 v70 beta(시험판) · 2026-12-09 · v70: 과거 궤적 기반 셀프 적중률 재보정 시험판 — ① 겪은 해(좋았던 해·힘들었던 해·수술·사고)의 세운·대운 오행을 채점해 용신·희신·기신을 실제 삶에 맞게 역추정 ② 그 궤적만으로 12시진을 돌려 태어난 시진 후보 1~2개를 자동 추천·원클릭 적용 ③ 보정 즉시 핵심 요약·2026·2027 세운·대운·5장부·제5부 Q&A까지 buildVerdict 단일 판정으로 재계산하고 보정 전/후 과거 일치율을 나란히 표시, [원래 계산으로 되돌리기] ④ 제4부와 제5부 사이에 [안 맞는 부분, 내 과거 궤적으로 다시 맞추기] 바로가기 배치. 사주 계산 엔진(만세력·원국)은 v69와 같다. -->
 <!-- 다락(多樂) 운세감정 v69 beta(시험판) · 2026-12-09 · v69: ChatGPT·제미나이 교차검증(v68 보고서 §6)을 실제로 반영한 적중률 향상 시험판 — ① 성격 8영역을 70,000명 경험분포 백분위로 바꾸고 중간 문장을 없앰(상위 2·하위 2만 서술) ② 배우자 사별형·만혼형·변동형 단정 라벨 폐지, 마찰−완충 순점수와 관계 경향 2개(60/40)만 표시 ③ 5장부 강제 순위 보정(floorByCause) 삭제, 병증 ID·원인군 상한·오행 기저선 센터링, 화면은 순위 대신 3구간 ④ 본문·Q&A가 같은 단일 판정 객체(deepFreeze)만 읽게 하고 모순 30케이스 자동 점검 · v68 기록: v68: 💬 내 사주 맞춤 Q&A 상담실(결과 말미·제5부) — 추천 질문 12종 + 자유 질문 의도 분류 + 명리 용어·고전·원리 사전 72항목(설기·적천수·궁통보감·통관·원진·공망·천을귀인 등) + 전반 감정 종합 답변. 방금 계산한 그 사람의 원국·강약·격국·용신·5장부·대운·세운 값만 인용해 답한다. 질문·답변은 브라우저 메모리 안에서만 만들고 외부 전송·복사·서버 저장 0건. 사주 계산 엔진과 10만 명 DB 검증은 v67과 같다(계산 로직 무변경). · v67 기록: v67: 10만 명 공개 인물 DB(위키데이터·Lahman) 106,303명을 직접 내려받아 전수 집계하고, 다락 만세력으로 연·월·일주를 전수 재계산해 97,642/97,642 = 100.0000% 일치를 확인. 이번 판은 풀이 규칙을 바꾸지 않고 검증 근거만 더한 시험판(v66.1과 계산 동일) · v66.1: 5장부 병증 지목 보정(제목이 지목한 피해 장부가 순위에서 밀리지 않게 — 한 장부 지목은 2순위, 두 장부 지목(화염토조)은 3순위 안 보증. 조토매금인데 폐가 꼴찌이던 모순 해소, 1순위 분포는 v66과 동일) · v66: 성격 8영역 보완 경로 재계산(한 십성 결핍에 따른 과도한 감점 완화) · 5장부 가중 균형(화 쏠림 완화, 제목이 지목한 장부 반영) · 주의 연도 표현 완화 · v65 기록: v62: 신규 봉인 106기·용신 소거법 2.0(규칙표 결의)·조후 3단계·일진 정규화 판정 · v61 기록: v60 beta · 2026-12-07 · v60: 용신 6대 방법 후보·판단 유보 엔진, 지지육합화 10요소·중복세력이동 방지, 신강신약 5단계 기준 사전확정, 일진 점수·판정 분리, 잔존 오류 제거, 새 독립표본 봉인 · v58 특수격(化氣格·從格·專旺·兩氣)에 v59 지지 육합화(地支六合化) 정식 판별·경계 완충(히스테리시스)·연속 가중 반영 추가 · v57 소거법+고전 명조 · v56 3계층/4학파/혼동행렬 통합 / v57 기록: 제7차 독립 감사 12개 항목 반영 · 3계층 엔진(DL1 만세력 / DL2 순수 원국 / DL3 시공간) · Path B 달력 역산 제거 · 구조적 성패·구응 판정 · 학파별 결론 분리 · 결합모델 A~G 실험 · 긍정·부정 분리 혼동행렬 · 미래 예측 버튼 · 봉인 블라인드 150기 / 이전 v55 기록: · 오행 4방향 상수 분리 · 단일 감정 엔진 · 간지 8글자(Path B) · 격국 정교화 · 비순환 혼동행렬 ①1910-01-27 음양력 null 수정(1909 음력표 추가) ②입력 구분(실제 감정/구조 시험)과 출생 이전 날짜 차단 ③시주·서머타임 경계 독립 기준(tzdata) 대조 ④절입 1초·1분·5분·30분 경계 시험 ⑤계층 조건부+클램핑+완충 혼합형 엔진(D안) ⑥경계일(판단 유보) 배지 ⑦4대 모델 독립 판별 트리(A 격국/B 억부/C 조후/D 조건부 메타) ⑧불일치 원인 5종 자동 분류 ⑨개인 보정 LOO·인물·시간순 교차 검증 ⑩과적합 미입증 시 실험 기능(Opt-in) 격리 ⑪고전 원전 대조·3분할 블라인드 ⑫사용자 해시 복합 키·최초 예측 원본 불변·정밀 혼동행렬 -->
-<!-- 다락(多樂) 운세감정 v71 운영판 · 2026-12-09 · v71: v67의 또렷한 서술을 바탕으로 ① 화면 대표 용신과 세운·5장부에 쓰이던 용신을 하나로 맞춤(19명 실측에서 계산 변경안과 성적이 같아 계산은 그대로 두고 화면·문구를 일치) ② 성격 8영역을 v69의 '상위 2·하위 2' 백분위 깎기에서 v67의 여덟 영역 두 얼굴 서술로 되살림 ③ 배우자운의 '자율성 존중'·'독립성 존중'·'마찰−완충 순점수' 같은 내부 라벨·수식을 없애고 배우자 성향·잘 맞는 유형·조심할 점·조심할 시기로 다시 씀 ④ v68 Q&A 상담실·v70 과거 궤적 재보정을 그대로 통합. 만세력·원국 계산은 v70과 같다. ⑤ 2026-12-09 저녁: 화면 위아래로 흩어져 있던 '내 삶의 궤적' 카드를 제4부와 제5부 사이 한 곳으로 통합하고, 중복되던 '안 맞는 부분, 내 과거 궤적으로 다시 맞추기' 바로가기 카드를 없앰. -->
+<!-- 다락(多樂) 운세감정 v72 운영판 · 2026-12-09 · v72: v71 운영판에서 드러난 자기모순 두 가지를 보편 명리 원리로만 교정 — ① 병증 제목이 지목한 피해 장부가 5장부 표에서 '양호'·꼴찌로 밀리지 않도록 표시 하한(한 장부 지목 2순위, 두 장부 지목 3순위, 구간 최소 '보통')을 v66.1 floorByCause 원리로 복원·정교화(특정 인물·날짜 하드코딩 없음, 1순위는 건드리지 않음) ② 배우자성(여=관성·남=재성) 0자인 원국에서 일지 합만 보고 '정으로 얽히는 결'로 단정하지 않고, 스스로 삶을 이끄는 기운과 대운·세운에서 인연 별이 들어오는 해를 함께 서술. v71의 말투·용신 일치·v70 궤적 재보정·v68 Q&A는 그대로. 만세력·원국 계산은 v70과 같다. · v71 기록: 말을 또렷하게, 화면 대표 용신과 세운·5장부 용신을 하나로, 성격 8영역 두 얼굴 서술 복원, 배우자운 내부 라벨 삭제, v68 Q&A·v70 궤적 통합, '내 삶의 궤적' 카드 한 곳 통합. · v69 기록: 성격 8영역 백분위·배우자 단정 라벨 폐지·5장부 강제 순위 보정 삭제·병증 ID·원인군 상한·오행 기저선 센터링·3구간·단일 판정 객체(deepFreeze)·모순 30케이스 자동 점검. · v68 기록: 내 사주 맞춤 Q&A 상담실(추천 질문 12종·명리 용어 72항목, 브라우저 메모리 안에서만). · v67 기록: 10만 명 공개 인물 DB 106,303명 전수 집계·만세력 97,642/97,642 = 100.0000% 일치 확인. · v66.1: 5장부 병증 지목 보정(한 장부 2순위, 두 장부 3순위 안 보증) · v66: 성격 8영역 보완 경로·5장부 가중 균형. · v60~v62: 신규 봉인 106기·용신 소거법 2.0·조후 3단계·일진 정규화·3계층 엔진·특수격·육합화. · 이전: v49~v59 시험판(3계층·소거법·특수 생애군·공유 표지·乙相 배지). -->
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -545,7 +545,7 @@
           ⚠️ 입장코드가 일치하지 않습니다. 전달받으신 4자리 번호를 확인해 주세요.
         </p>
       </div>
-      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🔬 v71 운영판 — 2026-12-09부터 열린 판입니다. <strong>말을 또렷하게, 용신을 하나로 맞춘 판</strong>입니다. <span class="block mt-0.5">성격은 여덟 영역을 <strong>평소의 모습과 몰릴 때의 모습</strong>으로 하나씩 적고, 배우자운은 <strong>성향·잘 맞는 유형·조심할 점·조심할 시기</strong>를 사람 말로 적었습니다. 화면에 적힌 대표 용신과 세운·5장부·Q&amp;A에 쓰이는 용신을 <strong>같은 값 하나로 맞췄습니다</strong>. v70의 <strong>과거 궤적 재보정</strong>과 v68의 <strong>Q&amp;A 상담실</strong>은 그대로 들어 있습니다. 사주 계산(만세력)은 v70과 같습니다. 질문·입력은 어디로도 전송·저장되지 않습니다.</span></p>
+      <p class="text-[11px] sm:text-xs font-bold text-[#7c2d12] mt-3">🔬 v72 운영판 — 2026-12-09부터 열린 판입니다. <strong>병증 제목과 5장부 표를 앞뒤 맞춘 판</strong>입니다. <span class="block mt-0.5">병증 제목이 지목한 장부(예: 조토매금의 폐·대장, 화염토조의 심혈관·신장)가 5장부 표에서 <strong>'양호'나 꼴찌로 밀리지 않도록</strong> 최소 순위·구간을 맞췄습니다. 배우자성이 원국에 없는 경우에는 일지 합만으로 '정으로 얽히는 결'이라 적지 않고, <strong>스스로 삶을 이끄는 기운과 대운·세운에서 인연 별이 들어오는 때</strong>를 함께 적었습니다. v71의 말투·용신 일치, v70의 과거 궤적 재보정, v68의 Q&amp;A 상담실은 그대로입니다. 사주 계산(만세력)은 v70과 같습니다. 질문·입력은 어디로도 전송·저장되지 않습니다.</span></p>
       <!-- v49: 입장 카드 안쪽 우측 상단 乙相 이름 로고(아주 작게·원형) — 카드 안에 절대 배치, 장식 전용(터치 통과) -->
       <div id="eulsangBadge" class="eulsang-mark absolute top-3 right-3" title="乙相" aria-label="제작 표시 乙相"></div>
     </div>
@@ -5475,7 +5475,10 @@
       /* v43 ②: 오행·장부 전수 점검 — 위 organWarning 이 놓친 장부를 구조 신호로 보완한다
          (특정 인물 하드코딩 없이 목·화·토·금·수 = 간담·심뇌혈관·위장췌장·폐대장·신장방광으로 대응) */
       const organMatrix = buildOrganRiskMatrix({ elRaw, interactions, mBranch, gender, myEl, gisinEl, strengthScore100, hanhanTitle });
-      const organBrief = organMatrix.alerts.length ? organMatrix.alerts[0] : `${organMatrix.list[0].organ} 쪽이 상대적 주의 구간`;
+      /* v72: 경고가 없을 때 1순위 장부를 무조건 '상대적 주의'라 적으면 표(보통/양호)와 어긋난다. */
+      const organBrief = organMatrix.alerts.length ? organMatrix.alerts[0]
+        : (organMatrix.list[0].band === '상대적 주의' ? `${organMatrix.list[0].organ} 쪽이 상대적 주의 구간`
+          : `${organMatrix.list[0].organ} 쪽이 가장 먼저 살필 구간(${organMatrix.list[0].band}) — 다섯 장부 모두 보통·양호`);
 
       const hourRels = interactions.filter(i => i.pair.includes('시'));
       const isTimeUnknown = (hBranch < 0);
@@ -5656,7 +5659,7 @@
       const SPOUSE_STAR_TEXT = {
         inDay: '배우자성(재성·관성)이 일지 본기에 자리해, 배우자를 가정을 함께 꾸리는 동업자로 보는 결입니다. 살림·재산·자녀 교육처럼 눈에 보이는 몫을 둘이 나눠 맡을 때 집안이 안정됩니다.',
         muddy: '배우자상(배우자성)이 정과 편으로 섞여 있어, 인연이 나이·지위·경력에서 차이가 나는 쪽으로 기울기 쉽습니다. 그 자체가 나쁜 것이 아니라, 결정권이 한쪽으로 쏠릴 때 문제가 됩니다.',
-        none: '배우자성(재성·관성)이 원국 본기에 드러나지 않은 결입니다. 배우자에게 기대기보다 제 힘으로 살림을 이끄는 편이라, 각자의 생활 영역이 뚜렷한 동반자 관계가 되기 쉽습니다. 배우자가 없다는 뜻은 아닙니다.',
+        none: '배우자성(재성·관성)이 원국 본기에 드러나지 않은 결입니다. 스스로 삶을 이끄는 기운이 강해, 한 인연에 오래 매이기보다 제 힘으로 살림과 일을 꾸려 가는 편입니다. 이런 구조는 대운·세운에서 배우자성(인연 별)이 들어오는 때에 새로운 만남이 이어지기 쉬우므로, 원국에 없다고 해서 인연이 끊긴 것으로 보지는 않습니다. 배우자가 없다는 뜻도 아닙니다.',
         normal: '배우자성이 한 자리로 안정되어 있어, 배우자에게 과하게 기대지도, 밀어내지도 않는 균형형입니다.'
       };
       const SPOUSE_LIKE_TEXT = {
@@ -5686,12 +5689,37 @@
           return !!(dw && getBranchRelations(dBranch, dw.branch).some(r => r.type === '충'));
         } catch (e) { return false; }
       })();
-      const spouseTiming = (spouseWarnYears.length || spouseCurDwChung)
-        ? `${spouseCurDwChung ? '지금 대운이 일지와 충을 이루는 시기이고, ' : ''}${spouseWarnYears.length ? `세운으로는 ${spouseWarnYears.slice(0, 3).map(y => y + '년').join(' · ')}` : ''}에 부부 사이에 말과 돈이 부딪히기 쉽습니다. 이 무렵에는 이사·투자·자녀 문제 같은 큰 결정을 하루 이틀 미루고, 서로의 말을 끝까지 들어 주십시오.`
-        : '앞으로 10년 안에는 일지(배우자궁)를 정면으로 흔드는 해가 드뭅니다. 그만큼 평소의 말 한마디가 관계를 좌우합니다.';
+      /* v72: 원국에 배우자성(인연 별)이 0자인 결 — 일지 합만으로 '정으로 얽히는 결'이라
+         뭉뚱그리지 않도록, 앞으로 10년 중 세운 천간에 배우자성(남=재성·여=관성)이
+         들어오는 해를 같은 계산으로 함께 짚어 준다. 인연은 대운·세운에서 별이 들어올 때
+         새로 이어지기 쉬운 보편 구조라는 설명과 짝을 이룬다. */
+      const spouseStarYears = (() => {
+        if (!isSpouseZero) return [];
+        const out = [];
+        const nowYear = (typeof getBaseCurrentYear === 'function') ? getBaseCurrentYear() : new Date().getFullYear();
+        for (let ty = nowYear; ty <= nowYear + 9; ty++) {
+          const ts = ((ty - 4) % 10 + 10) % 10;
+          const sip = getSipsung(dStem, ts);
+          if (gender === 'M' ? (sip === '정재' || sip === '편재') : (sip === '정관' || sip === '편관')) out.push(ty);
+        }
+        return out;
+      })();
+      const spouseStarTimingNote = isSpouseZero
+        ? (spouseStarYears.length
+          ? ` 원국에 인연 별이 없어도 세운으로 배우자성(인연 별)이 들어오는 ${spouseStarYears.slice(0, 3).map(y => y + '년').join(' · ')}에는 새로운 만남이 이어지기 쉽습니다.`
+          : ' 앞으로 10년 안에 세운으로 인연 별이 직접 들어오는 해는 드무니, 만남은 스스로의 생활 반경에서 만드는 편이 좋습니다.')
+        : '';
+      const spouseTiming = (() => {
+        const yStr = spouseWarnYears.slice(0, 3).map(y => y + '년').join(' · ');
+        const tail = ' 이 무렵에는 이사·투자·자녀 문제 같은 큰 결정을 하루 이틀 미루고, 서로의 말을 끝까지 들어 주십시오.';
+        if (spouseCurDwChung && yStr) return `지금 대운이 일지와 충을 이루는 시기이고, 세운으로는 ${yStr}에 부부 사이에 말과 돈이 부딪히기 쉽습니다.${tail}`;
+        if (yStr) return `세운으로는 ${yStr}에 부부 사이에 말과 돈이 부딪히기 쉽습니다.${tail}`;
+        if (spouseCurDwChung) return `지금 대운이 일지와 충을 이루는 시기라 부부 사이에 말과 돈이 부딪히기 쉽습니다.${tail}`;
+        return '앞으로 10년 안에는 일지(배우자궁)를 정면으로 흔드는 해가 드뭅니다. 그만큼 평소의 말 한마디가 관계를 좌우합니다.';
+      })() + spouseStarTimingNote;
       const spouseBadgeTail = (spouseFrictionAxis === 'clash') ? (spouseBondAxis ? '부딪히면서 정드는 결' : '부딪히며 푸는 결')
         : (spouseFrictionAxis === 'light' ? (spouseBondAxis ? '서운함이 쌓이되 정도 깊은 결' : '서운함이 쌓이기 쉬운 결')
-          : (spouseBondAxis ? '정으로 얽히는 결' : (spouseStarAxis === 'none' ? '각자 서는 결' : '무난한 결')));
+          : (spouseBondAxis ? (spouseStarAxis === 'none' ? '정에 얽히되 각자 서는 결' : '정으로 얽히는 결') : (spouseStarAxis === 'none' ? '각자 서는 결' : '무난한 결')));
       const spouseBadge = '배우자운 · ' + spouseBadgeTail;
       let spouseRealityText = `<strong>배우자 성향</strong> — ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]} ${SPOUSE_BOND_TEXT} ${SPOUSE_STAR_TEXT[spouseStarAxis]}`
         + ((spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
@@ -10380,6 +10408,121 @@
     const EL_SAENG_43 = { wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water', water: 'wood' };
     const EL_GEUK_43 = { wood: 'earth', earth: 'water', water: 'fire', fire: 'metal', metal: 'wood' };
 
+    /* ══════════════════════════════════════════════════════════════════════════
+       v72 병증 지목 장부의 표시 하한 — 제목과 5장부 표가 서로 어긋나지 않게
+       병증 제목이 '무엇이 아픈지' 적어 놓고, 같은 화면의 5장부 표에서 그 장부가
+       '양호'나 꼴찌로 나오면 읽는 사람에게는 자기모순이다(예: 화염토조인데 심혈관 5위 양호,
+       조토매금인데 폐 5위 양호). v66.1의 floorByCause 원리를 v69의 표준화 지수·3구간 위에
+       다시 얹되, 순위를 통째로 다시 매기지 않고 '제목이 지목한 장부'에만 최소 하한을 둔다.
+         · 제목이 한 장부를 지목하면 그 장부는 2순위 안 (예: 조토매금 → 폐·대장)
+         · 제목이 두 장부를 지목하면 둘 다 3순위 안 (예: 화염토조 → 심혈관·신장)
+         · 구간은 최소 '보통'(지수 42) 이상 — '양호'로는 내리지 않는다
+         · 1순위는 끌어올리지 않는다(화 쏠림 재발 방지). 특정 인물·날짜 예외는 없다.
+       제목이 여러 병증을 함께 적으면(수토혼탁 · 조토매금) 더 특정한 병증(조토매금)의 장부가
+       2순위, 함께 적힌 병증의 장부는 3순위 안으로 둔다. */
+    const ORGAN_BAND_MIN_V72 = 42; /* 이 값 미만이 화면의 '양호' */
+    const VICTIM_RULES_V72 = [
+      { re: /조토매금|토다금매/, g: 'BURY_METAL', el: 'metal', rank: 2, prio: 2.4, why: '토다금매·조토매금(土多金埋·燥土埋金) — 흙이 금(金)을 묻은 자리라 폐·대장의 유통이 막힌 곳' },
+      { re: /토중목/, g: 'BURY_WOOD', el: 'wood', rank: 2, prio: 2.2, why: '토중목절(土重木折) — 흙이 나무를 눌러 부러뜨린 자리라 간·담·힘줄이 막힌 곳' },
+      { re: /금왕목/, g: 'METAL_CUTS', el: 'wood', rank: 2, prio: 2.2, why: '금왕목절(金旺木折) — 금(金)이 목(木)을 자른 자리라 간·담·힘줄이 상한 곳' },
+      { re: /목왕토허|간비불화/, g: 'WOOD_EARTH', el: 'earth', rank: 2, prio: 2.0, why: '목왕토허(木旺土虛) — 목(木)이 토(土)를 극한 자리라 비위·소화기가 약해진 곳' },
+      { re: /목왕토허|간비불화/, g: 'WOOD_EARTH', el: 'wood', rank: 3, prio: 1.7, why: '목왕토허(木旺土虛) — 목기 과성으로 간·담·신경이 예민해진 자리' },
+      { re: /화다목분/, g: 'FIRE_WOOD', el: 'wood', rank: 2, prio: 2.0, why: '화다목분(火多木焚) — 화(火)가 목(木)을 태운 자리라 간·담이 소모된 곳' },
+      { re: /화다목분/, g: 'FIRE_WOOD', el: 'fire', rank: 3, prio: 1.7, why: '화다목분(火多木焚) — 화(火)가 목(木)을 태우며 스스로도 과열되는 심혈관 자리' },
+      { re: /양기 위축/, g: 'WEAK_FIRE', el: 'fire', rank: 2, prio: 2.0, why: '양기 위축 — 한습(寒濕)이 심장·혈압의 양기를 누른 자리' },
+      { re: /수다목/, g: 'FLOATING', el: 'wood', rank: 2, prio: 1.9, why: '수다목표(水多木漂) — 물에 떠내려 뿌리를 내리지 못한 간·담 자리' },
+      { re: /토기편중/, g: 'EARTH_HEAVY', el: 'earth', rank: 2, prio: 1.8, why: '토기편중(土氣偏重) — 비위(脾胃)에 기혈이 몰린 자리' },
+      { re: /수토혼탁/, g: 'MUD', el: 'water', rank: 3, prio: 1.8, why: '수토혼탁(水土混濁) — 흙이 물을 탁하게 한 자리라 신장·방광의 배설이 막힌 곳' },
+      { re: /수토혼탁/, g: 'MUD', el: 'earth', rank: 3, prio: 1.8, why: '수토혼탁(水土混濁) — 물과 뒤엉킨 흙이 냉해져 비위의 소통이 더딘 곳' },
+      { re: /한습과다/, g: 'COLD', el: 'fire', rank: 0, prio: 1.5, why: '한습(寒濕) — 심장(火)의 양기가 위축된 자리' },
+      { re: /한습과다/, g: 'COLD', el: 'earth', rank: 0, prio: 1.5, why: '한습(寒濕) — 비위(土)가 냉해져 소화와 하체 순환이 더딘 자리' },
+      { re: /화염토조|진액 고갈/, g: 'DRY', el: 'fire', rank: 3, prio: 1.5, why: '화염토조(火炎土燥) — 열이 머리와 혈관으로 치솟는 심혈관 자리' },
+      { re: /화염토조|진액 고갈/, g: 'DRY', el: 'water', rank: 3, prio: 1.5, why: '진액 고갈 — 수(水)가 마르면 신장·방광이 먼저 지치는 자리' },
+      { re: /화기편중/, g: 'FIRE_HEAVY', el: 'fire', rank: 3, prio: 1.5, why: '화기편중(火氣偏重) — 열이 혈관으로 올라가는 심혈관 자리' },
+      { re: /화기편중/, g: 'FIRE_HEAVY', el: 'water', rank: 3, prio: 1.5, why: '화기편중(火氣偏重) — 열이 진액(水)을 말리는 신장·방광 자리' },
+      { re: /한난교착/, g: 'CLASH', el: 'fire', rank: 3, prio: 1.4, why: '한난교착(寒暖交錯) — 속의 열로 심장·혈압이 쉽게 오르는 자리' },
+      { re: /한난교착/, g: 'CLASH', el: 'earth', rank: 3, prio: 1.4, why: '한난교착(寒暖交錯) — 위장은 냉하면서 기혈이 몰리는 비위 자리' }
+    ];
+    /* 제목 → 지목 장부와 요구 순위. 같은 오행이 여러 번 나오면 더 강한 요구만 남긴다. */
+    function organFloorTargetsV72(hh) {
+      const hit = VICTIM_RULES_V72.filter(r => r.re.test(String(hh || '')));
+      if (!hit.length) return [];
+      hit.sort((a, b) => b.prio - a.prio);
+      /* 순위를 요구하는 병증 중 가장 강한 것(주된 병증)의 장부만 순위를 보증하고,
+         제목에 함께 적힌 다른 병증의 장부는 '양호'로 내리지 않는 구간 하한만 둔다.
+         (셋 이상을 동시에 2~3순위로 올리면 무관한 1순위를 밀어내므로) */
+      const mainG = (hit.find(r => r.rank > 0) || {}).g;
+      const out = []; const at = {};
+      hit.forEach(r => {
+        const need = (r.rank > 0 && r.g === mainG) ? r.rank : 0;
+        if (at[r.el]) {
+          if (at[r.el].need <= need) return;
+          out.splice(out.indexOf(at[r.el]), 1);
+        }
+        const t = { el: r.el, need: need, why: r.why };
+        out.push(t); at[r.el] = t;
+      });
+      return out;
+    }
+    /* 점수 배열(오행 객체)에 하한을 적용한다.
+       같은 순위를 요구하는 장부가 둘 이상이면, 그 장부들을 모두 빼고 남은 장부의
+       (N − m + 1)번째 점수를 기준선으로 잡아 함께 끌어올린다(서로 자리를 밀어내는
+       '널뛰기' 방지). 예: 3순위를 요구하는 장부 둘이면 남은 장부의 2번째 점수보다 위로. */
+    function applyOrganFloorV72(list, targets) {
+      if (!targets || !targets.length || !list || !list.length) return [];
+      const before = {}; const applied = {};
+      const raise = (el, need, why, needRank) => {
+        const o = list.find(x => x.el === el);
+        if (!o || need <= o.score + 1e-9) return;
+        if (!(el in before)) before[el] = Math.round(o.score * 100) / 100;
+        o.score = Math.min(98, Math.round(need * 1000) / 1000);
+        const w = String(why || '');
+        o.why = (o.why || []).filter(x => x !== w);
+        o.why.unshift(w);
+        o.floorAdd = Math.round((o.score - before[el]) * 100) / 100;
+        applied[el] = { el: el, need: needRank, from: before[el], to: o.score, why: w };
+      };
+      /* ① 모든 지목 장부는 최소한 '보통'(42) 위로 — 순위가 이미 맞아도 '양호'로는 내리지 않는다. */
+      targets.forEach(t => raise(t.el, ORGAN_BAND_MIN_V72, t.why, t.need));
+      /* ② 순위를 요구하는 지목 — 같은 순위를 요구하는 장부는 한 묶음으로, 서로 밀어내지
+            않게 한꺼번에 올린다. (남은 장부를 0부터 세어 N−m번째 점수보다 위로 = m개가 들어갈 자리를 확보) */
+      const ranked = targets.filter(t => t.need > 0).sort((a, b) => a.need - b.need);
+      const groups = {};
+      ranked.forEach(t => { (groups[t.need] = groups[t.need] || []).push(t); });
+      Object.keys(groups).map(Number).sort((a, b) => a - b).forEach(N => {
+        const g = groups[N]; const m = g.length;
+        const others = list.filter(o => !g.some(t => t.el === o.el)).sort((x, y) => y.score - x.score);
+        const idx = others.length ? Math.max(0, Math.min(others.length - 1, N - m)) : -1;
+        const bar = idx >= 0 ? others[idx].score : 0;
+        const rankOf = (el) => list.slice().sort((x, y) => y.score - x.score).findIndex(x => x.el === el) + 1;
+        /* 묶음 전체가 이미 요구 순위 안이면 건드리지 않는다 — 1순위 분포를 흔들지 않기 위해. */
+        if (g.every(t => rankOf(t.el) <= N)) return;
+        /* 기준선 바로 위가 아니라, 바로 위 장부와의 사이(중간값)로 올려 1순위를 밀어내지 않는다. */
+        const upper = idx > 0 ? others[idx - 1].score : null;
+        const base = (upper !== null && bar + 0.02 >= upper) ? (upper + bar) / 2 : bar + 0.02;
+        g.forEach((t, i) => raise(t.el, Math.max(ORGAN_BAND_MIN_V72, base + i * 0.002), t.why, t.need));
+      });
+      /* ③ 더 엄한 순위를 요구한 장부(예: 폐 2순위)가 덜 엄한 장부(신장 3순위) 아래로
+            내려가지 않게 마지막으로 순서만 바로잡는다(점수는 올리기만 한다). */
+      for (let i = 0; i < ranked.length; i++) {
+        for (let j = i + 1; j < ranked.length; j++) {
+          if (ranked[i].need >= ranked[j].need) continue;
+          const cur = list.slice().sort((x, y) => y.score - x.score);
+          const ai = cur.findIndex(x => x.el === ranked[i].el) + 1;
+          if (ai <= ranked[i].need) continue; /* 이미 요구 순위 안이면 1순위를 건드리지 않는다 */
+          const a = list.find(x => x.el === ranked[i].el);
+          const atIdx = Math.min(cur.length - 1, ranked[i].need - 1);
+          const at = cur[atIdx];
+          if (a && at && a.score <= at.score) {
+            const up = atIdx > 0 ? cur[atIdx - 1].score : null;
+            const val = (up !== null && at.score + 0.02 >= up) ? (up + at.score) / 2 : at.score + 0.02;
+            raise(a.el, val, a.why, a.need);
+          }
+        }
+      }
+      return Object.keys(applied).map(k => applied[k]);
+    }
+
     function buildOrganRiskMatrix(ctx) {
       const elRaw = ctx.elRaw || {};
       const mBranch = ctx.mBranch;
@@ -10585,6 +10728,10 @@
         rel[el].score = Math.max(2, Math.min(98, 50 + 12 * z));
       });
 
+      /* v72: 병증 제목이 지목한 장부의 표시 하한 — 제목과 표가 어긋나지 않게. */
+      const organFloorTargets = organFloorTargetsV72(hh);
+      const organFloor = applyOrganFloorV72(EL_ORDER_43.map(el => rel[el]), organFloorTargets);
+
       /* 어떤 순위에서도 빠지지 않게, 구조적으로 성립하는 '핵심 경고'를 따로 세운다.
          (예: 수(水)가 없는데 화(火)가 있으면 순위와 무관하게 뇌혈관을 먼저 짚는다) */
       const alerts = [];
@@ -10607,7 +10754,9 @@
       const arr = EL_ORDER_43.map(el => rel[el]).sort((x, y) => y.score - x.score);
       arr.forEach((o, i) => {
         o.rank = i + 1; /* 내부 연구용 — 화면에는 쓰지 않는다 */
-        o.band = o.score >= 60 ? '상대적 주의' : (o.score >= 42 ? '보통' : '양호');
+        /* v72: 화면에 정수로 보이는 지수와 구간이 어긋나지 않게, 표시값(반올림)으로 구간을 나눈다. */
+        const dispV72 = Math.round(o.score);
+        o.band = dispV72 >= 60 ? '상대적 주의' : (dispV72 >= 42 ? '보통' : '양호');
         o.level = o.band === '상대적 주의' ? '●●●' : (o.band === '보통' ? '●●' : '●');
         o.organ = ORGAN_MAP[o.el].organ;
         o.name = ORGAN_MAP[o.el].name;
@@ -10634,6 +10783,7 @@
       care.push('잠은 밤 11시 이전에 들고, 혈압약을 먹고 있다면 임의로 끊지 말고 아침저녁으로 재어 기록하십시오');
       return { list: arr, brief, detail, alerts, rows, care, top: arr[0],
         baseline: BASE69, sd: SD69, diseaseIds: diseaseIds,
+        organFloor: organFloor, organFloorTargets: organFloorTargets,
         note: '5장부는 오행 균형을 보는 전통 명리 참고 지표입니다. 순위는 실제 질병 발생 순서가 아니며, 장기 상태·질병 가능성·수명을 뜻하지 않습니다.' };
     }
 
@@ -11086,7 +11236,7 @@
        · 외부 전송(fetch/XHR)은 어디에도 없다. 내보내기는 사용자가 누를 때만 파일로 만든다.
        ══════════════════════════════════════════════════════════════════════════ */
     const REC_KEY = 'darak_unse_v54_records';
-    const APP_BUILD_VERSION = 'v71 (2026-12-09) 운영판';
+    const APP_BUILD_VERSION = 'v72 (2026-12-09) 운영판';
     const REC_FIELD_LABEL = { all: '전체(총평)', contract: '계약·금전', meeting: '만남·인간관계', health: '건강·몸', travel: '이동·외출' };
     const REC_OUTCOME_LABEL = { hit: '좋은 일(옛 기록)', miss: '나쁜 일(옛 기록)', unknown: '판단불가', none: '무사건', pos: '좋은 일', neg: '나쁜 일', mixed: '섞임' };
     /* v55 ⑤: 예측과 무관하게 적은 '실제'를 네 갈래로만 센다. 옛 기록(outcome)은 '옛 기록'으로 표시한다. */
@@ -12127,11 +12277,18 @@
         o.why.unshift(`겪으신 ${h.years.join('·')}년의 ${__tagTxt}${josaKo(__tagTxt, 'subj')} 이 장부에 닿음 — 실제 궤적 반영(+${add})`);
         applied.push({ el: o.el, organ: o.organ, add, years: h.years });
       });
-      if (!applied.length) return [];
+      /* v72: 궤적 보정으로 순위가 다시 흔들려도 병증 제목이 지목한 장부가
+         '양호'나 하위로 떨어지지 않게 같은 하한을 다시 적용한다(본문과 보정 화면의 일치). */
+      const appliedEvents = applied.slice();
+      const floorAgain = applyOrganFloorV72(list, m.organFloorTargets || []);
+      if (floorAgain.length) m.trajFloor = floorAgain;
+      if (!applied.length && !floorAgain.length) return [];
       list.sort((x, y) => y.score - x.score);
       list.forEach((o, i) => {
         o.rank = i + 1;
-        o.band = o.score >= 60 ? '상대적 주의' : (o.score >= 42 ? '보통' : '양호');
+        /* v72: 화면에 정수로 보이는 지수와 구간이 어긋나지 않게, 표시값(반올림)으로 구간을 나눈다. */
+        const dispV72 = Math.round(o.score);
+        o.band = dispV72 >= 60 ? '상대적 주의' : (dispV72 >= 42 ? '보통' : '양호');
         o.level = o.band === '상대적 주의' ? '●●●' : (o.band === '보통' ? '●●' : '●');
       });
       const brief = list.filter(o => o.band === '상대적 주의').map(o => `${o.organ}(상대적 주의)`).join(' · ')
@@ -12145,7 +12302,7 @@
       m.brief = brief;
       m.top = list[0];
       m.trajApplied = applied;
-      m.trajNote = `겪으신 수술·사고 해의 오행을 5장부 구간에 반영했습니다(${applied.map(x => `${x.organ} +${x.add}`).join(', ')}). 병명을 말하는 값이 아니라, 그 오행 계열 장부를 먼저 살피라는 참고입니다.`;
+      m.trajNote = `겪으신 수술·사고 해의 오행을 5장부 구간에 반영했습니다${appliedEvents.length ? `(${appliedEvents.map(x => `${x.organ} +${x.add}`).join(', ')})` : ''}. 병명을 말하는 값이 아니라, 그 오행 계열 장부를 먼저 살피라는 참고입니다.${floorAgain.length ? ' 병증 제목이 지목한 장부는 보정 뒤에도 양호로 내리지 않았습니다.' : ''}`;
       return applied;
     }
     function trajYearRec(a, y) { return (a.saeunList || []).find(s => s && s.year === y) || null; }
