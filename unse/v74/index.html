@@ -2353,43 +2353,36 @@
       chongun: {
         key: 'chongun',
         tabLabel: '🌟 1. 총운',
-        domainTitle: '제1분야 · 총운 (격국 성패 · 한난조습 병약 · 일생 전환점)',
         greeting: (u, a) => `${u}님, 사주 여덟 글자 <strong>[${a.fullGanjiKor} · ${a.fullGanjiHanja}]</strong>에는 거짓이 없습니다. 듣기 좋은 빈말은 걷어내고, <strong>${a.gyeokgukName}</strong>의 성패와 <strong>${a.coldDiag.hanhanTitle}</strong> 구조가 일생 동안 현실에서 어떻게 전개되는지 원전 공식 그대로 가감 없이 짚어 드립니다.`,
       },
       jaemul: {
         key: 'jaemul',
         tabLabel: '💰 2. 재물운',
-        domainTitle: '제2분야 · 재물운 (재성 성패 · 편재고립 · 군겁쟁재 누수 판독)',
         greeting: (u, a) => `${u}님, 재물은 막연한 기대가 아니라 원국 내 <strong>재성(${EL_SHORT[a.wealthEl]} · ${a.coldDiag.totalJaeseong}자)</strong>과 <strong>비겁(${EL_SHORT[a.myEl]} · ${a.coldDiag.totalBigeop}자)·식상(${EL_SHORT[a.outputEl]} · ${a.coldDiag.totalSiksang}자)</strong>의 힘겨루기로 결정됩니다. 돈이 모이는 구조인지, 아니면 벌어도 가족·주변 일로 빠져나가는 구조인지 냉정히 짚어 드립니다.`,
       },
       daein: {
         key: 'daein',
         tabLabel: '🤝 3. 대인관계운',
-        domainTitle: '제3분야 · 대인관계운 (인덕 유무 · 인사형/원진 · 구설·서운함 관리)',
         greeting: (u, a) => `${u}님, 사람 복이 있는지 없는지는 월주(<strong>${STEMS_KOR[a.mStem]}${BRANCHES_KOR[a.mBranch]}</strong>)와 원국의 <strong>비겁·인성 배치 및 형·충·파·해·원진</strong>이 정확히 말해줍니다. 베풀고도 뒤통수를 맞는 사주인지, 귀인의 덕을 보는 사주인지 솔직하게 말씀드립니다.`,
       },
       geongang: {
         key: 'geongang',
         tabLabel: '🌿 4. 건강운',
-        domainTitle: '제4분야 · 건강운 (한난조습 병증 · 장부 기혈 응결/적취 · 큰 병을 키우지 않는 법)',
         greeting: (u, a) => `${u}님, 전통 명리에서는 사주 오행의 치우침을 몸의 기혈 흐름으로 읽습니다. ${u}님의 원국 <strong>[${a.fullGanjiKor}]</strong>은 <strong>${a.coldDiag.hanhanTitle}</strong> 구조로, 어느 장부에 기운이 뭉치기 쉬운 배합인지 전통 상징으로 풀어 드립니다. 이는 병명 진단이 아니며, 실제 건강은 검진과 진료로 확인하십시오.`,
       },
       janyeo: {
         key: 'janyeo',
         tabLabel: '👶 5. 자녀운',
-        domainTitle: '제5분야 · 자녀운 (남명 관살 / 여명 식상 성패 · 도식 · 시주 자식궁 공망 직설 진단)',
         greeting: (u, a) => `${u}님, 자식 농사는 부모 마음대로 되는 게 아닙니다. 괜히 "자식 복 있다"는 듣기 좋은 빈말은 하지 않겠습니다. 이 사주 <strong>[${a.fullGanjiKor}]</strong>의 <strong>자식별(${a.gender === 'M' ? '관살·식상' : '식상'})</strong>과 <strong>자식궁(시주)</strong>에 깨짐과 공망이 있는지 없는지 있는 그대로 알려 드립니다.`,
       },
       baewooja: {
         key: 'baewooja',
         tabLabel: '💞 6. 배우자운',
-        domainTitle: '제6분야 · 배우자운 (일지 배우자궁 충형·공망 · 재관 혼잡 직설 분석)',
         greeting: (u, a) => `${u}님, 부부 인연은 사주 <strong>일지 배우자궁(${BRANCHES[a.dBranch]} · ${BRANCHES_FULL[a.dBranch]})</strong>과 <strong>배우자별(${a.gender === 'M' ? '재성' : '관성'})</strong>의 생극제화에 그대로 나타납니다. 해로하는 흐름인지, 일지의 충형·공망으로 부부 사이에 마음 쓰임이 생기는 흐름인지 차분히 풀어 드립니다.`,
       },
       haengdong: {
         key: 'haengdong',
         tabLabel: '🧭 7. 행동운',
-        domainTitle: '제7분야 · 행동운 (차량·금속 사고수 · 백호/양인/충형 시기 · 길방위)',
         greeting: (u, a) => `${u}님, 움직임에는 반드시 길흉의 대가가 따릅니다. ${u}님의 원국 <strong>[${a.fullGanjiKor}]</strong>의 <strong>충·형·파·해와 금속·토석 기운</strong>을 대운·세운과 교차 대조하여, <strong>이동과 운전을 살펴야 할 해와 피해야 할 방위</strong>를 명쾌히 짚어 드립니다.`,
       }
     };
