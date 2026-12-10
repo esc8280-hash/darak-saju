@@ -14716,9 +14716,9 @@
       },
       {
         id: 'manseryeok', cat: '고전·체계', name: '만세력(萬歲曆)',
-        keys: [/만세력|萬歲曆|절입|節入/],
+        keys: [/만세력|萬歲曆|절입|節入|월건|月建/],
         def: '해마다 달마다 날마다의 음력·양력·24절기·간지를 한눈에 볼 수 있게 엮은 역법 표입니다. 사주를 세우려면 먼저 그 날짜의 절기와 간지를 정확히 알아야 하므로, 만세력은 사주의 출발점입니다.',
-        app: a => `${a.userName || '님'}의 입력은 <strong>${a.calLabel || '-'}</strong>${a.lunarSub ? `(${a.lunarSub})` : ''}이고, 절입은 <strong>${a.jeolgiLabel || '-'}</strong>, 사주상 해는 <strong>${a.sajuYear}년</strong>입니다. 이 앱은 한국천문연구원의 음력·윤달 표와 24절기 시각으로 원국을 세웁니다.`
+        app: a => `${a.userName || '님'}의 입력은 <strong>${a.calLabel || '-'}</strong>${a.lunarSub ? `(${a.lunarSub})` : ''}이고, 절입은 <strong>${a.jeolgiLabel || '-'}</strong>, 사주상 해는 <strong>${a.sajuYear}년</strong>입니다. 이 앱은 한국천문연구원의 음력·윤달 표와 24절기 시각으로 원국을 세우고, 그 절입으로 그달의 월건(月建)을 정합니다.`
       },
       {
         id: 'jintaeyangsi', cat: '고전·체계', name: '진태양시(眞太陽時)',
@@ -14901,7 +14901,7 @@
       },
       {
         id: 'chung', cat: '작용·원리', name: '충(沖)',
-        keys: [/충\(沖\)|육충|충살|지지충|삼충|충월|충이\s*(걸|들|오)|충을\s*(맞|이루)/],
+        keys: [/충\(沖\)|육충|충살|지지충|삼충|충월|충이\s*(걸|들|오)|충을\s*(맞|이루)|^충\s*$/],
         def: '정면으로 부딪히는 관계입니다. 지지는 자오·축미·인신·묘유·진술·사해 여섯 쌍이 있고, 천간은 갑경·을신·병임·정계 네 쌍이 있습니다. 이사·변동·사고의 신호로 보지만, 그 기운이 용신이면 도약으로 바뀝니다.',
         app: a => {
           const t = qaRelText(a, '충');
@@ -15259,7 +15259,7 @@
       },
       {
         id: 'ganji', cat: '구성 요소', name: '천간(天干)·지지(地支)',
-        keys: [/천간|天干|지지\(地支\)|지지가\s*뭐|지지란/],
+        keys: [/천간|天干|지지\(地支\)|지지가\s*뭐|지지란|^지지\s*$/],
         def: '천간은 하늘의 기운을 열 글자(갑을병정무기경신임계)로, 지지는 땅의 기운을 열두 글자(자축인묘진사오미신유술해)로 나타낸 것입니다. 천간은 겉으로 드러난 마음과 활동, 지지는 속과 현실·환경을 봅니다.',
         app: a => `${a.userName || '님'}의 천간은 <strong>${[a.yStem, a.mStem, a.dStem, a.hStem].filter(x => x >= 0).map(x => `${STEMS[x]}(${STEMS_KOR[x]})`).join(' · ')}</strong>, 지지는 <strong>${[a.yBranch, a.mBranch, a.dBranch, a.hBranch].filter(x => x >= 0).map(x => `${BRANCHES[x]}(${BRANCHES_KOR[x]})`).join(' · ')}</strong>입니다. 천간 ${STEMS[a.dStem]}(${STEMS_KOR[a.dStem]})${josaKo(STEMS_KOR[a.dStem], 'subj')} 나(일간)이고, 지지 ${BRANCHES[a.mBranch]}(${BRANCHES_KOR[a.mBranch]})${josaKo(BRANCHES_KOR[a.mBranch], 'subj')} 태어난 달의 계절입니다.`
       },
