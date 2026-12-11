@@ -1098,17 +1098,7 @@
 
         <!-- v74b: 내부 연구용 소거법 계산 원리(A~D 나란히) 상자 제거 — 화면에 남기지 않는다 -->
 
-        <!-- v74: 고전 명조 비교는 학술 참고라 접어 둔다 -->
-        <details class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
-          <summary class="cursor-pointer font-black text-[#7c2d12] text-sm sm:text-base">📜 참고 — 내 사주와 닮은 옛 명조 찾기 (눌러서 펼치기)</summary>
-          <div id="classicMatchBody" class="mt-3 space-y-2.5 text-sm sm:text-[15px] text-[#1c1917] leading-relaxed"></div>
-        </details>
-
-        <!-- v74: 특수격 판정도 학술 참고라 접어 둔다 -->
-        <details class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
-          <summary class="cursor-pointer font-black text-[#7c2d12] text-sm sm:text-base">🔮 참고 — 특수한 격(화기격·종격·전왕격) 판정 (눌러서 펼치기)</summary>
-          <div id="specialGridBody" class="mt-3 space-y-3 text-sm sm:text-[15px] text-[#1c1917] leading-relaxed"></div>
-        </details>
+        <!-- v74b: 옛 명조 찾기·특수한 격 참고 상자 2종은 화면에서 삭제(2026-12-11) -->
 
         <!-- [B] 제0부 · 원국 핵심 병증 · 한난조습 · 자식궁 · 충형 직설 진단서 -->
         <section class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
@@ -13224,8 +13214,7 @@
 
       try { renderLayerPanel(a); } catch (e) { console.warn('layer panel', e); }
       try { renderEliminationSection(a); } catch (e) { console.warn('elimination section', e); }
-      try { renderClassicMatchSection(a); } catch (e) { console.warn('classic match', e); }
-      try { renderSpecialGridSection(a); } catch (e) { console.warn('special grid', e); }
+      /* v74b: 옛 명조 찾기·특수한 격 참고 상자 삭제로 렌더 호출 제거 (계산·다른 부는 그대로) */
       try { renderV61Extras(a); } catch (e) { console.warn('v61 extras', e); }
       document.getElementById('resGyeokBadge').textContent = a.gyeokgukName;
       document.getElementById('resStrengthBadge').textContent = `${a.strengthType} (${a.strengthScore100}점)`;
