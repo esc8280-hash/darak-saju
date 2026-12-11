@@ -9801,7 +9801,9 @@
         ? ` <span class="text-[12px] font-bold text-[#44403c]">(표에서 지수가 가장 높은 곳은 ${f.topOrgan} ${f.topScore}이고, 병증 제목이 지목한 ${f.organ}${josaKo(f.organ, 'top')} ${f.band} ${f.score} 구간입니다. 둘 다 한 번씩 살피십시오.)</span>`
         : '';
       return `<div class="p-2.5 mb-2 rounded-xl bg-[#fffdf9] border-2 border-[#b45309] text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
-        🧭 <strong>이 사주에서 옛 책이 먼저 살핀 곳 — ${f.organ}</strong> : ${titleNote} ${ORGAN_FIRST_CARE[f.el] || ''}${diff}
+        <div>🧭 <strong>이 사주에서 옛 책이 먼저 살핀 곳 — ${f.organ}</strong></div>
+        <div class="mt-1">· 근거: ${titleNote}${diff}</div>
+        <div class="mt-0.5">· 할 일: ${ORGAN_FIRST_CARE[f.el] || '증상이 없어도 6개월~1년에 한 번 검진으로 확인하십시오.'}</div>
         <div class="text-[11.5px] text-[#57534e] mt-1">병명을 말하는 것이 아니라, 정기 검진의 순서를 정하는 참고입니다. 몸이 불편하면 이 풀이보다 진료가 먼저입니다.</div>
       </div>`;
     }
@@ -9852,7 +9854,7 @@
       const calTop = (a.personalCal && a.personalCal.futureTop) ? a.personalCal.futureTop : null;
       const healthTail2 = (dwSegs.length
         ? [
-            segPast.length ? `지나온 10년 가운데 원국과 부딪힌 때는 <strong>${segPast.slice(-3).map(segText).join(' / ')}</strong>였습니다.` : '',
+            segPast.length ? `지나온 10년 가운데 원국과 부딪힌 때는 <strong>${segPast.slice(-3).map(segText).join(' / ')}</strong>이었습니다.` : '',
             segNow.length ? `지금 서 있는 <strong>${segNow.map(segText).join(' / ')}</strong>도 그 구간입니다.` : '',
             segFuture.length ? `앞으로 다가올 구간은 <strong>${segFuture.slice(0, 3).map(segText).join(' / ')}</strong>입니다.` : '',
             '이런 때는 좋은 변동(이사·영전·새 일)과 조심할 점(건강·계약·관계의 마찰)이 함께 옵니다. 한 해만 콕 집어 단정하지 않고 10년 구간과 그 안의 후보 해로 적었으니, 후보 해에는 무리한 확장보다 검진과 서류 점검을 먼저 하십시오.',
