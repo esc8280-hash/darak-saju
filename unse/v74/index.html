@@ -9278,7 +9278,7 @@
     function splitFirstSentence(html) {
       let s2 = String(html || '').trim();
       /* 카드 첫머리에 붙는 내부 표지([교차 성격 풀이] 같은 대괄호 라벨)는 결론 문장에서 걷어낸다. */
-      const labelRe = /^(?:<strong>\s*)?\[\s*[^\]]{1,20}\s*\](?:\s*<\/strong>)?\s*/;
+      const labelRe = /^(?:<strong>\s*)?(?:\[\s*[^\]]{1,24}\s*\]|[①-⑩]\s*[^:<：]{1,24}[:：])(?:\s*<\/strong>)?\s*/;
       if (labelRe.test(s2)) s2 = s2.replace(labelRe, '');
       const m = s2.match(/^[\s\S]*?[.。](?=\s|<|$)/);
       if (!m) return { first: '', rest: s2 };
