@@ -13739,7 +13739,7 @@
             ${firstOrganFocusHTML(a)}
             <div class="space-y-1">${((a.verdict && a.verdict.organs.rows.length) ? a.verdict.organs.rows : cd.organMatrix.rows).map(o => `<div><strong>${o.organ}</strong> <span class="text-[#b71c1c] font-black">${o.band}</span> <span class="text-[#57534e] text-[13px]">(지수 ${Math.round(o.score)})</span> — <span class="text-[#44403c]">${o.why}</span></div>`).join('')}</div>
             <div class="text-[13px] text-[#44403c] font-bold mt-1.5 leading-relaxed">(목=간·담·신경 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·림프 / 금=폐·대장·호흡기 / 수=신장·방광·생식기 — 다섯 장부의 오행 불균형 신호를 표본 평균과 견준 표준화 지수(50=보통)로 본 값입니다. <strong>전통 명리 분류일 뿐 실제 질병 가능성·수명이 아닙니다.</strong>)</div>
-            ${!a.hourKnown ? `<div id="organHourConsensus" data-key="${a.fullGanjiKor}|${a.gender}" class="text-[12.5px] text-[#7c2d12] font-bold mt-1.5 leading-relaxed">⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생년월일이라도 시각(12시진)에 따라 이 표의 1순위 장부가 달라질 수 있습니다. 지금 12시진을 하나씩 계산해 <strong>몇 칸에서 같은 결론인지</strong> 확인하고 있습니다…</div>` : ''}
+            ${!isHourKnown(a) ? `<div id="organHourConsensus" data-key="${a.fullGanjiKor}|${a.gender}" class="text-[12.5px] text-[#7c2d12] font-bold mt-1.5 leading-relaxed">⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생년월일이라도 시각(12시진)에 따라 이 표의 1순위 장부가 달라질 수 있습니다. 지금 12시진을 하나씩 계산해 <strong>몇 칸에서 같은 결론인지</strong> 확인하고 있습니다…</div>` : ''}
           </div>
 ` : ''}
           <p class="text-[#7c2d12] font-medium">• <strong>사고수·수술수·관재 요인:</strong> ${cd.accidentSignals.length ? cd.accidentSignals.join(', ') + '이 작용하는 해에는 전통 명리로 차량·금속 이동과 관재구설, 몸을 다칠 만한 일이 겹치기 쉬운 때로 봅니다(사고 예고 아님). 이동과 서류를 미리 살피십시오.' : '원국 내 직접적 백호·양인은 없으나 일지·월지 충살년에 이동 사고수를 경계해야 합니다.'}</p>
@@ -13772,8 +13772,11 @@
        함께 적는다. 계산값(원국·장부 지수)은 4차와 같고 표시만 바꾼다. */
     let __organHourCache = {};
     function organHourKey(a) { return `${a.fullGanjiKor}|${a.gender}`; }
+    /* v74 5차: a.hourKnown 필드는 analysis에 없다(verdict.hourKnown에만 있다). a.hourKnown을 쓰면
+       늘 undefined라 시각을 아는 사람에게도 '시간 모름' 안내가 붙던 4차 버그를 여기서 바로잡는다. */
+    function isHourKnown(a) { return !!(a && a.hBranch !== undefined && a.hBranch >= 0); }
     function scheduleOrganHourConsensus(a) {
-      if (!a || a.hourKnown) return;
+      if (!a || isHourKnown(a)) return;
       const el = document.getElementById('organHourConsensus');
       if (!el) return;
       const key = organHourKey(a);
@@ -13831,13 +13834,16 @@
       const myFloor = f ? f.el : myTop;
       let out = `⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생일이라도 시각에 따라 장부 순서가 달라집니다. 12시진을 모두 계산해 보니 1순위 장부는 <strong>${listT}</strong>이었고, '옛 책이 먼저 살핀 곳'은 <strong>${listF}</strong>이었습니다.`;
       if (myTop) {
-        if (ct[myTop] && ct[myTop] <= 5) {
-          out += ` 지금 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${ct[myTop]}칸</strong>에서만 나온 소수 의견입니다. 가장 많은 <strong>${elName(t1)}</strong> ${n1}칸을 함께 살피십시오.`;
+        const myN = ct[myTop] || 0;
+        if (myN < n1) {
+          out += ` 지금 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>으로, 가장 많은 <strong>${elName(t1)} ${n1}칸</strong>보다 적습니다. 두 곳을 함께 살피십시오.`;
+        } else if (myN === n1 && myTop !== t1) {
+          out += ` 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>이고, <strong>${elName(t1)}</strong>도 ${n1}칸으로 같은 다수입니다.`;
         } else {
-          out += ` 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${ct[myTop] || 0}칸</strong>에서 나온 결과입니다.`;
+          out += ` 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>에서 나온 결과입니다.`;
         }
       }
-      if (myFloor && f1 && f1 !== myFloor && cf[myFloor] && cf[myFloor] <= 5) {
+      if (myFloor && f1 && f1 !== myFloor && cf[myFloor] && cf[myFloor] < m1) {
         out += ` '먼저 살핀 곳'도 지금은 <strong>${orgName(myFloor)}</strong>이지만 12칸 다수는 <strong>${orgName(f1)}</strong> ${m1}칸이니, 두 곳을 함께 보십시오.`;
       }
       out += ` <span class="font-normal text-[#57534e]">태어난 시각을 정확히 알면 이 흔들림이 없어집니다(🕰️ 내 태어난 시간 찾아보기).</span>`;
