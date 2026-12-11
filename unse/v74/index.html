@@ -9276,7 +9276,10 @@
        초·중학생도 읽도록 근거(한자·공식)를 맨 앞에 두지 않고, 결론을 먼저 한 문장으로 놓는다.
        겁주는 말이 나오는 카드에는 같은 카드 안에 '겁주려는 말이 아니다'라는 안내를 붙인다. */
     function splitFirstSentence(html) {
-      const s2 = String(html || '').trim();
+      let s2 = String(html || '').trim();
+      /* 카드 첫머리에 붙는 내부 표지([교차 성격 풀이] 같은 대괄호 라벨)는 결론 문장에서 걷어낸다. */
+      const labelRe = /^(?:<strong>\s*)?\[\s*[^\]]{1,20}\s*\](?:\s*<\/strong>)?\s*/;
+      if (labelRe.test(s2)) s2 = s2.replace(labelRe, '');
       const m = s2.match(/^[\s\S]*?[.。](?=\s|<|$)/);
       if (!m) return { first: '', rest: s2 };
       return { first: m[0].trim(), rest: s2.slice(m[0].length).trim() };
