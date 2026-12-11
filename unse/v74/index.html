@@ -13315,7 +13315,7 @@
         r.why = i === 0 ? '가장 강한 십성 배합이 이 직무군의 핵심 요구와 맞습니다.' : (i === 1 ? '두 번째 십성 결이 이 직무군을 받쳐 줍니다.' : '보조 결이 맞아, 위 두 직무군이 막힐 때 대안이 됩니다.');
         r.against = i === 0 ? '다만 이 직무군은 사람을 자주 상대하므로, 혼자 집중하는 시간을 따로 확보해야 합니다.' : '이 직무군만 오래 하면 다른 결이 눌릴 수 있어 병행이 좋습니다.';
       });
-      return { top: top, all: rows, note: '산업(업종)과 직무(하는 일)를 나누어 보았습니다. 직업 선택은 학력·지역·경제 상황의 영향을 크게 받으므로 이 값은 참고용입니다.' };
+      return { top: top, all: rows, note: '산업(업종)과 직무(하는 일)를 나누어 보았습니다. 직업 선택은 학력·지역·경제 상황의 영향을 크게 받으므로 이 값은 참고용입니다. 공개 인물 5만 7,950명을 대조한 실측에서 이 배속의 직업 예측력은 확인되지 않았습니다.' };
     }
     function buildV61Volatility(a) {
       const now = new Date().getFullYear();
@@ -13429,7 +13429,7 @@
       const jb = buildV61Jobs(a);
       const jBox = document.getElementById('v61JobBox');
       if (jBox) {
-        jBox.innerHTML = `<div class="text-sm font-black text-[#1e3a5f] mb-1 mt-3">직무군 Top-3</div>${jb.top.map((j, i) => `
+        jBox.innerHTML = `<div class="text-sm font-black text-[#1e3a5f] mb-1 mt-3">직무군 참고 순서</div>${jb.top.map((j, i) => `
           <div class="mb-2 p-2 rounded border border-[#dcd0bc] bg-[#fffdf9]">
             <div class="text-xs font-black">${i + 1}순위 ${j.name} <span class="font-normal text-[#57534e]">(${j.score}점)</span></div>
             <div class="text-[11px]">예: ${j.jobs}</div>
@@ -16323,7 +16323,7 @@
       const top = (jobs && jobs.top) || [];
       const body = [
         qaP('내 사주에서 읽은 근거 — ',
-          `최다 십성은 <strong>${per.topGroup || '-'} ${per.topPct || 0}%</strong>이고, 두 번째는 ${per.secondGroup || '-'} ${per.secondPct || 0}%입니다. 직무군으로 계산하면 ${top.length ? top.map((j, i) => `<strong>${i + 1}순위 ${j.name}</strong>(${j.score}점, ${j.jobs})`).join(' · ') : '-'} 순입니다.`),
+          `최다 십성은 <strong>${per.topGroup || '-'} ${per.topPct || 0}%</strong>이고, 두 번째는 ${per.secondGroup || '-'} ${per.secondPct || 0}%입니다. 명리 배속 점수로는 ${top.length ? top.map((j, i) => `<strong>${j.name}</strong>(${j.score}점, ${j.jobs})`).join(' · ') : '-'} 순으로 힘이 실립니다(직업을 맞히는 계산이 아니라 적성의 결을 보는 참고입니다).`),
         top.length ? qaP('왜 이 직무군인가 — ', `${top[0].why} ${top[0].against || ''}`) : '',
         qaP('빛나는 자리 — ', (per.callingShort || (per.calling ? qaClip(per.calling, 2) : '')) || '내가 잘하는 일을 하나 골라 오래 쌓는 쪽이 맞습니다.'),
         age >= 62
