@@ -9917,7 +9917,7 @@
       const band = V78_DIST_BANDS[bi];
       const bar = V78_DIST_BANDS.map((b, i) => {
         const w = D.bins[i] / total * 100;
-        return `<div class="${i === bi ? 'bg-[#b71c1c]' : 'bg-[#dccaa6]'} h-full" style="width:${w.toFixed(3)}%" title="${b.label} ${b.lo}~${b.hi}점 ${w.toFixed(1)}%"></div>`;
+        return `<div class="${i === bi ? 'bg-[#b71c1c]' : 'bg-[#dccaa6]'} h-full" style="width:${w.toFixed(3)}%${i < V78_DIST_BANDS.length - 1 ? ';border-right:1px solid #f3ece0' : ''}" title="${b.label} ${b.lo}~${b.hi}점 ${w.toFixed(1)}%"></div>`;
       }).join('');
       host.innerHTML = `
         <div class="p-2.5 rounded-xl bg-white border border-[#d4bc8c]">
@@ -9926,6 +9926,7 @@
             <span class="text-[11px] font-extrabold text-[#57534e]">${known ? '태어난 시각을 아는 사주(4주)' : '태어난 시각을 모르는 사주(3주)'} 실측 ${total.toLocaleString()}건</span>
           </div>
           <div class="mt-1.5 w-full h-4 rounded-full overflow-hidden border border-[#cbb990] bg-[#f3ece0] flex">${bar}</div>
+          <div class="flex justify-between text-[10px] sm:text-[10.5px] font-extrabold text-[#57534e] mt-0.5"><span>← 힘 약한 사주(극신약)</span><span>힘 센 사주(극신강) →</span></div>
           <div class="mt-1.5 text-[12.5px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
             ${a.userName} 님은 <strong>${band.label} ${sc}점</strong> — 실측 <strong>${total.toLocaleString()}건</strong> 가운데 <strong>${pct.toFixed(1)}%</strong>가 같은 '${band.label}'(${band.lo}~${band.hi}점) 구간입니다.
             나보다 힘이 약한 사주 <strong>${weaker.toFixed(1)}%</strong> · 센 사주 <strong>${stronger.toFixed(1)}%</strong>.
