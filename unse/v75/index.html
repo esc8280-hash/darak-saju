@@ -13497,8 +13497,9 @@
       });
       const top = rows.slice(0, 3);
       top.forEach((r, i) => {
+        const whyJoin = r.why.join(' · ');
         r.why = r.why.length
-          ? `원국에서 ${r.why.join(' · ')}이 이 직무군의 요구와 맞습니다.`
+          ? `원국에서 ${whyJoin}${josaKo(whyJoin, 'subj')} 이 직무군의 요구와 맞습니다.`
           : `두드러지는 십성·신살이 없어 다른 직무군과 견줘 참고로만 둡니다.`;
         r.against = i === 0
           ? '다만 이 직무군 하나로 좁히면 원국의 다른 기운이 눌릴 수 있어, 두 번째 직무군을 곁일로 두는 편이 좋습니다.'
