@@ -16020,7 +16020,7 @@
         const t = isStem ? d.stem : d.branch;
         const hitPos = [];
         natal.forEach(p => { if (p[1] >= 0 && qaPairHas(e.kind, e.rtype, e.i1, e.i2, p[1], t)) hitPos.push(p[0]); });
-        if (hitPos.length) dwHits.push(STEMS_KOR[d.stem] + BRANCHES_KOR[d.branch] + ' 대운(' + d.startAge + '~' + d.endAge + '세 · ' + d.startYear + '~' + (d.startYear + 9) + '년)에서는 ' + hitPos.join('·'));
+        if (hitPos.length) dwHits.push(STEMS_KOR[d.stem] + BRANCHES_KOR[d.branch] + ' 대운(' + d.startAge + '~' + d.endAge + '세 · ' + d.startYear + '~' + (d.startYear + 9) + '년)에서는 ' + hitPos.join('·') + josaKo(hitPos[hitPos.length - 1], 'conj'));
       });
       const yHits = [];
       (a.saeunList || []).forEach(s => {
@@ -16034,7 +16034,7 @@
       let out = won.length
         ? '이 사주 원국에서는 <strong>' + where + '</strong>에 ' + e.labelName + josaKo(e.labelName, 'subj') + ' 걸려 있습니다.'
         : '이 사주 여덟 글자 안에서는 ' + e.labelName + '의 두 글자가 서로 만나지 않았습니다(원국에 이 짝이 없습니다).';
-      if (dwHits.length) out += ' 대운으로는 ' + dwHits.slice(0, 2).join(', ') + '와 다시 걸립니다. 그 10년 동안은 이 관계의 결이 배경으로 깔립니다.';
+      if (dwHits.length) out += ' 대운으로는 ' + dwHits.slice(0, 2).join(', ') + ' 다시 걸립니다. 그 10년 동안은 이 관계의 결이 배경으로 깔립니다.';
       if (yHits.length) out += ' 세운으로는 ' + yHits.slice(0, 5).join(' · ') + '에 다시 옵니다.';
       if (!won.length && !dwHits.length && !yHits.length) out += ' 지금 계산된 대운·세운에도 이 짝은 들어오지 않습니다.';
       out += won.length
@@ -16068,7 +16068,7 @@
         QA_TERMS.push({
           id: 'srel' + idx, cat: '작용·원리', name: full + '(' + hj + ')',
           keys: [new RegExp(k1 + k2 + '\\s*' + (rtype === '천간합' ? '(?:합|' + full + ')' : '(?:충|' + full + ')')), new RegExp(h1 + h2 + '\\s*(?:合|沖)')],
-          def: QA_REL_DEF[rtype] + ' ' + STEMS_FULL[i1] + '(' + h1 + ')와 ' + STEMS_FULL[i2] + '(' + h2 + ')가 만난 천간의 짝입니다.',
+          def: QA_REL_DEF[rtype] + ' ' + STEMS_FULL[i1] + '(' + h1 + ')' + josaKo(STEMS_FULL[i1], 'conj') + ' ' + STEMS_FULL[i2] + '(' + h2 + ')' + josaKo(STEMS_FULL[i2], 'subj') + ' 만난 천간의 짝입니다.',
           app: a => qaPairAnswer(a, { kind: 'stem', rtype: rtype, i1: i1, i2: i2, labelName: full })
         });
       });
