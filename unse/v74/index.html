@@ -16740,7 +16740,7 @@
       parts.push(`${y}년은 <strong>${STEMS_KOR[ys]}${BRANCHES_KOR[yb]}년(${STEMS[ys]}${BRANCHES[yb]})</strong>입니다. 세운의 천간은 <strong>${ySip}</strong>, 지지는 <strong>${ybSip}</strong>입니다.`);
       if (dw) parts.push(`이때는 <strong>${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${dw.startAge}~${dw.endAge}세 · ${dw.startYear}~${dw.startYear + 9}년)</strong> 안이었습니다.`);
       const lab = list => { const o = []; list.forEach(x => { if (o.indexOf(x.label) < 0) o.push(x.label + '(' + x.where + ')'); }); return o; };
-      if (yc.length) parts.push(`세운 ${BRANCHES[yb]}가 원국의 <strong>${lab(yc).join(' · ')}</strong>로 부딪혔습니다.`);
+      if (yc.length) parts.push(`세운 ${BRANCHES[yb]}(${BRANCHES_KOR[yb]})${josaKo(BRANCHES_KOR[yb], 'subj')} 원국의 <strong>${lab(yc).join(' · ')}</strong>로 부딪혔습니다.`);
       if (dc.length) parts.push(`대운도 원국의 <strong>${lab(dc).join(' · ')}</strong>를 건드리고 있었습니다.`);
       if (yc.length || dc.length) parts.push('이런 해는 일과 사람 사이에서 판이 흔들리고, 말이 오가다 <strong>오해·구설</strong>이 붙기 쉽습니다. 하지 않은 말이 잘못 전해지기 쉬우니 중요한 이야기는 글로 남기고, 감정이 상했을 때 그 자리에서 따지지 마십시오.');
       else parts.push('이 해에는 원국의 일지·월지·시지와 부딪히는 충·형·파가 두드러지지 않았습니다.');
