@@ -5540,7 +5540,7 @@
       const spouseStarAxis = isSpouseMuddy ? 'muddy' : (isSpouseZero ? 'none' : (spouseStarInDay ? 'inDay' : 'normal'));
       const SPOUSE_FRICTION_TEXT = {
         clash: '가까울수록 말이 세게 부딪히는 결입니다. 서로 다르다는 것을 인정하고 그 자리에서 말로 풀면 오히려 정이 깊어지지만, 미뤄 두면 서운함이 오래 남습니다.',
-        light: '큰 충돌은 없지만 사소한 서운함이 조용히 쌓이기 쉬운 결입니다. 말하지 않고 넘기면 상대는 모른 채 같은 일이 되풀이됩니다.',
+        light: '겉으로 크게 부딪히기보다는 사소한 서운함이 조용히 쌓이기 쉬운 결입니다. 말하지 않고 넘기면 상대는 모른 채 같은 일이 되풀이됩니다.',
         none: '일지(배우자궁)를 정면으로 흔드는 충·형은 없어, 큰 파도보다 잔잔한 물처럼 오래 가는 결입니다.'
       };
       const SPOUSE_BOND_TEXT = spouseBondAxis
@@ -5707,6 +5707,7 @@
           : SPOUSE_LIKE_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'none' ? ' 혼자만의 시간과 일을 존중해 주는 사람이어야 오래 갑니다.' : '') + ' ' + SPOUSE_WARN_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'muddy' ? ' 돈과 집안일의 결정권을 처음부터 반씩 나눠 두십시오.' : '')}`
         + ((!spouseThinSignal && spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
         + (spouseThinSignal ? '' : `<br/><br/><strong>⑤ 마음 써야 할 시기</strong> — ${spouseTiming}`)
+        + (spouseThinSignal ? '' : ' (지금 곁에 배우자가 없다면, 위의 \'배우자\'는 가족·가까운 사람으로 바꿔 읽으십시오.)')
         + ' <strong>이 판정은 경향이며, 사주만으로 배우자의 유무·사별·이혼·만혼을 확정하지 않습니다.</strong>';
       const spouseBrief = spouseThinSignal
         ? `일지 ${SPOUSE_DAY_SIP} · 인연이 늦게 오거나 스스로 서는 결 — ${SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || ''} ${SPOUSE_BOND_TEXT} ${SPOUSE_STAR_TEXT[spouseStarAxis]} 인연이 이어지는 때 — ${spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'}`
@@ -13664,10 +13665,11 @@
       /* 50±5 안에 든 영역은 '평균'으로 한 줄 요약한다(중간값에 구체 서술을 붙이면 누구에게나 맞는 말이 된다). */
       rows.forEach(r => { r.avg = Math.abs(r.score - 50) <= 5; });
       const grpAsc = raw5.slice().sort((x, y) => x[1] - y[1]);
-      /* 50±5를 벗어난 영역만 '두드러진 결'로 세운다. 50 근처(평균)를 두드러진 결로 올리면
-         49점짜리 '결정을 남에게 미루는' 문장이 '가장 두드러진 기질'로 둔갑한다. */
-      const byDev = rows.slice().sort((x, y) => (Math.abs(y.score - 50) - Math.abs(x.score - 50)) || (y.score - x.score));
-      const marked = byDev.filter(r => Math.abs(r.score - 50) > 5).slice(0, 2);
+      /* '앞선 쪽'(55점 초과)에서만 두드러진 결을 고른다. 50 근처(평균)를 올리면 49점짜리
+         '결정을 남에게 미루는' 문장이 '가장 두드러진 기질'로 둔갑하고, 낮은 쪽(드문 편)을 올리면
+         그 사람과 반대되는 문장을 확신 있게 내세우게 된다. 낮은 영역은 아래 8영역 카드에만 남긴다. */
+      const byDev = rows.slice().sort((x, y) => (y.score - x.score));
+      const marked = byDev.filter(r => r.score > 55).slice(0, 2);
       const sharp2 = marked.map((r, i) => {
         const g = grpAsc[Math.min(i, grpAsc.length - 1)] || ['인성', 0];
         const pctG = Math.round(g[1] / tot5 * 100);
