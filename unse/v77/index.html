@@ -9578,13 +9578,17 @@
       const host = document.getElementById('ilganTraitBox');
       if (!host) return;
       const prof = DAY_STEM_PROFILE[a.dStem];
+      /* v77: 십성 배치도 '일간을 뺀 글자 수'로 센다 — 핵심 기질 5줄·한눈에 보는 네 칸과 같은 기준.
+         (이전에는 월령 가중 세력비라, 같은 화면에서 '비겁 32%'와 '비겁 0자'가 함께 나왔다.) */
+      const cntT = (a.coldDiag && a.coldDiag.sipCounts) || {};
+      const bjT = Math.max(0, (cntT['비견'] || 0) - 1);
       const groupDefs = [
-        { label: '비겁(주체성)', pct: a.ipPct.bigeop },
-        { label: '식상(표현·재능)', pct: a.ipPct.siksang },
-        { label: '재성(재물·현실)', pct: a.ipPct.jaeseong },
-        { label: '관성(명예·직장)', pct: a.ipPct.gwanseong },
-        { label: '인성(학문·귀인)', pct: a.ipPct.inseong }
-      ].sort((x, y) => y.pct - x.pct);
+        { label: '비겁(주체성)', n: bjT + (cntT['겁재'] || 0) },
+        { label: '식상(표현·재능)', n: (cntT['식신'] || 0) + (cntT['상관'] || 0) },
+        { label: '재성(재물·현실)', n: (cntT['편재'] || 0) + (cntT['정재'] || 0) },
+        { label: '관성(명예·직장)', n: (cntT['편관'] || 0) + (cntT['정관'] || 0) },
+        { label: '인성(학문·귀인)', n: (cntT['편인'] || 0) + (cntT['정인'] || 0) }
+      ].sort((x, y) => y.n - x.n);
       const top = groupDefs[0];
       const second = groupDefs[1];
       const shortOf = (lbl) => lbl.split('(')[0];
@@ -9597,9 +9601,9 @@
           <div class="font-black text-[#7c2d12] mb-1">${prof.title}</div>
           <p>${prof.body}</p>
         </div>
-        <p class="mb-1.5"><strong>십성 배치(월령 가중 세력비):</strong> ${groupDefs.map(e => `${shortOf(e.label)} <strong>${e.pct}%</strong>`).join(' · ')}
-          → <strong>${shortOf(top.label)}</strong>이 가장 강한 명식입니다. ${SIPSUNG_GROUP_PROFILE[top.label] || ''}
-          두 번째인 <strong>${shortOf(second.label)}</strong>(${second.pct}%) 기운이 함께 작용합니다.</p>
+        <p class="mb-1.5"><strong>십성 배치(일간을 뺀 글자 수):</strong> ${groupDefs.map(e => `${shortOf(e.label)} <strong>${e.n}자</strong>`).join(' · ')}
+          → <strong>${shortOf(top.label)}</strong>${josaKo(shortOf(top.label), 'subj')} 가장 강한 명식입니다. ${SIPSUNG_GROUP_PROFILE[top.label] || ''}
+          두 번째인 <strong>${shortOf(second.label)}</strong>(${second.n}자) 기운이 함께 작용합니다.</p>
         <p class="mb-1.5"><strong>일주·일지:</strong> ${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]}일주 — 일지 ${BRANCHES_KOR[a.dBranch]}(${BRANCHES_FULL[a.dBranch]})의 본기는 ${iljiSip}, 지장간은 ${hiddenSip}이며 12운성은 <strong>${getUnseong(a.dStem, a.dBranch)}</strong>입니다. ${UNSEONG_TRAIT[getUnseong(a.dStem, a.dBranch)] || ''}.</p>
         <p><strong>종합 성정:</strong> ${a.strengthScore100 >= 55
           ? (a.isMyRooted
@@ -9609,7 +9613,7 @@
             ? '기운이 얇아 혼자 다 짊어지면 먼저 지치므로, 사람과 제도·조직의 힘을 빌릴 때 크게 풀립니다.'
             : '기운이 고르게 잡혀 있어 상황에 맞춰 밀고 물러서는 판단이 강점입니다.')} ${a.specialGrid ? `${a.specialGrid.name}으로 판을 쥔 기세(${a.specialGrid.label} ${a.specialGrid.pct}%)에 몸을 싣는 쪽이 이롭고, 그 기세를 거스르는 독단이 가장 큰 흠입니다.` : `용신 ${EL_SHORT[a.yongsinEl]}${elJosa(a.yongsinEl, 'conj')} 기신 ${EL_SHORT[a.gisinEl]}의 흐름을 살펴 해마다 속도를 정하십시오.`}
         </p>
-        <p class="text-[11px] text-[#57534e] font-bold mt-1.5">※ 일간 성정(性情)은 자평진전·적천수의 십간론을, 십성 배치는 월령 가중 세력비를 기준으로 판독했습니다.</p>
+        <p class="text-[11px] text-[#57534e] font-bold mt-1.5">※ 일간 성정(性情)은 자평진전·적천수의 십간론을, 십성 배치는 일간을 뺀 글자 수(나를 세지 않는 원전의 육친 배속)를 기준으로 판독했습니다.</p>
       `;
     }
 
@@ -9780,7 +9784,7 @@
         <div class="p-3 rounded-2xl bg-white border border-[#e4cfa2]">
           <div class="text-[11.5px] font-black text-[#7c2d12] mb-1">① 성격 (두 줄)</div>
           <div>· 타고난 결은 <strong>${profShort || '제 일간'}</strong> — 겉으로는 ${bandPlain} <strong>${bandHead}</strong>입니다.</div>
-          <div>· 힘을 쓰는 곳은 <strong>${persona.topGroup} ${persona.topPct}%</strong> — ${topPlain}입니다.${persona.secondGroup ? ` 그다음은 ${persona.secondGroup} ${persona.secondPct}%입니다.` : ''}</div>
+          <div>· 힘을 쓰는 곳은 <strong>${persona.topGroup} ${persona.topPct}%</strong> — ${topPlain}입니다.${persona.secondGroup ? (persona.secondPct === persona.topPct ? ` ${persona.secondGroup}도 ${persona.secondPct}%로 함께 많습니다.` : ` 그다음은 ${persona.secondGroup} ${persona.secondPct}%입니다.`) : ''}</div>
         </div>
         <div class="p-3 rounded-2xl bg-white border border-[#e4cfa2]">
           <div class="text-[11.5px] font-black text-[#7c2d12] mb-1">② 다섯 기운(오행) 개수</div>
@@ -10499,13 +10503,22 @@
       const season = PERSONA_SEASON[personaSeasonKey(a.mBranch)] || PERSONA_SEASON.wetEarth;
       const seasonName = (MONTH_SEASON_LABEL[a.mBranch] || {}).label || '';
 
-      const groups = [
-        { key: '비겁', label: '비겁(주체성)', pct: a.ipPct.bigeop },
-        { key: '식상', label: '식상(표현·재능)', pct: a.ipPct.siksang },
-        { key: '재성', label: '재성(재물·현실)', pct: a.ipPct.jaeseong },
-        { key: '관성', label: '관성(명예·직장)', pct: a.ipPct.gwanseong },
-        { key: '인성', label: '인성(학문·귀인)', pct: a.ipPct.inseong }
-      ].sort((x, y) => y.pct - x.pct);
+      /* v77: '대표 십성'의 기준을 핵심 기질 5줄과 하나로 맞춘다.
+         v76까지 이 카드는 월령 가중 세력비(a.ipPct)로 대표 십성을 뽑았고, 성격 핵심 기질은
+         일간을 뺀 글자 수로 뽑아, 같은 화면에서 '비겁 32%'와 '비겁이 0%로 거의 없어'가
+         함께 나오는 모순이 있었다(실서버 390px 확인). 이제 양쪽 모두 일간을 뺀 글자 수로 센다. */
+      const cnt5 = (a.coldDiag && a.coldDiag.sipCounts) || {};
+      const bjAdj5 = Math.max(0, (cnt5['비견'] || 0) - 1);
+      const g5raw = [
+        { key: '비겁', label: '비겁(주체성)', n: bjAdj5 + (cnt5['겁재'] || 0) },
+        { key: '식상', label: '식상(표현·재능)', n: (cnt5['식신'] || 0) + (cnt5['상관'] || 0) },
+        { key: '재성', label: '재성(재물·현실)', n: (cnt5['편재'] || 0) + (cnt5['정재'] || 0) },
+        { key: '관성', label: '관성(명예·직장)', n: (cnt5['편관'] || 0) + (cnt5['정관'] || 0) },
+        { key: '인성', label: '인성(학문·귀인)', n: (cnt5['편인'] || 0) + (cnt5['정인'] || 0) }
+      ];
+      const tot5n = g5raw.reduce((s, g) => s + g.n, 0) || 1;
+      const groups = g5raw.map(g => ({ key: g.key, label: g.label, n: g.n, pct: Math.round(g.n / tot5n * 100) }))
+        .sort((x, y) => y.n - x.n);
       const top = groups[0], second = groups[1];
       const topDef = PERSONA_SIPSUNG[top.key];
       const secondDef = PERSONA_SIPSUNG[second.key];
@@ -10571,16 +10584,10 @@
           thin: '배우고 기록하는 힘은 얇아, 준비 없이 뛰어들기보다 익힌 것을 오래 쓰는 쪽이 맞습니다'
         }
       };
-      const careerGroupLines = [
-        { key: '비겁', pct: a.ipPct.bigeop },
-        { key: '식상', pct: a.ipPct.siksang },
-        { key: '재성', pct: a.ipPct.jaeseong },
-        { key: '관성', pct: a.ipPct.gwanseong },
-        { key: '인성', pct: a.ipPct.inseong }
-      ].map(g => {
+      const careerGroupLines = groups.map(g => {
         const def = CAREER_GROUP_LINE[g.key];
-        const band = g.pct >= 25 ? 'strong' : (g.pct >= 12 ? 'mid' : 'thin');
-        return `<strong>${g.key} ${Math.round(g.pct)}%</strong>(${def.mean}) — ${def[band]}.`;
+        const band = g.n >= 2 ? 'strong' : (g.n >= 1 ? 'mid' : 'thin');
+        return `<strong>${g.key} ${g.n}자</strong>(${def.mean}) — ${def[band]}.`;
       });
       const calling = `직업은 한 가지로 잘라 단정하지 않습니다. 원국에 실제로 들어 있는 기운을 나란히 놓고 보면, 어느 자리에서 힘이 붙는지가 드러납니다.<br/>· ${careerGroupLines.join('<br/>· ')}<br/>이 가운데 <strong>${topDef.w}</strong>이 실제 수단이 되고${sinsalWork.length ? `, 여기에 ${sinsalWork.join(', ')}의 기운이 얹힙니다` : ''}. 반대로 ${topDef.avoid} 같은 자리는 이 사주에서 힘이 새는 곳입니다. 군인·공무원·전문직처럼 이름이 붙은 직업 하나로 사람을 가르는 것은 명리로도 정확하지 않으니, 위의 기운이 실제 삶에서 어느 자리에 쓰였는지를 견주어 읽으십시오.`;
       const callingShort = `원국의 기운으로 보면 ${topDef.w}이 실제 수단이 되고, ${topDef.avoid} 같은 자리는 힘이 새는 곳입니다. 직업 이름 하나로 사람을 가르지는 않습니다.`;
