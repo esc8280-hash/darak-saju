@@ -5694,19 +5694,27 @@
         self: '전부를 맡기지 않고 제 몫을 지키는 쪽입니다. 서로의 결정권을 인정하면 오래가고, 한쪽으로 쏠리면 힘겨루기가 됩니다.',
         balance: '기대는 쪽도 밀어내는 쪽도 아니어서, 상대의 형편을 보며 맞추는 편입니다. 다만 맞추기만 하다 보면 제 속이 늦게 드러납니다.'
       };
+      /* v79: 표현 축(말로 / 살림·행동으로 / 조용히 마음으로 / 서로의 몫) 한 문장.
+         일지 십성 문장은 카드의 '결론 한 문장'으로 올리고, 본문은 네 갈래로만 적는다. */
+      const SPOUSE_EXPR_TEXT = {
+        talk: '마음이 오갈 때 말이 먼저 나갑니다. 할 말을 참지 못해 그대로 꺼내는 대신, 그만큼 속이 투명하게 드러나는 결입니다.',
+        deed: '말보다 살림과 행동으로 정을 표현합니다. 챙기고 보살피는 일로 마음을 보이니, 상대가 그 뜻을 알아보게 해 주는 것이 관건입니다.',
+        quiet: '마음을 쉽게 꺼내지 않고 조용히 챙기는 쪽입니다. 표현이 적어 서운함이 생기기 쉬우니, 고맙다는 말을 한 번씩 꺼내십시오.',
+        side: '말보다 함께 해 보는 일로 마음을 확인하는 편입니다. 각자의 시간을 인정하면서도 같이 하는 일을 하나씩 두면 정이 오래갑니다.'
+      };
       const spouseDaySipLine = (SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || '')
         + (spouseThinSignal ? ' 곁에 사람이 아직 없다면, 이 결은 가족·가까운 사람에게도 같은 모습으로 나타납니다.' : '');
-      let spouseRealityText = `<strong>① 거리와 표현</strong> — ${spouseDaySipLine} ${SPOUSE_BOND_TEXT}`
+      let spouseRealityText = `${spouseDaySipLine}`
+        + `<br/><br/><strong>가. 거리와 표현</strong> — ${SPOUSE_BOND_TEXT} ${SPOUSE_EXPR_TEXT[spouseExprAxis] || ''}`
         + (spouseThinSignal
-          ? `<br/><br/><strong>② 인연이 이어지는 때</strong> — ${spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'}`
-          : `<br/><br/><strong>② 갈등이 생길 때</strong> — ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]}`
-            + `<br/><br/><strong>③ 의지하는 자리</strong> — ${SPOUSE_DEPEND_TEXT[spouseDependAxis]} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarRich ? ' ' + spouseStarRich : ''}`)
+          ? `<br/><br/><strong>나. 스스로 서는 결</strong> — ${SPOUSE_STAR_TEXT.none}`
+          : `<br/><br/><strong>나. 갈등이 생길 때</strong> — ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]}`
+            + `<br/><br/><strong>다. 의지하는 자리</strong> — ${SPOUSE_DEPEND_TEXT[spouseDependAxis]} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarRich ? ' ' + spouseStarRich : ''}`)
         + (spouseStructureFrank.length ? '<br/><br/>' + spouseStructureFrank.join('<br/><br/>') : '')
-        + `<br/><br/><strong>${spouseThinSignal ? '③' : '④'} 잘 지내는 요령</strong> — ${spouseThinSignal
+        + `<br/><br/><strong>${spouseThinSignal ? '다' : '라'}. 잘 지내는 요령</strong> — ${spouseThinSignal
           ? '마음을 말로 옮기는 연습이 먼저입니다. 혼자만의 시간과 일을 존중해 주고, 살림·일의 반경이 겹치는 사람과 오래 갑니다. 그렇게 사람을 만나면 서운한 일이 생겨도 그날 안에 한 번은 말로 꺼내십시오.'
           : SPOUSE_LIKE_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'none' ? ' 혼자만의 시간과 일을 존중해 주는 사람이어야 오래 갑니다.' : '') + ' ' + SPOUSE_WARN_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'muddy' ? ' 돈과 집안일의 결정권을 처음부터 반씩 나눠 두십시오.' : '')}`
         + ((!spouseThinSignal && spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
-        + (spouseThinSignal ? '' : `<br/><br/><strong>⑤ 마음 써야 할 시기</strong> — ${spouseTiming}`)
         + (spouseThinSignal ? '' : ' (지금 곁에 배우자가 없다면, 위의 \'배우자\'는 가족·가까운 사람으로 바꿔 읽으십시오.)')
         + ' <strong>이 판정은 경향이며, 사주만으로 배우자의 유무·사별·이혼·만혼을 확정하지 않습니다.</strong>';
       const spouseBrief = spouseThinSignal
@@ -6243,7 +6251,9 @@
         childWeakSignals,
         childRealityText,
         spouseBadge,
-        spouseAxes: { friction: spouseFrictionAxis, bond: spouseBondAxis, star: spouseStarAxis },
+        spouseThinSignal,
+        spouseMeetingNote,
+        spouseAxes: { friction: spouseFrictionAxis, bond: spouseBondAxis, expr: spouseExprAxis, depend: spouseDependAxis },
         spouseBrief,
         spouseNetFriction: null,
         spouseFrictionSignals: [],
@@ -14607,8 +14617,12 @@
           badge: cd.spouseBadge,
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
           p2: `${cd.spouseRealityText}`,
-          p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충이나 형을 받는 해에 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
-          p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오. 이 판정은 혼인 이력을 맞히는 것이 아니라 배우자궁의 결(가까울수록 부딪히는지, 각자 서는지)을 읽은 것입니다. 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과이니 풀이는 참고로만 삼가 읽으십시오.`
+          p3: cd.spouseThinSignal
+            ? `지금은 배우자와의 마찰을 말할 자리가 아니라 <strong>인연이 이어지는 때</strong>를 보는 단계입니다.${cd.spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'} 그 무렵에 사람을 만날 자리를 스스로 만들어 두면 좋습니다.`
+            : `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 그 무렵은 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 받거나 배우자궁을 건드리는 해와 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
+          p4: (cd.spouseThinSignal
+            ? `곁에 사람이 아직 없다면, 마음을 말로 옮기는 연습부터 하십시오. 좋은 사람을 만나면 내 일과 생활을 통째로 내주지 말고 서로의 몫을 나눠 두십시오. 이 판정은 혼인 이력을 맞히는 것이 아니며, 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과입니다.`
+            : `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오. 이 판정은 혼인 이력을 맞히는 것이 아니라 배우자궁의 결(가까울수록 부딪히는지, 각자 서는지)을 읽은 것입니다. 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과이니 풀이는 참고로만 삼가 읽으십시오.`)
         },
         haengdong: {
           badge: cd.accidentSignals.length ? '이동 신중 · 안전 우선형' : '충형일 회피 · 신중이동형',
