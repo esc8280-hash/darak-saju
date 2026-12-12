@@ -13258,7 +13258,7 @@
       return {
         domains: rows, top: top, bottom: bottom,
         top2: top.map(r => r.name).join('·'),
-        note: '8개 행동 영역은 명리 십성 배합을 행동 영역에 대응시킨 가설이며, 표준 성격검사(Big Five 등)로 검증한 값이 아닙니다. 점수는 십성 비중(균형 20%)을 세·네 갈래 보완 경로로 합산해 50을 중심으로 편 점수이고, 등급(두드러짐·보통 범위·드문 편)은 공개 인물 DB 106,303명에서 뽑은 6,947명 표본의 영역별 분포(평균±0.5 표준편차)와 견준 상대 위치입니다.'
+        note: '여덟 영역은 명리 십성 배합을 행동 영역에 대응시킨 참고값이며, 심리검사로 검증한 값이 아닙니다. 50이 균형이고, 등급(두드러짐·보통 범위·드문 편)은 공개 인물 6,947명의 영역별 분포와 견준 상대 위치입니다.'
       };
     }
 
@@ -13333,7 +13333,7 @@
         r.why = i === 0 ? '가장 강한 십성 배합이 이 직무군의 핵심 요구와 맞습니다.' : (i === 1 ? '두 번째 십성 결이 이 직무군을 받쳐 줍니다.' : '보조 결이 맞아, 위 두 직무군이 막힐 때 대안이 됩니다.');
         r.against = i === 0 ? '다만 이 직무군은 사람을 자주 상대하므로, 혼자 집중하는 시간을 따로 확보해야 합니다.' : '이 직무군만 오래 하면 다른 결이 눌릴 수 있어 병행이 좋습니다.';
       });
-      return { top: top, all: rows, note: '산업(업종)과 직무(하는 일)를 나누어 보았습니다. 직업 선택은 학력·지역·경제 상황의 영향을 크게 받으므로 이 값은 참고용입니다. 공개 인물 5만 7,217명을 대조한 실측에서 이 배속의 직업 예측력은 확인되지 않았습니다.' };
+      return { top: top, all: rows, note: '산업(업종)과 직무(하는 일)를 나누어 보았습니다. 직업 선택은 학력·지역·경제 상황의 영향을 크게 받으므로 이 값은 참고용입니다. 공개 인물 5만 7,217명과 대조해 보니, 이 배속으로 직업을 맞히는 힘은 확인되지 않았습니다.' };
     }
     function buildV61Volatility(a) {
       const now = new Date().getFullYear();
@@ -13409,14 +13409,14 @@
             const nameKo = { wood: '목(木)', fire: '화(火)', earth: '토(土)', metal: '금(金)', water: '수(水)' };
             const rows2 = y62.table.slice(0, 5).map((r, i) => `<tr class="${i === 0 ? 'font-black' : ''}"><td class="py-1 pr-2">${i + 1}순위</td><td class="py-1 pr-2">${nameKo[r.el] || r.el}</td><td class="py-1 text-[11px]">${r.rule} — ${r.why}</td></tr>`).join('');
             return `<div class="mb-2 pb-2 border-b border-[#dcd0bc]">
-              <div class="text-sm font-black text-[#1c1917]">v63 다중 후보 경쟁 — 후보별 근거 점수 <span class="text-[11px] font-bold text-[#9a3412]">(참고 · 계산에는 쓰지 않음)</span></div>
+              <div class="text-sm font-black text-[#1c1917]">용신 후보별 근거 점수 <span class="text-[11px] font-bold text-[#9a3412]">(참고 · 계산에는 쓰지 않음)</span></div>
               <div class="text-xs text-[#57534e] mt-1">1순위: <strong>${nameKo[y62.primary] || '—'}</strong>${y62.secondary ? ` · 2순위: <strong>${nameKo[y62.secondary]}</strong>` : ''} · 결의 계층: <strong>${y62.level === 'gate' ? '특수격 게이트' : (y62.level === 'johu' ? '조후 우선' : (y62.level === 'gyeok' ? '격국 구응' : '억부 규칙표'))}</strong> · 조후 시급도: <strong>${y61.johuLevel !== undefined ? y61.johuLevel : '—'}/3</strong></div>
               <table class="w-full text-xs mt-1"><tbody>${rows2}</tbody></table>
-              <div class="text-[10px] text-[#78716c] mt-1">순세·억부·병약·조후·격국 다섯 해석이 각각 후보를 내고 근거 점수로 경쟁합니다. 조기 확정으로 후보를 지우지 않으며, 1·2위가 근소하면 복수 후보로 표시합니다. 점수 가중치는 개발 표본 실험값입니다. <strong>이 표의 억부용·조후용은 3계층의 자체 구현이라 본문의 1차 억부·조후 값과 다를 수 있습니다 — 본문·세운·5장부·Q&amp;A는 위의 대표 용신 하나만 씁니다.</strong></div>
+              <div class="text-[10px] text-[#78716c] mt-1">순세·억부·병약·조후·격국 다섯 해석이 각각 후보를 내고 근거 점수로 견줍니다. 1·2위가 근소하면 복수 후보로 표시합니다. <strong>이 표의 값은 본문과 계산 방식이 달라 다를 수 있습니다 — 본문·세운·5장부·Q&amp;A는 위의 대표 용신 하나만 씁니다.</strong></div>
             </div>`;
           })()}
           <table class="w-full text-xs"><tbody>${rows}</tbody></table>
-          <div class="text-[10px] text-[#78716c] mt-1">여섯 목적의 후보를 각각 세우고 원전의 판단 순서(化氣·종격 順勢 → 조후 → 격국 救應 → 억부)로 결의합니다. 가중치는 개발 표본 비교값이며 원전 확정 공식이 아닙니다.</div>`;
+          <div class="text-[10px] text-[#78716c] mt-1">여섯 목적의 후보를 각각 세우고 원전의 판단 순서(化氣·종격 順勢 → 조후 → 격국 救應 → 억부)로 결의합니다. 가중치는 원전에 정해진 공식이 아니라 참고값입니다.</div>`;
       }
       const p8 = (a && a.verdict && a.verdict.persona) ? a.verdict.persona : buildV61Persona8(a);
       const p8Box = document.getElementById('v61Persona8Box');
@@ -13994,7 +13994,7 @@
                       : (cd.totalGwanseong === 0
                         ? `원국에 관성(조직의 규율·윗사람)이 한 자도 없습니다. 위에서 시키는 대로보다 내 방식대로 하는 쪽이 편해, 직장의 인연보다 내 일로 맺은 인연이 오래갑니다. 윗사람과는 예의를 갖추되 거리를 두십시오.`
                         : `비겁 ${cd.totalBigeop} · 식상 ${cd.totalSiksang} · 관성 ${cd.totalGwanseong} · 인성 ${cd.totalInseong}자가 고르게 섞여 있어, 사람을 가리는 기준이 뚜렷하지 않습니다. 그래서 누구와도 무난하지만, 끝까지 남는 사람은 몇 되지 않습니다.`))))))}`,
-          p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)·일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다. ${qaEraText(a)}`,
+          p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)·일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다. ${qaEraText(a, true)}`,
           p4: (() => {
             const rules = [];
             if (cd.totalBigeop >= 2) rules.push('돈이 오가는 부탁(보증·동업·대여)은 정으로도 거절하십시오');
@@ -14267,11 +14267,15 @@
       miniYearsHtml += `</div>`;
 
       const p1 = `<strong>${STEMS_KOR[dw.stem]}${BRANCHES_KOR[dw.branch]} 대운(${STEMS[dw.stem]}${BRANCHES[dw.branch]} · ${dw.startAge}~${dw.endAge}세)</strong>: 천간 <strong>${dw.dsSipsung}(${STEMS_FULL[dw.stem]})</strong> · 지지 <strong>${dw.dbSipsung}(${BRANCHES_FULL[dw.branch]} · 12운성 ${dw.unseong})</strong>. 원국과의 실제 감응: ${allRels.length ? `<strong>${allRels.join(', ')}</strong>` : '원국 직접 충형 없음'}.`;
+      /* v74 최종: 원국과 충·형·파·해·원진이 겹치는 대운은 ① 결론 한 문장에도
+         ‘가까운 사람과 말로 인한 오해·구설’ 안내가 함께 보이게 한다(보편 원리, 특정 인물 예외 없음). */
+      const peopleWarn = (relRels.length > 0 || hasChungDw);
+      const peopleTail = '가까운 사람과 말로 인한 오해·구설을 조심하면 좋습니다';
       const p2 = hasChungDw
-        ? `대운이 원국의 일지·월지와 <strong>[${allRels.filter(x => x.includes('충') || x.includes('형')).join(', ')}]</strong>을 일으키는 파동기입니다. 이 10년은 몸의 피로가 쌓이고 이동·금전에서 마찰이 생기기 쉬운 때로 봅니다. <strong>특정 질병을 예고하는 것이 아니므로</strong> 정기 검진과 복약, 무리한 일정 줄이기로 대비하십시오.${relRels.length ? ` 사람 사이로는 <strong>${relRels.slice(0, 2).join(' · ')}</strong>가 겹쳐 오해·구설·말실수를 조심할 10년입니다.` : ''}`
+        ? `대운이 원국의 일지·월지와 <strong>[${allRels.filter(x => x.includes('충') || x.includes('형')).join(', ')}]</strong>을 일으키는 파동기${peopleWarn ? '이고, ' + peopleTail : '입니다'}. 이 10년은 몸의 피로가 쌓이고 이동·금전에서 마찰이 생기기 쉬운 때로 봅니다. <strong>특정 질병을 예고하는 것이 아니므로</strong> 정기 검진과 복약, 무리한 일정 줄이기로 대비하십시오.${relRels.length ? ` 사람 사이로는 <strong>${relRels.slice(0, 2).join(' · ')}</strong>가 겹쳐 오해·구설·말실수를 조심할 10년입니다.` : ''}`
         : (isGoodDw
-          ? `대운의 <strong>${EL_NAME[dwGoodEl]}</strong> 기운이 ${dwGoodEl === a.yongsinEl ? '용신' : '희신'}에 닿아, 비교적 큰 파국 없이 기존 기반을 유지하고 안정시키는 10년입니다.`
-          : `기운이 정체되기 쉬운 10년이므로 무리한 확장을 피하고 건강과 기존 자산을 지키는 데 집중하시면 좋습니다(투자 권유가 아닙니다).`);
+          ? `대운의 <strong>${EL_NAME[dwGoodEl]}</strong> 기운이 ${dwGoodEl === a.yongsinEl ? '용신' : '희신'}에 닿아, 비교적 큰 파국 없이 기존 기반을 유지하고 안정시키는 10년${peopleWarn ? '이며, ' + peopleTail : '입니다'}.`
+          : `기운이 정체되기 쉬운 10년${peopleWarn ? '이므로 무리한 확장을 피하고, ' + peopleTail + '(투자 권유가 아닙니다).' : '이므로 무리한 확장을 피하고 건강과 기존 자산을 지키는 데 집중하시면 좋습니다(투자 권유가 아닙니다).'}`);
       const p3 = `위 10년 연동표에서 <strong>붉은색으로 표시된 세운 연도</strong>에는 대운과 세운의 충살이 중첩되어 사고수와 건강 악화가 집중됩니다.${relRels.length ? ` 이 대운은 일지(배우자궁·내 자리)·월지(사회·직장)·시지에 <strong>${relRels.slice(0, 2).join(' · ')}</strong>가 걸려, 사람 사이의 오해·서운함이 길게 이어지기 쉽습니다 — 그 자리에서 따지지 말고 하루 묵혀 이야기하십시오.` : ''}`;
       const p4 = `용신인 <strong>${EL_NAME[a.yongsinEl]}</strong> 기운을 보충하고, 보증·동업·장거리 직접 운전을 삼가며 정기검진을 철저히 이행하십시오.`;
 
@@ -16660,24 +16664,38 @@
       const e = qaRelEra(a);
       /* 대운은 ‘이어지는 대운’만 한 구간으로 묶는다(2019~2028년 다음 2029~2038년처럼). */
       const segs = [];
+      let lastIdx = -999;
       e.dwSeq.forEach(sg => {
-        const last = segs[segs.length - 1];
         const thisIdx = (a.daeunList || []).indexOf(sg.dw);
-        const lastIdx = last ? (a.daeunList || []).indexOf(last.dw) : -999;
+        const last = segs[segs.length - 1];
         if (last && thisIdx === lastIdx + 1) {
           last.to = sg.to; last.parts.push({ dw: sg.dw, labels: e.labelOf(sg.hits).slice(0, 2) });
         } else {
           segs.push({ from: sg.from, to: sg.to, dw: sg.dw, parts: [{ dw: sg.dw, labels: e.labelOf(sg.hits).slice(0, 2) }] });
         }
+        lastIdx = thisIdx;
       });
       const now = e.now;
+      /* v74 최종: ‘지금 대운’과 ‘바로 앞 대운’을 따로 잡는다. 두 대운을 한 덩어리로 묶어
+         ‘30년 내리 마찰’처럼 읽히지 않게, 최근 10여 년의 흐름만 한눈에 보이도록. */
+      const cur = e.dwSeq.filter(sg => sg.from <= now && now <= sg.to)[0] || null;
+      const curIdx = cur ? (a.daeunList || []).indexOf(cur.dw) : -1;
+      let prev = null;
+      if (curIdx > 0) {
+        const pdw = (a.daeunList || [])[curIdx - 1];
+        prev = e.dwSeq.filter(sg => sg.dw === pdw)[0] || null;
+      }
       const recent = e.rows.filter(r => r.y >= now - 9 && r.y <= now && (r.yc.length > 0 || !!r.ytalk));
       const ahead = e.rows.filter(r => r.y > now && (r.yc.length > 0 || !!r.ytalk));
-      return { era: e, segs: segs.slice(-2), recent: recent, ahead: ahead };
+      return { era: e, segs: segs, cur: cur, prev: prev, recent: recent, ahead: ahead };
     }
-    function qaEraText(a) {
+    function qaEraText(a, compact) {
       const p = qaEraParts(a);
       if (!p.era.rows.length) return '';
+      /* ‘지금 대운 → 바로 앞 대운’ 순서로, 최근 10여 년만 짧게 짚는다(옛 두 대운을 묶어 장기간 마찰처럼 읽히지 않게). */
+      const dwName = sg => STEMS_KOR[sg.dw.stem] + BRANCHES_KOR[sg.dw.branch] + ' 대운(' + sg.from + '~' + sg.to + '년)';
+      const labs = sg => p.era.labelOf(sg.hits).slice(0, 2).join(' · ');
+      const lastLab = txt => String(txt || '').split(' · ').pop();
       const segs = p.segs.map(sg => {
         const bang = sg.from + (sg.to !== sg.from ? '~' + sg.to : '') + '년';
         const parts = sg.parts.map(x => STEMS_KOR[x.dw.stem] + BRANCHES_KOR[x.dw.branch] + ' 대운' + (x.labels.length ? ': ' + x.labels.join(' · ') : '')).join(' → ');
@@ -16685,12 +16703,25 @@
       });
       const recentYears = p.recent.map(r => r.y);
       let out = '';
-      if (segs.length) out += '대운으로 보면 ' + segs.join(', ') + '이 원국의 일지(배우자궁·내 자리)·월지(사회·직장)·시지(자식·말년궁)와 일간·월간을 충·형·파·해·원진으로 거듭 건드리는 구간입니다. ';
+      if (p.cur) {
+        out += '지금은 <strong>' + dwName(p.cur) + '</strong>으로 ' + (labs(p.cur)
+          ? '원국의 일지(배우자궁·내 자리)·월지(사회·직장)·시지(자식·말년궁)에서 <strong>' + labs(p.cur) + '</strong>' + josaKo(lastLab(labs(p.cur)), 'subj') + ' 걸려 있습니다. '
+          : '원국과 크게 부딪히는 자리는 두드러지지 않습니다. ');
+        if (p.prev) {
+          out += '바로 앞 <strong>' + dwName(p.prev) + '</strong>에도 ' + (labs(p.prev) ? '<strong>' + labs(p.prev) + '</strong>' + josaKo(lastLab(labs(p.prev)), 'subj') + ' ' : '') + '겹쳤으니, 지난 10여 년은 사람 사이에서 말이 흔들리기 쉬운 때가 이어졌습니다. ';
+        } else if (recentYears.length) {
+          out += '최근 몇 해도 세운이 같은 자리를 건드려, 사람 사이에서 말이 흔들리기 쉬운 때가 이어졌습니다. ';
+        }
+      } else if (p.prev) {
+        out += '지금 대운은 원국과 크게 부딪히지 않지만, 바로 앞 <strong>' + dwName(p.prev) + '</strong>에 ' + (labs(p.prev) ? '<strong>' + labs(p.prev) + '</strong>' + josaKo(lastLab(labs(p.prev)), 'subj') + ' ' : '') + '겹쳐 지난 10여 년은 사람 사이에서 말이 흔들리기 쉬운 때였습니다. ';
+      } else if (segs.length) {
+        out += '대운으로 보면 ' + segs.join(', ') + '이 원국의 일지(배우자궁·내 자리)·월지(사회·직장)·시지(자식·말년궁)와 부딪히는 구간입니다. ';
+      }
       if (recentYears.length) {
         out += '그중 세운까지 겹친 해는 <strong>' + recentYears.join('·') + '년</strong>입니다 — 지난 10년(' + (p.era.now - 9) + '~' + p.era.now + '년) 가운데 <strong>' + recentYears.length + '년</strong>에 이 신호가 겹쳤으니, 대인관계의 오해·구설이 길게 이어졌을 수 있습니다. ';
       }
       if (p.ahead.length) out += '앞으로도 ' + p.ahead.slice(0, 4).map(r => r.y + '년').join(' · ') + '에 같은 신호가 다시 옵니다. ';
-      out += '이런 때는 말이 오가다 오해를 사거나, 하지 않은 말이 잘못 전해지는 일이 생기기 쉽습니다 — 중요한 이야기는 얼굴을 보고 글로 남기고, 감정이 상했을 때 그 자리에서 따지지 마십시오. 충·형·파는 ‘나쁜 일이 정해졌다’는 뜻이 아니라, 사람 사이에서 말이 흔들리기 쉬운 때라는 신호입니다.';
+      if (!compact) out += '이런 때는 말이 오가다 오해를 사거나, 하지 않은 말이 잘못 전해지는 일이 생기기 쉽습니다 — 중요한 이야기는 얼굴을 보고 글로 남기고, 감정이 상했을 때 그 자리에서 따지지 마십시오. 충·형·파는 ‘나쁜 일이 정해졌다’는 뜻이 아니라, 사람 사이에서 말이 흔들리기 쉬운 때라는 신호입니다.';
       return out;
     }
     /* 지난해 물음 — 연도 카드는 올해~10년 뒤만 계산하므로, 지난해는
