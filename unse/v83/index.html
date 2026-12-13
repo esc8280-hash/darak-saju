@@ -5776,11 +5776,12 @@
       const spouseTimingPos = (() => {
         const front = spouseStarSpots.some(k => k === '년지' || k === '월지');
         const back = spouseStarSpots.some(k => k === '일지' || k === '시지');
-        if (!spouseStarSpots.length) return '원국에 인연의 별이 드러나지 않아 인연이 늦게 굳는 쪽입니다. 서두르기보다 내 생활의 기반을 먼저 세우면, 인연의 별이 대운·세운으로 들어오는 때 자연스럽게 이어집니다.';
+        if (!spouseStarSpots.length) return '원국에 인연의 별이 드러나지 않아 인연이 늦게 굳는 쪽으로 봅니다(통설). 서두르기보다 내 생활의 기반을 먼저 세우면, 인연의 별이 대운·세운으로 들어오는 때 자연스럽게 이어집니다.';
         if (front && back) return `인연의 별이 ${spouseStarSpots.join('·')}에 걸쳐 앉았습니다. 이른 인연과 늦은 인연이 한 번씩 지나가는 결이라, 처음 만남에 모든 것을 걸기보다 시기를 달리해 다시 마음을 여는 쪽으로 흐르기 쉽습니다.`;
         if (front) return `인연의 별이 ${spouseStarSpots.join('·')}라는 앞자리에 앉아, 인연이 이른 편입니다. 젊어 마음을 정하는 일이 빠르고, 사람을 보는 눈도 일찍 자리를 잡습니다.`;
         return `인연의 별이 ${spouseStarSpots.join('·')}라는 뒷자리에 앉아, 인연이 늦게 굳는 편입니다. 조금 늦게 만난 사람과 오히려 오래가는 결이니, 남보다 늦다는 조급함은 내려놓으십시오.`;
       })();
+      const spouseTimingNote83 = ' 이 시기 풀이는 일주·배우자성 자리에 따른 전통 통설이며, 실제 혼인 나이와 얼마나 맞는지는 실측으로 확인되지 않았습니다.';
       const spouseRestartNote = (spouseStarCount >= 3)
         ? ` 인연의 별이 ${spouseStarCount}자리로 많은 편이라, 관계가 흔들리면 한 사람에게 모든 것을 거는 대신 새로 관계를 세우는 쪽으로 흐르기 쉽습니다(이혼·재혼을 사주로 정하지는 않습니다).`
         : '';
@@ -5795,7 +5796,7 @@
           ? '마음을 말로 옮기는 연습이 먼저입니다. 혼자만의 시간과 일을 존중해 주고, 살림·일의 반경이 겹치는 사람과 오래 갑니다. 그렇게 사람을 만나면 서운한 일이 생겨도 그날 안에 한 번은 말로 꺼내십시오.'
           : SPOUSE_LIKE_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'none' ? ' 혼자만의 시간과 일을 존중해 주는 사람이어야 오래 갑니다.' : '') + ' ' + SPOUSE_WARN_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'muddy' ? ' 돈과 집안일의 결정권을 처음부터 반씩 나눠 두십시오.' : '')}`
         + ((!spouseThinSignal && spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
-        + `<br/><br/><strong>${spouseThinSignal ? '라' : '마'}. 인연의 시기</strong> — ${spouseTimingPos}${spouseRestartNote}`
+        + `<br/><br/><strong>${spouseThinSignal ? '라' : '마'}. 인연의 시기</strong> — ${spouseTimingPos}${spouseRestartNote}${spouseTimingNote83}`
         + ((!spouseThinSignal && spouseEdgeSignal) ? ' ' + SPOUSE_EDGE_TUNE[spouseEdgeKind] : '')
         + (spouseThinSignal ? '' : ' (지금 곁에 배우자가 없다면, 위의 \'배우자\'는 가족·가까운 사람으로 바꿔 읽으십시오.)')
         + ' <strong>이 판정은 경향이며, 사주만으로 배우자의 유무·사별·이혼·만혼을 확정하지 않습니다.</strong>';
