@@ -1,3 +1,6 @@
+<!-- v81 beta(2026-12-13) 시험판: 운영판(/unse/ = v78)과 v50~v80 폴더는 건드리지 않았다. ① [풀이] 배우자운 '부딪힘 글자' 꼬리의 범위를 좁혔다 — v80은 일지 충·형 / 일지 본기 편관·상관·겁재 / 군겁쟁재에 꼬리를 붙여 6,005건 가운데 54.3%(3,262건)에 달해 '흔한 주의'가 되었다. v81은 정통 명리에서 배우자궁(일지)의 충돌·긴장 신호가 분명한 ⑴ 일지 지지 충(沖) ⑵ 일지 본기 편관(칠살 — 일지에 합(合)이 함께 묶인 명식은 제외) 두 가지만 남겼다. 형(자형·삼형) 단독, 상관, 겁재, 군겁쟁재는 꼬리 근거에서 뺐다(흔하거나 배우자궁 충돌과 직접 관계가 약하고, 군겁쟁재 꼬리는 확인되지 않는 '생활비와 결정권'을 제목에 올리게 되기 때문). ② 인연 상태 게이트(배우자성 0자·일지 무합무충)와 이혼·사별·재혼 단정 금지는 그대로다. ③ 만세력·원국·강약·격국·용신·5장부·성격 8영역 점수 계산은 한 줄도 바꾸지 않았다(6,005건 대조 diff 0). -->
+<!-- v80 beta(2026-12-13) 시험판: 운영판(/unse/ = v78)과 v50~v79 폴더는 건드리지 않았다. ① [풀이] 배우자운에 '부딪힘 글자' 보완 — 인연 상태 게이트(배우자성 0자·일지 무합무충)는 v79 그대로 두고, 게이트가 아닌 명식 가운데 일지 충·형 / 일지 본기 편관(칠살)·상관·겁재 / 군겁쟁재(비겁이 재성을 겨룸)인 경우에만 중립 축 제목 뒤에 짧은 주의 꼬리(예: "· 속도와 말씨가 부딪히기 쉬운 결")를 붙이고, 갈등 조율 문장을 보편 원리로 보강했다. 이혼·사별·재혼을 단정하는 문구는 쓰지 않았다. ② [풀이] 성격 8영역의 '낮은 쪽(50점 아래)' 문장에서 단점 단정("미루고", "시간이 걸립니다", "부담스럽습니다", "몸으로 부딪혀")을 걷어내고, "한발 뒤에서 흐름을 보다가 필요한 때에 힘을 쓰는 편", "겉으로 드러내기보다 속으로 가다듬는 편" 쪽으로 다듬었다. 카드 상단 '가장 두드러진 결 2가지 + 반대 증거' 구조와 점수·등급은 그대로다. 만세력·원국·강약·격국·용신·5장부·성격 8영역 점수 계산은 한 줄도 바꾸지 않았다(6,005건 대조 diff 0). -->
+<!-- v79 beta(2026-12-13) 시험판: 운영판(/unse/ = v78)과 v50~v78 폴더는 건드리지 않았다. ① [화면] 고비 연도를 "사망·사고 예측" 인상 대신 "대운이 바뀌는 3년 · 교운기 주의 구간"으로 재정의하고, 10년마다 오는 교운기(대운 전환 ±1년) 구간과 실측 한계(사망 연도 주의 등급 28.2% vs 27.9%, AUC 0.498)를 함께 적었다. ② [풀이] 배우자운에 "인연 상태" 게이트 — 배우자성 0자이면서 일지에 합·충·형·파가 없으면 제목을 "인연이 늦게 오거나 스스로 서는 결"로 바꾸고, 배우자가 이미 있다고 전제하는 갈등·서운함 문단을 출력하지 않는다. 관계 유형은 거리·표현·갈등·의지 네 중립 축의 조합으로 넓혔다. ③ [풀이] 성격은 "가장 두드러진 결 2개 + 반대 증거 1줄"을 카드 맨 위에 세우고, 50±5 중간 영역은 "평균" 한 줄로 줄였다. ④ [정리] 소스 주석에 남은 특정 인물 이름을 보편 설명으로 바꿨다. 만세력·원국·강약·격국·용신·5장부 계산은 한 줄도 바꾸지 않았다(6,005건 대조 diff 0). -->
 <!-- v78 beta(2026-12-13) 시험판: 운영판(/unse/ = v74)과 v50~v77 폴더는 건드리지 않았다. ① [화면] 한 줄 제목 + 세 줄 생활 처방 카드를 첫 화면에 넣었다(용신·희신·원국 오행 개수로만 만들고 새 계산은 없다). ② [화면] 신강약 '내 위치' — 이 앱과 같은 판정 엔진으로 공개 인물 DB를 실제로 돌려 8구간 분포를 산출해, '실측 OO명 가운데 OO.O%가 같은 구간'을 보여 준다. ③ [버그] '1980년년'처럼 '년'이 두 번 붙던 문자열을 전수 제거하고, 3줄 요약의 후보 해는 핵심 3개만 굵게 남기고 나머지는 접었다. ④ 만세력·원국·강약·격국·용신·5장부 계산은 한 줄도 바꾸지 않았다(6,005건 대조 diff 0). -->
 <!-- v77 beta(2026-12-12) 시험판: 운영판(/unse/ = v74)과 v50~v76 폴더는 건드리지 않았다. ① [풀이] 성격 문장 균형 — 핵심 기질 5줄 가운데 대표 십성 한 줄(비겁·식상·재성·관성·인성)과 '일하는 방식'·'마음 써야 할 점'을 '사람을 셈으로 본다'·'남의 말을 쉽게 믿지 않는다'처럼 사람 됨됨이를 단정하던 문장에서, 넘칠 때의 비용과 보완 요령을 함께 적는 문장으로 바꿨다(일간별 '예민' → '섬세', 중화 문장의 쉼표 오류도 고침). 성품 카드(대인 성품·보완할 점·한 마디)와 십성 묶음 설명의 단정 어조도 같은 기준으로 다듬었다. ② [풀이] 직업을 '적성 참고'로 낮춤 — 제목을 '타고난 기질이 힘을 발휘하기 쉬운 일의 결(참고)', 항목을 '1. 가장 힘이 붙기 쉬운 결 / 2. 곁들여 보면 좋은 결 / 3. 또 하나 엿보이는 결'로 바꾸고 '1순위·2순위'와 상대 점수를 화면에서 걷어냈다. 설명에는 v76 실측(공개 인물 4,712명 대조, AUC 0.48~0.50)에서 원국만으로 직업 계열을 가려내는 힘이 확인되지 않았다는 사실을 적었다. Q&A도 점수 없이 같은 취지로 맞췄다. ③ [풀이] 관계 — 배우자 풀이를 '가까운 사람과의 소통 방식 / 서운함이 쌓이는 지점 / 잘 지내는 요령 / 마음 써야 할 시기' 네 갈래로 다시 묶어, 일지 십성·배우자궁 배합을 사람 사이의 말과 정으로 풀었다. '듣기 좋은 말로 덮지 않고 그대로 적습니다'·'별거·사별로 흔들린다'처럼 결혼 여부를 단정하는 인상을 주던 문장은 빼고, 인연이 늦게 오는 구조는 '혼자 꾸려 가는 힘이 일찍 붙는 대신 마음을 말로 옮기는 일이 늦어진다'로 다시 썼다. 대인관계운 인사말('뒤통수를 맞는 사주인지')과 비겁 과다 문장도 소통·요령 중심으로 고쳤다. ④ 만세력·원국·강약·격국·용신·5장부·십성 비중·직무군 점수 계산은 한 줄도 바꾸지 않았다(600건 대조 diff 0, 6,005건 무결성 0건). 특정 인물·직업을 위한 예외 규칙 0건. -->
 <!-- v76 beta(2026-12-12) 시험판: 운영판(/unse/ = v74)은 건드리지 않았다. ① [풀이] 직무군: ⑴ 직무군마다 그 자리가 요구하는 별이 없으면 점수를 눌러(need) '별이 없는데 1순위'를 없애고, ⑵ 원전의 짝을 시너지로 더하고(양인합살→체육, 관인상생→공직, 화개봉식상→예술, 재성+식상→서비스, 건록+비겁→자립), ⑶ 같은 십성이 여러 자에 있어도 2자까지만 세고(개수 상한), ⑷ 천간에 드러난 식상·비겁을 따로 세며(투간), ⑸ 보정값을 인구 평균의 제곱근으로 나눴다(주석에 적힌 방식으로 코드를 맞춤). ② [풀이] 성격 핵심 기질을 다섯 줄로: 일간·강약 / 십성 / 신살(없으면 그 사주용 문장) / 일하는 방식 / 약점(대표 십성이 넘칠 때와 비어 있는 십성). 일간 고정 약점 문장을 없애고, 일간 자신은 십성 비중에서 뺐다. ③ [버그] 직무군 근거 문장의 조사(‘드러난이’→‘드러난 결이’)와, 신살이 없는 사주에서 성격 셋째 줄이 빈칸이던 것. 만세력·원국·강약·격국·용신·5장부 계산값은 v75와 한 줄도 다르지 않다(600건 대조 diff 0, 6,005건 무결성 0건). 특정 인물·직업을 위한 예외 규칙은 0건. -->
@@ -615,6 +618,8 @@
           <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-300/40 text-[#fbe7a1] text-xs font-extrabold">
             多樂 命理 · AI 명리 포털
           </span>
+          <!-- v79: 지금 열려 있는 판을 화면에서 바로 알아볼 수 있게 상단에 판 표시 -->
+          <span id="appVersionBadge" class="px-2.5 py-1 rounded-full bg-white/15 border border-amber-200/60 text-[#fbe7a1] text-xs font-black">v81</span>
 
           <div class="flex flex-wrap items-center gap-1.5">
             <span id="authDaysBadge" class="px-3 py-1.5 rounded-xl bg-amber-500/25 border border-amber-300 text-[#fbe7a1] text-xs font-extrabold">
@@ -5515,6 +5520,14 @@
       const weakUnseong = ['절', '묘', '사', '병', '태', '양'].includes(dUnseong);
       const strongUnseong = ['장생', '관대', '건록', '제왕', '목욕'].includes(dUnseong);
 
+      /* ── v79 '인연 상태' 게이트 ─────────────────────────────────────────────
+         배우자성(남=재성·여=관성)이 0자이면서 일지(배우자궁)에 합도 충·형·파도 없는 명식은
+         '관계의 결'을 말할 근거 자체가 약하다. 이런 사주에 '서운함이 쌓이는 결'처럼 배우자가
+         이미 곁에 있다고 전제하는 문단을 쓰면, 미혼·독신인 사람에게 틀린 단정이 된다.
+         그래서 게이트가 걸리면 제목을 '인연이 늦게 오거나 스스로 서는 결'로 바꾸고
+         갈등·서운함 문단을 출력하지 않는다. 인물·날짜에 맞춘 예외는 두지 않는다. */
+      const spouseThinSignal = isSpouseZero && !isDayChung && !isDayHap && dayHarshRels.length === 0;
+
       /* ── v71: 배우자운 — 내부 라벨·수식 대신 고전 근거(일지·배우자성·합충형)로
          '배우자 성향 · 잘 맞는 유형 · 조심할 점 · 조심할 시기'를 사람 말로 적는다.
          v69의 '자율성 존중·독립성 존중'·'마찰 0 − 완충 2.2 = 순점수 −2.2'·'독립 신호 0개'는
@@ -5529,7 +5542,7 @@
       const spouseStarAxis = isSpouseMuddy ? 'muddy' : (isSpouseZero ? 'none' : (spouseStarInDay ? 'inDay' : 'normal'));
       const SPOUSE_FRICTION_TEXT = {
         clash: '가까울수록 말이 세게 부딪히는 결입니다. 서로 다르다는 것을 인정하고 그 자리에서 말로 풀면 오히려 정이 깊어지지만, 미뤄 두면 서운함이 오래 남습니다.',
-        light: '큰 충돌은 없지만 사소한 서운함이 조용히 쌓이기 쉬운 결입니다. 말하지 않고 넘기면 상대는 모른 채 같은 일이 되풀이됩니다.',
+        light: '겉으로 크게 부딪히기보다는 사소한 서운함이 조용히 쌓이기 쉬운 결입니다. 말하지 않고 넘기면 상대는 모른 채 같은 일이 되풀이됩니다.',
         none: '일지(배우자궁)를 정면으로 흔드는 충·형은 없어, 큰 파도보다 잔잔한 물처럼 오래 가는 결입니다.'
       };
       const SPOUSE_BOND_TEXT = spouseBondAxis
@@ -5562,6 +5575,33 @@
         '정관': '반듯하게 맞춰 가는', '편관': '부딪히며 끌리는', '정재': '살림을 함께 꾸리는', '편재': '바깥으로 넓어지는',
         '식신': '말없이 챙기는', '상관': '말로 부딪히는', '비견': '나란히 서는', '겁재': '힘을 겨루는',
         '정인': '기대고 의지하는', '편인': '각자의 방이 필요한'
+      };
+      /* ── v81 '부딪힘 글자' 꼬리 (v80보다 범위를 좁힘) ─────────────────────────
+         v80은 ⑴ 일지 충·형 ⑵ 일지 본기 편관·상관·겁재 ⑶ 군겁쟁재에 꼬리를 붙여, 6,005건 가운데
+         54.3%에 '부딪히기 쉬운 결'이 붙었다. 경고가 아니라 절반 넘는 명식의 흔한 문구가 된 것이다.
+         v81은 정통 명리에서 배우자궁(일지)의 충돌·긴장 신호가 분명한 두 가지만 남긴다.
+           ⑴ 일지가 지지 충(沖)을 받음        — 배우자궁이 정면으로 흔들리는 신호
+           ⑵ 일지 본기가 편관(칠살)            — 배우자 자리에 앉은 밀어붙이는 기운.
+              다만 일지에 합(合)이 함께 있어 그 자리가 묶여 있으면(충 없이) 부딪힘을 단정하지 않는다.
+         형(자형·삼형) 단독은 흔하고, 상관·겁재는 성격 신호로 해석이 갈리며, 군겁쟁재는 배우자궁의
+         충돌과 직접 관계가 약하다 — 그래서 이 셋은 꼬리 근거에서 뺐다(v80 보고서가 지적한
+         '생활비와 결정권' 단정도 함께 없어진다). 인연 상태 게이트와 이혼·사별·재혼 단정 금지는 그대로다.
+         인물·날짜에 맞춘 예외는 두지 않는다. */
+      const spouseEdgeKind = spouseThinSignal ? ''
+        : (isDayChung ? 'clash'
+          : ((SPOUSE_DAY_SIP === '편관' && !isDayHap) ? '편관' : ''));
+      const spouseEdgeSignal = spouseEdgeKind !== '';
+      const SPOUSE_EDGE_TAIL = {
+        clash: '속도와 말씨가 부딪히기 쉬운 결',
+        '편관': '속도와 말씨가 부딪히기 쉬운 결'
+      };
+      const SPOUSE_EDGE_WORD = {
+        clash: '부딪히는 기운(일지 충)', '편관': '밀어붙이는 기운(편관·칠살)'
+      };
+      /* 조율 문장 — '어떻게 하면 줄어드는가'만 적고, 혼인 상태는 단정하지 않는다. */
+      const SPOUSE_EDGE_TUNE = {
+        clash: '부딪힘은 대개 결론을 서두를 때 커집니다. 같은 자리에서 답을 내지 말고 하루 두고 다시 말하며, 옛일을 근거로 꺼내지 마십시오.',
+        '편관': '상대의 말이 끝나기 전에 결론을 내리지 마십시오. 결정을 재촉하는 말을 한 번 줄이는 것만으로 부딪힘이 크게 줄어듭니다.'
       };
       const SPOUSE_LIKE_TEXT = {
         clash: '속내를 숨기지 않고 바로 말해 주는 사람, 감정이 올라올 때 한 박자 쉬어 줄 수 있는 사람과 잘 맞습니다.',
@@ -5621,6 +5661,14 @@
           ? `${spouseStarDaeun.length ? ` 대운으로는 ${spouseStarDaeun.slice(0, 2).join(' · ')}에 인연 별(배우자성)이 들어오는 구간입니다.` : ''}${spouseStarYears.length ? ` 세운으로는 ${spouseStarYears.slice(0, 3).map(yearLabel).join(' · ')}에 배우자성(인연 별)이 들어와 새로운 만남이 이어지기 쉽습니다.` : ' 앞으로 10년 안에 세운으로 인연 별이 직접 들어오는 해는 드무니, 만남은 스스로의 생활 반경에서 만드는 편이 좋습니다.'}`
           : ' 앞으로 10년 안에 대운·세운으로 배우자성(인연 별)이 직접 들어오는 시기는 드무니, 만남은 스스로의 생활 반경에서 만드는 편이 좋습니다.')
         : '';
+      /* v79: 게이트가 걸린 명식에서 쓸 '인연이 이어지는 때' — 배우자가 없다고 전제하므로
+         세운 충을 '부딪힘'으로 말하지 않고, 인연 별(배우자성)이 들어오는 구간만 적는다. */
+      const spouseStarDaeunAhead = spouseStarDaeun.filter(t => t.indexOf('이미 지나온') < 0);
+      const spouseMeetingNote = isSpouseZero
+        ? ((spouseStarDaeunAhead.length || spouseStarYears.length)
+          ? `${spouseStarDaeunAhead.length ? ' 대운으로는 ' + spouseStarDaeunAhead.slice(0, 2).join(' · ') + '에 인연 별(배우자성)이 들어오는 구간입니다.' : ''}${spouseStarYears.length ? ' 세운으로는 ' + spouseStarYears.slice(0, 3).map(yearLabel).join(' · ') + '에 배우자성(인연 별)이 들어와 새 만남이 이어지기 쉽습니다.' : ''}`
+          : ' 앞으로 10년 안에 대운·세운으로 인연 별이 직접 들어오는 시기는 드무니, 만남은 스스로의 생활 반경에서 만드는 편이 좋습니다.')
+        : '';
       const spouseTiming = (() => {
         const yStr = spouseWarnYears.slice(0, 3).map(yearLabel).join(' · ');
         const tail = ' 이 무렵에는 이사·투자·자녀 문제 같은 큰 결정을 하루 이틀 미루고, 서로의 말을 끝까지 들어 주십시오.';
@@ -5631,10 +5679,28 @@
       })() + spouseStarTimingNote;
       /* v75: 배지는 일지 십성에서 뽑고, 마찰의 세기는 괄호로만 덧붙인다.
          같은 문장이 여러 사주에 되풀이되지 않게 하려는 것이다. */
-      const spouseDayLead = SPOUSE_DAY_SIP_BADGE[SPOUSE_DAY_SIP] || '무난한';
-      const spouseFrictionTail = (spouseFrictionAxis === 'light') ? ' (서운함이 쌓이기 쉬움)'
-        : ((spouseFrictionAxis === 'clash' && ['편관', '상관', '겁재'].indexOf(SPOUSE_DAY_SIP) < 0) ? ' (말부딪힘이 잦음)' : '');
-      const spouseBadgeTail = spouseDayLead + ' 결' + spouseFrictionTail;
+      /* v79: 관계 유형을 '마찰의 세기' 하나에서 네 중립 축(거리·표현·갈등·의지)의 조합으로 넓힌다.
+         거리(가까이 붙어 / 각자의 거리를 두고) × 표현(말로 푸는 / 살림과 행동으로 챙기는 /
+         조용히 마음으로 챙기는 / 서로의 몫을 지키는) = 8가지 제목. 갈등과 의지는 괄호·본문으로만
+         덧붙인다. 어느 제목도 이혼·사별·재혼을 단정하지 않는다. */
+      const spouseExprAxis = (SPOUSE_DAY_SIP === '식신' || SPOUSE_DAY_SIP === '상관') ? 'talk'
+        : (['정재', '편재', '정관', '편관'].indexOf(SPOUSE_DAY_SIP) >= 0 ? 'deed'
+          : (['정인', '편인'].indexOf(SPOUSE_DAY_SIP) >= 0 ? 'quiet' : 'side'));
+      const spouseDependAxis = (SPOUSE_DAY_SIP === '정인' || SPOUSE_DAY_SIP === '편인') ? 'lean'
+        : (['비견', '겁재'].indexOf(SPOUSE_DAY_SIP) >= 0 ? 'self' : 'balance');
+      const SPOUSE_DIST_LEAD = spouseBondAxis ? '가까이 붙어' : '각자의 거리를 두고';
+      const SPOUSE_EXPR_LEAD = {
+        talk: '말로 푸는', deed: '살림과 행동으로 챙기는',
+        quiet: '조용히 마음으로 챙기는', side: '서로의 몫을 지키는'
+      };
+      /* v79: 제목에는 갈등·서운함 같은 감정 단정을 넣지 않는다 — 거리·표현 두 축만으로 만든다.
+         갈등의 세기는 본문 ②에서만 적는다. */
+      /* v81: 부딪힘 신호가 분명한 명식(일지 충 · 일지 본기 편관)만 중립 축 제목 뒤에 짧은 주의 꼬리를 붙인다.
+         인연 상태 게이트가 걸린 명식에는 붙이지 않는다(배우자가 곁에 있다고 전제하지 않기 위해). */
+      const spouseBadgeTail = spouseThinSignal
+        ? '인연이 늦게 오거나 스스로 서는 결'
+        : SPOUSE_DIST_LEAD + ' ' + SPOUSE_EXPR_LEAD[spouseExprAxis] + ' 결'
+          + (spouseEdgeSignal ? ' · ' + SPOUSE_EDGE_TAIL[spouseEdgeKind] : '');
       const spouseBadge = '배우자운 · ' + spouseBadgeTail;
       /* v74 ⑤: 배우자 별이 0자이거나, 일지·원국이 화염토조로 타들어 가거나 충·형으로 흔들리는 원국은
          긍정·두루뭉술하게만 쓰지 않고 '인연이 약하거나 혼자 서기 쉬운 구조'를 보편 명리 원리로 또렷이 짚는다.
@@ -5652,14 +5718,52 @@
       const spouseStarRich = (spouseStarCount >= 3)
         ? `<strong>배우자 별이 ${spouseStarCount}자</strong>로 많은 편입니다. 사람을 끄는 힘도 그만큼 커서, 마음이 여러 곳으로 나뉘지 않도록 한 사람에게 마음을 모으는 연습이 이 사주를 편하게 만듭니다.`
         : '';
-      let spouseRealityText = `<strong>가까운 사람과의 소통 방식</strong> — ${SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || ''} ${SPOUSE_BOND_TEXT}`
-        + `<br/><br/><strong>서운함이 쌓이는 지점</strong> — ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarRich ? ' ' + spouseStarRich : ''}`
+      /* v79: 문단을 네 중립 축으로 나눈다 — ① 거리와 표현 ② 갈등이 생길 때(게이트면 인연이 이어지는 때)
+         ③ 의지하는 자리 ④ 잘 지내는 요령 ⑤ 마음 써야 할 시기. 게이트가 걸리면 ②를 갈등 대신
+         '인연이 이어지는 때'로 바꾸고, 배우자가 있다고 전제하는 서운함·부딪힘 문단을 쓰지 않는다. */
+      const SPOUSE_DEPEND_TEXT = {
+        lean: '배우자에게 정서적으로 기대는 쪽입니다. 따뜻하지만 상대가 지칠 때 기댈 곳이 사라지니, 제 생활의 중심도 함께 세워 두십시오.',
+        self: '전부를 맡기지 않고 제 몫을 지키는 쪽입니다. 서로의 결정권을 인정하면 오래가고, 한쪽으로 쏠리면 힘겨루기가 됩니다.',
+        balance: '기대는 쪽도 밀어내는 쪽도 아니어서, 상대의 형편을 보며 맞추는 편입니다. 다만 맞추기만 하다 보면 제 속이 늦게 드러납니다.'
+      };
+      /* v79: 표현 축(말로 / 살림·행동으로 / 조용히 마음으로 / 서로의 몫) 한 문장.
+         일지 십성 문장은 카드의 '결론 한 문장'으로 올리고, 본문은 네 갈래로만 적는다. */
+      const SPOUSE_EXPR_TEXT = {
+        talk: '마음이 오갈 때 말이 먼저 나갑니다. 할 말을 참지 못해 그대로 꺼내는 대신, 그만큼 속이 투명하게 드러나는 결입니다.',
+        deed: '말보다 살림과 행동으로 정을 표현합니다. 챙기고 보살피는 일로 마음을 보이니, 상대가 그 뜻을 알아보게 해 주는 것이 관건입니다.',
+        quiet: '마음을 쉽게 꺼내지 않고 조용히 챙기는 쪽입니다. 표현이 적어 서운함이 생기기 쉬우니, 고맙다는 말을 한 번씩 꺼내십시오.',
+        side: '말보다 함께 해 보는 일로 마음을 확인하는 편입니다. 각자의 시간을 인정하면서도 같이 하는 일을 하나씩 두면 정이 오래갑니다.'
+      };
+      /* v81: 부딪힘 꼬리가 붙은 명식의 나. 갈등 문단. v79의 light 문장은
+         '겉으로 크게 부딪히기보다는 사소한 서운함이…'로 시작해, 실제로 크게 부딪힌 사람에게는
+         반대 말이 된다. 부딪힘 신호가 있으면 그 단정을 걷어내고 원인 글자로 잇는다.
+         편관만 있고 충은 없는 명식은 일지에 형이 있으면 '형이 없다'고 쓰지 않도록 문장을 나눈다. */
+      const spouseFrictionShown = (() => {
+        if (!spouseEdgeSignal) return SPOUSE_FRICTION_TEXT[spouseFrictionAxis];
+        if (spouseEdgeKind === 'clash') return SPOUSE_FRICTION_TEXT.clash;
+        if (spouseFrictionAxis === 'clash') return `일지(배우자궁)가 형(刑)으로 흔들리는 결에, 배우자 자리의 ${SPOUSE_EDGE_WORD[spouseEdgeKind]}까지 겹쳐 말과 속도에서 부딪히는 때가 옵니다. 그때 참아 두면 다음에 더 크게 터지기 쉬운 구조입니다.`;
+        if (spouseFrictionAxis === 'light') return `작은 서운함이 쌓이기 쉬운 결에, 배우자 자리(일지)의 ${SPOUSE_EDGE_WORD[spouseEdgeKind]}까지 겹쳐 말과 속도에서 부딪히는 때가 옵니다. 그때 참아 두면 다음에 더 크게 터지기 쉬운 구조입니다.`;
+        return `일지(배우자궁)를 정면으로 흔드는 충·형은 없어 큰 파도는 드문 결입니다. 다만 배우자 자리에 ${SPOUSE_EDGE_WORD[spouseEdgeKind]}이 앉아, 가까워질수록 말의 속도에서 부딪히는 때가 있습니다.`;
+      })();
+      const spouseDaySipLine = (SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || '')
+        + (spouseThinSignal ? ' 곁에 사람이 아직 없다면, 이 결은 가족·가까운 사람에게도 같은 모습으로 나타납니다.' : '');
+      let spouseRealityText = `${spouseDaySipLine}`
+        + `<br/><br/><strong>가. 거리와 표현</strong> — ${SPOUSE_BOND_TEXT} ${SPOUSE_EXPR_TEXT[spouseExprAxis] || ''}`
+        + (spouseThinSignal
+          ? `<br/><br/><strong>나. 스스로 서는 결</strong> — ${SPOUSE_STAR_TEXT.none}`
+          : `<br/><br/><strong>나. 갈등이 생길 때</strong> — ${spouseFrictionShown}`
+            + `<br/><br/><strong>다. 의지하는 자리</strong> — ${SPOUSE_DEPEND_TEXT[spouseDependAxis]} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarRich ? ' ' + spouseStarRich : ''}`)
         + (spouseStructureFrank.length ? '<br/><br/>' + spouseStructureFrank.join('<br/><br/>') : '')
-        + `<br/><br/><strong>잘 지내는 요령</strong> — ${SPOUSE_LIKE_TEXT[spouseFrictionAxis]}${spouseStarAxis === 'none' ? ' 혼자만의 시간과 일을 존중해 주는 사람이어야 오래 갑니다.' : ''} ${SPOUSE_WARN_TEXT[spouseFrictionAxis]}${spouseStarAxis === 'muddy' ? ' 돈과 집안일의 결정권을 처음부터 반씩 나눠 두십시오.' : ''}`
-        + ((spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
-        + `<br/><br/><strong>마음 써야 할 시기</strong> — ${spouseTiming}`
+        + `<br/><br/><strong>${spouseThinSignal ? '다' : '라'}. 잘 지내는 요령</strong> — ${spouseThinSignal
+          ? '마음을 말로 옮기는 연습이 먼저입니다. 혼자만의 시간과 일을 존중해 주고, 살림·일의 반경이 겹치는 사람과 오래 갑니다. 그렇게 사람을 만나면 서운한 일이 생겨도 그날 안에 한 번은 말로 꺼내십시오.'
+          : SPOUSE_LIKE_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'none' ? ' 혼자만의 시간과 일을 존중해 주는 사람이어야 오래 갑니다.' : '') + ' ' + SPOUSE_WARN_TEXT[spouseFrictionAxis] + (spouseStarAxis === 'muddy' ? ' 돈과 집안일의 결정권을 처음부터 반씩 나눠 두십시오.' : '')}`
+        + ((!spouseThinSignal && spouseFrictionAxis === 'none' && !spouseBondAxis && spouseStarAxis === 'normal') ? ' 특별한 명리 신호가 없다는 뜻이며, 관계의 질은 함께 만드는 몫이 큽니다.' : '')
+        + ((!spouseThinSignal && spouseEdgeSignal) ? ' ' + SPOUSE_EDGE_TUNE[spouseEdgeKind] : '')
+        + (spouseThinSignal ? '' : ' (지금 곁에 배우자가 없다면, 위의 \'배우자\'는 가족·가까운 사람으로 바꿔 읽으십시오.)')
         + ' <strong>이 판정은 경향이며, 사주만으로 배우자의 유무·사별·이혼·만혼을 확정하지 않습니다.</strong>';
-      const spouseBrief = `일지 ${SPOUSE_DAY_SIP} — ${SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || ''} ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]} ${SPOUSE_BOND_TEXT} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarAxis === 'none' ? ' 원국에 배우자 별이 없어 인연이 늦게 오는 결이고, 살림·일을 혼자 꾸려 가는 힘이 일찍 붙습니다.' : ''} 마음 써야 할 시기 — ${spouseTiming}`;
+      const spouseBrief = spouseThinSignal
+        ? `일지 ${SPOUSE_DAY_SIP} · 인연이 늦게 오거나 스스로 서는 결 — ${SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || ''} ${SPOUSE_BOND_TEXT} ${SPOUSE_STAR_TEXT[spouseStarAxis]} 인연이 이어지는 때 — ${spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'}`
+        : `일지 ${SPOUSE_DAY_SIP} — ${SPOUSE_DAY_SIP_TEXT[SPOUSE_DAY_SIP] || ''} ${SPOUSE_FRICTION_TEXT[spouseFrictionAxis]} ${SPOUSE_BOND_TEXT} ${SPOUSE_STAR_TEXT[spouseStarAxis]}${spouseStarAxis === 'none' ? ' 원국에 배우자 별이 없어 인연이 늦게 오는 결이고, 살림·일을 혼자 꾸려 가는 힘이 일찍 붙습니다.' : ''} 마음 써야 할 시기 — ${spouseTiming}`;
       const spouseEvidence = [`일지 배우자궁 ${BRANCHES[dBranch]}(${BRANCHES_FULL[dBranch]}) · 본기 ${getSipsung(dStem, getBranchMainStem(dBranch))} · 12운성 ${dUnseong}`];
       if (isDayChung) spouseEvidence.push(`일지 충 ${dayChungRels.map(r => r.label).join(', ')} — 부딪힘이 잦은 근거`);
       if (dayHyeongRels.length) spouseEvidence.push(`일지 형 ${dayHyeongRels.map(r => r.label).join(', ')} — 같은 결끼리 부딪히는 근거`);
@@ -5668,7 +5772,9 @@
       if (spouseStarInDay) spouseEvidence.push(`배우자성(${gender === 'M' ? '재성' : '관성'})이 일지 본기에 자리함 — 생활을 함께 꾸리는 근거`);
       if (isSpouseMuddy) spouseEvidence.push(`${gender === 'M' ? '정재·편재' : '정관·편관'}가 함께 있어 배우자상이 둘로 섞임 — 나이·지위 차이의 근거`);
       if (isSpouseZero) spouseEvidence.push(`원국 본기에 배우자성(${gender === 'M' ? '재성' : '관성'})이 없음 — 각자 서는 결(배우자가 없다는 뜻은 아님)`);
-      if (isSpouseRobbed) spouseEvidence.push(`군겁쟁재(비겁 ${totalBigeop}자) — 재물·생활비로 다투기 쉬운 근거`);
+      if (isSpouseRobbed) spouseEvidence.push(`군겁쟁재(비겁 ${totalBigeop}자) — 비겁이 재성(재물)을 겨루는 구조`);
+      if (spouseThinSignal) spouseEvidence.push('배우자성 0자 · 일지 무합·무충 — 갈등을 단정하지 않고 인연 상태 중심으로 적음');
+      if (spouseEdgeSignal) spouseEvidence.push(`부딪힘 글자(${spouseEdgeKind === 'clash' ? '일지 충' : '일지 본기 편관'}) — 가까울수록 말과 속도가 부딪히기 쉬운 근거`);
       spouseEvidence.push(`배우자성 ${spouseStarCount}자 · 일지 12운성 ${dUnseong}(${strongUnseong ? '기운이 실린 자리' : (weakUnseong ? '기운이 약한 자리' : '무난한 자리')})`);
       let wealthBadge = '실속 축적 · 안정형';
       let wealthRealityText = '';
@@ -5926,7 +6032,7 @@
            충·형·파·해가 없어도 ① 일간·원국 용신이 세운과 합(육합)해 묶이고
            ② 기신 세운이 용신을 극하거나 용신을 빼 가며(설기·기운이 빠져나감) ③ 대운까지 그 기운을
            누르면(복음 포함) 그 해에 기력이 바닥난다. v26은 이 경우를 하나도 세지
-           않아 김대중 2009년처럼 충형이 없는 서거 해가 목록에서 빠졌다.
+           않아 충·형이 없는 해가 목록에서 빠졌다.
            반합(半合)은 결박력이 약해 묶임으로 치지 않고, 기신 쪽 반합만 압박으로 센다. */
         const EL_SAENG_OF = { wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water', water: 'wood' };
         const EL_GEUK_OF = { wood: 'earth', earth: 'water', water: 'fire', fire: 'metal', metal: 'wood' };
@@ -5992,7 +6098,7 @@
            점수가 낮아도 목록에 올려 두 화면이 어긋나지 않게 한다. */
         const dayStemChung = yrStemD.some(r => r.type === '충');
         /* 일지 자형(亥亥·辰辰 등)은 형 단독 규칙에서 빠져 있었으나, 기신이 겹치거나
-           기운 소진 신호가 함께 오면 실제로 몸이 상하는 해가 된다(김우중 2019년). */
+           기운 소진 신호가 함께 오면 몸이 상하기 쉬운 해가 된다. */
         if (dayHarshSelf && (yearIsGisin || yongBreak >= 1.5)) {
           riskScore += 2.4;
           riskReasons.push(`일지 자형(${dayHarshSelf.label})·기신 겹침`);
@@ -6054,7 +6160,7 @@
             /* '고비(danger)'는 일지·월지·일간이 직접 충·형을 맞은 해 가운데 위험도가 높은 해만.
                나머지는 변동·주의로 남겨, 목록이 온통 빨간 테두리가 되지 않게 한다. */
             /* 충이면서 희용신이 오는 해라도, 일지·월지 정면 충이나 기신 겹침이 있으면
-               '변동·도약'으로 띄우지 않는다(김수환 2009년·신해철 2014년 서거 해가
+               '변동·도약'으로 띄우지 않는다(충이 와도 원국의 몸통이 함께 맞으면
                도약으로 표시되던 오류). */
             /* 테두리 색(tone)은 반드시 아래 표시 문구(toneLabel)와 같은 결론이어야 한다.
                '년지 충·변동/조정'·'기운 소진'처럼 낮춰 적은 해에 빨간 테두리를 두르면
@@ -6103,8 +6209,8 @@
       /* 기운 소진 신호만으로 올린 해는 위험도 상위 2건만 남긴다
          (대운이 용신을 누르는 10년이 통째로 목록을 채우던 것을 막는다). */
       /* 일간·배우자궁이 합으로 묶이는 '합거 중첩' 해를 먼저 보여 준다 —
-         김대중 2009년(갑기합 + 자축육합), 노회찬 2018년처럼 서거·투병과 겹친 해가
-         점수 동률에 밀려 목록에서 빠지지 않게 한다. */
+         일간합거와 일지 육합이 함께 오는 해는 점수가 낮게 잡히기 쉬워,
+         점수 동률에 밀려 목록에서 통째로 빠지지 않게 한다. */
       const __ybRare = lifeDangerYears.filter(d => d.yongOnly && d.ybKind === 'rare')
         .sort((a, b) => ((b.ybBind >= 2.2) - (a.ybBind >= 2.2)) || (b.ybScore - a.ybScore)).slice(0, 4);
       const __ybStrong = lifeDangerYears.filter(d => d.yongOnly && d.ybKind === 'strong')
@@ -6190,7 +6296,11 @@
         childWeakSignals,
         childRealityText,
         spouseBadge,
-        spouseAxes: { friction: spouseFrictionAxis, bond: spouseBondAxis, star: spouseStarAxis },
+        spouseThinSignal,
+        spouseMeetingNote,
+        spouseAxes: { friction: spouseFrictionAxis, bond: spouseBondAxis, expr: spouseExprAxis, depend: spouseDependAxis },
+        spouseEdgeSignal,
+        spouseEdgeKind,
         spouseBrief,
         spouseNetFriction: null,
         spouseFrictionSignals: [],
@@ -11617,7 +11727,7 @@
        · 외부 전송(fetch/XHR)은 어디에도 없다. 내보내기는 사용자가 누를 때만 파일로 만든다.
        ══════════════════════════════════════════════════════════════════════════ */
     const REC_KEY = 'darak_unse_v54_records';
-    const APP_BUILD_VERSION = 'v78 beta (2026-12-13 · 생활 처방 카드 · 신강약 내 위치 · 년년 버그 수정)';
+    const APP_BUILD_VERSION = 'v81 beta (2026-12-13 · 배우자 꼬리 축소: 일지 충·편관만 · 군겁쟁재 꼬리 삭제)';
     const REC_FIELD_LABEL = { all: '전체(총평)', contract: '계약·금전', meeting: '만남·인간관계', health: '건강·몸', travel: '이동·외출' };
     const REC_OUTCOME_LABEL = { hit: '좋은 일(옛 기록)', miss: '나쁜 일(옛 기록)', unknown: '판단불가', none: '무사건', pos: '좋은 일', neg: '나쁜 일', mixed: '섞임' };
     /* v55 ⑤: 예측과 무관하게 적은 '실제'를 네 갈래로만 센다. 옛 기록(outcome)은 '옛 기록'으로 표시한다. */
@@ -13349,28 +13459,28 @@
     const V61_DOMAIN8 = [
       { key: 'juDo', name: '주도성', axis: '사회적 행동', w: { bigeop: 0.40, gwanseong: 0.30, siksang: 0.30 },
         q: [5.2,10.1,11.6,12.4,12.9,13.6,14.0,14.4,14.8,15.1,15.4,15.7,16.0,16.3,16.6,16.9,17.1,17.3,17.5,17.7,17.9,18.1,18.3,18.5,18.7,18.9,19.1,19.3,19.4,19.6,19.8,19.9,20.1,20.3,20.4,20.6,20.7,20.9,21.0,21.1,21.3,21.4,21.6,21.7,21.8,22.0,22.1,22.2,22.4,22.6,22.7,22.9,23.0,23.1,23.3,23.4,23.5,23.7,23.8,24.0,24.1,24.2,24.4,24.5,24.7,24.8,25.0,25.2,25.3,25.4,25.6,25.7,25.9,26.1,26.2,26.4,26.5,26.7,26.9,27.0,27.2,27.3,27.5,27.7,27.9,28.1,28.4,28.6,28.8,29.1,29.5,29.8,30.1,30.4,30.7,31.1,31.5,32.1,32.7,33.5,37.6],
-        hi: '여럿이 머뭇거릴 때 먼저 "그럼 이렇게 하죠" 하고 방향을 잡는 쪽입니다.', lo: '결정을 남에게 미루고, 정해진 뒤에야 움직이는 편입니다.', hiPress: '압박을 받으면 오히려 독하게 밀어붙여 주변을 긴장시킵니다.', loPress: '압박을 받으면 판단을 미루고 사람 눈치를 봅니다.' },
+        hi: '여럿이 머뭇거릴 때 먼저 "그럼 이렇게 하죠" 하고 방향을 잡는 쪽입니다.', lo: '앞에 나서기보다 한발 뒤에서 흐름을 보다가, 필요한 때에 힘을 쓰는 편입니다.', hiPress: '압박을 받으면 오히려 독하게 밀어붙여 주변을 긴장시킵니다.', loPress: '압박을 받으면 서둘러 정하기보다 형편을 한 번 더 살피고 움직입니다.' },
       { key: 'sagyo', name: '사교성', axis: '사회적 행동', w: { siksang: 0.45, jaeseong: 0.30, bigeop: 0.25 },
         q: [3.75,8.15,9.35,10.1,10.75,11.25,11.75,12.15,12.5,12.75,13.15,13.4,13.65,13.95,14.25,14.5,14.8,15.1,15.3,15.5,15.8,15.95,16.15,16.35,16.6,16.75,17.0,17.15,17.35,17.5,17.65,17.85,18.0,18.15,18.3,18.4,18.55,18.75,18.9,19.05,19.2,19.35,19.5,19.65,19.85,19.95,20.1,20.25,20.35,20.5,20.7,20.85,21.0,21.15,21.3,21.45,21.6,21.75,21.9,22.1,22.25,22.4,22.6,22.75,22.9,23.05,23.2,23.35,23.55,23.75,23.95,24.1,24.25,24.45,24.7,24.85,25.0,25.2,25.4,25.6,25.8,26.05,26.2,26.5,26.7,26.95,27.2,27.4,27.75,28.05,28.3,28.75,29.05,29.45,29.95,30.45,31.05,31.65,32.65,33.65,38.65],
-        hi: '처음 본 사람과도 말이 통하고, 모임에서 대화의 물꼬를 트는 쪽입니다.', lo: '여러 명보다 한두 명과 깊게 오래 만나는 편입니다.', hiPress: '압박을 받으면 말이 많아지고 약속을 벌여 놓습니다.', loPress: '압박을 받으면 연락을 끊고 혼자 정리합니다.' },
+        hi: '처음 본 사람과도 말이 통하고, 모임에서 대화의 물꼬를 트는 쪽입니다.', lo: '여러 사람과 넓게 어울리기보다 몇 사람과 깊게 오래 가는 편입니다.', hiPress: '압박을 받으면 말이 많아지고 약속을 벌여 놓습니다.', loPress: '압박을 받으면 말수를 줄이고 혼자 속을 가다듬습니다.' },
       { key: 'chaekim', name: '책임감', axis: '자기 관리', w: { gwanseong: 0.35, inseong: 0.30, siksang: 0.20, bigeop: 0.15 },
         q: [1.95,9.95,11.0,11.65,12.2,12.6,12.9,13.2,13.5,13.7,14.0,14.25,14.45,14.65,14.8,15.0,15.15,15.3,15.45,15.6,15.75,15.9,16.05,16.2,16.35,16.45,16.6,16.75,16.85,16.95,17.1,17.2,17.3,17.4,17.5,17.6,17.7,17.8,17.9,18.0,18.15,18.25,18.35,18.55,18.65,18.75,18.85,18.9,19.0,19.15,19.25,19.35,19.45,19.55,19.65,19.75,19.85,19.95,20.05,20.15,20.25,20.35,20.45,20.55,20.65,20.75,20.85,20.95,21.05,21.2,21.3,21.4,21.5,21.6,21.7,21.85,22.0,22.1,22.25,22.4,22.5,22.65,22.8,22.9,23.05,23.2,23.4,23.55,23.65,23.85,24.05,24.25,24.45,24.7,25.0,25.3,25.65,26.05,26.6,27.5,30.35],
-        hi: '맡은 일은 끝까지 마무리하고, 규칙과 기한을 스스로 지킵니다.', lo: '틀에 얽매이기보다 그때그때 유연하게 처리하는 편입니다.', hiPress: '압박을 받으면 혼자 다 떠안고 표현하지 못합니다.', loPress: '압박을 받으면 하던 일의 우선순위를 다시 잘라 냅니다.' },
+        hi: '맡은 일은 끝까지 마무리하고, 규칙과 기한을 스스로 지킵니다.', lo: '틀에 얽매이기보다 그때그때 형편에 맞춰 유연하게 처리하는 편입니다.', hiPress: '압박을 받으면 혼자 다 떠안고 표현하지 못합니다.', loPress: '압박을 받으면 일의 순서를 다시 가다듬어 꼭 필요한 것부터 붙듭니다.' },
       { key: 'dokrip', name: '독립성', axis: '자기 관리', w: { bigeop: 0.60, siksang: 0.25, jaeseong: 0.15 },
         q: [8.1,12.1,12.95,13.7,14.15,14.65,15.05,15.4,15.75,16.15,16.4,16.7,16.95,17.2,17.55,17.75,18.0,18.2,18.4,18.6,18.9,19.15,19.35,19.5,19.75,20.0,20.25,20.45,20.7,20.9,21.05,21.3,21.5,21.7,21.9,22.2,22.4,22.6,22.75,22.9,23.05,23.25,23.45,23.6,23.75,23.95,24.15,24.3,24.55,24.75,24.9,25.1,25.3,25.5,25.7,25.85,26.05,26.2,26.45,26.7,26.85,27.1,27.3,27.45,27.65,27.9,28.1,28.35,28.6,28.8,29.05,29.3,29.5,29.8,30.05,30.25,30.5,30.8,31.1,31.45,31.65,32.0,32.3,32.6,32.95,33.25,33.6,33.9,34.25,34.65,35.1,35.7,36.15,36.75,37.4,38.05,38.8,39.7,41.3,43.65,53.75],
-        hi: '남이 시키지 않아도 스스로 판단해 움직이고, 간섭을 싫어합니다.', lo: '함께 의논하며 맞추는 쪽이 편합니다.', hiPress: '압박을 받으면 도움을 거절하고 혼자 해결하려 합니다.', loPress: '압박을 받으면 주변에 판단을 맡깁니다.' },
+        hi: '남이 시키지 않아도 스스로 판단해 움직이고, 간섭을 싫어합니다.', lo: '혼자 결정하기보다 함께 의논해 맞추는 쪽이 편합니다.', hiPress: '압박을 받으면 도움을 거절하고 혼자 해결하려 합니다.', loPress: '압박을 받으면 혼자 결론 내기보다 사람과 의논해 방향을 잡습니다.' },
       { key: 'bunseok', name: '분석 성향', axis: '사고와 행동', w: { inseong: 0.50, siksang: 0.25, gwanseong: 0.25 },
         q: [0.0,4.5,5.75,6.75,7.25,7.75,8.25,8.5,9.0,9.25,9.5,9.75,10.0,10.5,10.75,10.75,11.0,11.25,11.5,11.75,12.0,12.25,12.25,12.5,12.75,13.0,13.0,13.25,13.25,13.5,13.75,13.75,14.0,14.25,14.25,14.5,14.75,15.0,15.0,15.25,15.25,15.5,15.5,15.75,16.0,16.0,16.25,16.5,16.5,16.75,17.0,17.0,17.25,17.5,17.5,17.75,17.75,18.0,18.25,18.25,18.5,18.75,18.75,19.0,19.25,19.25,19.5,19.75,19.75,20.0,20.25,20.5,20.5,20.75,21.0,21.25,21.5,21.5,21.75,22.0,22.25,22.5,22.5,22.75,23.0,23.25,23.5,23.75,24.25,24.5,24.75,25.25,25.5,26.0,26.5,27.0,27.75,28.75,29.75,31.5,37.75],
-        hi: '자료와 근거를 먼저 확인하고, 숫자와 조건을 따져 결정합니다.', lo: '자료를 오래 보기보다 몸으로 부딪혀 빨리 배웁니다.', hiPress: '압박을 받으면 확인을 거듭해 결정이 늦어집니다.', loPress: '압박을 받으면 검토를 건너뛰고 먼저 움직입니다.' },
+        hi: '자료와 근거를 먼저 확인하고, 숫자와 조건을 따져 결정합니다.', lo: '확인할 자료를 오래 쌓기보다 핵심부터 짚고, 결론은 속으로 가다듬는 편입니다.', hiPress: '압박을 받으면 확인을 거듭해 결정이 늦어집니다.', loPress: '압박을 받으면 조건을 더 따지기보다, 손에 잡히는 것부터 정리해 나갑니다.' },
       { key: 'sihaeng', name: '실행 성향', axis: '사고와 행동', w: { jaeseong: 0.35, siksang: 0.35, bigeop: 0.30 },
         q: [4.5,9.15,10.35,11.1,11.85,12.4,12.8,13.35,13.7,13.95,14.3,14.5,14.8,15.1,15.35,15.55,15.8,16.05,16.25,16.5,16.75,16.9,17.2,17.4,17.6,17.8,17.95,18.15,18.3,18.5,18.65,18.85,18.95,19.1,19.3,19.4,19.6,19.7,19.9,20.05,20.2,20.35,20.6,20.7,20.85,21.0,21.1,21.25,21.4,21.5,21.65,21.75,21.9,22.05,22.2,22.35,22.45,22.65,22.8,22.9,23.05,23.15,23.3,23.5,23.55,23.75,23.85,24.05,24.2,24.35,24.55,24.65,24.9,25.0,25.2,25.3,25.5,25.65,25.85,26.0,26.2,26.4,26.55,26.7,26.9,27.15,27.4,27.65,27.9,28.15,28.45,28.7,29.0,29.3,29.7,30.3,30.8,31.2,31.65,32.45,34.35],
-        hi: '계획을 세우면 그날 안에 첫 단계를 시작합니다.', lo: '구상은 오래 하지만 실제 착수까지 시간이 걸립니다.', hiPress: '압박을 받으면 끝을 서둘러 마무리가 거칩니다.', loPress: '압박을 받으면 계획을 접고 즉흥으로 처리합니다.' },
+        hi: '계획을 세우면 그날 안에 첫 단계를 시작합니다.', lo: '일에 쓸 기운을 아끼며, 필요한 때에 한 번에 몰아서 움직이는 편입니다.', hiPress: '압박을 받으면 끝을 서둘러 마무리가 거칩니다.', loPress: '압박을 받으면 벌여 둔 계획을 줄여 꼭 필요한 것에 집중합니다.' },
       { key: 'galdeung', name: '갈등 대응', axis: '상황 적응', w: { gwanseong: 0.35, bigeop: 0.30, siksang: 0.25, inseong: 0.10 },
         q: [3.9,11.5,12.55,13.25,13.65,14.05,14.45,14.75,15.05,15.4,15.7,16.0,16.25,16.5,16.65,16.85,17.0,17.2,17.4,17.55,17.75,17.9,18.05,18.2,18.3,18.45,18.55,18.7,18.8,18.95,19.05,19.2,19.3,19.4,19.55,19.65,19.8,19.95,20.05,20.15,20.25,20.35,20.45,20.55,20.7,20.8,20.9,21.0,21.1,21.2,21.35,21.45,21.55,21.65,21.75,21.85,21.95,22.1,22.2,22.3,22.4,22.5,22.6,22.7,22.8,22.9,23.05,23.15,23.25,23.35,23.45,23.55,23.7,23.85,23.95,24.05,24.2,24.3,24.45,24.6,24.7,24.85,24.95,25.1,25.25,25.4,25.55,25.7,25.95,26.15,26.35,26.6,26.75,27.0,27.35,27.65,27.95,28.4,28.9,29.7,33.0],
-        hi: '갈등이 생기면 정면으로 사실을 확인해 풉니다.', lo: '부딪히기보다 거리를 두고 상황이 지나가길 기다립니다.', hiPress: '압박을 받으면 말이 세지고 원칙을 앞세웁니다.', loPress: '압박을 받으면 감정을 삼키고 자리를 피합니다.' },
+        hi: '갈등이 생기면 정면으로 사실을 확인해 풉니다.', lo: '정면으로 부딪히기보다 한 걸음 물러나 때를 보는 편입니다.', hiPress: '압박을 받으면 말이 세지고 원칙을 앞세웁니다.', loPress: '압박을 받으면 감정을 바로 내보이지 않고 속으로 가다듬습니다.' },
       { key: 'byeonhwa', name: '변화 선호', axis: '상황 적응', w: { siksang: 0.50, jaeseong: 0.25, bigeop: 0.25 },
         q: [3.75,8.25,9.0,9.75,10.75,11.25,11.5,11.75,12.25,12.5,12.75,13.25,13.5,13.75,14.25,14.5,14.75,15.0,15.25,15.5,15.75,15.75,16.0,16.25,16.5,16.75,17.0,17.0,17.25,17.5,17.5,17.75,18.0,18.0,18.25,18.5,18.5,18.75,18.75,19.0,19.25,19.25,19.5,19.75,19.75,20.0,20.25,20.25,20.5,20.5,20.75,21.0,21.0,21.25,21.5,21.5,21.75,22.0,22.0,22.25,22.5,22.5,22.75,23.0,23.25,23.5,23.5,23.75,24.0,24.0,24.25,24.5,24.75,24.75,25.0,25.25,25.5,25.75,25.75,26.0,26.25,26.5,26.75,27.0,27.25,27.5,28.0,28.25,28.5,28.75,29.25,29.5,30.0,30.25,30.75,31.25,32.0,33.0,34.0,35.25,41.0],
-        hi: '새 환경·새 일에 빨리 적응하고, 같은 일이 반복되면 답답해합니다.', lo: '검증된 방식이 편하고, 바뀌는 상황은 부담스럽습니다.', hiPress: '압박을 받으면 일을 크게 바꿔 버립니다.', loPress: '압박을 받으면 익숙한 것에 더 매달립니다.' }
+        hi: '새 환경·새 일에 빨리 적응하고, 같은 일이 반복되면 답답해합니다.', lo: '검증된 방식을 지키면서, 바뀌는 상황은 한 번 살펴본 뒤 받아들이는 편입니다.', hiPress: '압박을 받으면 일을 크게 바꿔 버립니다.', loPress: '압박을 받으면 새로 벌이기보다 익숙한 것을 단단히 챙깁니다.' }
     ];
     /* ═══ v75 직무군 — 열 십성·열두 신살·격국을 원전 통설대로 배속 ═════════════
        v74까지는 다섯 묶음(비겁·식상·재성·관성·인성)만 0.5/0.3/0.2로 더해 여덟 직무군이
@@ -13598,9 +13708,48 @@
       const tot5 = raw5.reduce((t, x) => t + x[1], 0) || 1;
       const v75Groups = raw5.map(g => ({ key: g[0], pct: Math.round(g[1] / tot5 * 100) }))
         .sort((x, y) => y.pct - x.pct);
+      /* ── v79: 두드러진 결 2개 + 반대 증거 1줄 ──────────────────────────────
+         결이 세게 나온 영역만 위에 세우고, 각 문장에 '이 결이면 ~한 편인데, 원국에 그 기운이
+         N%뿐이라 ~' 하는 반대 증거를 붙인다. 반대 증거는 이 사주에서 가장 적은 기운에서 뽑으므로
+         같은 결이라도 사람마다 문장이 달라진다(확신 있게 틀리는 문장을 줄이려는 장치). */
+      const V79_COUNTER = {
+        '비겁': '제 힘으로 끝까지 밀어붙이는 기운(비겁)이 %P%뿐이라, 뜻이 세도 혼자 밀어붙이기보다 사람을 찾게 됩니다.',
+        '식상': '드러내는 기운(식상)이 %P%뿐이라, 속으로는 분명해도 말과 행동으로 옮기는 데는 한 박자 걸립니다.',
+        '재성': '현실을 챙기는 기운(재성)이 %P%뿐이라, 뜻은 커도 살림과 돈의 계산은 뒤로 밀리기 쉽습니다.',
+        '관성': '규율과 책임의 기운(관성)이 %P%뿐이라, 자유롭게 움직이는 대신 정해진 틀을 견디는 데 시간이 걸립니다.',
+        '인성': '근거를 쌓는 기운(인성)이 %P%뿐이라, 큰 결정 앞에서 하루 묵혀 확인하기보다 먼저 움직이는 쪽으로 기웁니다.'
+      };
+      /* 50±5 안에 든 영역은 '평균'으로 한 줄 요약한다(중간값에 구체 서술을 붙이면 누구에게나 맞는 말이 된다). */
+      rows.forEach(r => { r.avg = Math.abs(r.score - 50) <= 5; });
+      const grpAsc = raw5.slice().sort((x, y) => x[1] - y[1]);
+      /* '앞선 쪽'(55점 초과)에서만 두드러진 결을 고른다. 50 근처(평균)를 올리면 49점짜리
+         '결정을 남에게 미루는' 문장이 '가장 두드러진 기질'로 둔갑하고, 낮은 쪽(드문 편)을 올리면
+         그 사람과 반대되는 문장을 확신 있게 내세우게 된다. 낮은 영역은 아래 8영역 카드에만 남긴다. */
+      const byDev = rows.slice().sort((x, y) => (y.score - x.score));
+      const marked = byDev.filter(r => r.score > 55).slice(0, 2);
+      const sharp2 = marked.map((r, i) => {
+        const g = grpAsc[Math.min(i, grpAsc.length - 1)] || ['인성', 0];
+        const pctG = Math.round(g[1] / tot5 * 100);
+        return {
+          name: r.name, score: Math.round(r.score), band: r.band, line: r.surface, avg: false,
+          counter: '다만 ' + String(V79_COUNTER[g[0]] || '').replace('%P%', pctG + '%')
+        };
+      });
+      /* 50±5를 벗어난 영역이 하나도 없으면 '두드러진 결'이라 부르지 않는다 — 평균형으로 적는다. */
+      const weakTop = sharp2.length === 0;
+      const midRows = rows.filter(r => r.avg);
+      const allMid = rows.every(r => r.avg);
+      const midLine = midRows.length
+        ? (allMid
+          ? '이 사주는 여덟 영역이 모두 45~55 안에 들어, 한쪽으로 크게 튀는 결이 거의 없는 <strong>평균형</strong>입니다. 그래서 위에는 점수가 가장 높은 두 영역을 적었지만, 실제로는 어느 결도 강하게 주장하지 않는 사람으로 읽으십시오.'
+          : `${midRows.map(r => r.name).join('·')}${josaKo(midRows.map(r => r.name).join('·'), 'top')} 50±5 안의 <strong>평균</strong> 범위라, 아래에서 한 줄로만 적었습니다.`)
+        : '';
       return {
         domains: rows, top: top, bottom: bottom,
         sharp: v75SharpPersona(a, v75Groups),
+        sharp2: sharp2, midLine: midLine, midNames: midRows.map(r => r.name), allMid: allMid, weakTop: weakTop,
+        /* 등급이 모두 '보통 범위'면 '가장 두드러진'이라 부르지 않는다 — 같은 화면에서 등급과 제목이 어긋나지 않게. */
+        sharp2Strong: sharp2.length > 0 && sharp2.every(t => t.band !== '보통 범위'),
         top2: top.map(r => r.name).join('·'),
         note: '여덟 영역은 명리 십성 배합을 행동 영역에 대응시킨 참고값이며, 심리검사로 검증한 값이 아닙니다. 50이 균형이고, 등급(두드러짐·보통 범위·드문 편)은 공개 인물 6,947명의 영역별 분포와 견준 상대 위치입니다.'
       };
@@ -13850,14 +13999,23 @@
             <div class="text-[13px] font-bold text-[#1c1917]">${ds.map(d => `${d.name} <span class="text-[#b45309]">${Math.round(d.score)}</span>`).join(' · ')}</div>
           </div>`;
         }).join('');
-        const card = (d) => `<div class="p-2.5 rounded-xl bg-[#fffdf9] border border-[#dcd0bc]">
+        /* v79: 50±5 안의 '평균' 영역은 두 얼굴을 다 적지 않고 한 줄로 줄인다. */
+        const card = (d) => (d.avg
+          ? `<div class="p-2.5 rounded-xl bg-[#faf7f1] border border-[#e3d7c3]">
+          <div class="flex justify-between items-baseline gap-2">
+            <span class="font-black text-[15px] text-[#1c1917]">${d.name}</span>
+            <span class="text-[12.5px] font-black text-[#78716c] whitespace-nowrap">${Math.round(d.score)}점 · 평균</span>
+          </div>
+          <div class="text-[14px] text-[#44403c] mt-1 leading-relaxed">50±5 안의 평균 범위 — ${d.surface}</div>
+        </div>`
+          : `<div class="p-2.5 rounded-xl bg-[#fffdf9] border border-[#dcd0bc]">
           <div class="flex justify-between items-baseline gap-2">
             <span class="font-black text-[15px] text-[#1c1917]">${d.name}</span>
             <span class="text-[12.5px] font-black text-[#7c2d12] whitespace-nowrap">${Math.round(d.score)}점 · ${d.band}</span>
           </div>
           <div class="text-[14px] text-[#1c1917] mt-1 leading-relaxed"><strong>평소</strong> — ${d.surface}</div>
           <div class="text-[14px] text-[#9a3412] mt-0.5 leading-relaxed"><strong>몰릴 때</strong> — ${d.shadow}</div>
-        </div>`;
+        </div>`);
         const allCards = p8.domains.map(card).join('');
         const __sharp = p8.sharp || { l1: '', l2: '', l3: '' };
         const __sharpHtml = __sharp.l1 ? `<div class="p-3 rounded-xl bg-[#fff8e1] border-2 border-[#e0b752] mb-2">
@@ -13868,7 +14026,23 @@
           ${__sharp.l4 ? `<div class="text-[14px] text-[#1c1917] mt-1.5 leading-relaxed">${__sharp.l4}</div>` : ''}
           ${__sharp.l5 ? `<div class="text-[13.5px] text-[#9a3412] mt-1 leading-relaxed">${__sharp.l5}</div>` : ''}
         </div>` : '';
-        p8Box.innerHTML = __sharpHtml + `<div class="text-base font-black text-[#1e3a5f] mb-1">성격 8영역 — 여덟 가지 결을 하나씩</div>
+        /* v79: 카드 맨 위에 '가장 두드러진 결 2가지'와 각각의 반대 증거 한 줄. */
+        const __top2Head = p8.weakTop
+          ? '상대적으로 앞서는 결 2가지 — 다만 모두 평균 범위'
+          : ((p8.sharp2.length === 1 ? '상대적으로 앞서는 결 1가지' : (p8.sharp2Strong ? '이 사주에서 가장 두드러진 결 2가지' : '이 사주에서 상대적으로 앞서는 결 2가지')));
+        const __top2 = (!p8.weakTop && p8.sharp2.length) ? p8.sharp2
+          : p8.domains.slice(0, 2).map(d => ({ name: d.name, score: Math.round(d.score), band: '평균', line: d.surface, avg: true }));
+        const __top2Html = `<div class="p-3 rounded-xl bg-[#f0f7ff] border-2 border-[#93b4d8] mb-2">
+          <div class="text-[12.5px] font-black text-[#1e3a5f] mb-1">🎯 ${__top2Head}</div>
+          ${p8.weakTop ? '<div class="text-[12.5px] text-[#44403c] font-bold mb-1">여덟 영역이 모두 50±5 안에 들어 강하게 튀는 결이 없습니다. 아래 두 영역은 평균 안에서 조금 앞선 정도로만 읽으십시오.</div>' : ''}
+          <div class="space-y-1.5">${__top2.map((t, i) => `
+            <div>
+              <div class="text-[15px] sm:text-[15.5px] font-black text-[#1c1917] leading-relaxed">${i + 1}. ${t.name} ${t.score}점<span class="text-[12.5px] font-extrabold text-[#7c2d12]"> (${t.band})</span> — ${t.line}</div>
+              ${t.avg ? '' : `<div class="text-[13.5px] text-[#7c2d12] mt-0.5 leading-relaxed"><strong>반대 증거</strong> — ${t.counter}</div>`}
+            </div>`).join('')}</div>
+          ${p8.midLine ? `<div class="text-[12.5px] text-[#44403c] font-bold mt-1.5 leading-relaxed">${p8.midLine}</div>` : ''}
+        </div>`;
+        p8Box.innerHTML = __top2Html + __sharpHtml + `<div class="text-base font-black text-[#1e3a5f] mb-1">성격 8영역 — 여덟 가지 결을 하나씩</div>
           <div class="text-[13.5px] text-[#57534e] font-bold mb-2 leading-relaxed">점수는 여덟 영역 안에서의 상대 위치입니다(50이 균형). <strong>점수가 가장 높은 영역</strong>은 ${p8.top.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}, <strong>상대적으로 낮은 영역</strong>은 ${p8.bottom.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}입니다. 영역마다 <strong>평소의 모습</strong>과 <strong>몰릴 때의 모습</strong>을 함께 적었습니다 — 한쪽만 맞으면 반쪽이고, 두 얼굴이 다 맞아야 그 사람입니다.</div>
           <div class="grid grid-cols-2 gap-1.5 mb-2">${axisHtml}</div>
           <div class="space-y-1.5">${allCards}</div>
@@ -14172,6 +14346,25 @@
       const otherChipsHtml = otherDangerYears.length
         ? `<details class="w-full mt-2"><summary class="cursor-pointer text-[12.5px] sm:text-sm font-extrabold text-[#7c2d12] px-1 py-1.5 rounded-lg bg-white border border-[#d4bc8c]">그 밖의 주의 연도 ${otherDangerYears.length}건 펼쳐 보기 (${otherDangerYears[0].year}~${otherDangerYears[otherDangerYears.length - 1].year}년)</summary><div class="flex flex-wrap mt-1.5">${dangerChipsHtml(otherDangerYears)}</div></details>`
         : '';
+      /* v79: 한 해를 콕 집어 단정하지 않도록, 대운이 바뀌는 10년 구간(교운기 ±1년)을 함께 세운다.
+         값은 이미 계산된 daeunList의 시작 해·나이·간지를 그대로 쓴다(새 계산 없음). */
+      const v79Now = a.baseNowYear || 2026;
+      const __jnAll = (a.daeunList || []).filter(d => d && typeof d.startYear === 'number');
+      const __jnAhead = __jnAll.filter(d => d.startYear >= v79Now - 3);
+      /* 앞으로 올 교운기가 없을 만큼 나이가 많으면(대운 목록이 끝난 명식) 최근 두 구간을 지나간 구간으로 보여 준다. */
+      const v79Junctions = __jnAhead.length ? __jnAhead : __jnAll.slice(-2);
+      const v79JunctionHtml = v79Junctions.length ? `
+          <div class="mt-2 p-2.5 rounded-xl bg-white border border-[#d4bc8c]">
+            <div class="text-[13px] font-black text-[#7c2d12] mb-1">🔄 대운이 바뀌는 구간(교운기) — 10년마다 찾아오는 "물줄기가 갈리는 때"</div>
+            <div class="flex flex-wrap gap-1.5">${v79Junctions.map(d => {
+        const near = Math.abs(d.startYear - v79Now) <= 1;
+        const past = d.startYear < v79Now - 3;
+        return `<span class="inline-block text-[12.5px] font-extrabold px-2.5 py-1 rounded-lg ${near ? 'bg-[#fff5f4] border-2 border-[#b71c1c] text-[#991b1b]' : 'bg-[#fbf4e4] border border-[#d4bc8c] text-[#7c2d12]'}">${d.startYear - 1}~${d.startYear + 1}년 (${d.startAge}세 무렵) · ${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]} 대운 시작${near ? ' · 지금 이 구간' : (past ? ' · 지나간 구간' : '')}</span>`;
+      }).join('')}</div>
+            <div class="text-[12.5px] text-[#44403c] font-bold mt-1 leading-relaxed">교운기 ±1년은 10년에 한 번씩 오는 때입니다. ${v79Junctions.every(d => d.startYear < v79Now - 3)
+        ? '위 구간은 이미 지나온 교운기입니다. 10년마다 다시 오는 때이니, 다음 구간 전에 하던 일을 정리하고 몸과 서류를 미리 챙겨 두십시오.'
+        : '이사·전직·큰 계약처럼 생활의 물줄기가 갈리는 일이 이 무렵에 겹치기 쉬우므로, 새 일을 벌이기보다 하던 것을 정리하고 몸과 서류를 먼저 챙기십시오.'} 위의 3년은 이 교운기와 원국의 충·합 변동이 겹친 해를 앞선 순서대로 추린 것입니다. 사람이 그 해에 어떻게 되는지는 사주가 정하지 않습니다.</div>
+          </div>` : '';
       const dangerListHtml = keyCardsHtml
         ? `<div class="flex flex-wrap gap-1.5 w-full">${keyCardsHtml}</div>${otherChipsHtml}`
         : otherChipsHtml;
@@ -14205,10 +14398,11 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc]">
-          <h3 class="font-black text-[#1c1917] mb-1.5">3. 일생 대운·세운 전수 스캔 — 기운이 부딪혀 점검이 필요한 주의 연도 ${keyYears.length}년(참고) <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 우선 점검 ${keyYears.length}년 + 그 밖의 주의 ${otherDangerYears.length}년)</span></h3>
-          <p class="text-[13px] sm:text-[13.5px] font-extrabold text-[#7c2d12] mb-1.5">※ 여기 적힌 해는 <strong>죽음이나 사고를 예고하는 것이 아닙니다.</strong> 원국·대운·세운의 기운이 부딪혀 <strong>점검해 두면 좋은 해</strong>를 계산한 것입니다. <strong>사망 연도를 가려내는 표가 아닙니다.</strong> 그해에는 무리한 확장·이동을 줄이고 건강·계약·관계를 한 번 더 챙기라는 뜻으로만 읽으십시오.</p>
-          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운과 충(沖)·형(刑)·파(破)·해(害)·원진(怨嗔)을 이루거나, 일간·월간·년간이 세운 천간과 충(천간충)하는 해, 대운이 바뀌는 <strong>교운기</strong>, 합(合)과 형이 겹쳐 합이 깨지는(<strong>합거</strong>) 해, 기신 오행이 겹치는 해를 모두 세었습니다. 전수 목록은 1인당 수십 건이라 변별력이 없어, 그중 <strong>흉신 중첩도 · 대운 교운기 · 일지/일간 정면 충 · 충의 중첩 · 합거 여부</strong>를 점수화해 <span class="text-[#b71c1c] font-black">점검 우선순위가 높은 <strong>3년만</strong> 위에 굵게</span> 보여 드립니다. 나머지는 아래 '그 밖의 주의 연도'에 접어 두었습니다. <span class="text-[#991b1b] font-extrabold">빨간 테두리</span>는 기신이 겹쳐 큰 병·수술·교통사고·가족 사이의 흔들림이 겹치기 쉬운 해(겁주려는 말이 아니라, 그해에 여기서 한 번 더 조심하라는 뜻입니다), <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어오는 해입니다.</p>
+          <h3 class="font-black text-[#1c1917] mb-1.5">3. 대운이 바뀌는 3년 · 교운기 주의 구간 — 생활의 물줄기가 갈리는 때 <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 교운기·충합 변동이 겹친 ${keyYears.length}년 + 그 밖의 주의 ${otherDangerYears.length}년)</span></h3>
+          <p class="text-[13px] sm:text-[13.5px] font-extrabold text-[#7c2d12] mb-1.5">※ 이 표는 <strong>사망이나 사고를 예측하는 표가 아닙니다.</strong> 대운이 바뀌는 때(교운기)와 원국·세운이 부딪히는 때를 모아, <strong>큰 결정을 서두르지 말고 한 번 점검하라</strong>는 뜻으로만 읽으십시오. 이 앱이 사망 연도 1만 8,000명으로 시험한 결과 '불리한 해에 세상을 떠난다'는 가설은 지지되지 않았고(주의 등급 29.6% vs 다른 해 29.6%), 사망 연도의 주의 등급도 28.2% vs 같은 분의 다른 해 27.9%(1만 2,000명·6만 해, AUC 0.498)였습니다. <strong>이 목록만으로 사망·사고를 가려내지는 못합니다.</strong> 한 해를 콕 집어 단정하지 않고, 대운이 바뀌는 구간과 그 안의 후보 해로만 적었습니다.</p>
+          <p class="text-xs sm:text-sm text-[#44403c] mb-2">※ 원국의 <strong>일지(${BRANCHES[a.dBranch]})·월지(${BRANCHES[a.mBranch]})·년지(${BRANCHES[a.yBranch]})</strong>가 세운과 충(沖)·형(刑)·파(破)·해(害)·원진(怨嗔)을 이루거나, 일간·월간·년간이 세운 천간과 충(천간충)하는 해, 대운이 바뀌는 <strong>교운기</strong>, 합(合)과 형이 겹쳐 합이 깨지는(<strong>합거</strong>) 해, 기신 오행이 겹치는 해를 모두 세었습니다. 전수 목록은 1인당 수십 건이라 변별력이 없어, 그중 <strong>흉신 중첩도 · 대운 교운기 · 일지/일간 정면 충 · 충의 중첩 · 합거 여부</strong>를 점수화해 <span class="text-[#b71c1c] font-black">교운기·충합 변동이 겹친 <strong>3년만</strong> 위에 굵게</span> 보여 드립니다. 나머지는 아래 '그 밖의 주의 연도'에 접어 두었습니다. <span class="text-[#991b1b] font-extrabold">빨간 테두리</span>는 원국의 몸통(일지·월지·일간)이 대운·세운과 직접 부딪히고 기신까지 겹친 해로, 생활의 물줄기가 크게 갈리기 쉬운 때입니다(병명·사고 예고 아님). <span class="text-[#1e40af] font-extrabold">파란 테두리(변동·도약)</span>는 용신·희신이 충을 이끌고 들어오는 해입니다.</p>
           ${a.personalCal ? `<p class="text-[13px] font-extrabold text-[#14532d] mt-1.5">🎯 <strong>내가 겪은 해 보정 반영:</strong> 입력하신 ${a.personalCal.events.map(e => yearLabel(e.year)).join('·')}의 신호를 학습해 순서를 다시 매겼습니다. 자세한 근거는 위쪽 '내가 겪은 해로 개인 맞춤 보정' 카드에 있습니다.</p>` : ''}
+          ${v79JunctionHtml}
           <div class="flex flex-wrap gap-1.5">${dangerListHtml || '<span class="text-xs font-bold">극단적 정면 충년은 적으나 기신 과열 해에는 각별한 주의가 필요합니다.</span>'}</div>
         </div>
       `;
@@ -14470,8 +14664,12 @@
           badge: cd.spouseBadge,
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
           p2: `${cd.spouseRealityText}`,
-          p3: `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충이나 형을 받는 해에 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
-          p4: `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오. 이 판정은 혼인 이력을 맞히는 것이 아니라 배우자궁의 결(가까울수록 부딪히는지, 각자 서는지)을 읽은 것입니다. 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과이니 풀이는 참고로만 삼가 읽으십시오.`
+          p3: cd.spouseThinSignal
+            ? `지금은 배우자와의 마찰을 말할 자리가 아니라 <strong>인연이 이어지는 때</strong>를 보는 단계입니다.${cd.spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'} 그 무렵에 사람을 만날 자리를 스스로 만들어 두면 좋습니다.`
+            : `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 그 무렵은 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 받거나 배우자궁을 건드리는 해와 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
+          p4: (cd.spouseThinSignal
+            ? `곁에 사람이 아직 없다면, 마음을 말로 옮기는 연습부터 하십시오. 좋은 사람을 만나면 내 일과 생활을 통째로 내주지 말고 서로의 몫을 나눠 두십시오. 이 판정은 혼인 이력을 맞히는 것이 아니며, 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과입니다.`
+            : `배우자를 내 뜻대로 바꾸려 들지 말고, 서로의 생활 공간과 경제 영역을 일정 부분 분리하여 마찰을 줄이십시오. 충살년(🔴 주의일 포함)에는 언쟁을 피하고 배우자의 건강검진도 함께 챙기십시오. 이 판정은 혼인 이력을 맞히는 것이 아니라 배우자궁의 결(가까울수록 부딪히는지, 각자 서는지)을 읽은 것입니다. 결혼·이혼·독신은 본인의 선택과 환경이 함께 만드는 결과이니 풀이는 참고로만 삼가 읽으십시오.`)
         },
         haengdong: {
           badge: cd.accidentSignals.length ? '이동 신중 · 안전 우선형' : '충형일 회피 · 신중이동형',
