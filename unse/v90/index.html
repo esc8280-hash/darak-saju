@@ -14289,7 +14289,7 @@
         ? (/양인/.test(gkName90) ? '겨루며 크는' : (/건록/.test(gkName90) ? '제 이름으로 서는' : '제 몫을 겨루는'))
         : (gkSp90 ? '그 격의 기세를 따르는' : (GYEOK90[gSip89] || ''));
       if (gTrait89 && gSip89) {
-        const grpG90 = GRP90[gSip89] || '';
+        const grpG90 = gkRok90 ? '비겁' : (GRP90[gSip89] || '');
         const grp090 = GRP90[g0.key] || g0.key;
         const pct090 = Math.round(g0.pct);
         if (grpG90 && grpG90 === grp090) {
