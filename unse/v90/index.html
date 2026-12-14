@@ -14530,7 +14530,7 @@
         (c.need.sip || []).forEach(k => { if ((cnt[k] || 0) < 1) miss.push(k); });
         (c.need.sinsal || []).forEach(k => { if (!sinSet[k]) miss.push(k); });
         const all = (c.need.sip || []).concat(c.need.sinsal || []);
-        r.miss90 = (miss.length && miss.length < all.length) ? `${miss.join('·')} 기운이 원국에 없어, 이 결이 그 자리에서 약합니다` : '';
+        r.miss90 = (miss.length && miss.length < all.length) ? `${miss.join('·')} 기운이 원국에 없어, 이 결이 그 자리에서 약합니다.` : '';
       });
       /* 표시 점수는 1순위를 기준으로 한 상대값이다(절대 예측 확률이 아니다). */
       const mx = rows[0] && rows[0].raw > 0 ? rows[0].raw : 1;
@@ -14724,7 +14724,7 @@
           <div class="mb-2 p-2 rounded border border-[#dcd0bc] bg-[#fffdf9]">
             <div class="text-xs font-black">${i + 1}. ${ORDER_WORD[i] || '참고로 볼 결'} — ${j.name}</div>
             <div class="text-[11px]">이런 결의 일: ${j.jobs}</div>
-            <div class="text-[11px] text-[#57534e]">근거 — ${j.why}${j.miss90 ? ` · 이 결이 빗나가는 자리 — ${j.miss90}` : ''} 반대 근거 — ${j.against}</div>
+            <div class="text-[11px] text-[#57534e]">근거 — ${j.why}${j.miss90 ? `<br/><span class="text-[#7c2d12]">이 결이 빗나가는 자리 — ${j.miss90}</span>` : ''} 반대 근거 — ${j.against}</div>
           </div>`).join('')}<div class="text-[10px] text-[#78716c]">${jb.note}</div>`;
       }
       const vol = buildV61Volatility(a);
