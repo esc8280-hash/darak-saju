@@ -14197,22 +14197,30 @@
         ys_jaeseong: (yong && myEl && yong === CTL[myEl]) ? 1 : 0
       };
     }
-    /* 분위 → 정규분위 z. 분위표 사이를 선형 보간하고, 값이 겹치는 구간은 z의 중앙값. */
+    /* 분위 → 정규분위 z. 분위표(199점) 사이는 선형 보간하고, 같은 값이 여러 자리에 걸친
+       구간(이산 특징)은 그 구간의 가운데 분위를 쓴다(mid-rank) — 아래·위 끝에 값이 몰려도
+       18·95로 밀리지 않게. */
     function v94ZOf(raw, q) {
       raw = Math.round(raw * 10000) / 10000;
       const n = q.length;
       if (!n) return 0;
-      if (raw <= q[0]) return V94_Z[0];
-      if (raw >= q[n - 1]) return V94_Z[n - 1];
       let lo = 0, hi = n - 1;
-      while (hi - lo > 1) {
-        const mid = (lo + hi) >> 1;
-        if (q[mid] <= raw) lo = mid; else hi = mid;
+      while (lo < hi) { const m = (lo + hi) >> 1; if (q[m] >= raw) hi = m; else lo = m + 1; }
+      const i0 = lo;
+      let l2 = 0, h2 = n - 1;
+      while (l2 < h2) { const m = (l2 + h2 + 1) >> 1; if (q[m] <= raw) l2 = m; else h2 = m - 1; }
+      const i1 = l2;
+      if (i0 > i1) {
+        const d = q[i0] - q[i1];
+        if (d <= 1e-9) return (V94_Z[i1] + V94_Z[i0]) / 2;
+        const fr = (raw - q[i1]) / d;
+        return V94_Z[i1] + fr * (V94_Z[i0] - V94_Z[i1]);
       }
-      const d = q[hi] - q[lo];
-      if (d <= 1e-9) return (V94_Z[lo] + V94_Z[hi]) / 2;
-      const fr = (raw - q[lo]) / d;
-      return V94_Z[lo] + fr * (V94_Z[hi] - V94_Z[lo]);
+      if (q[i0] !== q[i1]) return V94_Z[i0];
+      const m2 = (i0 + i1) / 2, f = Math.floor(m2);
+      if (f >= n - 1) return V94_Z[n - 1];
+      const fr2 = m2 - f;
+      return V94_Z[f] + fr2 * (V94_Z[f + 1] - V94_Z[f]);
     }
     /* z → 점수 편차: |z|≤1.5는 10z, 그 너머는 기울기 2배(눈금을 넓게 살린다). 위·아래 대칭. */
     function v94Widen(z) {
