@@ -6,7 +6,6 @@
    50.5%. 같은 나이대 안에서 짚은 구간과 안 짚은 구간의 사망률은 11.7% 대 9.5%로 사실상 같다.
    그래서 문구를 "사망·사고 시기 예측"이 아니라 "변동이 겹치는 10년"으로 낮추고 실측값을 함께 적었다.
    목록·후보 해를 고르는 계산은 한 줄도 바꾸지 않았다(특정 인물 예외 0건).
- [표기] 10년 구간의 끝 해를 startYear+9 근사 대신 대운 종료일이 걸치는 해로 고쳤다(대운은 해 중간에 바뀐다).
  [직업] "가장 힘이 붙기 쉬운 결" 같은 예측 어조를 "원국의 기운이 세게 걸리는 결"로 낮추고, 4,712명
    대조값(1순위 적중 15.8%, '모두 예술·창작'으로 답했을 때 37.6%)을 화면에 적었다. 갈래를 4개 역할
    단위로 합치는 안은 실측에서 후보 수를 줄인 효과뿐이어서(우연 대비 이득 없음) 반영하지 않았다.
@@ -10213,17 +10212,7 @@
         .sort((x, y2) => x.year - y2.year)
         .map(d => d.year);          /* v78: 숫자만 담고 '년'은 붙일 때 yearLabel로 한 번만 */
       const dwSegs = (cd.dangerDaeuns || []).map(dw => ({ dw, yrs: segYears(dw) }));
-      /* v87: 대운은 해 중간(예: 2016-01-21)에 바뀌므로 'startYear+9'는 반년 어긋난다.
-       대운 종료일이 걸치는 해를 그대로 쓴다. */
-      const dwEndYearOf = (dw) => {
-        try {
-          if (typeof dw.endMs === 'number') return new Date(dw.endMs).getUTCFullYear();
-          const m = String(dw.endYmd || '').match(/^(\d{4})/);
-          if (m) return parseInt(m[1], 10);
-        } catch (e) { /* 아래 근사로 */ }
-        return dw.startYear + 9;
-      };
-      const segTextBare = (sg) => `${sg.dw.startAge}~${sg.dw.endAge}세(${STEMS_KOR[sg.dw.stem]}${BRANCHES_KOR[sg.dw.branch]} 대운 · ${sg.dw.startYear}~${dwEndYearOf(sg.dw)}년)`;
+      const segTextBare = (sg) => `${sg.dw.startAge}~${sg.dw.endAge}세(${STEMS_KOR[sg.dw.stem]}${BRANCHES_KOR[sg.dw.branch]} 대운 · ${sg.dw.startYear}~${sg.dw.startYear + 9}년)`;
       const segText = (sg) => `${segTextBare(sg)}${sg.yrs.length ? ` · 후보 해 ${sg.yrs.map(yearLabel).join(' · ')}` : ''}`;
       /* v78: 후보 해가 문장마다 길게 이어지던 것을 정리 — 앞으로 다가올 주의 연도 가운데
          가까운 3개만 굵게 남기고, 10년 구간별 후보 해 전체는 접어 둔다.
