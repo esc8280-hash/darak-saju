@@ -15053,7 +15053,7 @@
           ${p8.midLine ? `<div class="text-[12.5px] text-[#44403c] font-bold mt-1.5 leading-relaxed">${p8.midLine}</div>` : ''}
         </div>`;
         p8Box.innerHTML = __top2Html + __sharpHtml + `<div class="text-base font-black text-[#1e3a5f] mb-1">성격 8영역 — 여덟 가지 결을 하나씩</div>
-          <div class="text-[13.5px] text-[#57534e] font-bold mb-2 leading-relaxed">점수는 영역별로 표준화한 상대 위치입니다(50이 그 영역의 평균, 60이 표준편차 하나 위). <strong>점수가 가장 높은 영역</strong>은 ${p8.top.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}, <strong>상대적으로 낮은 영역</strong>은 ${p8.bottom.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}입니다. 영역마다 <strong>평소의 모습</strong>과 <strong>몰릴 때의 모습</strong>을 함께 적었습니다 — 한쪽만 맞으면 반쪽이고, 두 얼굴이 다 맞아야 그 사람입니다.</div>
+          <div class="text-[13.5px] text-[#57534e] font-bold mb-2 leading-relaxed">점수는 그 영역에서 이 사주의 위치를 분위로 재어 정규분위로 옮긴 값입니다(50이 중앙값, 55가 상위 30.9%, 45가 하위 30.9%). 영역끼리 눈금이 같아 나란히 비교할 수 있습니다. <strong>점수가 가장 높은 영역</strong>은 ${p8.top.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}, <strong>상대적으로 낮은 영역</strong>은 ${p8.bottom.map(d => `${d.name}(${Math.round(d.score)})`).join('·')}입니다. 영역마다 <strong>평소의 모습</strong>과 <strong>몰릴 때의 모습</strong>을 함께 적었습니다 — 한쪽만 맞으면 반쪽이고, 두 얼굴이 다 맞아야 그 사람입니다.</div>
           <div class="grid grid-cols-2 gap-1.5 mb-2">${axisHtml}</div>
           <div class="space-y-1.5">${allCards}</div>
           <div class="text-[12.5px] text-[#78716c] mt-1 leading-relaxed">${p8.note}</div>`;
