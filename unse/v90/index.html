@@ -14528,9 +14528,9 @@
         if (!c || !c.need) { r.miss90 = ''; return; }
         const miss = [];
         (c.need.sip || []).forEach(k => { if ((cnt[k] || 0) < 1) miss.push(k); });
-        (c.need.sinsal || []).forEach(k => { if (!sinSet[k]) miss.push(k + '별'); });
+        (c.need.sinsal || []).forEach(k => { if (!sinSet[k]) miss.push(k); });
         const all = (c.need.sip || []).concat(c.need.sinsal || []);
-        r.miss90 = (miss.length && miss.length < all.length) ? `${miss.join('·')}${josaKo(miss.join('·'), 'subj')} 원국에 없어, 이 결이 그 자리에서 약합니다` : '';
+        r.miss90 = (miss.length && miss.length < all.length) ? `${miss.join('·')} 기운이 원국에 없어, 이 결이 그 자리에서 약합니다` : '';
       });
       /* 표시 점수는 1순위를 기준으로 한 상대값이다(절대 예측 확률이 아니다). */
       const mx = rows[0] && rows[0].raw > 0 ? rows[0].raw : 1;
