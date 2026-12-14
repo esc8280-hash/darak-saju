@@ -14769,14 +14769,25 @@
           ${__sharp.l5 ? `<div class="text-[13.5px] text-[#9a3412] mt-1 leading-relaxed">${__sharp.l5}</div>` : ''}
         </div>` : '';
         /* v79: 카드 맨 위에 '가장 두드러진 결 2가지'와 각각의 반대 증거 한 줄. */
+        /* v92 보정 — '55점 넘는 결이 없다'와 '여덟 영역이 모두 50±5 안'은 다른 말이다.
+           표준화 뒤에는 55점을 넘는 결이 없어도 45점 아래로 내려간 영역이 있는 사주가 흔하다
+           (6,005건 중 714건). 그때 '모두 평균 범위'라고 적으면 같은 카드 안에서 점수와 문장이
+           어긋나므로, 세 경우로 갈라 적는다. */
+        const __w92TopMax = p8.top.length ? p8.top[0].score : 50;
         const __top2Head = p8.weakTop
-          ? '상대적으로 앞서는 결 2가지 — 다만 모두 평균 범위'
+          ? (p8.allMid ? '상대적으로 앞서는 결 2가지 — 다만 모두 평균 범위'
+            : (__w92TopMax >= 50 ? '상대적으로 앞선 결 2가지 — 55점을 넘지는 않습니다'
+              : '여덟 영역이 모두 평균 아래 — 그중 덜 낮은 결 2가지'))
           : ((p8.sharp2.length === 1 ? '상대적으로 앞서는 결 1가지' : (p8.sharp2Strong ? '이 사주에서 가장 두드러진 결 2가지' : '이 사주에서 상대적으로 앞서는 결 2가지')));
         const __top2 = (!p8.weakTop && p8.sharp2.length) ? p8.sharp2
           : p8.domains.slice(0, 2).map(d => ({ name: d.name, score: Math.round(d.score), band: '평균', line: d.surface, avg: true }));
         const __top2Html = `<div class="p-3 rounded-xl bg-[#f0f7ff] border-2 border-[#93b4d8] mb-2">
           <div class="text-[12.5px] font-black text-[#1e3a5f] mb-1">🎯 ${__top2Head}</div>
-          ${p8.weakTop ? '<div class="text-[12.5px] text-[#44403c] font-bold mb-1">여덟 영역이 모두 50±5 안에 들어 강하게 튀는 결이 없습니다. 아래 두 영역은 평균 안에서 조금 앞선 정도로만 읽으십시오.</div>' : ''}
+          ${p8.weakTop ? `<div class="text-[12.5px] text-[#44403c] font-bold mb-1">${p8.allMid
+            ? '여덟 영역이 모두 50±5 안에 들어 강하게 튀는 결이 없습니다. 아래 두 영역은 평균 안에서 조금 앞선 정도로만 읽으십시오.'
+            : (__w92TopMax >= 50
+              ? '여덟 영역 가운데 55점을 넘는 결이 없습니다. 아래 두 영역은 그중 상대적으로 앞선 정도로만 읽으십시오.'
+              : '여덟 영역이 모두 50점 아래에 모여 있습니다 — 어느 한 결이 앞선다기보다 여덟 결이 함께 낮게 잡힌 사주입니다(원국의 기운이 한쪽으로 쏠릴 때 이렇게 나옵니다). 아래 두 영역은 그중 덜 낮은 정도로만 읽으십시오.')}</div>` : ''}
           <div class="space-y-1.5">${__top2.map((t, i) => `
             <div>
               <div class="text-[15px] sm:text-[15.5px] font-black text-[#1c1917] leading-relaxed">${i + 1}. ${t.name} ${t.score}점<span class="text-[12.5px] font-extrabold text-[#7c2d12]"> (${t.band})</span> — ${t.line}</div>
