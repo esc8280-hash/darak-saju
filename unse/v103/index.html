@@ -8231,6 +8231,31 @@
       } else {
         h += `<div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-3 text-[13px] font-bold text-[#44403c]">지나온 해 가운데 위 규칙(용신·희신 도래·생조·삼합·개고)에 뚜렷하게 걸린 구간이 없습니다. 원국이 균형에 가깝거나, 대운이 용신 쪽으로 크게 기울지 않은 사주입니다.</div>`;
       }
+      /* v103: 생애 주기(연령대)와 혼인 상태는 '해석 문장'에만 쓴다 — 점수·판정에는 넣지 않는다. */
+      const v103Age = (a.baseNowYear || new Date().getFullYear()) - a.birthYear + 1;
+      const v103Stage = v103Age <= 34 ? '청년기' : (v103Age <= 49 ? '중년기' : (v103Age <= 64 ? '장년기' : '노년기'));
+      const V103_STAGE_TXT = {
+        '청년기': '아직 판을 만드는 시기입니다. 새 일·새 사람에게 쓸 힘이 남아 있으니 실패를 두려워하지 말되, 돈과 서류 관리는 일찍 몸에 익혀 두십시오.',
+        '중년기': '일과 가정이 함께 무거워지는 시기입니다. 몸을 담보로 일하지 말고, 1년에 한 번은 건강검진과 재정 점검을 묶어서 하십시오.',
+        '장년기': '하던 일의 결실과 다음 자리를 함께 보는 시기입니다. 새 판을 벌이기보다 사람과 기술을 정리해 넘겨줄 준비를 하십시오.',
+        '노년기': '새로 벌이기보다 지키고 정리하는 힘이 중요한 시기입니다. 넘어짐과 과로를 줄이고, 연금·보험·서류와 사람 사이를 미리 정리해 두면 마음이 편합니다.'
+      };
+      const V103_MARRY_TXT = {
+        single: '혼인하지 않은 상태로 입력하셨으니, 새 인연의 결을 중심으로 읽습니다(혼인 이력을 맞히는 판정이 아닙니다).',
+        dating: '교제 중으로 입력하셨으니, 지금 인연과의 거리·속도를 중심으로 읽습니다.',
+        married: '기혼으로 입력하셨으니, 배우자와의 생활 리듬과 마찰 지점을 중심으로 읽습니다.',
+        divorced: '이혼·별거로 입력하셨으니, 관계의 경계를 다시 세우는 일을 중심으로 읽습니다.',
+        bereaved: '사별로 입력하셨으니, 남은 일상과 사람 사이를 다시 짜는 일을 중심으로 읽습니다.',
+        remarried: '재혼으로 입력하셨으니, 앞의 경험을 살려 서로의 몫을 나누는 일을 중심으로 읽습니다.'
+      };
+      const v103MarryLine = a.maritalStatus && V103_MARRY_TXT[a.maritalStatus]
+        ? `<br>· 혼인 상태: ${V103_MARRY_TXT[a.maritalStatus]}`
+        : '';
+      h += `<div class="p-3 rounded-2xl bg-[#f7f2e7] border border-[#d9c8a4] mb-3">
+        <div class="text-[15px] sm:text-[16px] font-black text-[#7c2d12] mb-1.5">🌱 지금의 생애 주기 — ${v103Stage} (${v103Age}세)</div>
+        <div class="text-[12.5px] sm:text-[13.5px] font-bold text-[#44403c] leading-relaxed">· ${V103_STAGE_TXT[v103Stage]}${v103MarryLine}
+        <br><span class="text-[11.5px] text-[#57534e]">※ 나이와 혼인 상태는 문장의 말투·처방을 고르는 데만 쓰고, 강약·격국·용신·점수에는 넣지 않습니다.</span></div>
+      </div>`;
       const focus = (typeof firstOrganFocus === 'function') ? firstOrganFocus(a) : null;
       const climKey = (typeof organClimateKey89 === 'function') ? organClimateKey89(a) : 'mild';
       const climTxt = { dry: '太燥(건조)', hot: '火氣가 많은 편', cold: '太寒(차고 습)', damp: '水土混濁(탁한 습)', mild: '한난(寒暖)이 크게 치우치지 않음' }[climKey] || '';
