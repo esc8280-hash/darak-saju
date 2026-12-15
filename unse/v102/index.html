@@ -2466,6 +2466,21 @@
       }
       return out;
     }
+    /* 이 글(text 노드)이 괄호 안에서 시작하는지 — 괄호가 노드 경계를 넘어가는 경우
+       (예: '합이 깨지는( <strong>합거</strong> )')에도 이미 설명하는 자리임을 알아보게 한다. */
+    function parenDepthBefore102(node) {
+      let depth = 0, s = '', n = node;
+      for (let guard = 0; guard < 40 && n && s.length < 240; guard++) {
+        if (n.previousSibling) { n = n.previousSibling; s = (n.textContent || '') + s; }
+        else { n = n.parentNode; if (!n || n.nodeType !== 1) break; }
+      }
+      for (let k = 0; k < s.length; k++) {
+        const ch = s.charAt(k);
+        if (ch === '(' || ch === '（') depth++;
+        else if ((ch === ')' || ch === '）') && depth > 0) depth--;
+      }
+      return depth;
+    }
     /* 그려진 화면의 글(text 노드)만 훑어 풀이를 붙인다(태그·속성은 그대로). */
     function glossTreeText102(root) {
       if (!root || typeof document === 'undefined' || typeof document.createTreeWalker !== 'function') return 0;
@@ -2480,6 +2495,7 @@
           node = w.nextNode();
         }
         for (let k = 0; k < list.length; k++) {
+          if (parenDepthBefore102(list[k]) > 0) continue;
           const t = list[k].nodeValue || '';
           const g = glossTermText102(t);
           if (g !== t) { list[k].nodeValue = g; n++; }
@@ -2504,6 +2520,7 @@
               const nd = added[j];
               if (nd && nd.nodeType === 1) glossTreeText102(nd);
               else if (nd && nd.nodeType === 3) {
+                if (parenDepthBefore102(nd) > 0) continue;
                 const t = nd.nodeValue || '';
                 const g = glossTermText102(t);
                 if (g !== t) nd.nodeValue = g;
