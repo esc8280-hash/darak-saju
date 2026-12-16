@@ -21297,21 +21297,19 @@ function renderInspector107(a) {
         : (g === 'B' ? 'bg-[#fef3c7] text-[#92400e] border-[#fcd34d]'
           : 'bg-[#f5e6d3] text-[#7c2d12] border-[#d4c6b0]');
       const txt = g === 'A' ? 'A 확정' : (g === 'B' ? 'B 확정' : 'C 참고 의견');
-      return '<span class="inline-block px-1 py-0.5 rounded border text-[10.5px] font-black leading-tight ' + cls + '">' + txt + '</span>';
+      return '<span class="inline-block px-2 py-0.5 rounded-full border text-[12px] font-black leading-tight ' + cls + '">' + txt + '</span>';
     };
-    let h = '<div class="overflow-x-auto"><table class="w-full table-fixed text-[11px] text-[#1c1917] border-collapse">'
-      + '<colgroup><col style="width:46px"><col><col style="width:28px"><col style="width:28px"><col style="width:28px"><col style="width:68px"></colgroup>'
+    let h = '<div class="overflow-x-auto"><table class="w-full table-fixed text-[13px] text-[#1c1917] border-collapse">'
+      + '<colgroup><col style="width:62px"><col><col style="width:66px"><col style="width:92px"></colgroup>'
       + '<thead><tr class="bg-[#efe2c6]">'
-      + '<th class="py-1 px-1 text-left text-[10px]">판단</th><th class="py-1 px-1 text-left text-[10px]">결론</th>'
-      + '<th class="py-1 px-0 text-center text-[9.5px]">근거</th><th class="py-1 px-0 text-center text-[9.5px]">학파</th><th class="py-1 px-0 text-center text-[9.5px]">반증</th><th class="py-1 px-1 text-left text-[10px]">등급·합계</th>'
+      + '<th class="p-1.5 text-left">판단</th><th class="p-1.5 text-left">결론</th><th class="p-1.5 text-center">점수</th><th class="p-1.5 text-left">등급</th>'
       + '</tr></thead><tbody>';
     rows.forEach(function (r) {
       h += '<tr class="border-b border-[#efe2c6] align-top">'
-        + '<td class="p-1 font-black leading-tight">' + (shortOf[r.key] || r.label) + '</td>'
-        + '<td class="p-1 font-bold leading-tight break-words">' + String(r.judgment).replace(/</g, '&lt;') + '</td>'
-        + '<td class="p-1 text-center font-black">' + r.ev + '</td>'
-        + '<td class="p-1 text-center font-black">' + r.school + '</td>'
-        + '<td class="p-1 text-center font-black">' + r.fals + '</td>'        + '<td class="p-1 leading-tight">' + compactBadge(r.grade) + '<div class="text-[10px] font-black text-[#57534e] mt-0.5">' + r.total + '/6</div>' + (r.note ? '<div class="text-[9.5px] font-bold text-[#57534e]">' + r.note + '</div>' : '') + '</td>'
+        + '<td class="p-1.5 font-black leading-tight">' + (shortOf[r.key] || r.label) + '</td>'
+        + '<td class="p-1.5 font-bold leading-tight break-words">' + String(r.judgment).replace(/</g, '&lt;') + '</td>'
+        + '<td class="p-1.5 text-center font-bold leading-tight">근거 ' + r.ev + '<br/>학파 ' + r.school + '<br/>반증 ' + r.fals + '<br/><strong>합 ' + r.total + '/6</strong></td>'
+        + '<td class="p-1.5 leading-tight">' + compactBadge(r.grade) + (r.note ? '<div class="text-[12px] font-bold text-[#57534e] mt-0.5">' + r.note + '</div>' : '') + '</td>'
         + '</tr>';
     });
     h += '</tbody></table></div>';
