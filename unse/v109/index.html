@@ -21670,7 +21670,9 @@ function ins107RenderVerify() {
   h += '<div>• <strong>전체 답한 문항:</strong> ' + st.n + '문항 · 점수합 ' + st.sum + ' (사후·잠정 포함, 참고값 ' + pc(st.rate) + ')</div>';
   h += '<div>• <strong>무사건:</strong> ' + st.noneN + '건 (전체 ' + st.total + '건의 ' + (st.nonePct === null ? '—' : st.nonePct + '%') + ') · <strong>판단불가:</strong> ' + st.unknownN + '건 (' + (st.unknownPct === null ? '—' : st.unknownPct + '%') + ') — 둘 다 적중률 분모에서 뺍니다.</div>';
   h += '<div>• <strong>무작위 기대치:</strong> 33% (3택 중 하나가 맞을 확률)</div>';
-  if (st.mainRate !== null) {
+  if (st.mainN < 10) {
+    h += '<div>• <strong>기준선 판정:</strong> 본선 ' + st.mainN + '문항 — <strong>표본이 10문항보다 적어 판정하지 않습니다</strong>(우연과 구별할 수 없음).</div>';
+  } else if (st.mainRate !== null) {
     const diff = Math.round((st.mainRate - 0.33) * 1000) / 10;
     h += '<div>• <strong>기준선 판정:</strong> ' + (diff >= 10 ? ('기준선보다 +' + diff + '%p 높음 — 다만 표본이 적어 잠정입니다.') : ('기준선보다 ' + (diff >= 0 ? '+' : '') + diff + '%p — 10%p 이상 높지 않아 아직 “구별력 없음”으로 봅니다.')) + '</div>';
   }
