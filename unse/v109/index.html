@@ -13901,7 +13901,7 @@
             <span class="text-[11px] font-bold text-[#57534e]">— 표본이 적으면 우연히도 크게 흔들립니다. 참고용입니다.</span></p>
           ${st.missing ? `<p class="mt-1 text-[11.5px] font-bold text-[#44403c]">기록률: 예측을 남긴 날 ${st.missing.covered}일 / 경과 ${st.missing.span}일 (미기록 ${st.missing.pct}%)</p>` : ''}
           <p class="mt-1 text-[11.5px] font-bold text-[#44403c]">무사건 <strong>${st.byOutcome.none || 0}건(${pctOf(st.byOutcome.none) === null ? '—' : pctOf(st.byOutcome.none) + '%'})</strong> · 판단불가 <strong>${st.byOutcome.unknown || 0}건(${pctOf(st.byOutcome.unknown) === null ? '—' : pctOf(st.byOutcome.unknown) + '%'})</strong> — 무사건은 '아무 일이 없었던 날'로 보아 분모에 넣고, 판단불가는 분모에서 뺍니다.</p>
-          <p class="mt-0.5 text-[11.5px] font-bold text-[#44403c]">사후 기록 분리: 사전 예측 <strong>${st.preCount}일</strong> · 당일 저장 <strong>${st.sameDayCount}일(제외)</strong> · 사후 추가 예측 <strong>${st.postHocCount}건(제외)</strong> · 채점에 들어간 기록 ${st.cm.strictPre}건 / 전체 ${st.total}건</p>
+          <p class="mt-0.5 text-[11.5px] font-bold text-[#44403c]">사후 기록 분리: 사전 예측 <strong>${st.preCount}일</strong>(대상일 0시 전 저장, 채점 대상) · 당일 저장 <strong>${st.sameDayCount}일</strong>(대상일이 시작된 뒤 저장, 채점 대상 아님) · 사후 추가 예측 <strong>${st.postHocCount}건</strong>(보관만, 본선 미사용) · 채점에 들어간 기록 ${st.cm.strictPre}건 / 전체 ${st.total}건</p>
           ${(() => {
             const c = st.cm;
             if (!c || !c.total) return `<p class="mt-2 text-[11.5px] font-bold text-[#57534e]">맞힘·틀림 표: 경험 기록이 아직 없어 산출하지 못했습니다. 기록이 쌓이면 무사건까지 포함해 계산합니다.</p>`;
