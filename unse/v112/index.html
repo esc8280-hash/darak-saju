@@ -16407,16 +16407,18 @@
       box.innerHTML = `
         <div class="p-2.5 rounded-xl bg-[#f3ece0] border border-[#d4bc8c]">
           <div class="text-[13px] font-black text-[#7c2d12] mb-1">🧭 용신 판정 비교기 — 세 방법이 어디로 모이고 어디서 갈리는가</div>
-          <table class="w-full text-[11.5px] sm:text-xs">
-            <tbody>
-              ${rows.map(r => `<tr class="border-b border-dashed border-[#d9c8a4]">
-                <td class="py-1 pr-2 align-top font-black text-[#1c1917] whitespace-nowrap">${r.key}</td>
-                <td class="py-1 pr-2 align-top font-extrabold text-[#7c2d12] whitespace-nowrap">${elK(r.el)}</td>
-                <td class="py-1 align-top text-[#44403c]">${r.what}</td>
-              </tr>`).join('')}
-            </tbody>
-          </table>
-          <div class="text-[11.5px] font-bold text-[#44403c] leading-relaxed mt-1">${rows.filter(r => r.why).map(r => `· <strong>${r.key}</strong> — ${String(r.why).replace(/[.。]$/, '')}.`).join('<br/>')}</div>
+          <div class="space-y-1.5">
+            ${rows.map((r, i) => {
+              const mark = (i === 3)
+                ? '<span class="text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]">이 풀이의 기준</span>'
+                : (r.el ? (r.el === finalEl ? '<span class="text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#e8f5e9] text-[#1b5e20]">최종과 같음</span>' : '<span class="text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#ffebee] text-[#991b1b]">최종과 다름</span>') : '<span class="text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#f3ece0] text-[#57534e]">후보 없음</span>');
+              return `<div class="p-2 rounded-lg bg-white border border-[#e4cfa2]">
+                <div class="text-[12.5px] font-black text-[#1c1917]">${r.key} · <span class="text-[#7c2d12]">${elK(r.el)}</span> ${mark}</div>
+                <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">${r.what}</div>
+                ${r.why ? `<div class="text-[11.5px] font-bold text-[#44403c] leading-relaxed mt-0.5">근거 — ${String(r.why).replace(/[.。]$/, '')}.</div>` : ''}
+              </div>`;
+            }).join('')}
+          </div>
           <div class="mt-1.5 p-2 rounded-lg bg-white border border-[#e4cfa2] text-[12px] font-bold text-[#1c1917] leading-relaxed">${verdict} ${kyul}${special}${override}${missing.length ? ` (${missing.join('·')}은 근거 후보가 잡히지 않아 비교에서 빠졌습니다.)` : ''}</div>
           <div class="text-[11px] text-[#78716c] mt-1 leading-relaxed">갈리는 것이 이상한 일은 아닙니다 — 억부는 힘의 균형, 조후는 계절의 온도, 격국은 짜임을 보기 때문에 서로 다른 기운을 고를 수 있습니다. 그래서 이 앱은 하나를 정답처럼 확정하지 않고, 위 순서로 견주어 고른 기운 하나를 모든 풀이의 기준으로 삼습니다.</div>
         </div>`;
@@ -17417,7 +17419,7 @@
             badge: `${jp.topSip} 최다 · ${String(top.name).split('·')[0]} 쪽`,
             p1: `최다 십성 <strong>${jp.topSip}(${jp.topCount}자)</strong> · 격국 <strong>${a.gyeokgukName}</strong> · 오행은 <strong>${EL_SHORT[jp.strongest]}(${jp.strongPct}%)</strong>가 가장 두텁고 <strong>${EL_SHORT[jp.weakest]}(${jp.weakPct}%)</strong>가 가장 얇습니다. 십성 묶음은 식상 <strong>${cd.totalSiksang || 0}자</strong> · 재성 <strong>${cd.totalJaeseong || 0}자</strong> · 관성 <strong>${cd.totalGwanseong || 0}자</strong> · 인성 <strong>${cd.totalInseong || 0}자</strong> · 비겁 <strong>${cd.totalBigeop || 0}자</strong>입니다.`,
             p2: `${a.userName}님의 일은 <strong>${String(top.name)}</strong> 쪽에서 힘이 붙는 사주입니다. ${top.why || ''}${caution ? ' ' + String(caution).replace(/[.。]$/, '') + '.' : ''}<br/><br/><strong>그래서 조심할 자리</strong> — ${avoid.slice(0, 2).map(x => String(x).replace(/[.。]$/, '') + '.').join(' ')}`,
-            p3: `직장·사회 자리인 <strong>월지(${BRANCHES[a.mBranch]})</strong>가 흔들리는 해는 <strong>${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}</strong>입니다. 지금은 ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세 · ${curSip}/${curDw.unseong})</strong>으로 <strong>${DAEUN_SIP_WORK[curSip] || '일의 형태가 조금씩 바뀌는 때'}</strong>이고, <strong>${curYear.year}년</strong>은 <strong>${curYear.grade}</strong>입니다.`,
+            p3: `직장·사회 자리인 <strong>월지(${BRANCHES[a.mBranch]})</strong>가 흔들리는 해는 ${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}입니다. 지금은 ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세 · ${curSip}/${curDw.unseong})</strong>으로 <strong>${DAEUN_SIP_WORK[curSip] || '일의 형태가 조금씩 바뀌는 때'}</strong>이고, <strong>${curYear.year}년</strong>은 <strong>${curYear.grade}</strong>입니다.`,
             p4: `① 지금 하는 일에서 <strong>'어떤 순간에 힘이 붙는지'</strong>를 한 달 적어 보십시오 — 후보 가운데 어느 결이 내 경험과 맞는지가 드러납니다. ② 자격·경력·작품처럼 <strong>기록으로 남는 것</strong>을 하나씩 쌓으십시오(인성은 기록이 셉니다). ③ 이직·창업·계약처럼 자리가 바뀌는 일은 달력의 <strong>🔵 길일</strong>에 서류와 함께 하십시오. ④ <strong>이 풀이는 직업을 맞히는 표가 아닙니다</strong> — 공개 인물 4,712명 대조에서 1순위 적중이 15.8%로 우연과 같은 수준이었으니, '무슨 일을 하는지'보다 '어떤 형태의 일이 편한지'를 되짚는 데만 쓰십시오.`,
             extra: buildJobCandidatesHTML(a)
           };
