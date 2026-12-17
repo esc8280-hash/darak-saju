@@ -21742,7 +21742,7 @@ function ins107RenderVerify() {
       + '<div class="text-[11.5px] font-black text-[#7c2d12] mb-0.5">' + (isFut ? '🔭 ' : (no + ' · ')) + esc(q.label) + (q.year ? ' · ' + q.year + '년' : '') + '</div>'
       + '<div class="text-[13px] font-bold text-[#1c1917] leading-relaxed">' + q.text + '</div>'
       + '<div class="text-[11.5px] font-bold text-[#7c2d12] mt-1">예측 등급: ' + esc(q.predGrade || '—') + '</div>'
-      + grid + tagRow + note + '</div>';
+      + grid + (isCtl ? '' : tagRow) + note + '</div>';
   };
 
   let h = '';
