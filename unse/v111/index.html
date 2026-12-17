@@ -1,3 +1,11 @@
+<!-- v111 수정(2026-12-17 저녁, 사용자 지적 2건) — 계산·점수·문구·부(部) 구성은 그대로 두고 화면 동작만 고쳤다.
+  ⑴ 입장 후 본화면 우측 상단 乙相 로고(#eulsangBadgeFixed)를 눌러도 확대되지 않던 문제:
+     잠금 화면 배지(#eulsangBadge)와 같은 클릭/터치 동작을 걸고, 확대 폭을 1.6배 → 2.2배 + 금빛 테두리·그림자로 키웠다(다시 누르면 원복).
+  ⑵ 카카오톡 인앱 브라우저에서 링크를 열면 하얀 화면만 뜨거나 멈추던 문제:
+     head의 Tailwind CDN 스크립트를 동기 → async로 바꿔 첫 화면이 먼저 뜨게 하고,
+     준비 전·실패 시를 위한 최소 대비 서식(html.tw-pending: 잠금 카드가 바로 읽힘)과 실패 안내 띠(#twFallbackNotice),
+     초기화 예외 방어([입장] 버튼 우선 바인딩 + initMainScreenV111·qaInit 감싸기)를 넣었다.
+  ※ unse/v111/index.html도 같은 내용이다(og:url만 다름). -->
 <!-- v111 beta(2026-12-17) 시험판 — 부(部) 번호를 제0부~제5부에서 제1부~제6부로 한 단계씩 올렸다(사용자 지시: "'제0부'는 어색하니 1부터 순차적으로").
   바뀐 것: 화면의 부 제목·접힌 카드 제목·이용 안내(2단계·3단계)·본문 상호 참조(예: 제3부 7대 분야·제4부 달력·제5부 용어 설명·제6부 Q&A)·상단 배지 v111.
   바뀌지 않은 것: 원국·대운·세운·월운·일운·달력·성격·5장부·Q&A 계산과 점수·등급(v110과 동일), 입장코드(4653·2465), 카드 id(fold-je0~je3·fold-glossary·fold-qa)도 그대로.
@@ -353,7 +361,7 @@
 <!-- 다락(多樂) 운세감정 v72 운영판 · 2026-12-09 · v72: v71 운영판에서 드러난 자기모순 두 가지를 보편 명리 원리로만 교정 — ① 병증 제목이 지목한 피해 장부가 5장부 표에서 '양호'·꼴찌로 밀리지 않도록 표시 하한(한 장부 지목 2순위, 두 장부 지목 3순위, 구간 최소 '보통')을 v66.1 floorByCause 원리로 복원·정교화(특정 인물·날짜 하드코딩 없음, 1순위는 건드리지 않음) ② 배우자성(여=관성·남=재성) 0자인 원국에서 일지 합만 보고 '정으로 얽히는 결'로 단정하지 않고, 스스로 삶을 이끄는 기운과 대운·세운에서 인연 별이 들어오는 해를 함께 서술. v71의 말투·용신 일치·v70 궤적 재보정·v68 Q&A는 그대로. 만세력·원국 계산은 v70과 같다. · v71 기록: 말을 또렷하게, 화면 대표 용신과 세운·5장부 용신을 하나로, 성격 8영역 두 얼굴 서술 복원, 배우자운 내부 라벨 삭제, v68 Q&A·v70 궤적 통합, '내 삶의 궤적' 카드 한 곳 통합. · v69 기록: 성격 8영역 백분위·배우자 단정 라벨 폐지·5장부 강제 순위 보정 삭제·병증 ID·원인군 상한·오행 기저선 센터링·3구간·단일 판정 객체(deepFreeze)·모순 30케이스 자동 점검. · v68 기록: 내 사주 맞춤 Q&A 상담실(추천 질문 12종·명리 용어 72항목, 브라우저 메모리 안에서만). · v67 기록: 10만 명 공개 인물 DB 106,303명 전수 집계·만세력 97,642/97,642 = 100.0000% 일치 확인. · v66.1: 5장부 병증 지목 보정(한 장부 2순위, 두 장부 3순위 안 보증) · v66: 성격 8영역 보완 경로·5장부 가중 균형. · v60~v62: 신규 봉인 106기·용신 소거법 2.0·조후 3단계·일진 정규화·3계층 엔진·특수격·육합화. · 이전: v49~v59 시험판(3계층·소거법·특수 생애군·공유 표지·乙相 배지). -->
 <!-- 다락(多樂) 운세감정 v70 beta(시험판) · 2026-12-09 · v70: 과거 궤적 기반 셀프 적중률 재보정 시험판 — ① 겪은 해(좋았던 해·힘들었던 해·수술·사고)의 세운·대운 오행을 채점해 용신·희신·기신을 실제 삶에 맞게 역추정 ② 그 궤적만으로 12시진을 돌려 태어난 시진 후보 1~2개를 자동 추천·원클릭 적용 ③ 보정 즉시 핵심 요약·2026·2027 세운·대운·5장부·제6부 Q&A까지 buildVerdict 단일 판정으로 재계산하고 보정 전/후 과거 일치율을 나란히 표시, [원래 계산으로 되돌리기] ④ 제5부와 제6부 사이에 [안 맞는 부분, 내 과거 궤적으로 다시 맞추기] 바로가기 배치. 사주 계산 엔진(만세력·원국)은 v69와 같다. -->
 <!-- 다락(多樂) 운세감정 v69 beta(시험판) · 2026-12-09 · v69: ChatGPT·제미나이 교차검증(v68 보고서 §6)을 실제로 반영한 적중률 향상 시험판 — ① 성격 8영역을 70,000명 경험분포 백분위로 바꾸고 중간 문장을 없앰(상위 2·하위 2만 서술) ② 배우자 사별형·만혼형·변동형 단정 라벨 폐지, 마찰−완충 순점수와 관계 경향 2개(60/40)만 표시 ③ 5장부 강제 순위 보정(floorByCause) 삭제, 병증 ID·원인군 상한·오행 기저선 센터링, 화면은 순위 대신 3구간 ④ 본문·Q&A가 같은 단일 판정 객체(deepFreeze)만 읽게 하고 모순 30케이스 자동 점검 · v68 기록: v68: 💬 내 사주 맞춤 Q&A 상담실(결과 말미·제6부) — 추천 질문 12종 + 자유 질문 의도 분류 + 명리 용어·고전·원리 사전 72항목(설기·적천수·궁통보감·통관·원진·공망·천을귀인 등) + 전반 감정 종합 답변. 방금 계산한 그 사람의 원국·강약·격국·용신·5장부·대운·세운 값만 인용해 답한다. 질문·답변은 브라우저 메모리 안에서만 만들고 외부 전송·복사·서버 저장 0건. 사주 계산 엔진과 10만 명 DB 검증은 v67과 같다(계산 로직 무변경). · v67 기록: v67: 10만 명 공개 인물 DB(위키데이터·Lahman) 106,303명을 직접 내려받아 전수 집계하고, 다락 만세력으로 연·월·일주를 전수 재계산해 97,642/97,642 = 100.0000% 일치를 확인. 이번 판은 풀이 규칙을 바꾸지 않고 검증 근거만 더한 시험판(v66.1과 계산 동일) · v66.1: 5장부 병증 지목 보정(제목이 지목한 피해 장부가 순위에서 밀리지 않게 — 한 장부 지목은 2순위, 두 장부 지목(화염토조)은 3순위 안 보증. 조토매금인데 폐가 꼴찌이던 모순 해소, 1순위 분포는 v66과 동일) · v66: 성격 8영역 보완 경로 재계산(한 십성 결핍에 따른 과도한 감점 완화) · 5장부 가중 균형(화 쏠림 완화, 제목이 지목한 장부 반영) · 주의 연도 표현 완화 · v65 기록: v62: 신규 봉인 106기·용신 소거법 2.0(규칙표 결의)·조후 3단계·일진 정규화 판정 · v61 기록: v60 beta · 2026-12-07 · v60: 용신 6대 방법 후보·판단 유보 엔진, 지지육합화 10요소·중복세력이동 방지, 신강신약 5단계 기준 사전확정, 일진 점수·판정 분리, 잔존 오류 제거, 새 독립표본 봉인 · v58 특수격(化氣格·從格·專旺·兩氣)에 v59 지지 육합화(地支六合化) 정식 판별·경계 완충(히스테리시스)·연속 가중 반영 추가 · v57 소거법+고전 명조 · v56 3계층/4학파/혼동행렬 통합 / v57 기록: 제7차 독립 감사 12개 항목 반영 · 3계층 엔진(DL1 만세력 / DL2 순수 원국 / DL3 시공간) · Path B 달력 역산 제거 · 구조적 성패·구응 판정 · 학파별 결론 분리 · 결합모델 A~G 실험 · 긍정·부정 분리 혼동행렬 · 미래 예측 버튼 · 봉인 블라인드 150기 / 이전 v55 기록: · 오행 4방향 상수 분리 · 단일 감정 엔진 · 간지 8글자(Path B) · 격국 정교화 · 비순환 혼동행렬 ①1910-01-27 음양력 null 수정(1909 음력표 추가) ②입력 구분(실제 감정/구조 시험)과 출생 이전 날짜 차단 ③시주·서머타임 경계 독립 기준(tzdata) 대조 ④절입 1초·1분·5분·30분 경계 시험 ⑤계층 조건부+클램핑+완충 혼합형 엔진(D안) ⑥경계일(판단 유보) 배지 ⑦4대 모델 독립 판별 트리(A 격국/B 억부/C 조후/D 조건부 메타) ⑧불일치 원인 5종 자동 분류 ⑨개인 보정 LOO·인물·시간순 교차 검증 ⑩과적합 미입증 시 실험 기능(Opt-in) 격리 ⑪고전 원전 대조·3분할 블라인드 ⑫사용자 해시 복합 키·최초 예측 원본 불변·정밀 혼동행렬 -->
-<html lang="ko">
+<html lang="ko" class="tw-pending">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
@@ -384,8 +392,35 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- v111 수정(카톡 인앱 브라우저 하얀 화면): 이 스크립트는 동기(render-blocking)라,
+       카카오톡 인앱 브라우저처럼 외부 요청이 늦거나 막히면 잠금 화면조차 뜨지 않고 하얗게 멈췄다.
+       async로 바꿔 첫 화면이 먼저 뜨게 하고, 준비되면 html의 tw-pending을 떼어 정식 서식으로 바꾼다.
+       준비 전·실패 시 모습은 아래 <style> 맨 위의 html.tw-pending 대비 규칙이 맡는다. -->
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+  <script src="https://cdn.tailwindcss.com" async
+          onload="try{document.documentElement.classList.remove('tw-pending');}catch(e){}"
+          onerror="try{document.documentElement.classList.add('tw-failed');}catch(e){}"></script>
   <style>
+    /* ── v111 수정: Tailwind(CDN) 준비 전·실패 시 최소 안전 장치 ─────────────────
+       카카오톡 인앱 브라우저처럼 외부 스크립트가 늦거나 막히는 환경에서도
+       첫 화면(잠금 카드)이 하얗게 비지 않고 읽히도록 하는 대비 규칙이다.
+       Tailwind가 준비되면 html의 tw-pending 클래스가 빠져 이 규칙은 모두 사라진다. */
+    html.tw-pending { background: #faf6ee; }
+    html.tw-pending .hidden { display: none !important; }
+    html.tw-pending #lockScreen { background: #102a2e; padding: 16px; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    html.tw-pending #gateCard { background: #fffdf9; border-radius: 22px; padding: 18px 16px; box-shadow: 0 18px 40px rgba(6, 26, 30, .35); width: 100%; max-width: 430px; }
+    html.tw-pending #gateCard h2 { color: #1c1917; font-size: 18px; font-weight: 900; line-height: 1.4; margin: 8px 0; }
+    html.tw-pending #gateCard p { color: #44403c; font-size: 13px; line-height: 1.65; margin: 6px 0; }
+    html.tw-pending #gateCard label { color: #1c1917; font-size: 13px; font-weight: 800; display: block; margin-bottom: 8px; }
+    html.tw-pending #gateCard .flex { display: flex; gap: 8px; align-items: center; }
+    html.tw-pending #passcodeInput { flex: 1 1 auto; width: 100%; height: 52px; background: #fff; color: #1c1917; border: 2px solid #c8b99e; border-radius: 12px; font-size: 24px; font-weight: 900; text-align: center; letter-spacing: .35em; }
+    html.tw-pending #unlockBtn { flex: 0 0 auto; height: 52px; padding: 0 20px; background: #102a2e; color: #fbe7a1; border: 1px solid #d97706; border-radius: 12px; font-size: 16px; font-weight: 800; }
+    /* Tailwind를 끝내 받지 못했을 때만 뜨는 안내 띠 — 잠금 해제·계산은 그대로 된다는 것을 알린다. */
+    #twFallbackNotice { display: none; }
+    html.tw-failed #twFallbackNotice { display: block; position: fixed; left: 10px; right: 10px; top: 10px; z-index: 150; background: #fff7e6; border: 2px solid #d97706; border-radius: 14px; padding: 10px 12px; color: #78350f; font-size: 13px; font-weight: 800; line-height: 1.55; text-align: center; box-shadow: 0 8px 22px rgba(0, 0, 0, .28); }
+    #twFallbackNotice button { margin-top: 8px; padding: 8px 14px; background: #102a2e; color: #fbe7a1; border: 0; border-radius: 10px; font-size: 13px; font-weight: 800; }
+    @media print { #twFallbackNotice { display: none !important; } }
+
     :root {
       --bg-hanji: #faf6ee;
       --bg-card: #fffdf9;
@@ -613,17 +648,30 @@
     @media (min-width: 640px) {
       .eulsang-mark { width: 42px; height: 42px; }
     }
-    /* v110: 첫 화면 乙相 배지를 누르면 살짝 커지고(1.6배), 다시 누르면 원래 크기로 돌아온다. */
+    /* v110: 乙相 배지를 누르면 커지고, 다시 누르면 원래 크기로 돌아온다.
+       v111 수정: 입장 후 본화면 우측 상단 고정 배지(#eulsangBadgeFixed)도 같은 방식으로 누를 수 있게 열고,
+       확대 폭을 1.6배에서 2.2배로 키워 휴대폰에서도 확실히 눈에 띄게 한다(테두리·그림자 강조). */
     .eulsang-mark { transition: transform .28s ease, box-shadow .28s ease; }
-    #eulsangBadge { pointer-events: auto; cursor: zoom-in; transform-origin: top right; }
-    #eulsangBadge.eulsang-zoom { transform: scale(1.6); cursor: zoom-out; box-shadow: 0 10px 24px rgba(6, 26, 30, .55); }
+    #eulsangBadge, #eulsangBadgeFixed {
+      pointer-events: auto;
+      cursor: zoom-in;
+      transform-origin: top right;
+      touch-action: manipulation;
+    }
+    #eulsangBadge.eulsang-zoom, #eulsangBadgeFixed.eulsang-zoom {
+      transform: scale(2.2);
+      cursor: zoom-out;
+      box-shadow: 0 0 0 3px #d97706, 0 12px 30px rgba(6, 26, 30, .6);
+    }
+    /* 확대한 배지가 헤더·카드에 가리지 않도록 확대 중에만 위로 올린다. */
+    #eulsangBadgeFixed.eulsang-zoom { z-index: 130; }
 
     /* 입장 후 첫 화면 우측 상단 고정 배지 */
     /* v49: 좌측 하단 배지를 우측 상단 아주 작은 로고로 옮겼습니다.
        화면 맨 모서리(노치·상태바 영역)에 걸리지 않도록 safe-area를 더했고,
        본화면 상단의 '인증 유효기간' 배지·'잠금' 버튼과 겹치지 않도록
        헤더 배지 줄 오른쪽에 로고 자리(약 40px)를 비켜 두었습니다.
-       장식 전용이므로 터치는 통과시킵니다(.eulsang-mark의 pointer-events: none). */
+       v111 수정: 누르면 2.2배로 커져 로고를 크게 볼 수 있으므로 터치를 받습니다(아래 규칙에서 pointer-events: auto). */
     #eulsangBadgeFixed {
       position: fixed;
       top: calc(10px + env(safe-area-inset-top, 0px));
@@ -836,8 +884,16 @@
 </head>
 <body class="min-h-screen antialiased selection:bg-amber-200 selection:text-amber-950">
 
-  <!-- v41·v49: 입장 후 화면 우측 상단 乙相 이름 로고 — 화면 기준 고정 배지, 장식 전용(터치 방해 없음) -->
-  <div id="eulsangBadgeFixed" class="eulsang-mark no-print" title="乙相" aria-label="제작 표시 乙相"></div>
+  <!-- v111 수정: 외부 서식(Tailwind)을 끝내 받지 못했을 때만 보이는 안내 띠 -->
+  <div id="twFallbackNotice" class="no-print">
+    화면 서식(색·간격)을 불러오지 못해 간단한 모양으로 보입니다. 잠금 해제와 사주 계산은 그대로 쓸 수 있습니다.
+    <br />
+    <button type="button" onclick="try{location.reload();}catch(e){}">다시 시도</button>
+  </div>
+
+  <!-- v41·v49: 입장 후 화면 우측 상단 乙相 이름 로고 — 화면 기준 고정 배지
+       v111 수정: 누르면 2.2배로 커지고, 다시 누르면 원래 크기로 돌아온다. -->
+  <div id="eulsangBadgeFixed" class="eulsang-mark no-print" role="button" tabindex="0" title="乙相 — 누르면 크게 보기" aria-label="제작 표시 乙相 — 누르면 크게 보기"></div>
 
   <!-- 알림 토스트 (alert 미사용) -->
   <div id="toastBox" class="fixed top-5 left-1/2 -translate-x-1/2 z-[140] hidden w-[92%] max-w-md no-print">
@@ -17811,6 +17867,13 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      /* v111 수정(카톡 인앱 브라우저 하얀 화면 대비): 초기화 도중 어떤 예외가 나도
+         잠금 화면과 [입장] 버튼은 반드시 살아 있게 먼저 묶고, 나머지 초기화는 따로 감싼다. */
+      try { document.getElementById('unlockBtn').addEventListener('click', verifyGatePasscode); } catch (e) { }
+      try { initMainScreenV111(); } catch (err) { try { console.error('[다락] 첫 화면 초기화 오류', err); } catch (e) { } }
+    });
+
+    function initMainScreenV111() {
       /* v55 ③ Path B: 간지 선택칸을 화면이 열릴 때 채워 둔다(버튼을 누르기 전에도 보이게) */
       try { initPathBSelects(); } catch (e) {}
       const authState = checkAuthStatus();
@@ -17832,12 +17895,13 @@
         lockMainApp('⏰ 이용 기간(3주)이 만료되었습니다. 운영자에게 문의해 주세요.');
       }
 
-      document.getElementById('unlockBtn').addEventListener('click', verifyGatePasscode);
-      /* v110: 첫 화면 우측 상단 乙相 배지 — 누르면 로고가 1.6배로 커지고, 다시 누르면 원래 크기. */
-      (function () {
-        const eb = document.getElementById('eulsangBadge');
+      /* v111 수정: [입장] 버튼은 위 DOMContentLoaded 진입부에서 예외에 대비해 먼저 묶는다. */
+      /* v110: 乙相 배지 — 누르면 로고가 커지고, 다시 누르면 원래 크기.
+         v111 수정: 잠금 화면 배지(#eulsangBadge)와 입장 후 본화면 고정 배지(#eulsangBadgeFixed) 모두에 같은 동작을 건다. */
+      ['eulsangBadge', 'eulsangBadgeFixed'].forEach(function (badgeId) {
+        const eb = document.getElementById(badgeId);
         if (!eb) return;
-        const toggle = () => {
+        const toggle = function () {
           eb.classList.toggle('eulsang-zoom');
           const on = eb.classList.contains('eulsang-zoom');
           eb.title = on ? '乙相 — 다시 누르면 원래 크기' : '乙相 — 누르면 크게 보기';
@@ -17845,7 +17909,7 @@
         };
         eb.addEventListener('click', toggle);
         eb.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
-      })();
+      });
       const __hfb = document.getElementById('hourFinderBtn');
       if (__hfb) __hfb.addEventListener('click', () => {
         const box = document.getElementById('hourFinderBox');
@@ -18114,7 +18178,7 @@
         setTimeout(() => document.getElementById('userName').focus(), 300);
         showToast('새로운 사주 명식을 입력하실 수 있도록 초기화했습니다.');
       });
-    });
+    }
 
     /* ══════════════════════════════════════════════════════════════════════════
        v68+ 명리 용어·고전·원리 사전 (Q&A 엔진 내장)
@@ -21048,7 +21112,8 @@
         });
       }
     }
-    document.addEventListener('DOMContentLoaded', qaInit);
+    /* v111 수정: Q&A 초기화에서 예외가 나도 첫 화면이 멈추지 않게 감싼다. */
+    document.addEventListener('DOMContentLoaded', function () { try { qaInit(); } catch (e) { } });
 /* ══════════════════════════════════════════════════════════════════════════
    v107 검증관 — 자기 채점(A·B·C 신뢰도 등급) · 시간 모름 12시진 일치율 ·
    사용자 실전 검증표(과거 5문항 + 반대 성향 2문항, 누적 채점)
