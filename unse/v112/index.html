@@ -16410,8 +16410,8 @@
           <div class="space-y-1.5">
             ${rows.map((r, i) => {
               const mark = (i === 3)
-                ? '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]">이 풀이의 기준</span>'
-                : (r.el ? (r.el === finalEl ? '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#e8f5e9] text-[#1b5e20]">최종과 같음</span>' : '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#ffebee] text-[#991b1b]">최종과 다름</span>') : '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#f3ece0] text-[#57534e]">후보 없음</span>');
+                ? '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]" style="white-space:nowrap">이 풀이의 기준</span>'
+                : (r.el ? (r.el === finalEl ? '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#e8f5e9] text-[#1b5e20]" style="white-space:nowrap">최종과 같음</span>' : '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#ffebee] text-[#991b1b]" style="white-space:nowrap">최종과 다름</span>') : '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#f3ece0] text-[#57534e]">후보 없음</span>');
               return `<div class="p-2 rounded-lg bg-white border border-[#e4cfa2]">
                 <div class="text-[12.5px] font-black text-[#1c1917]">${r.key} · <span class="text-[#7c2d12]">${elK(r.el)}</span></div>
                 <div class="mt-0.5">${mark}</div>
