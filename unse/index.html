@@ -1,3 +1,13 @@
+<!-- v114 운영판(2026-12-18 밤) — v113 독립 기술감사에서 확인된 실제 결함만 고친 판.
+  ⑴ [만세력] 진태양시(균시차)를 켠 채 절기 경계 무렵에 태어난 경우, 균시차(±16분)가 절입 비교에 남아 월주·연주가 한 달 앞뒤로 뒤집히던 문제를 고쳤다(termClock에서 균시차 제거).
+  ⑵ [만세력] 대운수 표시가 '2년 12개월'처럼 12개월로 반올림되던 것을 '3년'으로 바로잡았다(6,005명 중 230명).
+  ⑶ [명리] '기신 천지 과열'을 세운 위험도에서 2.0 + 0.8 = 2.8로 두 번 더하던 중복 가산을 한 번(2.0)만 세게 고쳤다.
+  ⑷ [명리] 일진의 삼합·방합 완성 점수가 용신·희신·기신이 아닌 국(局)도 무조건 가점하던 것을 신강·신약 방향으로 구분하도록 고쳤다(신강+비겁·인성 국은 감점, 신약+식상·재성·관성 국은 감점).
+  ⑸ [명리] 개고(묘고 열림) 판정이 재·관·인만 '열림'으로 보고 신약 사주는 무조건 부담으로 보던 것을, 용신·희신 오행이 창고에서 나오면 보되 신약은 인성·비겁일 때만 열림으로 보도록 구분했다.
+  ⑹ [명리] 세운·대운 천간합이 용신·희신을 묶을 때 합화(合化)가 성립하는 합까지 '묶임(합거)'으로 세던 것을, 합화 성립은 묶임에서 빼고 화(化)로 따로 적게 했다.
+  ⑺ [표시] 출생시간 미상: 12시진을 모두 돌려 '모든 시진에 공통인 경향'과 '시진에 따라 갈리는 차이'를 나눠 적고, 5장부 1순위를 단일 장부로 확정하지 않는다(firstOrganFocusHTML·12시진 합의·몸 관리 한 줄).
+  ⑻ [문구] 배우자운·대인관계운에 '갈등·소통·관계 지속성'을 스스로 헤아려 보는 관찰 항목 3가지를 붙였다(원국 수치에서 규칙으로만 고름).
+  ⑼ 상단 배지 v114, og:url /unse/. 계산·점수·등급·로직은 ⑴~⑻에서 적은 곳만 바뀌었다(6,005건 대조 결과는 보고서). -->
 <!-- v113(2026-12-18) — 일반인 눈높이 쉬운 말 전면 재검토. 화면 문구·제목·라벨만 고치고 계산·점수·등급·로직은 한 줄도 바꾸지 않았다.
   ⑴ 사용자가 직접 짚은 '옛 책이 먼저 살핀 곳'을 '건강검진 때 먼저 챙겨 볼 부위'로 바꾸고, 같은 말이 쓰인 곳을 모두 고쳤다.
   ⑵ 제목·라벨·요약 카드에서 명리·한자 용어(원국·격국·용신·희신·기신·억부·조후·한난조습·십성·대운·세운·월운·일진·12시진·교운기 등)를
@@ -1080,7 +1090,7 @@
             多樂 命理 · AI 명리 포털
           </span>
           <!-- v79: 지금 열려 있는 판을 화면에서 바로 알아볼 수 있게 상단에 판 표시 -->
-          <span id="appVersionBadge" class="px-2.5 py-1 rounded-full bg-white/15 border border-amber-200/60 text-[#fbe7a1] text-xs font-black">v113</span>
+          <span id="appVersionBadge" class="px-2.5 py-1 rounded-full bg-white/15 border border-amber-200/60 text-[#fbe7a1] text-xs font-black">v114</span>
 
           <div class="flex flex-wrap items-center gap-1.5">
             <span id="authDaysBadge" class="px-3 py-1.5 rounded-xl bg-amber-500/25 border border-amber-300 text-[#fbe7a1] text-xs font-extrabold">
@@ -2733,7 +2743,7 @@
         <p class="text-xs text-[#57534e] font-bold">
           多樂 命理 · AI 명리 포털
         </p>
-        <p id="footerVersionBadge" class="text-[11px] text-[#78716c] font-bold">v113 · 2026-12-18 (계산은 v112와 같음)</p>
+        <p id="footerVersionBadge" class="text-[11px] text-[#78716c] font-bold">v114 · 2026-12-18 (v113 독립 기술감사 반영)</p>
 
         <!-- 하단부 전용 바탕화면 설치 버튼 -->
         <div class="pt-1 no-print">
@@ -6883,8 +6893,10 @@
         }
 
         const yearBranchEl = BRANCHES_EL[yb];
-        /* 기신 오행이 세운 지지로 홀로 들어오는 해(+1.0) — 천지가 함께 오면 위에서 이미 +2.0 */
-        if (yearBranchEl === gisinEl) {
+        /* 기신 오행이 세운 지지로 홀로 들어오는 해(+0.8) — 천지가 함께 오면 위에서 이미 +2.0
+           v114 ③: v113은 위 '기신 천지 과열'(+2.0) 뒤에도 이 줄이 조건 없이 +0.8을 더해
+           같은 신호를 2.8로 두 번 셌다. 천간까지 기신이면 한 번만 센다. */
+        if (yearBranchEl === gisinEl && STEMS_EL[ys] !== gisinEl) {
           riskScore += 0.8;
           riskReasons.push(`기신(${EL_SHORT[gisinEl]}) 세운 도래`);
         }
@@ -7392,6 +7404,13 @@
         /* v50: 절입 비교는 KST 시계 기준이다. 8시 30분 시대·1908년 이전 출생은
            그 차이(30~32분)만큼 절입선이 밀려 월주·연주가 하루 어긋날 수 있어 보정한다. */
         const eraTermShift = getTermShiftFor(birthLon, year, month, day, solarOffsetChoice !== 0);
+        /* v114 ①: 진태양시를 켜면 effectiveHour에 균시차(equation of time, ±16분)가 더해져 있는데,
+           v113은 절입 비교(termClock)에서 평균태양시 몫(-(135-경도)×4)만 되돌리고 균시차는 남겨 두었다.
+           그래서 절기 경계 ±16분 안의 출생자가 월주·연주를 한 달 앞뒤로 잘못 받았다
+           (예: 2026 입춘 05:01 전후 05:05 출생 → 진태양시 켬이면 전년 을사년으로 계산됨).
+           effectiveHour에 실제로 더해진 균시차 몫(반올림 포함)만 정확히 빼서 KST 시계로 되돌린다. */
+        const _eotApplied = (solarOffsetChoice !== 0 && useTrueSolar && (year * 10000 + month * 100 + day) >= 19080401)
+          ? (solarOffsetMin - getSolarOffsetFor(birthLon, year, month, day, false)) : 0;
         /* v53 ⑧: 출생지를 모를 때는 서울로 가정하되, 그 가정과 불확실성을 화면에 적는다.
            경도 1도 = 4분이므로 목포(126.39°)와 강릉(128.90°)은 10분 차이가 난다. */
         if (regionUnknown) {
@@ -7400,7 +7419,7 @@
           timeDetailNote += ` · 출생지 ${birthRegionName} · 경도 ${Number(birthLon).toFixed(2)}°`;
         }
         const termClock = (effectiveHour >= 0)
-          ? addMinutesToYmd(effYear, effMonth, effDay, effectiveHour, effectiveMinute, eraTermShift)
+          ? addMinutesToYmd(effYear, effMonth, effDay, effectiveHour, effectiveMinute, eraTermShift - _eotApplied)
           : { y: effYear, m: effMonth, d: effDay, h: 12, mi: 0 };
         const calcHourForTerm = termClock.h;
         const calcMinForTerm = termClock.mi;
@@ -7965,9 +7984,11 @@
            보는지 시 단위로 보는지에 따라 전환일이 하루 이틀 달라질 수 있다. 화면에 그 사실을 적는다. */
         const daeunYearsExact = diffDaysExact / 3;
         const daeunNum = Math.max(1, Math.min(10, Math.round(daeunYearsExact)));
-        const _dwY = Math.floor(daeunYearsExact);
-        const _dwM = Math.round((daeunYearsExact - _dwY) * 12);
-        const daeunNumText = _dwY > 0 ? `${_dwY}년 ${_dwM}개월` : `${_dwM}개월`;
+        let _dwY = Math.floor(daeunYearsExact);
+        let _dwM = Math.round((daeunYearsExact - _dwY) * 12);
+        /* v114 ②: 반올림으로 12개월이 되면 해로 올려 적는다(v113은 '2년 12개월', 6,005명 중 230명). 0개월은 생략. */
+        if (_dwM >= 12) { _dwY += 1; _dwM = 0; }
+        const daeunNumText = _dwY > 0 ? (_dwM > 0 ? `${_dwY}년 ${_dwM}개월` : `${_dwY}년`) : `${_dwM}개월`;
         const _addYearsMs = (ms, n) => {
           const dt = new Date(ms);
           return Date.UTC(dt.getUTCFullYear() + n, dt.getUTCMonth(), dt.getUTCDate(), dt.getUTCHours(), dt.getUTCMinutes());
@@ -8273,6 +8294,7 @@
     function wonBodyCareLine102(diag) {
       const m = diag && diag.organMatrix;
       if (!m || !m.list || !m.list.length) return '';
+      const _timeUnknown = !!(diag && diag.a103 && diag.a103.hBranch !== undefined && diag.a103.hBranch < 0);
       const t = (m.organFloorTargets || [])[0] || null;
       const el = t ? t.el : m.list[0].el;
       const o = m.list.filter(function (x) { return x.el === el; })[0] || m.list[0];
@@ -8283,7 +8305,7 @@
         key = organClimateKey89({ coldDiag: { hanhanTitle: (diag && diag.hanhanTitle) || '' }, elRaw: (diag && diag.elRaw) || {} });
       } catch (e) { key = 'mild'; }
       const climate = CLIMATE_CARE_LINE102[key] || CLIMATE_CARE_LINE102.mild;
-      return `<br/><strong>🌿 몸 관리:</strong> 특히 이 사주에서 건강검진 때 먼저 챙겨 볼 <strong>${organ}</strong> 쪽은 이런 해에 과로와 잠 부족이 겹치면 신호가 커지기 쉬우니, 정기검진과 복약을 미루지 마십시오(${o && o.band ? o.band + ' 구간' : '표에서 앞선 구간'}). ${climate} 병명을 맞히는 말이 아닙니다.`;
+      return `<br/><strong>🌿 몸 관리:</strong> ${_timeUnknown ? `태어난 시각을 모르는 사주라 시진에 따라 먼저 챙길 부위가 달라집니다(기본값 예시: <strong>${organ}</strong>). ` : `특히 이 사주에서 건강검진 때 먼저 챙겨 볼 <strong>${organ}</strong> 쪽은 `}이런 해에 과로와 잠 부족이 겹치면 신호가 커지기 쉬우니, 정기검진과 복약을 미루지 마십시오(${o && o.band ? o.band + ' 구간' : '표에서 앞선 구간'}). ${climate} 병명을 맞히는 말이 아닙니다.`;
     }
 
 
@@ -8321,40 +8343,54 @@
       const samHyeong = (brSet[1] && brSet[7] && brSet[10]) ? true : false;
       const GOOD = [a.yongsinEl, a.huisinEl];
       const roleOf = {};
+      /* v114 ⑤: v113은 창고에서 나오는 오행이 재·관·인일 때만 '열림'으로 보고, 신약 사주는 열림을
+         무조건 부담으로 돌렸다. 원전(三命通會 論墓庫·滴天髓)은 창고가 열려 나오는 기운이 용신·희신이면
+         이롭고 기신이면 해롭다고 본다 — 신강·신약은 '감당할 수 있는가'로만 가른다. */
+      const _myElSt = STEMS_EL[a.dStem], _outElSt = ELEM_GENERATES[_myElSt];
+      roleOf[_myElSt] = '비겁(자기·동료)';
+      roleOf[_outElSt] = '식상(표현·재능)';
       if (a.wealthEl) roleOf[a.wealthEl] = '재물(財)';
       if (a.officerEl) roleOf[a.officerEl] = '명예·직장(官)';
       if (a.resourceEl) roleOf[a.resourceEl] = '기록·후원(印)';
       let openRole = '';
       const hidEls = [];
+      const goodHid = [];
       hits.forEach(h => {
         (JIJANGGAN[h.mine] || []).forEach(s => {
           if (s < 0) return;
           const el = STEMS_EL[s];
           if (hidEls.indexOf(el) < 0) hidEls.push(el);
+          if (GOOD.indexOf(el) >= 0 && goodHid.indexOf(el) < 0) goodHid.push(el);
           if (!openRole && GOOD.indexOf(el) >= 0 && roleOf[el]) openRole = `${roleOf[el]} ${EL_SHORT[el]}`;
         });
       });
       const giHit = hits.some(h => BRANCHES_EL[h.other] === a.gisinEl) || hidEls.indexOf(a.gisinEl) >= 0;
       const strong = (a.strengthScore100 || 0) >= 55;
+      const weakSt = (a.strengthScore100 || 0) <= 44;
+      const weakHelpOpen = weakSt && (goodHid.indexOf(a.resourceEl) >= 0 || goodHid.indexOf(_myElSt) >= 0);
       const chars = hits.map(h => `${h.pos} ${BRANCHES_KOR[h.mine]}(${V103_STORE_HANJA[h.mine]}) ↔ ${h.where} ${BRANCHES_KOR[h.other]}(${V103_STORE_HANJA[h.other]}) 부딪힘(충) — ${V103_STORE_WORD[h.mine]} 창고가 열림`).join(' · ');
       let kind;
       if (samHyeong) kind = 'burden';
       else if (!openRole) kind = giHit ? 'burden' : 'none';
-      else if (!strong || giHit) kind = 'burden';
+      else if (giHit) kind = 'burden';
+      else if (weakSt && !weakHelpOpen) kind = 'burden';
       else kind = 'open';
       if (kind === 'none') return null;
       if (kind === 'open') {
+        const _openStrengthTx = strong
+          ? `이 사주는 일간 편 세력 ${a.strengthScore100}점의 신강이고`
+          : (weakSt ? `이 사주는 일간 편 세력 ${a.strengthScore100}점의 신약이지만, 열린 기운이 인성·비겁으로 일간을 도와` : `이 사주는 일간 편 세력 ${a.strengthScore100}점의 중화이고`);
         return {
           kind: 'open', label: '변동·개방',
-          body: `${chars}. 갈무리해 둔 기운이 드러나는 해입니다. 이 사주는 일간 편 세력 ${a.strengthScore100}점의 신강이고, 열린 창고 속에서 움직이는 ${openRole}이 용신·희신 자리에 닿습니다. 그래서 이 해의 변동은 '흔들림'보다 <strong>승진·이동·새 판을 여는 문</strong>으로 봅니다 — 미뤄 둔 이직·사업·자격·집안 정리를 이 무렵에 시작하면 힘을 덜 들이고 진도가 납니다.`,
+          body: `${chars}. 갈무리해 둔 기운이 드러나는 해입니다. ${_openStrengthTx}, 열린 창고 속에서 움직이는 ${openRole}이 용신·희신 자리에 닿습니다. 그래서 이 해의 변동은 '흔들림'보다 <strong>승진·이동·새 판을 여는 문</strong>으로 봅니다 — 미뤄 둔 이직·사업·자격·집안 정리를 이 무렵에 시작하면 힘을 덜 들이고 진도가 납니다.`,
           care: '창고는 한 번에 열리면 재물·계약·사람이 같이 움직입니다. 벌인 만큼 그 자리에서 정산·서류를 끝내 두지 않으면, 열린 문이 다음 해에 다시 닫히며 미련이 남습니다. 큰 지출은 한 번에 하지 말고 두세 번에 나누어 집행하십시오.'
         };
       }
       const why = samHyeong
         ? `${chars}에 丑戌未 삼형(三刑)까지 겹쳐 창고가 열리는 것이 아니라 서로 틀어지는 구조입니다`
-        : (!strong
-          ? `${chars}. 다만 이 사주는 일간 편 세력 ${a.strengthScore100}점의 신약이라, 열린 기운을 감당할 힘이 모자랍니다`
-          : `${chars}. 그 창고에서 움직이는 기운이 기신${parenTxt(EL_SHORT[a.gisinEl])} 쪽입니다`);
+        : (giHit
+          ? `${chars}. 그 창고에서 움직이는 기운이 기신${parenTxt(EL_SHORT[a.gisinEl])} 쪽입니다`
+          : (weakSt ? `${chars}. 다만 이 사주는 일간 편 세력 ${a.strengthScore100}점의 신약이라, 열린 기운(재관·식상)을 감당할 힘이 모자랍니다` : `${chars}. 열린 창고의 기운이 이 사주에 힘을 보태기 어렵습니다`));
       return {
         kind: 'burden', label: '부담·주의',
         body: `${why}. 이런 해는 새 판을 벌이기보다 <strong>이미 하던 일을 정리하고 지키는 쪽</strong>이 남습니다.`,
@@ -8367,6 +8403,7 @@
       if (!a) return null;
       const GOOD = [a.yongsinEl, a.huisinEl];
       const list = [];
+      const hwaList = [];
       [['년간', a.yStem], ['월간', a.mStem], ['시간', a.hStem]].forEach(x => {
         const st = x[1];
         if (st === undefined || st < 0) return;
@@ -8376,15 +8413,29 @@
           if (ss === undefined || ss < 0) return;
           const rel = getStemRelations(st, ss).filter(r => r.type === '합');
           if (rel.length) {
-            list.push(`${x[0]} ${STEMS_KOR[st]}(${EL_SHORT[STEMS_EL[st]]})${(STEMS_POL[st] === 1 ? '이' : '가')} ${y[0]} ${STEMS_KOR[ss]}와 ${rel[0].label}`);
+            /* v114 ⑥: v113은 천간합이면 조건 없이 '묶임(합거)'으로 적었다. 합화(合化)가 성립하는
+               합은 묶이는 것이 아니라 화신(化神)으로 변하므로(월령 득령·투간·통근·무극·무쟁합),
+               hapJudge로 성립을 확인해 성립하면 '화(化)'로 따로 적는다. */
+            let _hwa = false;
+            try {
+              const _pk = [Math.min(st, ss), Math.max(st, ss)].join('-');
+              const _jg = hapJudge(STEM_HAP_RESULT[_pk], a, a.mBranch, [a.yBranch, a.mBranch, a.dBranch, a.hBranch], { partnerStem: st });
+              _hwa = (_jg.grade === '성립');
+            } catch (e) { _hwa = false; }
+            const _line = `${x[0]} ${STEMS_KOR[st]}(${EL_SHORT[STEMS_EL[st]]})${(STEMS_POL[st] === 1 ? '이' : '가')} ${y[0]} ${STEMS_KOR[ss]}와 ${rel[0].label}`;
+            if (_hwa) hwaList.push(_line); else list.push(_line);
           }
         });
       });
-      if (!list.length) return null;
-      return {
-        items: list,
-        text: `${list.join(', ')}으로 묶입니다. 용신·희신이 합으로 묶이는 해는 길운이 들어와도 <strong>성과가 늦게 도착하거나 계약·발표가 한 번 보류되는</strong> 결이 있습니다. 일이 안 되는 것이 아니라 '때가 미뤄지는' 것이니, 기한을 여유 있게 잡고 서류·확인 절차를 한 번 더 두십시오.`
-      };
+      let text = '';
+      if (list.length) {
+        text += `${list.join(', ')}으로 묶입니다. 용신·희신이 합으로 묶이는 해는 길운이 들어와도 <strong>성과가 늦게 도착하거나 계약·발표가 한 번 보류되는</strong> 결이 있습니다. 일이 안 되는 것이 아니라 '때가 미뤄지는' 것이니, 기한을 여유 있게 잡고 서류·확인 절차를 한 번 더 두십시오.`;
+      }
+      if (hwaList.length) {
+        text += `${text ? '<br/>' : ''}${hwaList.join(', ')}은 합화(合化)가 성립하는 합이라 단순한 묶임이 아니라 화신(化神)으로 변하는 쪽으로 봅니다 — 그 화신이 용신·희신을 돕는지, 기신 쪽인지에 따라 결과가 갈립니다.`;
+      }
+      if (!text) return null;
+      return { items: list, hwaItems: hwaList, text: text };
     }
 
     /* 교운기 — 대운이 바뀌는 해의 앞뒤 1년까지 같은 전환 구간으로 짚는다 */
@@ -8493,7 +8544,9 @@
         txt += `<br/><strong>🔺 삼형 안내:</strong> ${samHit}이 대운·세운에서 완성됩니다. 삼형은 한 곳이 아니라 여러 자리가 함께 틀어지는 구조라, 몸보다 <strong>서류·관계·약속이 한꺼번에 꼬이는 일</strong>이 먼저 나타나기 쉽습니다. 계약·이동·가족 일정을 한 달 전에 미리 적어 두십시오.`;
       }
       if (focus) {
-        txt += `<br/><strong>🩺 원국의 약한 자리:</strong> 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위는 <strong>${focus.organ}</strong>입니다. 이 해의 충돌이 그 자리와 겹치면 신호가 커지기 쉬우니 정기검진·복약을 미루지 마십시오.`;
+        txt += (a.hBranch !== undefined && a.hBranch < 0)
+          ? `<br/><strong>🩺 원국의 약한 자리:</strong> 태어난 시각을 모르는 사주라 '건강검진 때 먼저 챙겨 볼 부위'는 시진에 따라 갈립니다(기본값 예시: <strong>${focus.organ}</strong>). 한 곳으로 확정하지 말고 위 12시진 합의를 함께 보십시오. 이 해의 충돌이 그 자리와 겹치면 신호가 커지기 쉬우니 정기검진·복약을 미루지 마십시오.`
+          : `<br/><strong>🩺 원국의 약한 자리:</strong> 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위는 <strong>${focus.organ}</strong>입니다. 이 해의 충돌이 그 자리와 겹치면 신호가 커지기 쉬우니 정기검진·복약을 미루지 마십시오.`;
       }
       txt += `<br/><span class="text-[12.5px] font-bold text-[#57534e]">※ 의학적 진단이나 확정 예측이 아닙니다. 어떤 병이 언제 생긴다고 사주가 정하지 않으며, 이 글은 기운이 부딪히는 해에 <strong>넘어짐·과로·컨디션 변화를 미리 줄이기 위한 예방 참고</strong>입니다. 몸이 불편하면 병원 진료가 언제나 먼저입니다.</span>`;
       return { level: level, items: gut, samHyeong: samHit, focus: focus ? focus.organ : '', text: txt };
@@ -8631,7 +8684,9 @@
         <div class="text-[15px] sm:text-[16px] font-black text-[#7c2d12] mb-1.5">🩺 이 사주에서 먼저 살필 자리</div>
         <div class="text-[12.5px] sm:text-[13.5px] font-bold text-[#44403c] leading-relaxed">
           · 춥고 덥고 마르고 습함(한난조습): <strong>${climTxt}</strong>${climKey === 'dry' ? ' — 진액(수분)이 마르기 쉬워 물을 나눠 마시고 사우나·한낮 야외 일을 줄이십시오.' : (climKey === 'cold' ? ' — 몸이 차기 쉬워 찬 음료·냉방을 줄이고 배·발을 따뜻하게 하십시오.' : (climKey === 'damp' ? ' — 습이 정체되기 쉬워 짠 음식·밀가루·야식을 줄이고 걷기를 꾸준히 하십시오.' : ' — 큰 치우침은 없으니 규칙적인 식사와 수면을 지키는 것으로 충분합니다.'))}
-          ${focus ? `<br>· 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위: <strong>${focus.organ}</strong> (${focus.band} 구간) — 정기검진·복약을 미루지 마십시오.` : ''}
+          ${focus ? (isHourKnown(a)
+            ? `<br>· 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위: <strong>${focus.organ}</strong> (${focus.band} 구간) — 정기검진·복약을 미루지 마십시오.`
+            : `<br>· 5장부 1순위는 시진에 따라 갈립니다(시간 모름 기본값 예시: <strong>${focus.organ}</strong> ${focus.band} 구간). 한 곳으로 확정하지 말고 위 12시진 합의를 함께 보십시오.`) : ''}
         </div>
       </div>`;
       if (fwd && fwd.length) {
@@ -9461,9 +9516,9 @@
 
       /* ③ 전왕(專旺) */
       let samName = '';
-      SAMHAP_GROUPS.concat(BANGHAP_GROUPS).forEach(g => {
-        if (g.el === myEl && g.b.every(b => brs.indexOf(b) >= 0)) samName = (g.b.length === 3 ? '삼합' : '방합');
-      });
+      /* v114: 두 표 모두 원소가 3개라 조건식(g.b.length === 3)이 늘 참이어서 방합도 '삼합'으로 적혔다. */
+      SAMHAP_GROUPS.forEach(g => { if (g.el === myEl && g.b.every(b => brs.indexOf(b) >= 0)) samName = '삼합'; });
+      BANGHAP_GROUPS.forEach(g => { if (g.el === myEl && g.b.every(b => brs.indexOf(b) >= 0)) samName = samName || '방합'; });
       const jeonwangName = { wood: '곡직격(曲直格)', fire: '염상격(炎上格)', earth: '가색격(稼穡格)', metal: '종혁격(從革格)', water: '윤하격(潤下格)' }[myEl];
       let jwPts = 0; const jwWhy = ['일간 오행 ' + pct(myShare) + '%' + (resShare >= 0.05 ? ' + 인성 ' + pct(resShare) + '%' : '')];
       if (samName) { jwPts += 2; jwWhy.push('일간 ' + EL_SHORT[myEl] + '이 ' + samName + '을 이룸'); }
@@ -9900,16 +9955,30 @@
            월령을 얻고 투간·통근이 받쳐야 '성립', 하나만 갖추면 '가능성', 충·형으로 깨지면 '방해',
            어느 쪽도 아니면 '구성만(세력 미형성)'으로 나누고 그만큼만 점수에 반영한다. */
         let w = (isSam ? DAY_TUNE.samhap : DAY_TUNE.banghap) * j.factor;
-        const good = (g.el === a.yongsinEl || g.el === a.huisinEl);
-        const bad = (g.el === a.gisinEl);
-        let hapTag = ` — ${j.grade}`;
+        let good = (g.el === a.yongsinEl || g.el === a.huisinEl);
+        let bad = (g.el === a.gisinEl);
+        let hapDir = '';
+        /* v114 ④: v113은 용신·희신·기신 어느 것도 아닌 삼합·방합 국을 무조건 가점했다.
+           국(局)이 이로운지는 용신 여부뿐 아니라 강약 방향으로 갈린다 —
+           《자평진전》 論格局·扶抑의 원칙대로, 신강한데 비겁·인성 국이 서면 넘침(감점),
+           신약한데 식상·재성·관성 국이 서면 더 설기·압박(감점), 그 반대 방향이면 가점한다. */
+        if (!good && !bad) {
+          const _help = (g.el === a.myEl || g.el === a.resourceEl);
+          const _drain = (g.el === a.outputEl || g.el === a.wealthEl || g.el === a.officerEl);
+          const _strA = (a.strengthScore100 || 0);
+          if (_strA >= 55 && _help) { bad = true; hapDir = '신강한데 비겁·인성 국을 더 세워 넘침'; }
+          else if (_strA > 0 && _strA <= 44 && _drain) { bad = true; hapDir = '신약한데 식상·재성·관성 국이 서서 더 설기·압박'; }
+          else if (_strA >= 55 && _drain) { good = true; hapDir = '신강한데 식상·재성·관성 국이 서서 넘침을 덜어 줌'; }
+          else if (_strA > 0 && _strA <= 44 && _help) { good = true; hapDir = '신약한데 비겁·인성 국이 서서 힘을 보탬'; }
+        }
+        let hapTag = ` — ${j.grade}` + (hapDir ? ` · ${hapDir}` : '');
         if (bad) {
           if (j.grade === '방해') { w = 0; hapTag += ': 충·형으로 국이 깨져 기신 세력도 서지 않음(감점 없음)'; }
-          else { w = -Math.abs(w); hapTag += ': 기신 오행을 세우므로 감점'; }
+          else { w = -Math.abs(w); hapTag += hapDir ? ': 신강·신약 방향에 어긋나는 국이라 감점' : ': 기신 오행을 세우므로 감점'; }
           if (g.el === a.johuYongsinEl && w !== 0) { w = w * 0.5; hapTag += ' · 조후와 상충하여 절반만'; }
         } else if (good) {
           if (j.grade === '방해') { w = 0; hapTag += ': 깨져 용신 보강 없음'; }
-          else { w = Math.abs(w) + (j.grade === '성립' ? DAY_TUNE.hapGoodBonus : 0); hapTag += ': 용신·희신 보강'; }
+          else { w = Math.abs(w) + (j.grade === '성립' ? DAY_TUNE.hapGoodBonus : 0); hapTag += hapDir ? ': 신강·신약 방향에 맞는 국이라 보강' : ': 용신·희신 보강'; }
         }
         if (w) addS(w, `${isSam ? '삼합' : '방합'} ${g.b.map(x => BRANCHES_KOR[x]).join('')}${isSam ? '국' : '방'}(${EL_SHORT_[g.el]})${hapTag} [${j.why.join(', ')}]`, 'hap', 'hapfull:' + g.b.join(','));
         if (j.grade === '성립' || j.grade === '가능성') {
@@ -11409,6 +11478,15 @@
     function firstOrganFocusHTML(a) {
       const f = firstOrganFocus(a);
       if (!f) return '';
+      /* v114 ⑦: 태어난 시각을 모르면 이 카드 하나만 보고 '먼저 챙길 부위'를 한 곳으로 확정하지 않는다. */
+      if (!isHourKnown(a)) {
+        return `<div class="p-2.5 mb-2 rounded-xl bg-[#fffdf9] border-2 border-[#b45309] text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
+        <div>⏱ <strong>태어난 시각을 모름 — '건강검진 때 먼저 챙겨 볼 부위'는 시진에 따라 갈립니다</strong></div>
+        <div class="mt-1">· 위 표는 '시간 모름(세 기둥)' 기본값으로 계산한 한 가지 예시(<strong>${f.organ}</strong>)일 뿐, 이 장부 하나로 확정할 수 없습니다.</div>
+        <div class="mt-0.5">· 바로 아래 <strong>12시진 합의</strong>에서 모든 시진에 공통으로 나오는 경향과 시진에 따라 갈리는 차이를 나누어 보여 드리니, 그쪽을 기준으로 보십시오.</div>
+        <div class="text-[11.5px] text-[#57534e] mt-1">병명을 말하는 것이 아니라, 정기 검진의 순서를 정하는 참고입니다. 태어난 시각을 정확히 알면 갈림이 없어집니다. 몸이 불편하면 이 풀이보다 진료가 먼저입니다.</div>
+      </div>`;
+      }
       const titleNote = f.fromTitle && f.why
         ? `<strong>${f.why}</strong>`
         : `${f.name} 기운이 표에서 가장 높은 구간(${f.band} ${f.score})입니다.`;
@@ -11627,9 +11705,10 @@
       let organLine89 = '';
       try {
         const f89 = firstOrganFocus(a);
-        if (f89) organLine89 = (f89.band === '상대적 주의'
+        if (f89) organLine89 = isHourKnown(a) ? (f89.band === '상대적 주의'
           ? `가장 먼저 살필 곳은 <strong>${f89.organ}</strong>(상대적 주의 ${f89.score})입니다 — ${ORGAN_CLINIC_SHORT89[f89.el] || ''}`
-          : `다섯 장부에 '상대적 주의'는 없고, ${f89.fromTitle ? '병증이 지목한 곳' : '표에서 가장 높은 곳'}이 <strong>${f89.organ}</strong>(${f89.band} ${f89.score})입니다 — ${ORGAN_CLINIC_SHORT89[f89.el] || ''}`);
+          : `다섯 장부에 '상대적 주의'는 없고, ${f89.fromTitle ? '병증이 지목한 곳' : '표에서 가장 높은 곳'}이 <strong>${f89.organ}</strong>(${f89.band} ${f89.score})입니다 — ${ORGAN_CLINIC_SHORT89[f89.el] || ''}`)
+          : `태어난 시각을 모르는 사주라 '가장 먼저 살필 장부'는 시진에 따라 갈립니다(기본값 예시: <strong>${f89.organ}</strong> ${f89.band} ${f89.score}) — 12시진 합의를 함께 보십시오`;
       } catch (e) { organLine89 = ''; }
       host.innerHTML = `
         <div class="flex gap-2.5 items-start p-2.5 rounded-xl bg-white border border-[#e4cfa2]">
@@ -13620,7 +13699,7 @@
        · 외부 전송(fetch/XHR)은 어디에도 없다. 내보내기는 사용자가 누를 때만 파일로 만든다.
        ══════════════════════════════════════════════════════════════════════════ */
     const REC_KEY = 'darak_unse_v54_records';
-    const APP_BUILD_VERSION = 'v113 (2026-12-18 · 일반인 눈높이 쉬운 말 전면 재검토, 표현만 바꿈·계산은 v112와 같음) / v112 수정 (2026-12-18 · 입장코드 유효기간 30일(3주→30일)) / v112 beta (2026-12-17 · 직업·적성운 신설(8대 분야) · 총운 초년/중년/말년 · 재물운 수입/축재/지출 · 용신 판정 비교기 · 달력 기준 문구 55.0/37.5/±1.5 통일 · 계산은 v111 그대로) / v111 beta (2026-12-17 · 제1부~제6부 순차 번호 정리(화면·문구만, 계산·점수 그대로)) / v110 beta (2026-12-17 · 성격 문창·학당 완화 · 진술축미·충·합 쉬운 설명 · 검증표 사건 분야 칩 · 혼인 상태 노출 · 달력 28/44/28 균형 · 乙相 확대 · v109 계산 유지) / v109 beta (2026-12-16 · 검증표 표준 기록 항목(기록번호·구분·분야·예측 등급·판정·성격·실제 발생일·입력일) · 미래 예측 문항과 사후 기록 분리 · 문항 생성 시점 고정 · 무사건·판단불가 비율 별도 표시 · v108 계산 유지)' ;
+    const APP_BUILD_VERSION = 'v114 (2026-12-18 · 만세력 절기 경계 균시차·대운수 12개월 표기 교정 · 기신 중복 가산 교정 · 삼합/방합 신강·신약 방향 구분 · 개고 신강·신약·용신 구분 · 합화 성립 시 합거 제외 · 시간 모름 5장부 공통/갈림 분리 · 배우자·대인관계 관찰 항목) / v113 (2026-12-18 · 일반인 눈높이 쉬운 말 전면 재검토, 표현만 바꿈·계산은 v112와 같음) / v112 수정 (2026-12-18 · 입장코드 유효기간 30일(3주→30일)) / v112 beta (2026-12-17 · 직업·적성운 신설(8대 분야) · 총운 초년/중년/말년 · 재물운 수입/축재/지출 · 용신 판정 비교기 · 달력 기준 문구 55.0/37.5/±1.5 통일 · 계산은 v111 그대로) / v111 beta (2026-12-17 · 제1부~제6부 순차 번호 정리(화면·문구만, 계산·점수 그대로)) / v110 beta (2026-12-17 · 성격 문창·학당 완화 · 진술축미·충·합 쉬운 설명 · 검증표 사건 분야 칩 · 혼인 상태 노출 · 달력 28/44/28 균형 · 乙相 확대 · v109 계산 유지) / v109 beta (2026-12-16 · 검증표 표준 기록 항목(기록번호·구분·분야·예측 등급·판정·성격·실제 발생일·입력일) · 미래 예측 문항과 사후 기록 분리 · 문항 생성 시점 고정 · 무사건·판단불가 비율 별도 표시 · v108 계산 유지)' ;
     const REC_FIELD_LABEL = { all: '전체(총평)', contract: '계약·금전', meeting: '만남·인간관계', health: '건강·몸', travel: '이동·외출' };
     const REC_OUTCOME_LABEL = { hit: '좋은 일(옛 기록)', miss: '나쁜 일(옛 기록)', unknown: '판단불가', none: '무사건', pos: '좋은 일', neg: '나쁜 일', mixed: '섞임' };
     /* v55 ⑤: 예측과 무관하게 적은 '실제'를 네 갈래로만 센다. 옛 기록(outcome)은 '옛 기록'으로 표시한다. */
@@ -16984,7 +17063,7 @@
          화면의 HOUR_SLOTS(0·2·4…·22 = 12시진)를 그대로 쓴다. */
       const hsAll = (typeof HOUR_SLOTS !== 'undefined' && HOUR_SLOTS.length === 12)
         ? HOUR_SLOTS.slice() : [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22];
-      const tops = [], floors = [];
+      const tops = [], floors = [], slotBands = [];
       let i = 0;
       const step = () => {
         const end = Math.min(hsAll.length, i + 3);
@@ -16997,11 +17076,15 @@
             const tg = m.organFloorTargets || [];
             tops.push(list.length ? list[0].el : null);
             floors.push(tg.length ? tg[0].el : (list.length ? list[0].el : null));
-          } catch (e) { tops.push(null); floors.push(null); }
+            /* v114 ⑦: 시진마다 다섯 장부의 구간(band)을 함께 남겨 '모든 시진 공통'과 '갈리는 차이'를 가른다. */
+            const bd = {};
+            list.forEach(o => { bd[o.el] = o.band; });
+            slotBands.push(bd);
+          } catch (e) { tops.push(null); floors.push(null); slotBands.push(null); }
         }
         if (i < hsAll.length) { setTimeout(step, 0); return; }
         try { runSajuDiagnosis({ quiet: true, hourSlot: (isNaN(hs0) ? -1 : hs0) }); } catch (e) { }
-        const data = { tops: tops, floors: floors };
+        const data = { tops: tops, floors: floors, slotBands: slotBands };
         __organHourCache[key] = data;
         const now = currentAnalysis;
         if (now && organHourKey(now) !== key) return;  /* 계산 도중 입력이 바뀌면 표시하지 않는다 */
@@ -17028,29 +17111,55 @@
       const ts = sortC(ct), fs = sortC(cf);
       const t1 = ts[0], n1 = ct[t1] || 0;
       const f1 = fs[0], m1 = cf[f1] || 0;
-      const listT = ts.slice(0, 3).map(e => `${elFull(e)} ${ct[e]}칸`).join(' · ');
+      const listT = ts.map(e => `${elName(e)} ${ct[e]}칸`).join(' · ');
       const listF = fs.slice(0, 2).map(e => `${orgName(e)} ${cf[e]}칸`).join(' · ');
       const myList = (a.coldDiag && a.coldDiag.organMatrix && a.coldDiag.organMatrix.list) || [];
       const myTop = myList.length ? myList[0].el : null;
       const f = firstOrganFocus(a);
       const myFloor = f ? f.el : myTop;
-      let out = `⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생일이라도 시각에 따라 장부 순서가 달라집니다. 12시진을 모두 계산해 보니 1순위 장부는 <strong>${listT}</strong>이었고, '건강검진 때 먼저 챙겨 볼 부위'는 <strong>${listF}</strong>이었습니다.`;
+      /* v114 ⑦: 시진 12칸의 구간(band)을 견주어 '모든 시진에서 공통인 경향'과 '시진에 따라 갈리는 차이'를 나눈다. */
+      const sbs = (data.slotBands || []).filter(Boolean);
+      const els5 = ['wood', 'fire', 'earth', 'metal', 'water'];
+      const commonBands = [], splitBands = [];
+      if (sbs.length === 12) {
+        els5.forEach(e => {
+          const b0 = sbs[0][e];
+          if (!b0) return;
+          const allSame = sbs.every(b => b && b[e] === b0);
+          if (allSame) commonBands.push(`${orgName(e)}(${b0})`);
+          else {
+            const cc = {};
+            sbs.forEach(b => { if (b && b[e]) cc[b[e]] = (cc[b[e]] || 0) + 1; });
+            splitBands.push(`${orgName(e)} ${Object.keys(cc).sort((x, y) => cc[y] - cc[x]).map(k => `${k} ${cc[k]}칸`).join('·')}`);
+          }
+        });
+        void splitBands;
+      }
+      const allSameTop = (ts.length === 1);
+      const allSameFloor = (fs.length === 1);
+      let out = '';
+      out += `<div class="mb-1"><strong>⏱ 태어난 시각을 모르는 경우 — 12시진을 모두 계산한 결과</strong> <span class="font-normal text-[#57534e]">(12칸 모두 계산)</span></div>`;
+      out += `<div class="mb-1">· <strong>모든 시진에서 공통으로 나오는 경향:</strong> `;
+      if (sbs.length === 12 && commonBands.length) {
+        out += `다섯 장부의 구간이 12시진에서 똑같이 나오는 곳 — <strong>${commonBands.join(' · ')}</strong>. `;
+      } else {
+        out += `12시진에서 구간이 똑같이 나오는 장부가 없습니다. `;
+      }
+      out += (allSameTop ? `1순위 장부도 <strong>${elName(t1)}</strong> 하나로 12칸 모두 같습니다. ` : `1순위 장부는 12칸 모두 같지는 않습니다. `);
+      out += `</div>`;
+      out += `<div class="mb-1">· <strong>시진에 따라 갈리는 차이:</strong> 1순위 장부의 칸수 — <strong>${listT}</strong>` + (allSameTop ? ' (12칸 모두 같음)' : ` — <strong>${elName(t1)}</strong> ${n1}칸이 가장 많아도 12칸 전체가 같지는 않으므로 <strong>한 장부로 확정하지 않습니다</strong>`) + `.`;
       if (myTop) {
         const myN = ct[myTop] || 0;
-        if (myN === 0) {
-          out += ` 지금 위 표(시간 모름 기본값)의 1순위(<strong>${elName(myTop)}</strong>)는 12시진 어디에도 나오지 않습니다. 가장 많은 <strong>${elName(t1)} ${n1}칸</strong>을 먼저 보시고, 위 표는 한 가지 예로만 읽으십시오.`;
-        } else if (myN < n1) {
-          out += ` 지금 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>으로, 가장 많은 <strong>${elName(t1)} ${n1}칸</strong>보다 적습니다. 두 곳을 함께 살피십시오.`;
-        } else if (myN === n1 && myTop !== t1) {
-          out += ` 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>이고, <strong>${elName(t1)}</strong>도 ${n1}칸으로 같은 다수입니다.`;
-        } else {
-          out += ` 위 표의 1순위(<strong>${elName(myTop)}</strong>)는 12칸 가운데 <strong>${myN}칸</strong>에서 나온 결과입니다.`;
-        }
+        if (myN === 0) out += ` 위 표(시간 모름 기본값)의 1순위 <strong>${elName(myTop)}</strong>는 12시진 어디에도 1순위로 나오지 않습니다.`;
+        else out += ` 위 표(시간 모름 기본값)의 1순위 <strong>${elName(myTop)}</strong>${josaKo(elName(myTop), 'top')} 12칸 가운데 <strong>${myN}칸</strong>에서 나온 값입니다.`;
       }
+      out += `</div>`;
+      out += `<div class="mb-1">· <strong>'건강검진 때 먼저 챙겨 볼 부위'</strong>도 <strong>${listF}</strong>` + (allSameFloor ? ' — 12칸 모두 같은 한 곳입니다' : ' — 칸수에 따라 갈리므로 <strong>한 곳으로 확정하지 않습니다</strong>') + `.`;
       if (myFloor && f1 && f1 !== myFloor && cf[myFloor] && cf[myFloor] < m1) {
-        out += ` '먼저 챙겨 볼 부위'도 지금은 <strong>${orgName(myFloor)}</strong>이지만 12칸 다수는 <strong>${orgName(f1)}</strong> ${m1}칸이니, 두 곳을 함께 보십시오.`;
+        out += ` 지금 표의 기본값은 <strong>${orgName(myFloor)}</strong>이지만 12칸 다수는 <strong>${orgName(f1)}</strong> ${m1}칸이니, 두 곳을 함께 보십시오.`;
       }
-      out += ` <span class="font-normal text-[#57534e]">태어난 시각을 정확히 알면 이 흔들림이 없어집니다(🕰️ 내 태어난 시간 찾아보기).</span>`;
+      out += `</div>`;
+      out += `<span class="font-normal text-[#57534e]">태어난 시각을 정확히 알면 이 갈림이 없어집니다(🕰️ 내 태어난 시간 찾아보기). 12시진은 모두 같은 생년월일로 시진만 바꿔 계산한 값이며, 어느 장부가 실제로 약한지는 검진으로 확인할 일입니다.</span>`;
       el.innerHTML = out;
     }
 
@@ -17194,6 +17303,68 @@
       };
     }
 
+    /* v114 ⑧: 배우자운·대인관계운에 '스스로 관찰해 볼 항목' 3가지(갈등·소통·관계 지속성)를 붙인다.
+       특정인의 경험을 보고 문장을 고른 것이 아니라, 이미 계산해 둔 원국 수치(일지 관계·십성 개수·8영역 점수)에서
+       규칙으로만 고른다. 맞고 틀림을 채점하는 예언이 아니라 스스로 헤아려 보는 점검표다(사후 끼워맞춤 금지). */
+    function v114ObserveItems(a, domKey) {
+      const cd = a.coldDiag || {};
+      let p8 = null;
+      try { p8 = buildV61Persona8(a); } catch (e) { p8 = null; }
+      const dOf = (k) => { const d = p8 && (p8.domains || []).find(x => x.key === k); return d ? d.score : null; };
+      const items = [];
+      if (domKey === 'daein') {
+        const g = dOf('galdeung'), s = dOf('sagyo');
+        items.push(['갈등', g !== null && g >= 55
+          ? '의견이 부딪히면 시간을 끌지 않고 그 자리에서 사실을 확인해 말하는 편인가요?'
+          : (g !== null && g <= 45
+            ? '부딪히는 자리에서는 한 걸음 물러나 때를 기다렸다가 말하는 편인가요?'
+            : '갈등이 생기면 바로 말할 때와 시간을 둘 때가 상황에 따라 달라지나요?')]);
+        items.push(['소통', (cd.totalSiksang || 0) >= 2
+          ? '모임에서 말이 먼저 나오다가 나중에 후회한 적이 있나요?'
+          : ((cd.totalInseong || 0) >= 2
+            ? '마음을 알기까지 시간이 걸린다는 말을 주변에서 들어 본 적이 있나요?'
+            : ((cd.totalGwanseong || 0) >= 2
+              ? '공식 자리에서 한 말이 오래 기억에 남아 신경 쓰였던 적이 있나요?'
+              : '아끼는 말이 곧 인덕이 된다는 말에 고개가 끄덕여지나요?'))]);
+        const harsh = (a.interactions || []).some(i => ['충', '형', '파', '해', '원진'].includes(i.type));
+        items.push(['관계 지속성', harsh
+          ? '가까운 사이에서 서운했던 일을 오래 기억하는 편인가요?'
+          : ((cd.totalBigeop || 0) >= 2 || (cd.totalInseong || 0) >= 2
+            ? '넓게 사귀기보다 몇 사람과 오래 가는 편인가요?'
+            : '새 인연보다 오래된 사람과 있을 때 더 편한가요?')]);
+        return { items: items, title: '🔎 스스로 관찰해 볼 항목 — 대인관계의 갈등·소통·지속성',
+          note: '아래 세 질문은 위 원국의 수치(갈등 대응 영역 점수·십성 개수·원국 충형)에서 규칙으로 고른 자가 점검표입니다. 적중률을 채점한 예언이 아니며, 답을 보고 문장을 바꾸지 않습니다.' };
+      }
+      if (domKey === 'baewooja') {
+        const harsh = (cd.spouseRealityText && false) || (a.interactions || []).some(i => i.type === '충' && /일지/.test(String(i.pair || '')) && /지/.test(String(i.pair || '')));
+        const dayHap = (a.interactions || []).some(i => i.type === '합' && /일지/.test(String(i.pair || '')) && /지/.test(String(i.pair || '')));
+        items.push(['갈등', harsh
+          ? '배우자와 다툴 때 한 가지 일보다 여러 일이 한꺼번에 꼬이는 편인가요?'
+          : (dayHap
+            ? '다툰 뒤에 먼저 풀자고 말하는 쪽이신가요?'
+            : '다툰 뒤에 서로 말이 없어지는 시간이 길어지는 편인가요?')]);
+        items.push(['소통', (cd.totalSiksang || 0) >= 2
+          ? '배우자에게 고마운 일을 말로 표현하는 편인가요?'
+          : ((cd.totalInseong || 0) >= 1
+            ? '마음에 있어도 표현이 늦어 오해를 산 적이 있나요?'
+            : '말보다 행동으로 마음을 보이는 편인가요?')]);
+        const starN = (a.gender === 'M') ? (cd.totalJaeseong || 0) : (cd.totalGwanseong || 0);
+        items.push(['관계 지속성', starN === 0
+          ? '곁에 있는 사람을 오래 두기보다 각자 자기 자리를 지키는 편인가요?'
+          : (cd.spouseThinSignal
+            ? '한번 정한 관계는 서두르지 않고 시간을 두고 오래 가는 편인가요?'
+            : '한번 정이 들면 쉽게 끊지 못하는 편인가요?')]);
+        return { items: items, title: '🔎 스스로 관찰해 볼 항목 — 배우자와의 갈등·소통·지속성',
+          note: '아래 세 질문은 위 원국의 수치(일지 합·충, 십성 개수, 배우자성 개수)에서 규칙으로 고른 자가 점검표입니다. 적중률을 채점한 예언이 아니며, 답을 보고 문장을 바꾸지 않습니다.' };
+      }
+      return null;
+    }
+    function v114ObserveHTML(a, domKey) {
+      const o = v114ObserveItems(a, domKey);
+      if (!o) return '';
+      return `<br/><br/><strong>${o.title}</strong> — ` + o.items.map((it, i) => `${['①', '②', '③'][i]} <strong>${it[0]}</strong>: ${it[1]}`).join(' ') + ` <span class="text-[11.5px] text-[#57534e]">(${o.note})</span>`;
+    }
+
     function getCharacterReportData(a, domKey) {
       const cd = a.coldDiag;
       const persona = a.persona || buildCrossPersona(a);
@@ -17333,7 +17504,7 @@
                       : (cd.totalGwanseong === 0
                         ? `원국에 관성(조직의 규율·윗사람)이 한 자도 없습니다. 위에서 시키는 대로보다 내 방식대로 하는 쪽이 편해, 직장의 인연보다 내 일로 맺은 인연이 오래갑니다. 윗사람과는 예의를 갖추되 거리를 두십시오.`
                         : `비겁 ${cd.totalBigeop} · 식상 ${cd.totalSiksang} · 관성 ${cd.totalGwanseong} · 인성 ${cd.totalInseong}자가 고르게 섞여 있어, 사람을 가리는 기준이 뚜렷하지 않습니다. 그래서 누구와도 무난하지만, 끝까지 남는 사람은 몇 되지 않습니다.`))))))}`,
-          p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)·일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다. ${qaEraText(a, true)}`,
+          p3: `말로 인한 오해나 서운함이 생기기 쉬운 해는 <strong>${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}</strong>이며, 월지(<strong>${BRANCHES[a.mBranch]}</strong>)·일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 맞는 달에도 같은 일이 생깁니다. 이때는 말을 조금 아끼고 확인하는 습관이 관계를 지켜 줍니다. ${qaEraText(a, true)}${v114ObserveHTML(a, 'daein')}`,
           p4: (() => {
             const rules = [];
             if (cd.totalBigeop >= 2) rules.push('돈이 오가는 부탁(보증·동업·대여)은 정으로도 거절하십시오');
@@ -17374,7 +17545,7 @@
         baewooja: {
           badge: cd.spouseBadge,
           p1: `<strong>${cd.spouseEvidence.join(' / ')}</strong>. 일지 12운성: <strong>${iljiUns}</strong> · 배우자성(${a.gender === 'M' ? '재성' : '관성'}) 개수: <strong>${a.gender === 'M' ? cd.totalJaeseong : cd.totalGwanseong}자</strong>.`,
-          p2: `${maritalNote ? maritalNote + ' ' : ''}${cd.spouseRealityText}<br/><br/><strong>바. 매력과 마음의 흔들림</strong> — ${charmNote}`,
+          p2: `${maritalNote ? maritalNote + ' ' : ''}${cd.spouseRealityText}<br/><br/><strong>바. 매력과 마음의 흔들림</strong> — ${charmNote}${v114ObserveHTML(a, 'baewooja')}`,
           p3: cd.spouseThinSignal
             ? `지금은 배우자와의 마찰을 말할 자리가 아니라 <strong>인연이 이어지는 때</strong>를 보는 단계입니다.${cd.spouseMeetingNote || ' 인연은 대운·세운에서 배우자성(인연 별)이 들어올 때 새로 이어지기 쉬운 구조입니다.'} 그 무렵에 사람을 만날 자리를 스스로 만들어 두면 좋습니다.`
             : `부부 사이에 말이 부딪히거나 서로 지치기 쉬운 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.hyeongDay || d.f.stemChung)), 3))}</strong>이며, 그 무렵은 일지(<strong>${BRANCHES[a.dBranch]}</strong>)가 충·형·파를 받거나 배우자궁을 건드리는 해와 겹칩니다. 이 무렵에는 배우자의 건강도 함께 살펴 주면 좋습니다.`,
