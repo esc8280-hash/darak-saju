@@ -1,10 +1,32 @@
-<!-- v111 수정(2026-12-18) — 입장코드 유효기간을 3주(21일)에서 30일로 늘렸다(주인님 요청: "입장기간을 30일로 해줘").
+<!-- v113(2026-12-18) — 일반인 눈높이 쉬운 말 전면 재검토. 화면 문구·제목·라벨만 고치고 계산·점수·등급·로직은 한 줄도 바꾸지 않았다.
+  ⑴ 사용자가 직접 짚은 '옛 책이 먼저 살핀 곳'을 '건강검진 때 먼저 챙겨 볼 부위'로 바꾸고, 같은 말이 쓰인 곳을 모두 고쳤다.
+  ⑵ 제목·라벨·요약 카드에서 명리·한자 용어(원국·격국·용신·희신·기신·억부·조후·한난조습·십성·대운·세운·월운·일진·12시진·교운기 등)를
+     쉬운 우리말 뒤에 괄호로 병기하거나 쉬운 말로 바꿨고, 본문 첫 자리에는 짧은 풀이를 보탰다.
+  ⑶ 입장코드 4653·2465, 30일, 乙相 2.2배, async Tailwind, 제1부~제6부, 달력 55.0/37.5 기준은 그대로다. 계산은 v112와 같다(6,005건 diff 0). -->
+<!-- v112 수정(2026-12-18) — 입장코드 유효기간을 3주(21일)에서 30일로 늘렸다(주인님 요청: "입장기간을 30일로 해줘").
   ⑴ 계산: 상수 ACCESS_PERIOD_MS = 30일(기존 THREE_WEEKS_MS = 21일). 1차 4653·2차 2465 모두 30일.
      이미 입장해 둔 기기는 저장된 입장 시각(ts)을 그대로 두고 30일 기준으로 남은 날을 다시 계산한다.
      그래서 21일이 지나 잠겼던 기기도 30일 안이면 다시 열리고, 남은 날은 실제 남은 만큼(D-30~D-1)으로 보인다.
   ⑵ 문구: 잠금 화면 안내(30일간)·입력 라벨(유효기간: 30일)·상단 D-배지(D-30)·만료 안내(30일)·입장 토스트를
      모두 30일로 통일했다. 사주와 무관한 '3주 사주(태어난 시각 모름)'·'2주' 같은 숫자는 건드리지 않았다.
-  ⑶ 그 외 원국·대운·세운·월운·일운·달력·성격·5장부·Q&A 계산과 점수·등급은 v111과 같다(계산 로직 변경 0). -->
+  ⑶ 그 외 원국·대운·세운·월운·일운·달력·성격·5장부·Q&A 계산과 점수·등급은 v112과 같다(계산 로직 변경 0). -->
+<!-- ════════════════════════════════════════════════════════════════════════
+ 다락(多樂) 운세감정 v113 시험판 · 2026-12-18
+ 주인님이 전달해 주신 ChatGPT 독립 전문가 평가·제미나이 제안서 가운데, v103~v111에 이미
+ 반영된 것을 빼고 실효성이 있는 네 가지만 골라 넣었다(운영판 /unse/ = v111과 v111 이하 폴더는 그대로).
+
+ ⑴ 달력 기준 문구 전수 통일 — 55.0점(길일) / 37.5점(주의일) / ±1.5점(경계일) 한 가지로 맞추고,
+    판정 상수(CALENDAR_RULES)를 만들어 화면 안내문·경계일 사유·용어 설명이 같은 값을 읽게 했다.
+ ⑵ 제3부에 '직업·적성운'을 독립 항목(8번)으로 신설 — 최다 십성·격국·식상/재성/관성/인성·오행 편중을
+    근거로 '일의 형태' 상위 후보 3개를 제시하고, 직업 예측은 미검증(4,712명 15.8%)임을 화면에 적었다.
+ ⑶ 총운은 초년/중년/말년 3단, 재물운은 수입/축재/지출·변동 3관점으로 구조를 나눠 보여 준다.
+ ⑷ 용신/강약 카드 접힘 안에 '용신 판정 비교기' — 억부·조후·격국이 각각 무엇을 보고 무엇을 골랐는지,
+    서로 같은지 갈리는지, 최종 대표 용신이 왜 그 기운인지 한 표에 나란히 둔다.
+
+ 계산(원국·대운·기산일·강약·격국·용신·5장부·세운·일진)은 v111과 같다(6,005건 전수 diff 0).
+ 기존 부 구성(제1부~제6부)·乙相 2.2배 확대·카카오톡 하얀 화면 방지(async Tailwind + 폴백)는 그대로다.
+ ※ unse/v112/index.html도 같은 내용이다(og:url만 시험판 경로).
+════════════════════════════════════════════════════════════════════════ -->
 <!-- v111 수정(2026-12-17 저녁, 사용자 지적 2건) — 계산·점수·문구·부(部) 구성은 그대로 두고 화면 동작만 고쳤다.
   ⑴ 입장 후 본화면 우측 상단 乙相 로고(#eulsangBadgeFixed)를 눌러도 확대되지 않던 문제:
      잠금 화면 배지(#eulsangBadge)와 같은 클릭/터치 동작을 걸고, 확대 폭을 1.6배 → 2.2배 + 금빛 테두리·그림자로 키웠다(다시 누르면 원복).
@@ -98,7 +120,7 @@
     섞여 있던 ▾·▴·▸는 걷어냈다. 상단 '이용 안내'에 "▶(또는 ▼) 표시가 있는 줄은 손가락으로
     누르시면 숨겨진 자세한 풀이가 펼쳐집니다"를 큰 글씨로 넣었다.
   · ⑶ 합거·충살·형파 주의 해의 ⑤ 지금부터 할 일에 원국의 약한 장부와 한난조습 몸 관리
-    한 줄을 자동으로 붙인다 — 5장부 표에서 '먼저 살핀 곳'(없으면 지수가 가장 높은 곳)과
+    한 줄을 자동으로 붙인다 — 5장부 표에서 '건강검진 때 먼저 챙겨 볼 부위'(없으면 지수가 가장 높은 곳)와
     한난조습(건조·열·습·찬 기운) 값에서 그대로 만들어 낸다. 발병 시기를 단정하지 않고
     '정기검진·복약을 미루지 마십시오'로 적는다. 인물 예외 조건문 0줄.
   · 만세력·원국·강약·격국·용신·5장부·대운·주의 연도·성격 8영역·직무군·배우자 계산은 한 줄도 바꾸지 않았다.
@@ -281,7 +303,7 @@
    태과(그 오행 3자 이상)·불급(0자) 어느 쪽도 사인 장부 쪽으로 치우치지 않았다(각 세포 ±1%p).
    한난조습 병증 제목이 지목한 장부의 적중률도 24.0%/24.6%였지만, 이는 병증 제목이 자주 짚는 '화(火)'의 기초비율(사인 50%)을
    그대로 반복한 값이었다(장부별로 실제 사인율 = 기초비율). 그래서 v89는 순위·경고를 세게 하지 않고,
-   ① 장부 이름에 실제 관리 영역(토=비위·당대사, 수=신장·비뇨)을 밝히고 ② '먼저 살핀 곳'의 할 일을 실제 검진 항목으로 적고
+   ① 장부 이름에 실제 관리 영역(토=비위·당대사, 수=신장·비뇨)을 밝히고 ② '건강검진 때 먼저 챙겨 볼 부위'의 할 일을 실제 검진 항목으로 적고
    ③ 한난조습(조열·습한·한랭)을 몸 관리 한 줄로 붙이고 ④ 첫 화면 요약 ②와 건강 카드가 같은 장부를 가리키게 맞췄다.
  [성격 — 월지 격국 한 줄] 성격 카드에 격(月令用神) 줄을 더했다. 같은 십성 비중이라도 격이 다르면 서는 방식이 다르고
    (정관=규칙·신뢰 / 편관=압박을 이기는 / 정재=살림·실리 / 편재=유통 / 식신=만들어 베푸는 / 상관=재주로 드러내는 /
@@ -382,7 +404,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="다락(多樂) 운세감정" />
   <meta property="og:title" content="[다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트" />
-  <meta property="og:description" content="정통 만세력(자평진전·궁통보감·적천수) 원국·대운·세운·월운·일운과 7대 인생 분야·길일 달력을 한 번에 보는 다락(多樂) 운세감정입니다." />
+  <meta property="og:description" content="정통 만세력(자평진전·궁통보감·적천수) 원국·대운·세운·월운·일운과 8대 인생 분야·길일 달력을 한 번에 보는 다락(多樂) 운세감정입니다." />
   <meta property="og:url" content="https://esc8280-hash.github.io/darak-saju/unse/" />
   <meta property="og:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-darak-v49.png" />
   <meta property="og:image:width" content="1200" />
@@ -391,7 +413,7 @@
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="[다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트" />
-  <meta name="twitter:description" content="정통 만세력 원국·대운·세운과 7대 인생 분야·길일 달력까지 한 번에." />
+  <meta name="twitter:description" content="정통 만세력 원국·대운·세운과 8대 인생 분야·길일 달력까지 한 번에." />
   <meta name="twitter:image" content="https://esc8280-hash.github.io/darak-saju/unse/og-darak-v49.png" />
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='38,8 82,8 112,38 112,82 82,112 38,112 8,82 8,38' fill='%2312383b' stroke='%23d4a84f' stroke-width='5'/%3E%3Ctext x='60' y='69' text-anchor='middle' fill='%23fbe7a1' font-family='serif' font-weight='bold' font-size='32'%3E%E5%A4%9A%E6%A8%82%3C/text%3E%3C/svg%3E" />
@@ -1058,7 +1080,7 @@
             多樂 命理 · AI 명리 포털
           </span>
           <!-- v79: 지금 열려 있는 판을 화면에서 바로 알아볼 수 있게 상단에 판 표시 -->
-          <span id="appVersionBadge" class="px-2.5 py-1 rounded-full bg-white/15 border border-amber-200/60 text-[#fbe7a1] text-xs font-black">v111</span>
+          <span id="appVersionBadge" class="px-2.5 py-1 rounded-full bg-white/15 border border-amber-200/60 text-[#fbe7a1] text-xs font-black">v113</span>
 
           <div class="flex flex-wrap items-center gap-1.5">
             <span id="authDaysBadge" class="px-3 py-1.5 rounded-xl bg-amber-500/25 border border-amber-300 text-[#fbe7a1] text-xs font-extrabold">
@@ -1126,7 +1148,7 @@
             [다락(多樂) 운세감정] 정통 만세력 적용 자가 감정 사이트
           </h1>
           <p class="text-xs sm:text-sm text-[#d8cbb8] mt-1.5">
-            월령(태어난 달의 기운) 가중 일간 세력 100점 정밀 판별 · 격국·종격·억부/조후 용신 · 합화·충거 정밀 판정 · 🔵 길일 · ⚪ 중립일 · 🔴 주의일 · ⚠️ 경계일 달력 · 📝 나의 기록 검증
+            태어난 달의 기운을 더해 나(일간)의 힘을 100점으로 재기 · 사주의 짜임(격국)과 내게 맞는 기운(용신) 판정 · 글자 사이 합침·부딪힘 판정 · 🔵 길일 · ⚪ 중립일 · 🔴 주의일 · ⚠️ 경계일 달력 · 📝 나의 기록 검증
           </p>
         </div>
       </div>
@@ -1139,11 +1161,11 @@
         🔍 두 손가락으로 화면을 확대해서 보시면 글자 인식이 편합니다.
       </p>
 
-      <!-- 상단부: 이용 방법 및 7대 분야별 직설 판독 기준 상세 안내 -->
+      <!-- 상단부: 이용 방법 및 8대 분야별 직설 판독 기준 상세 안내 -->
       <section id="topGuideCard" class="hanji-card bg-[#fffdf9] border-2 border-[#b45309]/80 rounded-3xl p-4 sm:p-6 mb-5 shadow-sm no-print">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
           <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">
-            📖 [다락(多樂) 운세감정] <span class="inline-block text-2xl sm:text-3xl font-black text-[#c62828] tracking-tight leading-tight">이용 안내</span> 및 7대 분야·용어 설명 안내
+            📖 [다락(多樂) 운세감정] <span class="inline-block text-2xl sm:text-3xl font-black text-[#c62828] tracking-tight leading-tight">이용 안내</span> 및 8대 분야·용어 설명 안내
           </h2>
           <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">
             원전 공식 · 길흉 직설 판독
@@ -1154,15 +1176,15 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3.5 text-xs sm:text-sm">
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
             <div class="font-black text-[#fbe7a1] mb-0.5">1단계 · 생년월일시 입력</div>
-            <p class="opacity-95 leading-snug">양력·음력과 생년월일(1900~2040), 출생 시진을 선택해 만세력을 산출합니다.</p>
+            <p class="opacity-95 leading-snug">양력·음력과 생년월일(1900~2040), 태어난 시간 칸(하루를 두 시간씩 나눈 12시진)을 골라 만세력을 계산합니다.</p>
           </div>
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
-            <div class="font-black text-[#fbe7a1] mb-0.5">2단계 · 원국 병증·충형 진단</div>
-            <p class="opacity-95 leading-snug"><strong>제1부(한난조습·장부·사고수)</strong>와 <strong>제2부(대운·세운·월운·일운)</strong>를 확인합니다.</p>
+            <div class="font-black text-[#fbe7a1] mb-0.5">2단계 · 사주(원국)의 약한 곳·부딪힘 진단</div>
+            <p class="opacity-95 leading-snug"><strong>제1부(몸의 차고 더운 결·장부·조심할 때)</strong>와 <strong>제2부(10년 운·한 해 운·한 달 운·하루 운)</strong>를 확인합니다.</p>
           </div>
           <div class="p-3 rounded-2xl bg-[#102a2e] text-[#faf6ee]">
-            <div class="font-black text-[#fbe7a1] mb-0.5">3단계 · 7대 분야·달력·용어 설명</div>
-            <p class="opacity-95 leading-snug"><strong>제3부 7대 분야</strong>·<strong>제4부 길·중립·주의일 달력</strong>을 본 뒤, <strong>제5부 용어 설명</strong>에서 어려운 말을 찾아 읽습니다.</p>
+            <div class="font-black text-[#fbe7a1] mb-0.5">3단계 · 8대 분야·달력·용어 설명</div>
+            <p class="opacity-95 leading-snug"><strong>제3부 8대 분야</strong>(직업·적성운 포함)·<strong>제4부 길·중립·주의일 달력</strong>을 본 뒤, <strong>제5부 용어 설명</strong>에서 어려운 말을 찾아 읽습니다.</p>
           </div>
         </div>
 
@@ -1178,9 +1200,9 @@
           </p>
         </div>
 
-        <!-- v98: 제3부 카드와 겹치는 7대 분야 목록과 제5부 안내는 첫 화면에서 한 번에 접어 둔다 -->
+        <!-- v98: 제3부 카드와 겹치는 분야 목록과 제5부 안내는 첫 화면에서 한 번에 접어 둔다 -->
         <details class="p-3 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] text-xs sm:text-sm text-[#1c1917] leading-relaxed">
-          <summary class="cursor-pointer font-black text-[#7c2d12]">👤 제3부 7대 분야는 무엇을 보나 · 📖 제5부 용어 설명 안내 (눌러서 펼치기)</summary>
+          <summary class="cursor-pointer font-black text-[#7c2d12]">👤 제3부 8대 분야는 무엇을 보나 · 📖 제5부 용어 설명 안내 (눌러서 펼치기)</summary>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">🌟 1. 총운:</strong> 사주 전체의 힘과 균형, 일생의 큰 전환점을 봅니다.</div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">💰 2. 재물운:</strong> 돈이 쌓이는 구조인지, 벌어도 새어 나가는 구조인지 봅니다.</div>
@@ -1188,7 +1210,8 @@
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">🌿 4. 건강운:</strong> 다섯 장부 가운데 어느 쪽을 먼저 돌보면 좋은지 봅니다(병명 진단이 아닙니다).</div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">👶 5. 자녀운:</strong> 자녀와의 인연과 기르는 과정의 어려움을 봅니다.</div>
             <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">💞 6. 배우자운·이성운:</strong> 배우자·연인과의 관계, 이성에게 비치는 매력과 마음이 흔들리는 결을 봅니다(사별·이혼은 사주로 확정하지 않습니다).</div>
-            <div class="sm:col-span-2 p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">🧭 7. 행동운:</strong> 이동·운전·낙상처럼 몸을 다칠 만한 시기와 피하면 좋은 방위를 봅니다.</div>
+            <div class="p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">🧭 7. 행동운:</strong> 이동·운전·낙상처럼 몸을 다칠 만한 시기와 피하면 좋은 방위를 봅니다.</div>
+            <div class="sm:col-span-2 p-2.5 rounded-xl bg-white border border-[#e3d7c3]"><strong class="text-[#1c1917]">💼 8. 직업·적성운:</strong> 어떤 형태의 일에서 힘이 붙는지(기획·실무·대인·관리·독립)를 가장 많은 열 가지 기운(십성)·짜임(격국)·다섯 기운(오행)으로 봅니다. <strong>특정 직업을 맞히는 풀이가 아닙니다.</strong></div>
           </div>
           <div class="mt-2 p-2.5 rounded-xl bg-white border border-[#e0b752] font-bold">
             <span class="font-black text-[#c62828]">📖 제5부 · 사주·운세 주요 용어 설명</span> — 12운성(장생~양), 상생·상극, 육충·삼형·자형처럼 풀이에 나오는 어려운 말을 <strong>제5부</strong>에서 쉬운 우리말로 확인하실 수 있습니다.
@@ -1223,7 +1246,7 @@
           </div>
 
           <div>
-            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">성별 (대운 순행·역행 및 육친 기준)</label>
+            <label class="block text-sm font-extrabold text-[#44403c] mb-1.5">성별 (10년 운이 흐르는 방향·가족 인연을 정하는 기준)</label>
             <div id="genderGroup" class="grid grid-cols-2 gap-2">
               <button type="button" data-val="M" class="pill-btn active h-12 rounded-xl border border-[#102a2e] bg-[#102a2e] text-[#faf6ee] text-sm sm:text-base font-extrabold transition">
                 남성 (乾命)
@@ -1259,9 +1282,9 @@
           </div>
 
           <div class="sm:col-span-2">
-            <label for="birthHour" class="block text-sm font-extrabold text-[#44403c] mb-1.5">태어난 시간 (12시진 선택)</label>
+            <label for="birthHour" class="block text-sm font-extrabold text-[#44403c] mb-1.5">태어난 시간 (두 시간씩 12칸 · 12시진 중 선택)</label>
             <select id="birthHour" class="w-full h-14 px-3 rounded-xl border-2 border-[#c8b99e] bg-white text-base font-bold text-[#1c1917]">
-              <option value="-1">시간 모름 (삼주 원국 정밀 분석)</option>
+              <option value="-1">시간 모름 (년·월·일 세 기둥으로 분석)</option>
               <option value="0">자시 (子時 · 23:00 ~ 00:59)</option>
               <option value="2">축시 (丑時 · 01:00 ~ 02:59)</option>
               <option value="4">인시 (寅時 · 03:00 ~ 04:59)</option>
@@ -1275,7 +1298,7 @@
               <option value="20">술시 (戌時 · 19:00 ~ 20:59)</option>
               <option value="22">해시 (亥時 · 21:00 ~ 22:59)</option>
             </select>
-            <p class="text-[12px] text-[#57534e] font-bold mt-1">※ 시진은 표준시계 기준 2시간 단위입니다. 태어난 시각을 분까지 넣으면 경도·서머타임 보정 후 그 시각이 속한 시진으로 다시 계산합니다.</p>
+            <p class="text-[12px] text-[#57534e] font-bold mt-1">※ 시진은 하루를 표준시계 기준으로 두 시간씩 나눈 열두 칸입니다. 태어난 시각을 분까지 넣으면 경도·서머타임 보정 후 그 시각이 속한 시진으로 다시 계산합니다.</p>
           </div>
 
           <!-- v110: 혼인 상태를 ⚙️ 설정 밖으로 꺼내 입력 화면에서 바로 보이고 고칠 수 있게 한다 -->
@@ -1415,8 +1438,8 @@
         <!-- v106: 간지 8글자 직접 입력(구 Path B)을 입력 흐름 맨 끝(분석·초기화 버튼 뒤)으로 옮기고, 모바일에서는 2열×2행으로 넉넉하게 배치 -->
         <div class="mt-5 pt-4 border-t-2 border-dashed border-[#e3d7c3]">
           <details id="pathBBox" class="rounded-2xl border-2 border-[#d4c6b0] bg-[#fbf7ef] p-3 sm:p-4">
-            <summary class="cursor-pointer text-[15px] sm:text-[16px] font-black text-[#7c2d12] leading-relaxed">🔠 간지 8글자 직접 입력 (생년월일 대신 여덟 글자로 바로 보기)</summary>
-            <p class="text-[13px] sm:text-[13.5px] font-bold text-[#57534e] mt-2 leading-relaxed">생년월일 대신 年·月·日·時 네 기둥의 천간·지지를 직접 고르면, <strong>날짜를 거꾸로 계산하지 않고</strong> 그 여덟 글자만으로 격국·강약·용신·성립·파격을 판정합니다. 고전 원전의 명조처럼 생년월일이 전하지 않는 경우에 씁니다. 대운·세운은 날짜가 있어야 하므로 이 화면에서는 계산하지 않습니다(미확정).</p>
+            <summary class="cursor-pointer text-[15px] sm:text-[16px] font-black text-[#7c2d12] leading-relaxed">🔠 여덟 글자(간지) 직접 입력 (생년월일 대신 여덟 글자로 바로 보기)</summary>
+            <p class="text-[13px] sm:text-[13.5px] font-bold text-[#57534e] mt-2 leading-relaxed">생년월일 대신 年·月·日·時 네 기둥의 천간·지지를 직접 고르면, <strong>날짜를 거꾸로 계산하지 않고</strong> 그 여덟 글자만으로 짜임(격국)·힘의 세기(강약)·균형 기운(용신)·이뤄짐과 어그러짐을 판정합니다. 옛 책에 실린 사주처럼 생년월일이 전하지 않는 경우에 씁니다. 10년 운(대운)·한 해 운(세운)은 날짜가 있어야 하므로 이 화면에서는 계산하지 않습니다(미확정).</p>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-3">
               <div class="rounded-xl border border-[#e3d7c3] bg-white p-2">
                 <span class="block text-[13px] font-black text-[#102a2e] mb-1">년주</span>
@@ -1439,7 +1462,7 @@
                 <select id="pb3b" aria-label="시주 지지" class="w-full h-12 px-2.5 mt-1.5 rounded-lg border border-[#c8b99e] bg-white text-[17px] font-bold text-[#1c1917]"></select>
               </div>
             </div>
-            <button type="button" id="pathBBtn" onclick="runPathBAnalysis()" class="w-full min-h-12 mt-3 rounded-xl bg-[#7c2d12] text-[#fff8e1] font-black text-[15px] shadow-sm">간지 8글자로 원국 분석</button>
+            <button type="button" id="pathBBtn" onclick="runPathBAnalysis()" class="w-full min-h-12 mt-3 rounded-xl bg-[#7c2d12] text-[#fff8e1] font-black text-[15px] shadow-sm">여덟 글자로 사주 분석</button>
             <p id="pathBNote" class="text-[12.5px] sm:text-[13px] font-bold text-[#7c2d12] mt-1.5 leading-relaxed"></p>
             <div id="pathBResult" class="mt-2"></div>
           </details>
@@ -1465,13 +1488,13 @@
         <!-- [0] 시간 미상(삼주 기준) 안내 + v39 태어난 시간 역추정 도우미 -->
         <div id="timeUnknownNotice" class="hidden p-3 rounded-2xl bg-[#fff8e1] border-2 border-[#e0b752] text-[12.5px] sm:text-sm font-bold text-[#78350f] leading-relaxed">
           ⏳ <strong>태어난 시간을 몰라 년·월·일 세 기둥(6글자)으로 풀이했습니다.</strong> 말년운·자녀운은 실제 태어난 시간에 따라 달라질 수 있습니다.
-          <button type="button" id="hourFinderBtn" class="w-full sm:w-auto min-h-11 px-4 py-2 mt-2 rounded-xl bg-[#102a2e] text-[#fbe7a1] text-[13px] sm:text-sm font-black shadow-sm no-print">🕰️ 내 태어난 시간 찾아보기 (12시진 역추정)</button>
+          <button type="button" id="hourFinderBtn" class="w-full sm:w-auto min-h-11 px-4 py-2 mt-2 rounded-xl bg-[#102a2e] text-[#fbe7a1] text-[13px] sm:text-sm font-black shadow-sm no-print">🕰️ 내 태어난 시간 찾아보기 (태어난 시간 12칸 되짚기)</button>
         </div>
 
         <!-- [v108] 예전 한눈에 네 칸 + 핵심 3줄 요약은 기본 접힘으로 옮김(맨 위 #v108HeroCard 가 핵심 요약을 맡는다) -->
         <details id="v108SummaryMore" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">🔎 더 보기 — 4칸 기운 분포 · 기운 세기 · 현재 10년 대운 · 3줄 요약 자세한 설명</span>
+            <span class="v108-fold-title">🔎 더 보기 — 한눈에 보기(성격·오행·강약·대운) · 3줄 요약 자세한 설명</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3 space-y-4">
@@ -1511,7 +1534,7 @@
         <!-- [A] 사주 원국표 · 합충형파해 · 신살 · 억부/조후 용신 -->
         <details id="fold-wonGuk" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">📌 사주 원국표 자세히 — 합충형파해 · 신살 · 용신 근거 · 성정론</span>
+            <span class="v108-fold-title">📌 사주 여덟 글자 표(원국) 자세히 — 글자 관계(합·충·형·파·해) · 별(신살) · 균형 기운(용신) 근거 · 성품</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3">
@@ -1519,14 +1542,14 @@
             <div class="flex flex-wrap items-start justify-between gap-2 pb-3 mb-4 border-b-2 border-[#efe2c6]">
               <div>
                 <div class="flex flex-wrap gap-1.5 mb-1.5">
-                  <span class="text-xs font-black px-2.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]">정통 만세력 원국</span>
+                  <span class="text-xs font-black px-2.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]">정통 만세력 사주 원국(여덟 글자)</span>
                   <span id="resGyeokBadge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#7c2d12] text-white">정관격</span>
                   <span id="resStrengthBadge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#efe2c6] text-[#1c1917] border border-[#d4bc8c]">신강(身强)</span>
                   <span id="resAnimalBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#f3ece0] text-[#44403c]">용띠</span>
                 </div>
                 <p id="strengthJungHwaNote" class="hidden mt-1 mb-1 text-[12.5px] sm:text-[13.5px] font-bold text-[#14532d] bg-[#f0fdf4] border border-[#86efac] rounded-xl px-2.5 py-2 leading-relaxed"></p>
                 <div id="strengthPositionBox" class="mt-1 mb-2"></div>
-                <h2 id="resHeaderTitle" class="font-serif-kr text-lg sm:text-xl font-black text-[#1c1917]">📌 사주 원국표 (四柱原局)</h2>
+                <h2 id="resHeaderTitle" class="font-serif-kr text-lg sm:text-xl font-black text-[#1c1917]">📌 사주 여덟 글자 표 (원국 · 四柱原局)</h2>
               </div>
               <div class="text-left sm:text-right text-xs text-[#44403c]">
                 <div id="resCalSub" class="font-extrabold text-[#1c1917]"></div>
@@ -1538,10 +1561,10 @@
             <div class="overflow-x-auto mb-4">
               <table id="pillarTable" class="w-full border-collapse text-center table-fixed"></table>
             </div>
-            <p class="text-[13.5px] font-bold text-[#57534e] mb-3 -mt-2">※ 표에서 12운성은 일간(나) 기준, 12신살은 일지(태어난 날의 지지) 기준으로 셉니다.</p>
+            <p class="text-[13.5px] font-bold text-[#57534e] mb-3 -mt-2">※ 표에서 12운성(기운의 열두 단계)은 일간(나) 기준, 12신살(해마다 돌아가는 열두 별)은 일지(태어난 날의 지지) 기준으로 셉니다. '본기'는 그 자리 속에 숨은 대표 기운을, '격국'(정관격 등)은 사주의 짜임에 붙는 이름을 뜻합니다.</p>
   
             <div class="p-3.5 sm:p-4 rounded-2xl bg-[#f3ece0] border border-[#e3d7c3] mb-3">
-              <h3 class="text-sm sm:text-base font-black text-[#7c2d12] mb-1.5">🔗 원국 내 합·충·형·파·해(合沖刑破害) 관계도</h3>
+              <h3 class="text-sm sm:text-base font-black text-[#7c2d12] mb-1.5">🔗 사주 안 글자끼리의 만남과 부딪힘(합·충·형·파·해) 관계도</h3>
               <div id="resInteractionTags" class="flex flex-wrap gap-1.5"></div>
               <p id="resInteractionExplain" class="text-xs sm:text-sm text-[#1c1917] mt-2 leading-relaxed"></p>
             </div>
@@ -1554,17 +1577,17 @@
   
             <div class="p-3.5 sm:p-4 rounded-2xl bg-[#f3ece0] border border-[#e3d7c3]">
               <h3 class="text-sm sm:text-base font-black text-[#7c2d12] mb-1.5">☯️ 내 사주의 균형과 맞는 기운</h3>
-              <p class="text-[12px] sm:text-[12.5px] font-bold text-[#57534e] mb-1.5 leading-relaxed">타고난 기운이 어느 쪽으로 치우쳤는지, 무엇을 보태면 균형이 잡히는지만 먼저 읽으십시오. 옛 책의 산출 원리(적천수·궁통보감·억부·조후)는 아래 <strong>자세한 원리</strong>에 그대로 두었습니다.</p>
+              <p class="text-[12px] sm:text-[12.5px] font-bold text-[#57534e] mb-1.5 leading-relaxed">타고난 기운이 어느 쪽으로 치우쳤는지, 무엇을 보태면 균형이 잡히는지만 먼저 읽으십시오. 옛 책의 산출 원리(적천수·궁통보감과 힘의 균형·계절 온도 풀이)는 아래 <strong>자세한 원리</strong>에 그대로 두었습니다.</p>
               <!-- v72: 일반 피감정인이 바로 읽을 '핵심 결론 2줄'만 펼쳐 두고, 어려운 정량 산출 근거는 아래 details로 접는다 -->
               <div id="yongsinPlainBox" class="text-[13.5px] sm:text-[15px] font-bold text-[#1c1917] leading-relaxed"></div>
   
-              <details id="yongsinDetailBox" class="mt-2.5 rounded-xl bg-white border border-[#dcd0bc]" ontoggle="var l=document.getElementById('yongsinDetailLabel');if(l){l.textContent=this.open?'📖 자세한 원리·산출 근거 접기':'📖 자세한 원리·산출 근거 보기 (적천수·격국)';}">
-                <summary class="cursor-pointer text-[13px] sm:text-sm font-extrabold text-[#7c2d12] px-2.5 py-2.5"><span id="yongsinDetailLabel">📖 자세한 원리·산출 근거 보기 (적천수·격국)</span></summary>
+              <details id="yongsinDetailBox" class="mt-2.5 rounded-xl bg-white border border-[#dcd0bc]" ontoggle="var l=document.getElementById('yongsinDetailLabel');if(l){l.textContent=this.open?'📖 자세한 원리·산출 근거 접기':'📖 자세한 원리·산출 근거 보기 (적천수·짜임 풀이)';}">
+                <summary class="cursor-pointer text-[13px] sm:text-sm font-extrabold text-[#7c2d12] px-2.5 py-2.5"><span id="yongsinDetailLabel">📖 자세한 원리·산출 근거 보기 (적천수·짜임 풀이)</span></summary>
                 <div class="px-2.5 pb-2.5">
                   <p id="resDeukScoreText" class="text-xs sm:text-sm mb-3 leading-relaxed"></p>
   
                   <div id="ohengBars" class="space-y-2 mb-3"></div>
-                  <div class="text-[11px] font-bold text-[#57534e] mb-1">오행·십성 분포 (월령 2.0 · 일지 1.5 · 지장간 배분 가중)</div>
+                  <div class="text-[11px] font-bold text-[#57534e] mb-1">다섯 기운(오행)·열 가지 기운(십성) 분포 (태어난 달 2.0 · 태어난 날 1.5 · 숨은 글자 가중)</div>
                   <div id="sipsungBars" class="space-y-2 pt-1 mb-3 border-t border-dashed border-[#dcd0bc]"></div>
   
                   <div class="flex flex-wrap gap-1.5 mb-2.5">
@@ -1573,12 +1596,13 @@
                     <span id="badgeHuisin" class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#fff8e1] text-[#8d6e00]">희신</span>
                     <span id="badgeGisin" class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#ffebee] text-[#b71c1c]">기신</span>
                   </div>
+                  <div id="yongsinCompareBox" class="mb-3"></div>
                   <p id="yongsinAdviceText" class="text-xs sm:text-sm text-[#1c1917] leading-relaxed"></p>
                 </div>
               </details>
   
               <div class="pt-3 mt-3 border-t border-dashed border-[#dcd0bc]">
-                <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1.5">🪷 일간 본질 · 십성 배치 성향 (성정론)</h4>
+                <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1.5">🪷 나(일간)의 결 · 열 가지 기운(십성) 배치 성향</h4>
                 <div id="ilganTraitBox" class="text-xs sm:text-sm text-[#1c1917] leading-relaxed"></div>
               </div>
             </div>
@@ -1593,7 +1617,7 @@
         <!-- [B] 제1부 · 원국 핵심 병증 · 한난조습 · 자식궁 · 충형 직설 진단서 -->
         <details id="fold-je0" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">📜 제1부 — 원국 핵심 병증 · 육친 인연 · 일생 충형 시기 총평</span>
+            <span class="v108-fold-title">📜 제1부 — 사주 핵심 약점(병증) · 가족 인연 · 일생 부딪힘 시기 총평</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3">
@@ -1601,9 +1625,9 @@
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
               <div>
                 <span class="text-xs font-extrabold text-[#7c2d12]">제1부 · 옛 책(자평진전·궁통보감·적천수)으로 본 원국 판독</span>
-                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">📜 원국 핵심 병증(病症) · 육친 인연 · 일생 충형 시기 직설 총평</h2>
+                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">📜 사주 핵심 약점(병증) · 가족 인연 · 일생 부딪힘(충·형) 시기 직설 총평</h2>
               </div>
-              <span class="text-xs font-black px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">✓ 무가감 직설 판독</span>
+              <span class="text-xs font-black px-2.5 py-1 rounded-full bg-amber-100 text-[#7c2d12]">✓ 있는 그대로 직설 판독</span>
             </div>
             <div id="coreBlueprintContent" class="space-y-3.5 text-sm sm:text-[15.5px] text-[#1c1917] leading-relaxed"></div>
           </section>
@@ -1613,15 +1637,15 @@
         <!-- [C] 제2부 · 시공간 입체 연동 분석 (대운 · 년운 · 월운 · 일운) -->
         <details id="fold-je1" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">🌊 제2부 — 대운 · 년운 · 월운 · 일운 흐름 (탭으로 보기)</span>
+            <span class="v108-fold-title">🌊 제2부 — 10년 운(대운) · 한 해 운(년운) · 한 달 운(월운) · 하루 운(일운) 흐름 (탭으로 보기)</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3">
           <section class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
               <div>
-                <span class="text-xs font-extrabold text-[#7c2d12]">제2부 · 시공간 입체 연동 심층 판독</span>
-                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">🌊 원국 × 대운 · 년운 · 월운 · 일운 상호작용 연계</h2>
+                <span class="text-xs font-extrabold text-[#7c2d12]">제2부 · 때(10년·해·달·날)에 따라 기운이 어떻게 맞물리는지 깊이 읽기</span>
+                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">🌊 타고난 여덟 글자(원국) × 10년·한 해·한 달·하루 운이 어떻게 맞물리는지</h2>
               </div>
               <span id="daeunDirBadge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-[#102a2e] text-amber-300">순행</span>
             </div>
@@ -1644,16 +1668,16 @@
   
             <div class="grid grid-cols-4 gap-1.5 mb-4 no-print" id="timeFlowTabs">
               <button type="button" data-flow="daeun" class="flow-tab active h-12 rounded-xl border border-[#102a2e] bg-[#102a2e] text-[#fbe7a1] text-xs sm:text-sm font-extrabold transition">
-                대운(10년)
+                10년 운(대운)
               </button>
               <button type="button" data-flow="nyeonun" class="flow-tab h-12 rounded-xl border border-[#c8b99e] bg-white text-[#1c1917] text-xs sm:text-sm font-extrabold transition">
-                년운(11개년)
+                한 해 운(년운)
               </button>
               <button type="button" data-flow="wolun" class="flow-tab h-12 rounded-xl border border-[#c8b99e] bg-white text-[#1c1917] text-xs sm:text-sm font-extrabold transition">
-                월운(12개월)
+                한 달 운(월운)
               </button>
               <button type="button" data-flow="ilun" class="flow-tab h-12 rounded-xl border border-[#c8b99e] bg-white text-[#1c1917] text-xs sm:text-sm font-extrabold transition">
-                일운(오늘·택일)
+                하루 운(일운)
               </button>
             </div>
   
@@ -1714,40 +1738,40 @@
           </div>
         </details>
 
-        <!-- [D] 제3부 · 7대 인생 분야별 4단 직설 감정실 -->
+        <!-- [D] 제3부 · 8대 인생 분야별 4단 직설 감정실 -->
         <details id="fold-je2" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">👤 제3부 — 7대 분야별 직설 감정서</span>
+            <span class="v108-fold-title">👤 제3부 — 8대 분야별 직설 감정서</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3">
           <section class="hanji-card bg-[#fffdf9] border-2 border-[#b45309] rounded-3xl p-4 sm:p-6 shadow-md">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
               <div>
-                <span class="text-xs font-extrabold text-[#7c2d12]">제3부 · 7대 인생 분야별 직설 감정실</span>
-                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">👤 7대 분야별 직설 감정서</h2>
+                <span class="text-xs font-extrabold text-[#7c2d12]">제3부 · 8대 인생 분야별 직설 감정실</span>
+                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">👤 8대 분야별 직설 감정서</h2>
               </div>
               <button
                 type="button"
                 id="toggleAllDomainsBtn"
                 class="px-3 py-1.5 rounded-xl bg-[#102a2e] hover:brightness-110 text-[#fbe7a1] text-xs font-extrabold transition no-print"
               >
-                📑 7대 분야 전체 한눈에 보기
+                📑 8대 분야 전체 한눈에 보기
               </button>
             </div>
   
             <div class="p-3 rounded-2xl bg-[#102a2e] text-[#fbe7a1] text-xs sm:text-sm font-extrabold text-center mb-3.5 shadow-xs no-print">
-              👆 원하시는 분야 버튼(총운 · 재물운 · 대인관계운 · 건강운 · 자녀운 · 배우자운·이성운 · 행동운)을 터치하시면 원국 공식에 따른 직설 분석이 열립니다.
+              👆 원하시는 분야 버튼(총운 · 재물운 · 대인관계운 · 건강운 · 자녀운 · 배우자운·이성운 · 행동운 · 직업·적성운)을 터치하시면 원국 공식에 따른 직설 분석이 열립니다.
             </div>
   
             <div class="p-3 rounded-2xl bg-[#fff8e1] border-2 border-[#e0b752] mb-4 text-[12.5px] sm:text-[13.5px] font-bold text-[#78350f] leading-relaxed">
               🩺💼 <strong>건강운·재물운은 전통 명리 참고입니다.</strong> 사주로 특정 질병·장기 이상·발병 시기·수명을 단정하지 않으며, 병원 진료를 미루거나 실제 투자·보증 결정을 하도록 이끌지 않습니다. 몸이 불편하면 의사에게, 돈이 걸린 일은 금융 전문가·가족과 상의하십시오. 아래 풀이는 <strong>생활 관리(검진·복약·무리 줄이기, 지출·계약 서류 점검)</strong>를 돕는 참고로만 읽어 주십시오.
             </div>
   
-            <!-- 7대 분야 선택 그리드 -->
+            <!-- 8대 분야 선택 그리드 -->
             <div id="characterGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-4 no-print"></div>
   
-            <!-- 선택한 분야의 4단 직설 감정서 (또는 7대 전체 보기) -->
+            <!-- 선택한 분야의 4단 직설 감정서 (또는 8대 전체 보기) -->
             <div id="activeCharacterReportArea"></div>
           </section>
           </div>
@@ -1763,7 +1787,7 @@
           <section class="hanji-card bg-[#fffdf9] border border-[#dcd0bc] rounded-3xl p-4 sm:p-6 shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b-2 border-[#efe2c6]">
               <div>
-                <span class="text-xs font-extrabold text-[#7c2d12]">제4부 · 일진(日辰) 3단계 정밀 택일 및 시간대별 처방기</span>
+                <span class="text-xs font-extrabold text-[#7c2d12]">제4부 · 하루 기운(일진) 3단계 정밀 택일(날 고르기) 및 시간대별 처방기</span>
                 <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1c1917]">📆 월간 길·중립·주의일 분석 달력 (🔵 길일 · ⚪ 중립일 · 🔴 주의일 · ⚠️ 경계일)</h2>
               </div>
   
@@ -1790,7 +1814,7 @@
                 </div>
                 <div class="p-2.5 rounded-xl bg-red-50/90 border border-red-200">
                   <strong class="text-[#991b1b]">🔴 주의일 (注意 · 신중·휴식일):</strong> 일지충일·기신과열일·형파해일 → <strong>큰돈 거래, 언쟁, 무리한 원거리 이동</strong>을 보류하고 휴식하는 날입니다.
-                  <strong class="text-[#b45309]">⚠️ 경계일 (판단 유보):</strong> 내부 점수가 길일·주의일 문턱(<strong>55점 · 37.5점</strong>) ±1.5점 안에 들어, 계산 가중치가 조금만 흔들려도 길일·주의일이 뒤집힐 수 있는 날입니다. 그날의 길흉 표시(🔵·⚪·🔴)는 그대로 두고 <strong>⚠️만 곁들여</strong> '큰 결정은 하루 미루거나 한 번 더 확인하라'고 알려 드립니다.
+                  <strong class="text-[#b45309]">⚠️ 경계일 (판단 유보):</strong> 내부 점수가 길일·주의일 문턱(<strong>55.0점(길일) · 37.5점(주의일)</strong>) <strong>±1.5점(경계일)</strong> 안에 들어, 계산 가중치가 조금만 흔들려도 길일·주의일이 뒤집힐 수 있는 날입니다. 그날의 길흉 표시(🔵·⚪·🔴)는 그대로 두고 <strong>⚠️만 곁들여</strong> '큰 결정은 하루 미루거나 한 번 더 확인하라'고 알려 드립니다.
                 </div>
               </div>
   
@@ -1803,7 +1827,7 @@
               </p>
   
               <p class="text-xs sm:text-sm font-bold text-[#1c1917] bg-white border border-[#dcd0bc] rounded-xl px-3 py-2.5 leading-relaxed">
-                📊 <strong>등급은 어떻게 나누나:</strong> 쉽게 말해, 그날의 간지가 원국·대운·세운과 서로 돕는지 부딪히는지를 점수로 매긴 것입니다. 원국 네 기둥의 지지 관계(육합·삼합·방합·반합·충·형·파·해·원진)와 천간 합·충·생극, <strong>합화 성립 여부(월령·투간·지장간·쟁합·합거)</strong>, 월령·통근, 용신·희신·기신, <strong>기신 충거·충동·충파 판정</strong>, 천을귀인·공망·역마, 12운성, 그날 실제 적용되는 대운, 그해 세운 등급, 그달 월건을 함께 가중 합산해 0~100의 <strong>내부 평가 점수</strong>를 냅니다. 같은 신호가 여러 범주에서 겹치면 한 번만 셉니다. <strong>55점 이상이면 🔵 길일, 37.5점 이하면 🔴 주의일, 그 사이는 ⚪ 중립일</strong>이고, 문턱 ±1.5점 안의 날은 <strong>⚠️ 경계일(판단 유보)</strong>로 따로 표시합니다. <strong>이 문턱은 실제로 채점해 맞춘 값</strong>입니다 — 명식 600명 × 2026년 365일 = 219,000칸을 채점해 <strong>길일 28% · 중립일 44% · 주의일 28%</strong>가 되도록 하위 28%(37.5점)와 상위 28%(55.0점)를 문턱으로 잡았고, 그 결과는 <strong>길일 28.3% · 중립일 43.2% · 주의일 28.5%(평균 47.6점)</strong>였습니다. 점수를 41~59에 몰아넣어 비율을 맞추는 방식은 쓰지 않았습니다 — 점수식은 종전 그대로이고 문턱만 바꿨습니다. 이 <strong>명리학적 내부 평가 점수</strong>는 <strong>실제 사건 발생 확률이 아닙니다</strong>.</p>
+                📊 <strong>등급은 어떻게 나누나:</strong> 쉽게 말해, 그날의 간지가 원국·대운·세운과 서로 돕는지 부딪히는지를 점수로 매긴 것입니다. 원국 네 기둥의 지지 관계(육합·삼합·방합·반합·충·형·파·해·원진)와 천간 합·충·생극, <strong>합화 성립 여부(월령·투간·지장간·쟁합·합거)</strong>, 월령·통근, 용신·희신·기신, <strong>기신 충거·충동·충파 판정</strong>, 천을귀인·공망·역마, 12운성, 그날 실제 적용되는 대운, 그해 세운 등급, 그달 월건을 함께 가중 합산해 0~100의 <strong>내부 평가 점수</strong>를 냅니다. 같은 신호가 여러 범주에서 겹치면 한 번만 셉니다. <strong>55.0점 이상이면 🔵 길일, 37.5점 이하면 🔴 주의일, 그 사이는 ⚪ 중립일</strong>이고, 문턱 ±1.5점 안의 날은 <strong>⚠️ 경계일(판단 유보)</strong>로 따로 표시합니다. <strong>이 문턱은 실제로 채점해 맞춘 값</strong>입니다 — 명식 600명 × 2026년 365일 = 219,000칸을 채점해 <strong>길일 28% · 중립일 44% · 주의일 28%</strong>가 되도록 하위 28%(37.5점)와 상위 28%(55.0점)를 문턱으로 잡았고, 그 결과는 <strong>길일 28.3% · 중립일 43.2% · 주의일 28.5%(평균 47.6점)</strong>였습니다. 점수를 41~59에 몰아넣어 비율을 맞추는 방식은 쓰지 않았습니다 — 점수식은 종전 그대로이고 문턱만 바꿨습니다. 이 <strong>명리학적 내부 평가 점수</strong>는 <strong>실제 사건 발생 확률이 아닙니다</strong>.</p>
             </div>
   
             <div class="grid grid-cols-7 text-center text-xs font-extrabold pb-1.5 text-[#44403c]">
@@ -1883,7 +1907,7 @@
         <!-- [G] v107 · 검증관 — 자기 채점표(A·B·C) · 시간 모름 12시진 일치율 · 사용자 실전 검증표 -->
         <details id="fold-inspector" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
-            <span class="v108-fold-title">🔎 검증관 — 자기 채점표(A·B·C) · 12시진 일치율 · 사용자 실전 검증표(표준 기록)</span>
+            <span class="v108-fold-title">🔎 검증관 — 자기 채점표(A·B·C) · 태어난 시간 12칸(12시진) 일치율 · 사용자 실전 검증표(표준 기록)</span>
             <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
           </summary>
           <div class="v108-fold-body mt-3">
@@ -2537,7 +2561,7 @@
               <div class="p-3.5 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2]">
                 <div id="gloss8" class="scroll-mt-24 font-black text-[17px] sm:text-lg text-[#7c2d12] mb-1.5">⑧ 달력과 시간 — 날짜를 고를 때 나오는 말</div>
                 <dl class="space-y-2 text-[15px] sm:text-base text-[#1c1917] leading-[1.9]">
-                  <div><dt class="inline font-black text-[#7c2d12]">길일(吉日)·중립일·주의일</dt><dd class="inline"> — 그날의 간지가 원국과 어떻게 어울리는지로 나눈 표시입니다. <strong>🔵 길일</strong>은 계약·이사·발표에 좋은 날, <strong>⚪ 중립일</strong>은 무난한 날, <strong>🔴 주의일</strong>은 큰일을 피하는 날입니다. <strong>⚠️ 경계일</strong>은 점수가 길일·주의일 문턱(55점·37.5점) ±1.5점 안에 들어, 가중치가 조금만 흔들려도 판정이 뒤집힐 수 있는 날입니다.</dd></div>
+                  <div><dt class="inline font-black text-[#7c2d12]">길일(吉日)·중립일·주의일</dt><dd class="inline"> — 그날의 간지가 원국과 어떻게 어울리는지로 나눈 표시입니다. <strong>🔵 길일</strong>은 계약·이사·발표에 좋은 날, <strong>⚪ 중립일</strong>은 무난한 날, <strong>🔴 주의일</strong>은 큰일을 피하는 날입니다. <strong>⚠️ 경계일</strong>은 점수가 길일·주의일 문턱(<strong>55.0점(길일)·37.5점(주의일)</strong>) ±1.5점 안에 들어, 가중치가 조금만 흔들려도 판정이 뒤집힐 수 있는 날입니다.</dd></div>
                   <div><dt class="inline font-black text-[#7c2d12]">택일(擇日)</dt><dd class="inline"> — 일을 고르는 법. 결혼·이사·계약처럼 되돌리기 어려운 일은 길일 중에서도 오전을 권합니다.</dd></div>
                   <div><dt class="inline font-black text-[#7c2d12]">절기(節氣)·입춘(立春)</dt><dd class="inline"> — 24절기. 사주는 달력의 1일이 아니라 입춘·경칩 같은 절기로 달을 나누므로, 1~2월생은 입춘 전이면 앞해의 사주가 됩니다.</dd></div>
                   <div><dt class="inline font-black text-[#7c2d12]">충일(沖日)·변동일(變動日)·조정일(調整日)</dt><dd class="inline"> — 달력에서 그날의 간지가 원국과 부딪히는 날을 충일, 움직임·변화가 있는 날을 변동일, 방향을 조정하면 좋은 날을 조정일이라 표시합니다.</dd></div>
@@ -2648,7 +2672,7 @@
               <h2 class="qa-title-text font-serif-kr">💬 제6부 · 내 사주 맞춤 Q&amp;A 상담실</h2>
             </div>
             <p class="text-[13.5px] sm:text-sm font-bold text-[#1c1917] leading-relaxed mb-3">
-              결과를 다 읽으셨으니, 이제 궁금한 것을 물어보십시오. 방금 계산한 <strong id="qaWho">내</strong> 님의 사주 값(원국·강약·격국·용신·5장부·대운·세운)을 그대로 인용해 답합니다.
+              결과를 다 읽으셨으니, 이제 궁금한 것을 물어보십시오. 방금 계산한 <strong id="qaWho">내</strong> 님의 사주 값(사주 여덟 글자·힘의 세기·짜임·맞는 기운·다섯 장부·10년 운·한 해 운)을 그대로 인용해 답합니다.
               <strong>명리 용어·고전·원리 291가지</strong>(설기·적천수·궁통보감·원진·통관·인연 별·길일 등)를 미리 알고 있어, 이름만 적어도 풀이해 드립니다.
               질문과 답은 <strong>어디로도 전송·저장되지 않고</strong>, 이 화면을 닫으면 사라집니다.
             </p>
@@ -2709,6 +2733,7 @@
         <p class="text-xs text-[#57534e] font-bold">
           多樂 命理 · AI 명리 포털
         </p>
+        <p id="footerVersionBadge" class="text-[11px] text-[#78716c] font-bold">v113 · 2026-12-18 (계산은 v112와 같음)</p>
 
         <!-- 하단부 전용 바탕화면 설치 버튼 -->
         <div class="pt-1 no-print">
@@ -3121,14 +3146,14 @@
 
     /**
      * ============================================================================
-     * 1. 7대 분야별 설정 — 표시 이름(분야명)·인사말만 남긴다(캐릭터·초상화 없음)
+     * 1. 8대 분야별 설정 — 표시 이름(분야명)·인사말만 남긴다(캐릭터·초상화 없음)
      * ============================================================================
      */
     const CHARACTER_MASTERS = {
       chongun: {
         key: 'chongun',
         tabLabel: '🌟 1. 총운',
-        greeting: (u, a) => `${u}님, 사주 여덟 글자 <strong>[${a.fullGanjiKor} · ${a.fullGanjiHanja}]</strong>에는 거짓이 없습니다. 듣기 좋은 빈말은 걷어내고, <strong>${a.gyeokgukName}</strong>의 성패와 <strong>${a.coldDiag.hanhanTitle}</strong> 구조가 일생 동안 현실에서 어떻게 전개되는지 원전 공식 그대로 가감 없이 짚어 드립니다.`,
+        greeting: (u, a) => `${u}님, 사주 여덟 글자 <strong>[${a.fullGanjiKor} · ${a.fullGanjiHanja}]</strong>에는 거짓이 없습니다. 듣기 좋은 빈말은 걷어내고, <strong>${a.gyeokgukName}</strong>의 성패와 <strong>${a.coldDiag.hanhanTitle}</strong>${(typeof plainHanhanGloss === 'function' && plainHanhanGloss(a.coldDiag.hanhanTitle)) ? `(쉽게 말해 ${plainHanhanGloss(a.coldDiag.hanhanTitle)})` : ''} 구조가 일생 동안 현실에서 어떻게 전개되는지 원전 공식 그대로 가감 없이 짚어 드립니다.`,
       },
       jaemul: {
         key: 'jaemul',
@@ -3143,7 +3168,7 @@
       geongang: {
         key: 'geongang',
         tabLabel: '🌿 4. 건강운',
-        greeting: (u, a) => `${u}님, 전통 명리에서는 사주 오행의 치우침을 몸의 기혈 흐름으로 읽습니다. ${u}님의 원국 <strong>[${a.fullGanjiKor}]</strong>은 <strong>${a.coldDiag.hanhanTitle}</strong> 구조로, 어느 장부에 기운이 뭉치기 쉬운 배합인지 전통 상징으로 풀어 드립니다. 이는 병명 진단이 아니며, 실제 건강은 검진과 진료로 확인하십시오.`,
+        greeting: (u, a) => `${u}님, 전통 명리에서는 사주 오행의 치우침을 몸의 기혈 흐름으로 읽습니다. ${u}님의 원국 <strong>[${a.fullGanjiKor}]</strong>은 <strong>${a.coldDiag.hanhanTitle}</strong>${(typeof plainHanhanGloss === 'function' && plainHanhanGloss(a.coldDiag.hanhanTitle)) ? `(쉽게 말해 ${plainHanhanGloss(a.coldDiag.hanhanTitle)})` : ''} 구조로, 어느 장부에 기운이 뭉치기 쉬운 배합인지 전통 상징으로 풀어 드립니다. 이는 병명 진단이 아니며, 실제 건강은 검진과 진료로 확인하십시오.`,
       },
       janyeo: {
         key: 'janyeo',
@@ -3159,10 +3184,19 @@
         key: 'haengdong',
         tabLabel: '🧭 7. 행동운',
         greeting: (u, a) => `${u}님, 움직임에는 반드시 길흉의 대가가 따릅니다. ${u}님의 원국 <strong>[${a.fullGanjiKor}]</strong>의 <strong>충·형·파·해와 금속·토석 기운</strong>을 대운·세운과 교차 대조하여, <strong>이동과 운전을 살펴야 할 해와 피해야 할 방위</strong>를 명쾌히 짚어 드립니다.`,
+      },
+      jigeop: {
+        key: 'jigeop',
+        tabLabel: '💼 8. 직업·적성운',
+        greeting: (u, a) => {
+          const jp = jobAptitudeProfile(a);
+          const top = jp.top[0];
+          return `${u}님, 사주는 <strong>'무슨 직업'</strong>을 정해 주지 않습니다. 다만 <strong>어떤 형태의 일에서 힘이 붙는지</strong>는 원국의 배합으로 짚을 수 있습니다. ${u}님은 최다 십성이 <strong>${jp.topSip}(${jp.topCount}자)</strong>, 격국이 <strong>${a.gyeokgukName}</strong>, 기운이 <strong>${EL_SHORT[jp.strongest]}</strong> 쪽으로 가장 두터운 사주입니다. 이 결로 보면 <strong>${top ? top.name : '실무·전문'}</strong> 쪽에서 힘이 먼저 붙습니다. 아래 후보는 서열이 아니라 기운이 세게 걸리는 순서이니, 겪어 보신 일과 맞춰 보십시오.`;
+        },
       }
     };
 
-    const CHARACTER_ORDER = ['chongun', 'jaemul', 'daein', 'geongang', 'janyeo', 'baewooja', 'haengdong'];
+    const CHARACTER_ORDER = ['chongun', 'jaemul', 'daein', 'geongang', 'janyeo', 'baewooja', 'haengdong', 'jigeop'];
 
     /**
      * ============================================================================
@@ -8225,8 +8259,8 @@
     }
 
     /* ══ v102 ⑶ 주의가 걸린 해에 '이 사주 원국의 몸 관리' 한 줄을 자동으로 만든다 ═══
-       계약·관계 이야기만 적으면 몸을 챙길 대목이 빠진다. 5장부 표에서 옛 책이 먼저
-       살핀 곳(organFloorTargets 1순위, 없으면 지수가 가장 높은 곳)과 한난조습(건조·열·습·찬 기운)을
+       계약·관계 이야기만 적으면 몸을 챙길 대목이 빠진다. 5장부 표에서 건강검진 때 먼저
+       챙겨 볼 부위(organFloorTargets 1순위, 없으면 지수가 가장 높은 곳)과 한난조습(건조·열·습·찬 기운)을
        그대로 읽어, 정기검진·복약을 미루지 말라는 한 줄로 옮긴다.
        ※ 사주로 발병 시기를 단정하지 않는다 — '신호가 커지기 쉽다'까지만 적는다. */
     const CLIMATE_CARE_LINE102 = {
@@ -8249,7 +8283,7 @@
         key = organClimateKey89({ coldDiag: { hanhanTitle: (diag && diag.hanhanTitle) || '' }, elRaw: (diag && diag.elRaw) || {} });
       } catch (e) { key = 'mild'; }
       const climate = CLIMATE_CARE_LINE102[key] || CLIMATE_CARE_LINE102.mild;
-      return `<br/><strong>🌿 몸 관리:</strong> 특히 이 사주에서 옛 책이 먼저 살피는 <strong>${organ}</strong> 쪽은 이런 해에 과로와 잠 부족이 겹치면 신호가 커지기 쉬우니, 정기검진과 복약을 미루지 마십시오(${o && o.band ? o.band + ' 구간' : '표에서 앞선 구간'}). ${climate} 병명을 맞히는 말이 아닙니다.`;
+      return `<br/><strong>🌿 몸 관리:</strong> 특히 이 사주에서 건강검진 때 먼저 챙겨 볼 <strong>${organ}</strong> 쪽은 이런 해에 과로와 잠 부족이 겹치면 신호가 커지기 쉬우니, 정기검진과 복약을 미루지 마십시오(${o && o.band ? o.band + ' 구간' : '표에서 앞선 구간'}). ${climate} 병명을 맞히는 말이 아닙니다.`;
     }
 
 
@@ -8459,7 +8493,7 @@
         txt += `<br/><strong>🔺 삼형 안내:</strong> ${samHit}이 대운·세운에서 완성됩니다. 삼형은 한 곳이 아니라 여러 자리가 함께 틀어지는 구조라, 몸보다 <strong>서류·관계·약속이 한꺼번에 꼬이는 일</strong>이 먼저 나타나기 쉽습니다. 계약·이동·가족 일정을 한 달 전에 미리 적어 두십시오.`;
       }
       if (focus) {
-        txt += `<br/><strong>🩺 원국의 약한 자리:</strong> 5장부 표에서 옛 책이 먼저 살피는 곳은 <strong>${focus.organ}</strong>입니다. 이 해의 충돌이 그 자리와 겹치면 신호가 커지기 쉬우니 정기검진·복약을 미루지 마십시오.`;
+        txt += `<br/><strong>🩺 원국의 약한 자리:</strong> 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위는 <strong>${focus.organ}</strong>입니다. 이 해의 충돌이 그 자리와 겹치면 신호가 커지기 쉬우니 정기검진·복약을 미루지 마십시오.`;
       }
       txt += `<br/><span class="text-[12.5px] font-bold text-[#57534e]">※ 의학적 진단이나 확정 예측이 아닙니다. 어떤 병이 언제 생긴다고 사주가 정하지 않으며, 이 글은 기운이 부딪히는 해에 <strong>넘어짐·과로·컨디션 변화를 미리 줄이기 위한 예방 참고</strong>입니다. 몸이 불편하면 병원 진료가 언제나 먼저입니다.</span>`;
       return { level: level, items: gut, samHyeong: samHit, focus: focus ? focus.organ : '', text: txt };
@@ -8551,7 +8585,7 @@
       try { fwd = v103ForwardRisk(a); } catch (e) { fwd = null; }
       if (past && past.length) {
         h += `<div class="p-3 rounded-2xl bg-[#f0fdf4] border border-[#86efac] mb-3">
-          <div class="text-[15px] sm:text-[16px] font-black text-[#14532d] mb-1.5">🍀 지나온 행운 흐름 — 원국 용신이 대운·세운에서 힘을 받은 구간</div>
+          <div class="text-[15px] sm:text-[16px] font-black text-[#14532d] mb-1.5">🍀 지나온 행운 흐름 — 사주에 맞는 기운(용신)이 10년·한 해 운에서 힘을 받은 구간</div>
           <p class="text-[12.5px] font-bold text-[#44403c] mb-2 leading-relaxed">아래는 <strong>계산 규칙</strong>(용신·희신 글자가 세운에 오거나, 대운·세운이 그 오행을 생하거나, 삼합·개고로 열린 해)에 걸린 상위 구간입니다. 그 시기에 실제로 좋은 일이 있었다고 <strong>확인된 것이 아니며</strong>(사주가 사건을 맞히는 힘은 실측에서 기초확률을 넘지 못했습니다), '이 사주가 어느 시기에 힘을 받는 구조인지'를 보는 참고입니다.</p>`;
         past.forEach(r => {
           const gi = `${STEMS[r.ts]}${BRANCHES[r.tb]}`;
@@ -8596,13 +8630,13 @@
       h += `<div class="p-3 rounded-2xl bg-[#fff8e1] border border-[#e0b752] mb-3">
         <div class="text-[15px] sm:text-[16px] font-black text-[#7c2d12] mb-1.5">🩺 이 사주에서 먼저 살필 자리</div>
         <div class="text-[12.5px] sm:text-[13.5px] font-bold text-[#44403c] leading-relaxed">
-          · 한난조습: <strong>${climTxt}</strong>${climKey === 'dry' ? ' — 진액(수분)이 마르기 쉬워 물을 나눠 마시고 사우나·한낮 야외 일을 줄이십시오.' : (climKey === 'cold' ? ' — 몸이 차기 쉬워 찬 음료·냉방을 줄이고 배·발을 따뜻하게 하십시오.' : (climKey === 'damp' ? ' — 습이 정체되기 쉬워 짠 음식·밀가루·야식을 줄이고 걷기를 꾸준히 하십시오.' : ' — 큰 치우침은 없으니 규칙적인 식사와 수면을 지키는 것으로 충분합니다.'))}
-          ${focus ? `<br>· 5장부 표에서 옛 책이 먼저 살핀 곳: <strong>${focus.organ}</strong> (${focus.band} 구간) — 정기검진·복약을 미루지 마십시오.` : ''}
+          · 춥고 덥고 마르고 습함(한난조습): <strong>${climTxt}</strong>${climKey === 'dry' ? ' — 진액(수분)이 마르기 쉬워 물을 나눠 마시고 사우나·한낮 야외 일을 줄이십시오.' : (climKey === 'cold' ? ' — 몸이 차기 쉬워 찬 음료·냉방을 줄이고 배·발을 따뜻하게 하십시오.' : (climKey === 'damp' ? ' — 습이 정체되기 쉬워 짠 음식·밀가루·야식을 줄이고 걷기를 꾸준히 하십시오.' : ' — 큰 치우침은 없으니 규칙적인 식사와 수면을 지키는 것으로 충분합니다.'))}
+          ${focus ? `<br>· 5장부 표에서 건강검진 때 먼저 챙겨 볼 부위: <strong>${focus.organ}</strong> (${focus.band} 구간) — 정기검진·복약을 미루지 마십시오.` : ''}
         </div>
       </div>`;
       if (fwd && fwd.length) {
         h += `<div class="p-3 rounded-2xl bg-[#fff5f4] border-2 border-[#b71c1c]">
-          <div class="text-[15px] sm:text-[16px] font-black text-[#b71c1c] mb-1.5">⚠️ 앞으로 10년 — 충·형이 겹치는 해에 살필 계통(기술 근거)</div>
+          <div class="text-[15px] sm:text-[16px] font-black text-[#b71c1c] mb-1.5">⚠️ 앞으로 10년 — 글자가 부딪히는(충·형) 해에 살필 몸의 계통</div>
           <div class="overflow-x-auto"><table class="w-full text-[12px] sm:text-[12.5px] border-collapse">
             <thead><tr class="bg-[#efe2c6]"><th class="border border-[#dcd0bc] px-1.5 py-1 font-black">해</th><th class="border border-[#dcd0bc] px-1.5 py-1 font-black">부딪히는 글자</th><th class="border border-[#dcd0bc] px-1.5 py-1 font-black">살필 계통</th></tr></thead><tbody>`;
         fwd.forEach(r => {
@@ -9014,7 +9048,8 @@
          ④ 용신·희신·기신의 상호작용 — 기신을 충하면 '충거(제거)'로 뒤집고,
             용신이 합으로 묶이면 '합거(묶임)'로 따로 적는다.
        ※ 점수는 전통 명리 규칙을 가중 합산한 '내부 평가 점수'이며 실제 사건 확률이 아니다.
-         길일 60점 이상 / 주의일 40점 이하 / 중립일 41~59점 — 화면 안내문과 같은 기준을 쓴다. */
+         (v110 이후 기준) 길일 55.0점 이상 / 주의일 37.5점 이하 / 그 사이 중립일 / 문턱 ±1.5점 경계일
+         — 판정 상수는 CALENDAR_RULES 하나이며, 화면 안내문도 같은 값을 읽는다. */
     /* v59 문턱 완충(문턱 버퍼) — 점수는 그대로 두고(평균 47.7·점수 동일), 문턱 근처의 판정 방식만 바꿔다.
        · 점수가 40·60 문턱 ±1.5점 안이면 '경계일(판단 유보)'로 표시하고,
        · 그 구간(과 그 바깥 한 칸)에서는 가중치에 흔들리는 점수 대신,
@@ -9028,7 +9063,30 @@
        문턱을 37.5점 / 55.0점으로 잡았다. 점수식(scoreFromR)은 v109 그대로 두고
        판정 문턱만 점수 기준으로 바꿔, 표시 점수와 등급이 언제나 같은 구간을 가리키게 했다.
        실측: 길일 28.3% · 중립일 43.2% · 주의일 28.5% (평균 47.6점). */
-    const DAY_GRADE = { goodMin: 55.0, warnMax: 37.5, boundaryBand: 1.5, confirmBand: 0 };
+    /* ══ v112 — 달력 판정 기준을 한 곳에 모은다(CALENDAR_RULES) ══════════════════
+       화면 안내문·경계일 사유·용어 설명·모델 충돌 안내가 모두 이 상수 하나를 읽는다.
+       값은 v110에서 219,000칸(600명 × 365일)을 실측해 정한 그대로이며 바꾸지 않았다.
+         · 55.0점 이상 → 🔵 길일
+         · 37.5점 이하 → 🔴 주의일
+         · 그 사이   → ⚪ 중립일
+         · 문턱 ±1.5점 → ⚠️ 경계일(판단 유보)
+       안내 문구는 calendarRuleText() 하나로 만든다 — 같은 화면에 다른 숫자가 찍히지 않게. */
+    const CALENDAR_RULES = Object.freeze({
+      luckyThreshold: 55.0,
+      cautionThreshold: 37.5,
+      boundaryMargin: 1.5,
+      neutralBetween: true
+    });
+    const DAY_GRADE = { goodMin: CALENDAR_RULES.luckyThreshold, warnMax: CALENDAR_RULES.cautionThreshold, boundaryBand: CALENDAR_RULES.boundaryMargin, confirmBand: 0 };
+    /* 안내 문구용 단일 표기 — '55.0점(길일) · 37.5점(주의일) · ±1.5점(경계일)' */
+    function calendarRuleText(kind) {
+      const g = CALENDAR_RULES.luckyThreshold.toFixed(1);
+      const w = CALENDAR_RULES.cautionThreshold.toFixed(1);
+      const b = CALENDAR_RULES.boundaryMargin.toFixed(1);
+      if (kind === 'span') return `${g}점 이상 🔵 길일 · ${w}점 이하 🔴 주의일 · 그 사이 ⚪ 중립일 · 문턱 ±${b}점 ⚠️ 경계일`;
+      if (kind === 'short') return `${g}점(길일) · ${w}점(주의일)`;
+      return `${g}점(길일) · ${w}점(주의일) · ±${b}점(경계일)`;
+    }
     const DAY_SCORE_SCALE = 4.6;
     const DAY_SCORE_BASE = 47;
     /* v59 문턱 완충 — 판정 문턱(60/40)은 v58 그대로 두고, 문턱 근처의 '판정 방식'만 바꿨다.
@@ -9145,9 +9203,9 @@
       if (checkStatus !== status) { status = checkStatus; source = '점수 구간(보정 후)'; }
       let boundary = false, reason = '';
       const bd = DAY_GRADE.boundaryBand || 1.5;
-      if (Math.abs(finalScore - DAY_GRADE.goodMin) <= bd) { boundary = true; reason = `60점 문턱 ±${bd}점 — 아직 확정하지 않음`; }
+      if (Math.abs(finalScore - DAY_GRADE.goodMin) <= bd) { boundary = true; reason = `길일 문턱 ${DAY_GRADE.goodMin}점 ±${bd}점 — 아직 확정하지 않음`; }
       if (Math.abs(finalScore - DAY_GRADE.warnMax) <= bd) {
-        boundary = true; reason = (reason ? reason + ' · ' : '') + `40점 문턱 ±${bd}점 — 아직 확정하지 않음`;
+        boundary = true; reason = (reason ? reason + ' · ' : '') + `주의일 문턱 ${DAY_GRADE.warnMax}점 ±${bd}점 — 아직 확정하지 않음`;
       }
       if (extra && extra.modelConflict) {
         boundary = true; reason = (reason ? reason + ' · ' : '') + '4대 모델 판정 충돌(점수 폭 ' + extra.modelConflict + '점)';
@@ -10769,9 +10827,9 @@
       }
       const near = [];
       [['A', A], ['B', B], ['C', C]].forEach(([k, m]) => {
-        if (Math.abs(m.score - 60) <= 2 || Math.abs(m.score - 40) <= 2) near.push(`${k} ${m.score}점`);
+        if (Math.abs(m.score - DAY_GRADE.goodMin) <= 2 || Math.abs(m.score - DAY_GRADE.warnMax) <= 2) near.push(`${k} ${m.score}점`);
       });
-      if (near.length) causes.push({ key: '판정 경계 차', why: `${near.join(', ')} — 40·60 문턱 ±2점` });
+      if (near.length) causes.push({ key: '판정 경계 차', why: `${near.join(', ')} — ${DAY_GRADE.goodMin}·${DAY_GRADE.warnMax} 문턱 ±2점` });
       return causes;
     }
 
@@ -11089,15 +11147,15 @@
       const secondKey = p.secondGroup || '';
       const meritSinsal = (p.sinsals || []).map(k => INSA_MERIT_SINSAL[k]).filter(Boolean)[0] || '';
       const chips = [
-        `일간 ${STEMS_FULL[a.dStem]}`,
-        `${bandLabel} ${a.strengthScore100}점`,
+        `나(일간) ${STEMS_FULL[a.dStem]}`,
+        `힘 세기 ${bandLabel} ${a.strengthScore100}점`,
         `${(PERSONA_SEASON[seasonKey] || {}).label || ''}(${BRANCHES_KOR[a.mBranch]}월)`,
-        `최다 ${topKey} ${p.topPct}% · 차순 ${secondKey} ${p.secondPct}%`,
-        `일간 장부 ${body.t}`
+        `가장 많은 기운 ${topKey} ${p.topPct}% · 다음 ${secondKey} ${p.secondPct}%`,
+        `나(일간)의 몸 자리 — ${body.t}`
       ].filter(Boolean);
       return `
         <div id="innateCharacterCard" class="p-4 rounded-2xl bg-[#fffaf0] border-2 border-[#b45309] mb-3">
-          <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 인성(성격·성품) — 타고난 기질 · 대인 성품 · 장점 · 보완할 점</div>
+          <div class="font-black text-[#7c2d12] text-[15px] sm:text-base mb-2">🧭 성품과 기질 — 타고난 기질 · 사람을 대하는 결 · 장점 · 보완할 점</div>
           <div class="flex flex-wrap gap-1 mb-2">${chips.map(c => `<span class="text-[10.5px] font-extrabold px-1.5 py-0.5 rounded bg-white border border-[#e4cfa2] text-[#7c2d12]">${c}</span>`).join('')}</div>
           <p class="mb-1.5"><strong>① 타고난 기질</strong> — ${(prof.title || '').split(' · ')[1] ? `${(prof.title || '').split(' · ')[1]}${roJosa((prof.title || '').split(' · ')[1])} 비유되는 ` : ''}${STEMS_FULL[a.dStem]}의 결에 <strong>${bandLabel} ${a.strengthScore100}점</strong>이 얹혔습니다. ${INSA_TEMPER[bandLabel] || ''}. ${INSA_WEATHER[seasonKey] || ''}. ${body.s}.</p>
           ${bandLabel === '중화' ? `<p class="mb-1.5 text-[12.5px] sm:text-[13.5px] font-bold text-[#14532d] bg-[#f0fdf4] border border-[#86efac] rounded-lg px-2 py-1.5">${jungHwaNoteText(a.strengthScore100, {short: true})}</p>` : ''}
@@ -11249,7 +11307,7 @@
             : (isGi
               ? '기운이 눌리는 10년입니다. 지키는 데 힘을 쓰고, 큰 결정은 서두르지 마십시오.'
               : '크게 기울지 않는 10년입니다. 큰 변화보다 생활의 균형을 지키는 쪽이 좋습니다.'));
-        dwLine = `<strong>${curDw.startAge}~${curDw.endAge}세</strong>(${curDw.startYear}~${curDw.startYear + 9}년) 10년입니다. ${tail}${softRels.length ? ` 다만 일지·월지·시지에 <strong>${softRels.slice(0, 2).join(' · ')}</strong>${josaKo(softRels.slice(0, 2).slice(-1)[0], 'subj')} 걸려 사람 사이의 오해·구설이 따르기 쉬운 10년이기도 합니다(파·해·원진은 서로 다른 기운이 부딪혀 사이가 서먹해지기 쉬운 관계를 말합니다) — 중요한 이야기는 얼굴을 보고 글로 남기십시오.` : ''}`;
+        dwLine = `<strong>${curDw.startAge}~${curDw.endAge}세</strong>(${curDw.startYear}~${curDw.startYear + 9}년) 10년입니다. ${tail}${softRels.length ? ` 다만 태어난 날·달·시간 자리(일지·월지·시지)에 <strong>${softRels.slice(0, 2).join(' · ')}</strong>${josaKo(softRels.slice(0, 2).slice(-1)[0], 'subj')} 걸려 사람 사이의 오해·구설이 따르기 쉬운 10년이기도 합니다(파·해·원진은 서로 다른 기운이 부딪혀 사이가 서먹해지기 쉬운 관계를 말합니다) — 중요한 이야기는 얼굴을 보고 글로 남기십시오.` : ''}`;
       }
 
       host.innerHTML = `
@@ -11358,7 +11416,7 @@
         ? ` <span class="text-[12px] font-bold text-[#44403c]">(표에서 지수가 가장 높은 곳은 ${f.topOrgan} ${f.topScore}이고, 병증 제목이 지목한 ${f.organ}${josaKo(f.organ, 'top')} ${f.band} ${f.score} 구간입니다. 둘 다 한 번씩 살피십시오.)</span>`
         : '';
       return `<div class="p-2.5 mb-2 rounded-xl bg-[#fffdf9] border-2 border-[#b45309] text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
-        <div>🧭 <strong>이 사주에서 옛 책이 먼저 살핀 곳 — ${f.organ}</strong></div>
+        <div>🧭 <strong>이 사주에서 건강검진 때 먼저 챙겨 볼 부위 — ${f.organ}</strong></div>
         <div class="mt-1">· 근거: ${titleNote}${diff}</div>
         <div class="mt-0.5">· 할 일: ${ORGAN_FIRST_CARE[f.el] || '증상이 없어도 6개월~1년에 한 번 검진으로 확인하십시오.'}</div>
         <div class="text-[11.5px] text-[#57534e] mt-1">병명을 말하는 것이 아니라, 정기 검진의 순서를 정하는 참고입니다. 몸이 불편하면 이 풀이보다 진료가 먼저입니다.</div>
@@ -11576,7 +11634,7 @@
       host.innerHTML = `
         <div class="flex gap-2.5 items-start p-2.5 rounded-xl bg-white border border-[#e4cfa2]">
           <span class="shrink-0 w-7 h-7 rounded-full bg-[#b45309] text-white text-sm font-black flex items-center justify-center">1</span>
-          <div><span class="text-[#b45309]">타고난 성향</span> — <strong>${prof.title}</strong> · <strong>${persona.bandLabel} ${a.strengthScore100}점</strong> · 최다 <strong>${persona.topGroup} ${persona.topPct}%</strong>. ${persona.headline}. <span class="text-[11px] text-[#57534e] font-bold">(일간·강약·계절·신살·십성 교차 풀이 — 자세한 풀이는 원국표 아래 성정론)</span></div>
+          <div><span class="text-[#b45309]">타고난 성향</span> — <strong>${prof.title}</strong> · <strong>${persona.bandLabel} ${a.strengthScore100}점</strong> · 가장 많은 기운 <strong>${persona.topGroup} ${persona.topPct}%</strong>. ${persona.headline}. <span class="text-[11px] text-[#57534e] font-bold">(나·힘의 세기·계절·별·열 가지 기운을 함께 본 풀이 — 자세한 풀이는 원국표 아래 성품 풀이)</span></div>
         </div>
         <div class="flex gap-2.5 items-start p-2.5 rounded-xl bg-white border border-[#f2c6c2]">
           <span class="shrink-0 w-7 h-7 rounded-full bg-[#b71c1c] text-white text-sm font-black flex items-center justify-center">2</span>
@@ -11587,7 +11645,7 @@
           <div><span class="text-[#1e40af]">올해·내년 핵심</span> — <strong>${curYear.year}년은 [${curYear.grade}]</strong>, <strong>${nextYear.year}년은 [${nextYear.grade}]</strong>입니다. ${isCaution ? '올해는 새 판을 벼리기보다 몸과 기존 자산을 지키고, 큰 계약·이동은 검증을 거쳐 결정하십시오.' : '올해는 기운이 열리는 해이니 미뤄 둔 일을 실속 있게 진행하되, 과한 확장은 내년 흐름을 보고 정하십시오.'} ${nextCaution ? `내년(${nextYear.year})은 마찰이 잡히는 해라 미리 건강 검진과 문서 점검을 해 두면 좋습니다.` : `내년(${nextYear.year})까지 기운이 이어지니 올해 시작한 일을 내년에 매듭지으면 실속이 남습니다.`}</div>
         </div>
         ${statDetail}
-        <p class="text-[11px] sm:text-xs font-bold text-[#57534e] pt-1">※ 아래로 내리시면 사주 원국표(안에 🧭 인성 카드) · 제1부(병증·급소) · 제2부(대운·세운) · 제3부(7대 분야) · 제4부(길일 달력) · 제5부(용어 설명) · 🎯 내 삶의 궤적(겪은 해로 다시 맞추기) · 💬 제6부 Q&amp;A 상담실이 차례대로 이어집니다.</p>
+        <p class="text-[11px] sm:text-xs font-bold text-[#57534e] pt-1">※ 아래로 내리시면 사주 원국표(안에 🧭 인성 카드) · 제1부(병증·급소) · 제2부(대운·세운) · 제3부(8대 분야) · 제4부(길일 달력) · 제5부(용어 설명) · 🎯 내 삶의 궤적(겪은 해로 다시 맞추기) · 💬 제6부 Q&amp;A 상담실이 차례대로 이어집니다.</p>
       `;
     }
 
@@ -11599,13 +11657,13 @@
       const mainIsEokbu = (a.yongsinEl === a.eokbuYongsinEl);
       const strengthBand = a.strengthScore100 >= 85 ? '극신강' : (a.strengthScore100 >= 55 ? '신강' : (a.strengthScore100 <= 20 ? '극신약' : (a.strengthScore100 >= 45 ? '중화' : '신약')));
       host.innerHTML = `
-        <div class="font-black text-[#7c2d12] mb-1">🔎 왜 강약 ${a.strengthScore100}점 · 용신 ${EL_NAME[a.yongsinEl]}인가 — 판정 근거</div>
+        <div class="font-black text-[#7c2d12] mb-1">🔎 왜 힘의 세기 ${a.strengthScore100}점 · 맞는 기운(용신) ${EL_NAME[a.yongsinEl]}인가 — 판정 근거</div>
         <div class="space-y-1">
           <div>• <strong>강약</strong>: 일간을 돕는 힘(비겁 ${EL_SHORT[a.myEl]} + 인성 ${EL_SHORT[a.resourceEl]}) <strong>${a.supportPower.toFixed(1)}</strong> ÷ 전체 세력 <strong>${a.totalPower.toFixed(1)}</strong> = <strong>${a.strengthScore100}점(${a.strengthType})</strong>. 출처는 월지(계절) ${a.scoreRyeong}% · 일지 ${a.scoreJi}% · 천간·년지·시지 ${a.scoreSe}%이고, 45~54점을 중화·55점 이상을 신강으로 봅니다. ${a.isMyRooted ? '일간이 지지 지장간에 뿌리를 두고 있어 힘이 실제로 붙습니다.' : '일간이 지지에 뿌리가 약해 점수보다 버티는 힘이 약합니다.'}</div>
           ${isJungHwaScore(a.strengthScore100) ? `` : ''}
-          <div>• <strong>억부용신</strong>: <strong>${EL_NAME[a.eokbuYongsinEl]}</strong> — ${a.eokbuReason || `강약 ${a.strengthScore100}점 기준으로 일간을 돕는 쪽을 잡았습니다.`}</div>
-          <div>• <strong>조후용신</strong>: <strong>${EL_NAME[a.johuYongsinEl]}</strong> — ${a.johuSeasonDesc}</div>
-          <div>• <strong>대표 용신</strong>: <strong>${EL_NAME[a.yongsinEl]}</strong> — ${a.yongOverride ? `<strong class="text-[#14532d]">과거 궤적 보정값</strong>입니다. 원국 공식은 억부 ${EL_SHORT[a.eokbuYongsinEl]} · 조후 ${EL_SHORT[a.johuYongsinEl]}로 보았으나, 겪으신 해를 채점해 ${EL_NAME[a.yongsinEl]}${josaKo(EL_NAME[a.yongsinEl], 'obj')} 대표로 다시 잡았습니다.` : (same ? '억부와 조후가 같은 오행이라 이견 없이 확정됩니다.' : (mainIsEokbu ? `억부(${EL_SHORT[a.eokbuYongsinEl]})를 먼저 보고, 조후(${EL_SHORT[a.johuYongsinEl]})는 원국에 그 기운이 이미 있어 보약으로 함께 씹습니다.` : `원국의 계절 편중이 심해 조후(${EL_SHORT[a.johuYongsinEl]})를 대표 용신으로 앞세웠습니다.` ))}</div>
+          <div>• <strong>힘 균형 기운(억부용신)</strong>: <strong>${EL_NAME[a.eokbuYongsinEl]}</strong> — ${a.eokbuReason || `힘의 세기 ${a.strengthScore100}점 기준으로 일간을 돕는 쪽을 잡았습니다.`}</div>
+          <div>• <strong>계절 온도 기운(조후용신)</strong>: <strong>${EL_NAME[a.johuYongsinEl]}</strong> — ${a.johuSeasonDesc}</div>
+          <div>• <strong>기준 기운(대표 용신)</strong>: <strong>${EL_NAME[a.yongsinEl]}</strong> — ${a.yongOverride ? `<strong class="text-[#14532d]">과거 궤적 보정값</strong>입니다. 원국 공식은 억부 ${EL_SHORT[a.eokbuYongsinEl]} · 조후 ${EL_SHORT[a.johuYongsinEl]}로 보았으나, 겪으신 해를 채점해 ${EL_NAME[a.yongsinEl]}${josaKo(EL_NAME[a.yongsinEl], 'obj')} 대표로 다시 잡았습니다.` : (same ? '억부와 조후가 같은 오행이라 이견 없이 확정됩니다.' : (mainIsEokbu ? `억부(${EL_SHORT[a.eokbuYongsinEl]})를 먼저 보고, 조후(${EL_SHORT[a.johuYongsinEl]})는 원국에 그 기운이 이미 있어 보약으로 함께 씹습니다.` : `원국의 계절 편중이 심해 조후(${EL_SHORT[a.johuYongsinEl]})를 대표 용신으로 앞세웠습니다.` ))}</div>
           <div class="text-[11.5px] sm:text-[12.5px] text-[#57534e] pt-1 border-t border-dashed border-[#d9c8a4]">※ 용신은 학교(억부·조후·통변·원국에 맞춰 바꿔 쓰는 법)에 따라 달라질 수 있습니다. 다른 사이트가 ${same ? '다른 오행을' : `조후만 보아 ${EL_NAME[a.johuYongsinEl]}를`} 용신으로 적었다면 그것은 조후 위주로 본 것이고, 이 앱은 <strong>억부(일간의 강약)를 기준으로 대표 용신을 정하고 조후를 보약으로 함께 쓰는</strong> 자평진전·궁통보감의 방식입니다. 어느 한쪽이 틀렸다기보다 보는 관점이 다르므로, 두 풀이를 함께 보시면 균형이 생깁니다.</div>
         </div>
       `;
@@ -12692,11 +12750,11 @@
         code: `${STEMS_KOR[a.dStem]}${STEMS[a.dStem]} · ${BRANCHES_KOR[a.dBranch]}일주 · ${band.label} ${a.strengthScore100}점 · ${season.label}(${BRANCHES_KOR[a.mBranch]}월) · ${top.key} ${top.pct}%${sinsalUse.length ? ' · ' + sinsalUse.join('·') : ''}`,
         surface, inner, calling, callingShort, headline,
         evidence: [
-          `일간 ${STEMS_KOR[a.dStem]}${STEMS[a.dStem]}(${prof.title.split(' · ')[0]})`,
-          `강약 ${band.label} ${a.strengthScore100}점`,
+          `나(일간) ${STEMS_KOR[a.dStem]}${STEMS[a.dStem]}(${prof.title.split(' · ')[0]})`,
+          `힘 세기 ${band.label} ${a.strengthScore100}점`,
           `계절 ${season.label} ${BRANCHES_KOR[a.mBranch]}월`,
-          `최다 십성 ${top.key} ${top.pct}% · 차순 ${second.key} ${second.pct}%`,
-          sinsalUse.length ? `원국 신살 ${sinsalUse.map(function (n) { return glossTermText102(n); }).join('·')}` : '원국에 특정 신살 없음'
+          `가장 많은 기운(십성) ${top.key} ${top.pct}% · 다음 ${second.key} ${second.pct}%`,
+          sinsalUse.length ? `타고난 별(신살) ${sinsalUse.map(function (n) { return glossTermText102(n); }).join('·')}` : '타고난 별(신살) 없음'
         ]
       };
     }
@@ -13562,7 +13620,7 @@
        · 외부 전송(fetch/XHR)은 어디에도 없다. 내보내기는 사용자가 누를 때만 파일로 만든다.
        ══════════════════════════════════════════════════════════════════════════ */
     const REC_KEY = 'darak_unse_v54_records';
-    const APP_BUILD_VERSION = 'v111 수정 (2026-12-18 · 입장코드 유효기간 30일(3주→30일)) / v111 beta (2026-12-17 · 제1부~제6부 순차 번호 정리(화면·문구만, 계산·점수 그대로)) / v110 beta (2026-12-17 · 성격 문창·학당 완화 · 진술축미·충·합 쉬운 설명 · 검증표 사건 분야 칩 · 혼인 상태 노출 · 달력 28/44/28 균형 · 乙相 확대 · v109 계산 유지) / v109 beta (2026-12-16 · 검증표 표준 기록 항목(기록번호·구분·분야·예측 등급·판정·성격·실제 발생일·입력일) · 미래 예측 문항과 사후 기록 분리 · 문항 생성 시점 고정 · 무사건·판단불가 비율 별도 표시 · v108 계산 유지)' ;
+    const APP_BUILD_VERSION = 'v113 (2026-12-18 · 일반인 눈높이 쉬운 말 전면 재검토, 표현만 바꿈·계산은 v112와 같음) / v112 수정 (2026-12-18 · 입장코드 유효기간 30일(3주→30일)) / v112 beta (2026-12-17 · 직업·적성운 신설(8대 분야) · 총운 초년/중년/말년 · 재물운 수입/축재/지출 · 용신 판정 비교기 · 달력 기준 문구 55.0/37.5/±1.5 통일 · 계산은 v111 그대로) / v111 beta (2026-12-17 · 제1부~제6부 순차 번호 정리(화면·문구만, 계산·점수 그대로)) / v110 beta (2026-12-17 · 성격 문창·학당 완화 · 진술축미·충·합 쉬운 설명 · 검증표 사건 분야 칩 · 혼인 상태 노출 · 달력 28/44/28 균형 · 乙相 확대 · v109 계산 유지) / v109 beta (2026-12-16 · 검증표 표준 기록 항목(기록번호·구분·분야·예측 등급·판정·성격·실제 발생일·입력일) · 미래 예측 문항과 사후 기록 분리 · 문항 생성 시점 고정 · 무사건·판단불가 비율 별도 표시 · v108 계산 유지)' ;
     const REC_FIELD_LABEL = { all: '전체(총평)', contract: '계약·금전', meeting: '만남·인간관계', health: '건강·몸', travel: '이동·외출' };
     const REC_OUTCOME_LABEL = { hit: '좋은 일(옛 기록)', miss: '나쁜 일(옛 기록)', unknown: '판단불가', none: '무사건', pos: '좋은 일', neg: '나쁜 일', mixed: '섞임' };
     /* v55 ⑤: 예측과 무관하게 적은 '실제'를 네 갈래로만 센다. 옛 기록(outcome)은 '옛 기록'으로 표시한다. */
@@ -16290,6 +16348,94 @@
       });
       return { years: yearRows, windows: win, note: '변동성 지수는 충·형·파·해 횟수, 기신·용신 세운, 대운 전환을 더한 내부 지표입니다. "나쁜 해"를 단정하는 값이 아니라, 변동이 큰 해에 일정과 지출을 여유 있게 잡으라는 신호입니다.' };
     }
+
+    /* ══ v112 — 용신 판정 비교기 ═══════════════════════════════════════════════
+       억부·조후·격국 세 방법이 각각 무엇을 보고 무엇을 골랐는지, 서로 같은 기운인지 갈리는지,
+       그래서 최종 대표 용신이 왜 그 기운으로 잡혔는지를 한 표에 나란히 둔다.
+       억부·조후·최종은 화면 계산값, 격국은 월지 격국이 요구하는 상신을 고르는 자평진전 규칙
+       (gyeokYongsinOf — 일진 4대 모델의 A)을 그대로 읽는다. 여기서 새로 판정하지 않는다. */
+    function gyeokYongsinRuleText(a) {
+      const sip = getSipsung(a.dStem, a.gyeokStem);
+      const str = (typeof a.strengthScore100 === 'number') ? a.strengthScore100 : 50;
+      const baseEl = STEMS_EL[a.dStem];
+      const resourcePct = (a.elPower && a.totalPower) ? (a.elPower[ELEM_GENERATED_BY[baseEl]] / a.totalPower) : 0;
+      if (sip === '비견' || sip === '겁재') return sip + '격 — 관성으로 겁을 제어(官殺制劫)';
+      if (sip === '정관') return str <= 45 ? '정관격 · 신약이라 인성으로 관을 도움(官印相生)' : '정관격 — 재성으로 관을 생함(財生官)';
+      if (sip === '편관') return str >= 55 ? '편관격 · 신강이라 식상으로 살을 제어(食制殺)' : '편관격 — 인성으로 살을 품음(殺印相生)';
+      if (sip === '정재' || sip === '편재') return str <= 45 ? sip + '격 · 신약이라 비겁으로 몸을 도움(比劫幫身)' : sip + '격 — 식상으로 재를 생함(食傷生財)';
+      if (sip === '식신') return '식신격 — 재성으로 식신을 이어 줌(食神生財)';
+      if (sip === '상관') return resourcePct >= 0.25 ? '상관격 · 인성이 이미 많아 재성으로 흘려보냄(財破印)' : '상관격 — 인성으로 상관을 눌러 줌(傷官佩印)';
+      if (sip === '정인' || sip === '편인') return resourcePct >= 0.32 ? sip + '격 · 인성이 과다해 재성으로 덜어 냄(財破印)' : sip + '격 — 관성으로 인성을 이어 줌(官生印)';
+      return '격국이 요구하는 상신';
+    }
+    function renderYongsinCompare(a) {
+      const box = document.getElementById('yongsinCompareBox');
+      if (!box) return;
+      const elK = (e) => (e && EL_NAME[e]) ? EL_NAME[e] : '—';
+      const finalEl = a.yongsinEl;
+      const sc = a.strengthScore100;
+      const strengthWhy = sc >= 85 ? `일간 세력 ${sc}점(극신강) — 넘치는 힘을 빼 주는 쪽`
+        : (sc >= 55 ? `일간 세력 ${sc}점(신강) — 넘치는 힘을 빼 주는 쪽`
+          : (sc >= 45 ? `일간 세력 ${sc}점(중화) — 모자란 쪽을 채워 균형을 잡는 쪽`
+            : (sc > 15 ? `일간 세력 ${sc}점(신약) — 모자란 힘을 도와주는 쪽` : `일간 세력 ${sc}점(극신약) — 모자란 힘을 도와주는 쪽`)));
+      const gEl = (function () { try { return gyeokYongsinOf(a); } catch (e) { return null; } })();
+      const seasonTxt = (function () {
+        const d = String(a.johuSeasonDesc || '');
+        const first = d.split('. ')[0] || d;
+        return first ? first.slice(0, 90) : '계절의 한난조습에서 고른 기운';
+      })();
+      const rows = [
+        { key: '힘 균형 용신(억부)', el: a.eokbuYongsinEl, what: '일간이 강한지 약한지를 재어, 넘치면 덜어 내고 모자라면 채워 줄 기운', why: strengthWhy },
+        { key: '계절 온도 용신(조후)', el: a.johuYongsinEl, what: '태어난 달의 춥고 덥고 마르고 습함을 보고, 계절의 온도를 맞춰 줄 기운', why: seasonTxt },
+        { key: '짜임 용신(격국)', el: gEl, what: '월지로 세운 격국을 해치지 않고 받쳐 줄 기운(자평진전의 상신)', why: gyeokYongsinRuleText(a) },
+        { key: '최종 대표 용신', el: finalEl, what: '이 풀이 전체(제1부~제6부·달력·Q&A)가 함께 쓰는 기준 기운', why: '' }
+      ];
+      const same = rows.slice(0, 3).filter(r => r.el && r.el === finalEl).map(r => r.key);
+      const diffRows = rows.slice(0, 3).filter(r => r.el && r.el !== finalEl);
+      const compared = rows.slice(0, 3).filter(r => r.el).length;
+      const diffEls = diffRows.map(r => elK(r.el)).filter((v, i, arr) => arr.indexOf(v) === i).join('·');
+      const diffTxt = `<strong>${diffRows.map(r => r.key).join('·')}</strong>은 <strong>${diffEls}</strong>을 골랐습니다`;
+      const verdict = !compared
+        ? '세 방법의 후보가 모두 잡히지 않아 나란히 견줄 수 없었습니다 — 최종 대표 용신만 아래에 적습니다.'
+        : (same.length === compared
+          ? `${compared === 3 ? '세 방법 모두' : '후보가 잡힌 방법 모두'} <strong>${elK(finalEl)}</strong> 한 기운을 가리켰습니다 — 판정이 모였으니 이 풀이의 기준은 흔들리지 않습니다.`
+          : (same.length > 0
+            ? `${compared === 3 ? '세 가지' : compared + '가지'} 방법 가운데 <strong>${same.join('·')}</strong>${same.length > 1 ? '이' : '만'} 최종과 같은 <strong>${elK(finalEl)}</strong>을 가리켰고, ${diffTxt}(갈림).`
+            : `${compared}가지 방법 모두 최종 대표 용신과 다른 기운을 가리켰습니다(갈림) — 특수격·조후 우선 규칙이 억부보다 앞선 경우입니다.`));
+      /* 최종 용신이 세 값 가운데 어디에 해당하는지로 채택 규칙을 읽어 적는다 —
+         엔진 내부 변수(a.yongMethod)는 화면 대표 용신과 다른 엔진(소거법)의 값이라 쓰지 않는다. */
+      const methodKo = (function () {
+        if (a.specialGrid) return '특수격(화기·종격) 順勢';
+        if (finalEl === a.eokbuYongsinEl && finalEl === a.johuYongsinEl) return '억부와 조후가 같은 값을 가리켜 그대로 채택';
+        if (finalEl === a.eokbuYongsinEl) return '억부 규칙표';
+        if (finalEl === a.johuYongsinEl) return '조후 우선';
+        if (gEl && finalEl === gEl) return '격국 구응';
+        return '원국 공식(억부·조후·격국을 견준 값)';
+      })();
+      const kyul = `엔진은 ① 특수격(화기·종격·전왕) ② 조후가 시급한지 ③ 격국을 해치지 않는지 ④ 억부가 맞는지 순서로 견주어 최종을 정합니다 — 이 사주는 <strong>${methodKo}</strong> 쪽으로 잡혔습니다.`;
+      const special = a.specialGrid ? ` 이 사주는 <strong>특수격(${a.specialGrid.name})</strong>이라, 일간을 돕는 정격 억부보다 원국의 기세를 따르는 규칙이 앞섰습니다.` : '';
+      const override = a.yongOverride ? ' 지금 값은 <strong>겪으신 해로 다시 맞춘 보정값</strong>입니다(원국 공식만으로 낸 값과 다를 수 있습니다).' : '';
+      const missing = rows.slice(0, 3).filter(r => !r.el).map(r => r.key);
+      box.innerHTML = `
+        <div class="p-2.5 rounded-xl bg-[#f3ece0] border border-[#d4bc8c]">
+          <div class="text-[13px] font-black text-[#7c2d12] mb-1">🧭 맞는 기운(용신) 판정 비교기 — 세 방법이 어디로 모이고 어디서 갈리는가</div>
+          <div class="space-y-1.5">
+            ${rows.map((r, i) => {
+              const mark = (i === 3)
+                ? '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#102a2e] text-[#fbe7a1]" style="white-space:nowrap">이 풀이의 기준</span>'
+                : (r.el ? (r.el === finalEl ? '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#e8f5e9] text-[#1b5e20]" style="white-space:nowrap">최종과 같음</span>' : '<span class="inline-block text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#ffebee] text-[#991b1b]" style="white-space:nowrap">최종과 다름</span>') : '<span class="inline-block whitespace-nowrap text-[10.5px] font-black px-1.5 py-0.5 rounded-full bg-[#f3ece0] text-[#57534e]">후보 없음</span>');
+              return `<div class="p-2 rounded-lg bg-white border border-[#e4cfa2]">
+                <div class="text-[12.5px] font-black text-[#1c1917]">${r.key} · <span class="text-[#7c2d12]">${elK(r.el)}</span></div>
+                <div class="mt-0.5">${mark}</div>
+                <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">${r.what}</div>
+                ${r.why ? `<div class="text-[11.5px] font-bold text-[#44403c] leading-relaxed mt-0.5">근거 — ${String(r.why).replace(/[.。]$/, '')}.</div>` : ''}
+              </div>`;
+            }).join('')}
+          </div>
+          <div class="mt-1.5 p-2 rounded-lg bg-white border border-[#e4cfa2] text-[12px] font-bold text-[#1c1917] leading-relaxed">${verdict} ${kyul}${special}${override}${missing.length ? ` (${missing.join('·')}은 근거 후보가 잡히지 않아 비교에서 빠졌습니다.)` : ''}</div>
+          <div class="text-[11px] text-[#78716c] mt-1 leading-relaxed">갈리는 것이 이상한 일은 아닙니다 — 억부는 힘의 균형, 조후는 계절의 온도, 격국은 짜임을 보기 때문에 서로 다른 기운을 고를 수 있습니다. 그래서 이 앱은 하나를 정답처럼 확정하지 않고, 위 순서로 견주어 고른 기운 하나를 모든 풀이의 기준으로 삼습니다.</div>
+        </div>`;
+    }
     function renderV61Extras(a) {
       const box = document.getElementById('v61ExtrasCard');
       if (!box) return;
@@ -16311,9 +16457,9 @@
         pBox.innerHTML = `
           <div class="mb-2 pb-2 border-b border-[#dcd0bc]">
             <div class="text-sm font-black text-[#1c1917]">☯️ 대표 용신 — 이 풀이 전체가 함께 쓰는 기준 기운</div>
-            <div class="text-sm font-black text-[#7c2d12] mt-1">대표 용신: <strong>${elK(a.yongsinEl)}</strong> · 희신 ${elK(a.huisinEl)} · 기신 ${elK(a.gisinEl)}</div>
+            <div class="text-sm font-black text-[#7c2d12] mt-1">기준 기운(대표 용신): <strong>${elK(a.yongsinEl)}</strong> · 함께 돕는 기운(희신) ${elK(a.huisinEl)} · 피할 기운(기신) ${elK(a.gisinEl)}</div>
             <div class="text-xs text-[#57534e] mt-1">쉽게 말해 이 사주에 가장 이로운 기운입니다. 아래 세운·주의 연도·5장부·제6부 Q&amp;A가 모두 이 기운 하나를 기준으로 같은 말을 합니다(억부·조후 원칙). <span class="text-[#9a3412] font-bold">아래 '소거법 후보'는 여러 후보를 하나씩 지워 가장 나은 기운을 고르는 참고 계산으로, 본 풀이에는 쓰지 않습니다.</span></div>
-            <div class="text-xs text-[#57534e] mt-1">소거법 후보 1순위: <strong>${elK((y61.v62 && y61.v62.primary) || res.primary)}</strong> · 방법: <strong>${methodKo}</strong> · 상태: <strong>${res.status === 'multi' ? '복수 후보(1·2위 근소)' : '확정'}</strong>${res.secondary ? ` · 2순위 후보: <strong>${elK((y61.v62 && y61.v62.secondary) || res.secondary)}</strong>` : ''}</div>
+            <div class="text-xs text-[#57534e] mt-1">하나씩 지워 고르는 방법(소거법)의 후보 1순위: <strong>${elK((y61.v62 && y61.v62.primary) || res.primary)}</strong> · 방법: <strong>${methodKo}</strong> · 상태: <strong>${res.status === 'multi' ? '복수 후보(1·2위 근소)' : '확정'}</strong>${res.secondary ? ` · 2순위 후보: <strong>${elK((y61.v62 && y61.v62.secondary) || res.secondary)}</strong>` : ''}</div>
             <div class="text-[11px] text-[#57534e] mt-1">${res.why || y61.why || ''}</div>
             ${conflicts ? `<div class="text-[11px] text-[#9a3412] mt-1">방법마다 다르게 고른 기운: ${conflicts} — 채택하지 않은 쪽 근거도 함께 남겨 두었습니다.</div>` : ''}
           </div>
@@ -16468,7 +16614,7 @@
       document.getElementById('resAnimalBadge').textContent = `${BRANCHES_ANIMAL[a.yBranch]}띠 (${STEMS_KOR[a.yStem]}${BRANCHES_KOR[a.yBranch]}생)`;
       document.getElementById('resHeaderTitle').textContent = `📌 ${a.userName} 님의 사주 원국표 (${a.gender === 'M' ? '남 · 乾命' : '여 · 坤命'})`;
       document.getElementById('resCalSub').textContent = `${a.calLabel} · ${a.timeDetailNote}${a.jasiRuleNote}`;
-      document.getElementById('resJeolgiSub').textContent = `${a.lunarSub ? a.lunarSub + ' | ' : ''}절입: ${a.jeolgiLabel}`;
+      document.getElementById('resJeolgiSub').textContent = `${a.lunarSub ? a.lunarSub + ' | ' : ''}절기 들어선 때(절입): ${a.jeolgiLabel}`;
       const dstBox = document.getElementById('dstNotice');
       if (dstBox) {
         dstBox.textContent = a.dstNote || '';
@@ -16654,11 +16800,12 @@
       }).join('');
 
       document.getElementById('badgeEokbuYongsin').textContent = (a.eokbuYongsinEl === a.yongsinEl)
-        ? `억부용신: ${EL_SHORT[a.eokbuYongsinEl]}`
-        : `억부 보조: ${EL_SHORT[a.eokbuYongsinEl]}`;
-      document.getElementById('badgeJohuYongsin').textContent = `조후용신: ${EL_SHORT[a.johuYongsinEl]}`;
-      document.getElementById('badgeHuisin').textContent = `희신: ${EL_SHORT[a.huisinEl]}`;
-      document.getElementById('badgeGisin').textContent = `기신: ${EL_SHORT[a.gisinEl]}`;
+        ? `힘 균형 기운(억부용신): ${EL_SHORT[a.eokbuYongsinEl]}`
+        : `힘 균형 보조(억부): ${EL_SHORT[a.eokbuYongsinEl]}`;
+      document.getElementById('badgeJohuYongsin').textContent = `계절 온도 기운(조후용신): ${EL_SHORT[a.johuYongsinEl]}`;
+      document.getElementById('badgeHuisin').textContent = `함께 돕는 기운(희신): ${EL_SHORT[a.huisinEl]}`;
+      document.getElementById('badgeGisin').textContent = `피할 기운(기신): ${EL_SHORT[a.gisinEl]}`;
+      try { renderYongsinCompare(a); } catch (e) { console.warn('용신 비교기', e); }
       document.getElementById('yongsinAdviceText').innerHTML =
         `<strong>💡 기운 보태기:</strong> 이 사주의 치우침을 덜어 주는 기운은 <strong>${EL_NAME[a.yongsinEl]}</strong>(<strong>${EL_COLOR_ADVICE[a.yongsinEl]}</strong>)이고, 반대로 <strong>${EL_NAME[a.gisinEl]}</strong>${elJosa(a.gisinEl, 'subj')} 많이 겹치는 해에는 새 일을 크게 벌이기보다 하던 것을 지키는 편이 좋습니다.`;
 
@@ -16772,15 +16919,15 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-white border border-[#dcd0bc] space-y-2">
-          <h3 class="font-black text-[#1c1917]">1. 『궁통보감 · 적천수』 한난조습과 몸의 결(전통 상징) 직설 진단</h3>
+          <h3 class="font-black text-[#1c1917]">1. 옛 책(궁통보감·적천수)이 본 춥고 덥고 마르고 습한 결(한난조습)과 몸의 결 직설 진단</h3>
           <p>${cd.hanhanDetail}</p>
           <p class="text-[#7c2d12] font-medium">• <strong>전통 명리에서 보는 몸의 결(병명 진단 아님):</strong> ${cd.organWarning}</p>
           ${cd.organMatrix && cd.organMatrix.alerts.length ? `<p class="text-[#b71c1c] font-extrabold">• <strong>⚠ 순위와 상관없이 먼저 볼 곳:</strong> ${cd.organMatrix.alerts.slice(0, 2).map(a => '· ' + a).join(' ')}</p>` : ''}
           ${cd.organMatrix ? `<div id="organPriorityBox" class="rounded-xl bg-[#fff8f6] border border-[#f2c6c2] p-3">
-            <div class="font-extrabold text-[#b71c1c] mb-1.5">• 5장부(五臟腑) 오행 균형 참고 — 순위가 아니라 구간입니다</div>
+            <div class="font-extrabold text-[#b71c1c] mb-1.5">• 다섯 장부(오장육부) 균형 참고 — 순위가 아니라 구간입니다</div>
             ${firstOrganFocusHTML(a)}
             <div class="space-y-1">${((a.verdict && a.verdict.organs.rows.length) ? a.verdict.organs.rows : cd.organMatrix.rows).map(o => `<div><strong>${o.organ}</strong> <span class="text-[#b71c1c] font-black">${o.band}</span> <span class="text-[#57534e] text-[13px]">(지수 ${Math.round(o.score)})</span> — <span class="text-[#44403c]">${o.why}</span></div>`).join('')}</div>
-            <div class="mt-1.5 p-2 rounded-lg bg-white border border-[#e4cfa2] text-[12.5px] sm:text-[13px] font-bold text-[#44403c] leading-relaxed">🌡 <strong class="text-[#7c2d12]">한난조습(寒暖燥濕) 몸 관리</strong> — ${ORGAN_CLIMATE89[organClimateKey89(a)]}</div>
+            <div class="mt-1.5 p-2 rounded-lg bg-white border border-[#e4cfa2] text-[12.5px] sm:text-[13px] font-bold text-[#44403c] leading-relaxed">🌡 <strong class="text-[#7c2d12]">춥고 덥고 마르고 습함(한난조습) 몸 관리</strong> — ${ORGAN_CLIMATE89[organClimateKey89(a)]}</div>
             <div class="text-[13px] text-[#44403c] font-bold mt-1.5 leading-relaxed">(목=간·담·신경·눈 / 화=심장·혈압·뇌혈관 / 토=위장·췌장·당대사(혈당) / 금=폐·대장·호흡기 / 수=신장·방광·비뇨 — 다섯 장부의 오행 불균형 신호를 표본 평균과 견준 표준화 지수(50=보통)로 본 값입니다. <strong>전통 명리 분류일 뿐 실제 질병 가능성·수명이 아닙니다.</strong> 순서가 아니라 '무엇을 먼저 검진할지' 참고로만 읽으십시오.<details class="mt-1"><summary class="cursor-pointer text-[11.5px] font-extrabold text-[#7c2d12]">📖 이 숫자의 근거 보기</summary><div class="mt-1">이 앱의 5장부 1순위를 공개 인물 사인 3만 4,467명과 견주면 적중률은 20.1%(봉인 19.8%)로 무작위(20%)와 같았습니다.</div></details></div>
             ${!isHourKnown(a) ? `<div id="organHourConsensus" data-key="${a.fullGanjiKor}|${a.gender}" class="text-[12.5px] text-[#7c2d12] font-bold mt-1.5 leading-relaxed">⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생년월일이라도 시각(12시진)에 따라 이 표의 1순위 장부가 달라질 수 있습니다. 지금 12시진을 하나씩 계산해 <strong>몇 칸에서 같은 결론인지</strong> 확인하고 있습니다…</div>` : ''}
           </div>
@@ -16789,14 +16936,14 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-[#fff6f5] border border-[#f2c6c2] space-y-2">
-          <h3 class="font-black text-[#7c2d12]">2. 『자평진전』 육친 공식 — 자녀궁·배우자궁·재물궁 무가감 판독</h3>
+          <h3 class="font-black text-[#7c2d12]">2. 옛 책(자평진전)이 본 가족 인연 공식 — 자녀 자리·배우자 자리·재물 자리 판독</h3>
           <p>• <strong>자녀운 판독 (${cd.childVerdictBadge}):</strong> ${cd.childRealityText}</p>
           <p>• <strong>배우자운 판독 (${(a.verdict && a.verdict.spouse.badge) || cd.spouseBadge}):</strong> ${(a.verdict && a.verdict.spouse.text) || cd.spouseRealityText}</p>
           <p>• <strong>재물운 판독 (${cd.wealthBadge}):</strong> ${cd.wealthRealityText}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#f3ece0] border border-[#dcd0bc]">
-          <h3 class="font-black text-[#1c1917] mb-1.5">3. 자리 이동·변동 해 (영전·승진·전보·점검) — 대운이 바뀌는 3년 · 교운기 <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 교운기·충합 변동이 겹친 ${keyYears.length}년 + 그 밖의 주의 ${otherDangerYears.length}년)</span></h3>
+          <h3 class="font-black text-[#1c1917] mb-1.5">3. 자리 이동·변동 해 (영전·승진·전보·점검) — 10년 운이 바뀌는 3년 · 운 바뀌는 때(교운기) <span class="text-xs font-extrabold text-[#7c2d12]">(전수 ${cd.lifeDangerYears.length}건 중 교운기·충합 변동이 겹친 ${keyYears.length}년 + 그 밖의 주의 ${otherDangerYears.length}년)</span></h3>
           <p class="text-[13px] sm:text-[13.5px] font-bold text-[#14532d] mb-1.5">※ 충·형이 걸리는 해는 나쁜 일만 뜻하지 않습니다. 원국의 <strong>월지(직장·사회)·일지(몸·배우자)·일간</strong>을 건드리는 해는 <strong>승진·영전·전보·이사·새 역할</strong>처럼 자리가 바뀌는 해로도 나타납니다. 좋았던 해가 이 목록에 있어도 놀라지 마시고 '자리가 움직인 해'로 함께 읽으십시오.</p>
           <p class="text-[13px] sm:text-[13.5px] font-extrabold text-[#7c2d12] mb-1.5">※ 이 표는 <strong>사망이나 사고를 예측하는 표가 아닙니다.</strong> 대운이 바뀌는 때와 원국·세운이 부딪히는 때를 모아, <strong>큰 결정을 서두르지 말고 한 번 점검하라</strong>는 뜻으로만 읽으십시오.</p>
           <details class="mb-2 rounded-xl bg-white border border-[#d4bc8c]"><summary class="cursor-pointer text-[12px] sm:text-[12.5px] font-extrabold text-[#7c2d12] px-2.5 py-1.5">📖 이 숫자들의 근거 보기 (통계 — 안 읽으셔도 됩니다)</summary>
@@ -16887,7 +17034,7 @@
       const myTop = myList.length ? myList[0].el : null;
       const f = firstOrganFocus(a);
       const myFloor = f ? f.el : myTop;
-      let out = `⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생일이라도 시각에 따라 장부 순서가 달라집니다. 12시진을 모두 계산해 보니 1순위 장부는 <strong>${listT}</strong>이었고, '옛 책이 먼저 살핀 곳'은 <strong>${listF}</strong>이었습니다.`;
+      let out = `⏱ <strong>태어난 시각을 모르는 경우:</strong> 같은 생일이라도 시각에 따라 장부 순서가 달라집니다. 12시진을 모두 계산해 보니 1순위 장부는 <strong>${listT}</strong>이었고, '건강검진 때 먼저 챙겨 볼 부위'는 <strong>${listF}</strong>이었습니다.`;
       if (myTop) {
         const myN = ct[myTop] || 0;
         if (myN === 0) {
@@ -16901,7 +17048,7 @@
         }
       }
       if (myFloor && f1 && f1 !== myFloor && cf[myFloor] && cf[myFloor] < m1) {
-        out += ` '먼저 살핀 곳'도 지금은 <strong>${orgName(myFloor)}</strong>이지만 12칸 다수는 <strong>${orgName(f1)}</strong> ${m1}칸이니, 두 곳을 함께 보십시오.`;
+        out += ` '먼저 챙겨 볼 부위'도 지금은 <strong>${orgName(myFloor)}</strong>이지만 12칸 다수는 <strong>${orgName(f1)}</strong> ${m1}칸이니, 두 곳을 함께 보십시오.`;
       }
       out += ` <span class="font-normal text-[#57534e]">태어난 시각을 정확히 알면 이 흔들림이 없어집니다(🕰️ 내 태어난 시간 찾아보기).</span>`;
       el.innerHTML = out;
@@ -16909,11 +17056,143 @@
 
     /**
      * ============================================================================
-     * 8. 제3부 · 7대 분야별 4단 직설 분석 생성 (단일/전체 보기 지원)
+     * 8. 제3부 · 8대 분야별 4단 직설 분석 생성 (단일/전체 보기 지원)
      * ============================================================================
      */
     /* 재고(財庫)는 재성 오행의 묘지(墓支) 하나뿐이다 — 수→진, 목→미, 화→술, 금→축, 토→진술축미 */
     const JAEKO_BY_EL = { water: [4], wood: [7], fire: [10], metal: [1], earth: [4, 10, 1, 7] };
+
+    /* ══ v112 — 총운 '초년·중년·말년' 3단 / 재물운 '수입·축재·지출' 3관점 ═══════════
+       새로운 계산을 만들지 않고, 이미 화면에 쓰는 값(기둥 본기 십성·12운성·대운·재고·십성 수)을
+       세 칸으로 나눠 보여 주기만 한다.
+       자리 배속(년주=초년, 월·일주=중년, 시주=말년)은 옛 책의 통설이며, 사주로 인생 구간의
+       성패를 맞히는 힘은 실측에서 확인되지 않았다는 문장을 카드 안에 함께 적는다. */
+    const LIFE_STAGE_SIP_TONE = {
+      '비견': '내 몫과 주관이 먼저 서는 자리', '겁재': '겨루고 나눠야 하는 자리',
+      '식신': '재주를 길러 결과를 남기는 자리', '상관': '말과 재주로 드러내는 자리',
+      '편재': '돈과 사람이 크게 오가는 자리', '정재': '살림과 기준을 지키는 자리',
+      '편관': '책임과 긴장이 얹히는 자리', '정관': '규율과 이름이 붙는 자리',
+      '편인': '혼자 파고들어 익히는 자리', '정인': '배우고 보호받는 자리'
+    };
+    const LIFE_STAGE_STRONG_UNS = ['장생', '관대', '건록', '제왕', '목욕'];
+    const LIFE_STAGE_WEAK_UNS = ['쇠', '병', '사', '묘', '절', '태', '양'];
+    function lifeStagePillar(a, stem, branch, where) {
+      if (stem === undefined || stem === null || stem < 0 || branch === undefined || branch === null || branch < 0) return null;
+      const sip = getSipsung(a.dStem, getBranchMainStem(branch));
+      const uns = getUnseong(a.dStem, branch);
+      const word = LIFE_STAGE_STRONG_UNS.includes(uns) ? '기운이 실린 자리'
+        : (LIFE_STAGE_WEAK_UNS.includes(uns) ? '기운이 빠지는 자리' : '무난한 자리');
+      return { where: where, pillar: `${STEMS[stem]}${BRANCHES[branch]}`, sip: sip, uns: uns, word: word, tone: LIFE_STAGE_SIP_TONE[sip] || '' };
+    }
+    function daeunBandText(a, fromAge, toAge) {
+      const list = (a.daeunList || []).filter(d => d.endAge >= fromAge && d.startAge <= toAge);
+      if (!list.length) return '이 구간에 걸리는 대운이 없습니다';
+      const shown = list.slice(0, 3).map(d => `${STEMS_KOR[d.stem]}${BRANCHES_KOR[d.branch]}(${d.startAge}~${d.endAge}세 · ${d.dsSipsung}/${d.unseong})`);
+      return shown.join(' · ') + (list.length > 3 ? ` 외 ${list.length - 3}개` : '');
+    }
+    function buildLifeStageHTML(a) {
+      const hourKnown = (a.hBranch !== undefined && a.hBranch >= 0);
+      const rows = [
+        { label: '초년', band: [1, 19], items: [lifeStagePillar(a, a.yStem, a.yBranch, '연주 — 집안·어린 시절')] },
+        {
+          label: '중년', band: [20, 59], items: [
+            lifeStagePillar(a, a.mStem, a.mBranch, '월주 — 사회·직장'),
+            lifeStagePillar(a, a.dStem, a.dBranch, '일주 — 내 자리·배우자')
+          ]
+        },
+        { label: '말년', band: [60, 120], items: hourKnown ? [lifeStagePillar(a, a.hStem, a.hBranch, '시주 — 자녀·말년')] : [] }
+      ];
+      const card = (r) => {
+        const lines = r.items.filter(Boolean).map(it => `<div class="text-[12.5px] font-bold text-[#1c1917] leading-relaxed">· <strong>${it.where}</strong> — ${it.pillar} 기둥 · 본기 <strong>${it.sip}</strong> · 12운성 <strong>${it.uns}</strong>(${it.word}) → ${it.tone}.</div>`).join('');
+        const empty = (!r.items.filter(Boolean).length)
+          ? `<div class="text-[12.5px] font-bold text-[#7c2d12] leading-relaxed">· 태어난 시각을 넣지 않아 <strong>시주(時柱)가 없습니다</strong> — 말년은 삼주로 확정하지 않고, 아래 대운 흐름으로만 봅니다.</div>`
+          : '';
+        return `<div class="p-2.5 rounded-xl bg-white border border-[#dcd0bc]">
+            <div class="text-[13px] font-black text-[#7c2d12]">${r.label} <span class="text-[11px] font-bold text-[#78716c]">(${r.band[1] === 120 ? r.band[0] + '세 이후' : r.band[0] + '~' + r.band[1] + '세'})</span></div>
+            ${lines}${empty}
+            <div class="text-[12px] font-bold text-[#57534e] leading-relaxed mt-1">이때 지나는 대운 — ${daeunBandText(a, r.band[0], r.band[1])}</div>
+          </div>`;
+      };
+      return `<div class="p-3 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] space-y-2">
+          <div class="text-[13px] font-black text-[#7c2d12]">🕰 인생 3단 흐름 — 초년 · 중년 · 말년</div>
+          ${rows.map(card).join('')}
+          <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">※ 년주=초년, 월·일주=중년, 시주=말년이라는 자리 배속은 옛 책의 통설입니다. 사주로 인생 구간의 성패를 맞히는 힘은 실측에서 확인되지 않았으니, 지나온 세월과 견주어 보는 참고로만 읽으십시오.</div>
+        </div>`;
+    }
+    function buildWealthViewHTML(a) {
+      const cd = a.coldDiag || {};
+      const j = cd.totalJaeseong || 0, s = cd.totalSiksang || 0, b = cd.totalBigeop || 0, i = cd.totalInseong || 0;
+      const sip = cd.sipCounts || {};
+      const jeongjae = sip['정재'] || 0, pyunje = sip['편재'] || 0;
+      const jaeKo = (JAEKO_BY_EL[a.wealthEl] || []).filter(x => [a.yBranch, a.mBranch, a.dBranch, a.hBranch].includes(x)).map(x => BRANCHES[x]);
+      const harsh = [...new Set((a.interactions || []).filter(x => ['충', '형', '파', '해', '원진'].includes(x.type)).map(x => x.label))];
+
+      const income = j === 0
+        ? `원국에 재성이 한 자도 없습니다(무재). 판을 크게 벌여 버는 통로보다 <strong>월급·기술료·전문성</strong>처럼 정해진 통로로 들어오는 돈이 이 사주에 맞습니다.`
+        : (s >= 1
+          ? `식상 ${s}자가 재성 ${j}자를 생하는 구조입니다 — 내가 만들어 낸 것(기술·재주·말)이 곧 돈이 되는 통로라, 결과를 내 이름으로 남기는 일에서 수입이 붙습니다.`
+          : `식상 없이 재성 ${j}자가 자리합니다 — 만들어 내는 힘보다 이미 있는 자리·자본·사람을 통해 버는 결입니다.`);
+      const incomeAdd = b >= 3 ? ` 다만 비겁이 ${b}자로 많아 번 돈을 여럿이 나눠야 하는 구조(군겁쟁재)이니, 동업·보증은 처음부터 몫을 문서로 정하십시오.` : '';
+
+      const keepParts = [];
+      keepParts.push(jaeKo.length
+        ? `원국에 재고(財庫·재성이 묻힌 자리) <strong>${jaeKo.join('·')}</strong>가 있습니다 — 모아 둘 그릇이 있는 구조입니다. 다만 창고는 충(沖)으로 열리므로, 그 자리가 대운·세운과 부딪히는 해에 목돈이 생기거나 반대로 크게 나갑니다.`
+        : `원국에 재고(財庫)가 없습니다 — 돈이 들어와도 창고 없이 손에 머무는 구조라, 들어올 때 <strong>연금·예금·안전한 부동산</strong>처럼 잠그는 통로를 미리 만들어 두는 편이 맞습니다.`);
+      keepParts.push(jeongjae && pyunje ? `정재 ${jeongjae}자와 편재 ${pyunje}자가 함께 있어, 쌓는 힘과 굴리는 힘이 같이 있습니다.`
+        : (jeongjae ? `정재 ${jeongjae}자가 있어 꾸준히 쌓는 힘이 있습니다.` : (pyunje ? `편재 ${pyunje}자만 있어 들어오고 나가는 폭이 큰 결입니다.` : '')));
+      if (i >= 1) keepParts.push(`인성 ${i}자가 받쳐 주어 기록·자격·문서로 지키는 힘도 있습니다.`);
+      if ((a.strengthScore100 || 0) <= 44 && j >= 2) keepParts.push(`다만 일간이 ${a.strengthScore100}점으로 약한데 재성이 ${j}자라(재다신약) 벌 수는 있어도 감당이 어려워 새기 쉬운 구조입니다 — 큰 판보다 현금 흐름을 짧게 끊어 관리하십시오.`);
+
+      const spend = pyunje
+        ? `편재 ${pyunje}자가 있어 크게 벌고 크게 쓰는 결입니다. 지출은 '쓸 곳'이 정해지면 한 번에 나가므로, 큰 지출은 달력의 🔵 길일에 서류를 챙겨 하십시오.`
+        : `편재가 없어 지출이 한 번에 크게 터지는 결은 아닙니다. 다만 원국에 ${harsh.length ? `<strong>${harsh.join('·')}</strong>가 잠복해 그 자리가 건드려지는 해` : '직접적인 충·형이 없어 대운·세운이 일지·월지를 건드리는 해'}에 지출이 몰립니다.`;
+      const spendAdd = b >= 2 ? ` 비겁 ${b}자가 있어 보증·동업·대여로 나가는 돈을 특히 살피십시오.` : '';
+
+      const row = (title, verdict, ev) => `<div class="p-2.5 rounded-xl bg-white border border-[#dcd0bc]">
+          <div class="text-[13px] font-black text-[#7c2d12]">${title}</div>
+          <div class="text-[12.5px] font-bold text-[#1c1917] leading-relaxed">${verdict}</div>
+          <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed mt-0.5">근거 — ${ev}</div>
+        </div>`;
+      return `<div class="p-3 rounded-2xl bg-[#fffdf6] border border-[#e4cfa2] space-y-2">
+          <div class="text-[13px] font-black text-[#7c2d12]">💰 재물 3관점 — 버는 힘 · 모으는 힘 · 나가는 힘</div>
+          ${row('① 수입 — 버는 힘', income + incomeAdd, `재성 ${j}자 · 식상 ${s}자 · 비겁 ${b}자`)}
+          ${row('② 축재 — 모으는 힘', keepParts.join(' '), `재고 ${jaeKo.join('·') || '없음'} · 정재 ${jeongjae}자 · 편재 ${pyunje}자 · 인성 ${i}자 · 일간 ${a.strengthScore100}점(${a.strengthType})`)}
+          ${row('③ 지출·변동 — 나가는 힘', spend + spendAdd, `원국 마찰 ${harsh.length ? harsh.join('·') : '없음'} · 편재 ${pyunje}자 · 비겁 ${b}자`)}
+          <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">※ ②의 구조 설명과 같은 숫자에서 나온 관점 구분입니다 — 새로 판정한 것이 아니라 같은 근거를 세 갈래로 나눠 본 것입니다.</div>
+        </div>`;
+    }
+    /* 직업·적성운 후보 카드 — buildV61Jobs(기존 계산)의 상위 3개를 그대로 옮긴다. */
+    function buildJobCandidatesHTML(a) {
+      const jb = buildV61Jobs(a);
+      const cards = (jb.top || []).map((j, i) => `<div class="p-2.5 rounded-xl bg-white border border-[#dcd0bc]">
+          <div class="text-[13px] font-black text-[#1c1917]">${i + 1}번째로 세게 걸리는 결 — ${j.name}</div>
+          <div class="text-[12px] font-bold text-[#44403c] leading-relaxed mt-0.5">이런 결의 일: ${j.jobs}</div>
+          <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed mt-0.5">근거 — ${j.why}${j.miss90 ? ` <span class="text-[#7c2d12]">이 결이 약한 자리 — ${j.miss90}</span>` : ''}</div>
+        </div>`).join('');
+      return `<div class="p-3 rounded-2xl bg-[#fbf4e4] border border-[#e4cfa2] space-y-2">
+          <div class="text-[13px] font-black text-[#7c2d12]">🧩 일의 형태 후보 3개 (서열이 아니라 기운이 세게 걸리는 순서)</div>
+          ${cards}
+          <div class="text-[11.5px] font-bold text-[#57534e] leading-relaxed">※ 이 후보는 원국 배합을 규칙으로 옮긴 참고값입니다. 공개 인물 4,712명의 직업과 대조했을 때 1순위가 실제 직업 계열과 맞은 비율은 <strong>15.8%</strong>로, '모두 같은 계열'이라고 답했을 때(37.6%)보다 낮았습니다. <strong>직업을 맞히는 표가 아닙니다</strong> — 겪어 보신 일과 맞춰 보십시오.</div>
+        </div>`;
+    }
+    /* 직업·적성운이 읽는 원국의 수치 — 인사말·근거 문장·후보가 모두 이 하나를 쓴다. */
+    function jobAptitudeProfile(a) {
+      const cd = a.coldDiag || {};
+      const sip = cd.sipCounts || {};
+      const ORDER = ['상관', '식신', '정관', '편관', '정재', '편재', '정인', '편인', '비견', '겁재'];
+      const rows = ORDER.map((k, i) => ({ sip: k, n: sip[k] || 0, i: i })).sort((x, y) => (y.n - x.n) || (x.i - y.i));
+      const elKeys = ['wood', 'fire', 'earth', 'metal', 'water'];
+      const byEl = elKeys.slice().sort((x, y) => ((a.elPower && a.elPower[y]) || 0) - ((a.elPower && a.elPower[x]) || 0));
+      const strongest = byEl[0], weakest = byEl[byEl.length - 1];
+      const tot = a.totalPower || 1;
+      return {
+        topSip: rows[0].sip, topCount: rows[0].n,
+        strongest: strongest, weakest: weakest,
+        strongPct: Math.round(((a.elPower && a.elPower[strongest]) || 0) / tot * 100),
+        weakPct: Math.round(((a.elPower && a.elPower[weakest]) || 0) / tot * 100),
+        top: buildV61Jobs(a).top
+      };
+    }
 
     function getCharacterReportData(a, domKey) {
       const cd = a.coldDiag;
@@ -17010,6 +17289,7 @@
       })();
       const reports = {
         chongun: {
+          extra: buildLifeStageHTML(a),
           badge: `${a.gyeokgukName} · ${a.strengthType} (${a.strengthScore100}점)`,
           p1: `원국 <strong>${a.fullGanjiKor}(${a.fullGanjiHanja})</strong>. 일간 <strong>${STEMS_FULL[a.dStem]}(${STEMS[a.dStem]})</strong>, 격국 <strong>${a.gyeokgukName}</strong>, 정량 강약 <strong>${a.strengthScore100}점 · ${a.strengthType}</strong>. 한난조습 진단 결과 <strong>${cd.hanhanTitle}</strong>이며, 원국에서 기운이 가장 센 오행은 <strong>${EL_SHORT[strongest]}(${a.elRaw[strongest]}자 · 월령가중 ${Math.round(a.elPower[strongest] / a.totalPower * 100)}%)</strong>, 가장 약한 오행은 <strong>${EL_SHORT[weakest]}(${a.elRaw[weakest]}자 · 월령가중 ${Math.round(a.elPower[weakest] / a.totalPower * 100)}%)</strong>입니다.${maxRawEl !== strongest ? ` (본기 개수만 보면 ${EL_SHORT[maxRawEl]} ${maxRawCount}자${josaKo(EL_SHORT[maxRawEl], 'subj')} 가장 많아, 계절의 힘을 얹은 ${EL_SHORT[strongest]}${josaKo(EL_SHORT[strongest], 'conj')} 원국의 숫자가 다릅니다.)` : ''} ${a.eokbuReason ? `용신을 이렇게 잡은 까닭은 위 '내 사주의 균형과 맞는 기운 — 자세한 원리'에 그대로 적었습니다.` : ''}`,
           p2: `<strong>[교차 성격 풀이]</strong> ${persona.surface}${/\.$/.test(persona.surface) ? '' : '.'} ${persona.inner} <strong>[한난조습 병증]</strong> ${cd.hanhanDetail} ${a.strengthScore100 <= 44
@@ -17028,6 +17308,7 @@
               : '판을 새로 크게 벌이기보다 <strong>이미 세운 것을 다지는 데</strong> 힘을 쓰고, 건강은 증상이 없어도 6개월~1년 단위로 점검하십시오. 균형이 흔들리는 해에만 방어적으로 움직이면 충분합니다.')}`
         },
         jaemul: {
+          extra: buildWealthViewHTML(a),
           badge: cd.wealthBadge,
           p1: `${cd.wealthEvidence.join(' / ')}. 원국 내 재고(財庫): <strong>${(JAEKO_BY_EL[a.wealthEl] || []).filter(b => [a.yBranch, a.mBranch, a.dBranch, a.hBranch].includes(b)).map(b => BRANCHES[b]).join(', ') || '없음'}</strong>.`,
           p2: `${cd.wealthRealityText}`,
@@ -17109,7 +17390,53 @@
             : `원국에 백호·양인 같은 사고 인자는 직접 드러나 있지 않습니다. 그래도 일지·월지가 충·형을 맞는 해에는 이동 중 마찰(차량 접촉·낙상)이 생기기 쉬우니, 그런 해에 운전과 이동을 한 번 더 살피면 충분합니다.`,
           p3: `이동과 운전을 특히 살펴야 하는 해는 <strong>${fieldStr(pickField(d => (d.f && (d.f.chungDay || d.f.chungMonth || d.f.hyeongDay)), 3))}</strong>이며, 원국 일지·월지가 충·형으로 깨지는 해에 겹칩니다.`,
           p4: `① <strong>충살년과 월간 달력의 🔴 주의일에는 직접 운전대를 잡지 마십시오.</strong> ② 야간·빗길·장거리 운전을 피하고 대중교통이나 가족 운전을 이용하십시오. ③ 이사, 부동산 계약, 병원 시술, 장거리 이동은 반드시 달력의 <strong>🔵 길일</strong> 오전에만 실행하십시오.${((a.sinsalList || []).some(s => s.name.includes('양인살')) || (a.sinsalList || []).some(s => s.name.includes('괴강살'))) ? ' ④ 양인·괴강의 결은 감정이 앞설 때 한 박자 늦추고 상대의 처지를 한 번 더 헤아리는 습관으로 다스리십시오.' : ''}`
-        }
+        },
+        jigeop: (() => {
+          /* v112: 직업·적성운 — 새 규칙을 만들지 않고, 앱이 이미 계산하던
+             '일하는 방식·성취 참고'(buildV61Jobs: 십성·신살·격국 배속 + 요구 별 게이트)의
+             결과와 원국의 수치를 그대로 읽어 8번째 분야로 옮겨 적는다.
+             특정 직종을 단정하지 않고, 상위 후보 성향과 미검증(4,712명 15.8%)을 함께 적는다. */
+          const jp = jobAptitudeProfile(a);
+          const jb = buildV61Jobs(a);
+          const top = jb.top[0] || { name: '실무·전문', jobs: '', why: '' };
+          const sip = cd.sipCounts || {};
+          const curSip = curDw.dsSipsung || '';
+          const DAEUN_SIP_WORK = {
+            '비견': '내 이름으로 판을 벌이거나 독립을 재는 때', '겁재': '경쟁·분쟁이 붙어 몫을 다투는 때',
+            '식신': '기술·재주를 결과물로 남기는 때', '상관': '표현·기획으로 드러나는 때(말조심)',
+            '편재': '돈과 사람이 크게 오가며 사업을 재는 때', '정재': '실무·관리로 자리를 굳히는 때',
+            '편관': '책임·압박이 얹히는 때(현장·전문직)', '정관': '조직·직책으로 이름이 붙는 때',
+            '편인': '한 분야를 파고들어 익히는 때', '정인': '배움·자격·문서로 기반을 다지는 때'
+          };
+          /* 후보 1순위의 '일의 형태'(직무군)에 붙는 조심할 자리 — 십성 문장과 섞이지 않게
+             직무군 key로만 고른다. */
+          const JOB_CLUSTER_CAUTION = {
+            art: '재주와 표현으로 승부하는 자리라 말과 작품이 곧 평판이 됩니다 — 구설·저작권·계약서를 특히 살피십시오',
+            sport: '몸을 쓰는 일이라 부상과 체력 관리가 곧 일의 수명입니다',
+            public: '조직의 평가와 서열 안에서 오래 버티는 일이라, 승진이 늦거나 보수가 정체되는 시기를 견디는 힘이 필요합니다',
+            biz: '돈이 도는 자리라 자금 회전과 보증에서 무너지기 쉽습니다 — 현금 흐름을 늘 종이에 적어 두십시오',
+            law: '권한을 쥐는 자리라 책임과 분쟁이 함께 옵니다 — 판단의 근거를 기록으로 남기십시오',
+            tech: '한 우물을 파는 자리라 그 기술이 시장에서 밀리면 통째로 흔들립니다 — 곁가지 기술을 하나씩 함께 익히십시오',
+            med: '사람을 돌보는 자리라 마음이 소진되기 쉽습니다 — 내 몸과 마음을 챙기는 날을 먼저 정해 두십시오',
+            service: '실적과 응대가 곧 성과라 감정을 쓰는 일이 많습니다 — 손님의 말을 내 사람의 말처럼 받지 않으셔도 됩니다',
+            self: '내 이름으로 서는 자리라 몫과 책임이 모두 내게 옵니다 — 동업은 처음부터 지분·역할·정산을 문서로 정하십시오'
+          };
+          const avoid = [];
+          if ((cd.totalGwanseong || 0) === 0) avoid.push('관성(조직의 규율·윗사람)이 원국에 한 자도 없어, 위에서 정해 주는 자리보다 내 방식이 통하는 자리가 편합니다. 다만 윗사람과의 일은 예의와 기록으로 남기십시오');
+          if ((cd.totalBigeop || 0) >= 3) avoid.push(`비겁이 ${cd.totalBigeop}자로 많아 동업·공동사업에서 몫 다툼이 생기기 쉽습니다 — 처음부터 지분·역할·정산을 문서로 정하십시오`);
+          if ((cd.totalInseong || 0) <= 1 && (cd.totalSiksang || 0) >= 2) avoid.push('기록(인성)이 얇고 말·표현(식상)이 앞서니, 경력·자격·학력 표기는 원본 서류와 한 글자도 다르지 않게 관리하십시오');
+          if ((cd.totalJaeseong || 0) === 0) avoid.push('재성이 원국에 없어도 일은 됩니다. 다만 내 성과를 값으로 바꾸는 협상(값을 부르는 일)을 따로 연습하십시오');
+          if (!avoid.length) avoid.push('십성이 크게 치우치지 않은 배합이라 한 형태로 좁히기 어렵습니다 — 한 자리에 오래 붙어 있는 편이 유리합니다');
+          const caution = JOB_CLUSTER_CAUTION[top.key] || '';
+          return {
+            badge: `${jp.topSip} 최다 · ${String(top.name).split('·')[0]} 쪽`,
+            p1: `최다 십성 <strong>${jp.topSip}(${jp.topCount}자)</strong> · 격국 <strong>${a.gyeokgukName}</strong> · 오행은 <strong>${EL_SHORT[jp.strongest]}(${jp.strongPct}%)</strong>가 가장 두텁고 <strong>${EL_SHORT[jp.weakest]}(${jp.weakPct}%)</strong>가 가장 얇습니다. 십성 묶음은 식상 <strong>${cd.totalSiksang || 0}자</strong> · 재성 <strong>${cd.totalJaeseong || 0}자</strong> · 관성 <strong>${cd.totalGwanseong || 0}자</strong> · 인성 <strong>${cd.totalInseong || 0}자</strong> · 비겁 <strong>${cd.totalBigeop || 0}자</strong>입니다.`,
+            p2: `${a.userName}님의 일은 <strong>${String(top.name)}</strong> 쪽에서 힘이 붙는 사주입니다. ${top.why || ''}${caution ? ' ' + String(caution).replace(/[.。]$/, '') + '.' : ''}<br/><br/><strong>그래서 조심할 자리</strong> — ${avoid.slice(0, 2).map(x => String(x).replace(/[.。]$/, '') + '.').join(' ')}`,
+            p3: `직장·사회 자리인 <strong>월지(${BRANCHES[a.mBranch]})</strong>가 흔들리는 해는 ${fieldStr(pickField(d => /(월지|년지|시지)/.test(d.reasons || ''), 3))}입니다. 지금은 ${curDw.beyondTable ? '말년' : '현재'} <strong>${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세 · ${curSip}/${curDw.unseong})</strong>으로 <strong>${DAEUN_SIP_WORK[curSip] || '일의 형태가 조금씩 바뀌는 때'}</strong>이고, <strong>${curYear.year}년</strong>은 <strong>${curYear.grade}</strong>입니다.`,
+            p4: `① 지금 하는 일에서 <strong>'어떤 순간에 힘이 붙는지'</strong>를 한 달 적어 보십시오 — 후보 가운데 어느 결이 내 경험과 맞는지가 드러납니다. ② 자격·경력·작품처럼 <strong>기록으로 남는 것</strong>을 하나씩 쌓으십시오(인성은 기록이 셉니다). ③ 이직·창업·계약처럼 자리가 바뀌는 일은 달력의 <strong>🔵 길일</strong>에 서류와 함께 하십시오. ④ <strong>이 풀이는 직업을 맞히는 표가 아닙니다</strong> — 공개 인물 4,712명 대조에서 1순위 적중이 15.8%로 우연과 같은 수준이었으니, '무슨 일을 하는지'보다 '어떤 형태의 일이 편한지'를 되짚는 데만 쓰십시오.`,
+            extra: buildJobCandidatesHTML(a)
+          };
+        })()
       };
 
       return reports[domKey];
@@ -17129,7 +17456,7 @@
           isSelected
             ? 'border-2 border-[#b45309] bg-[#fdf7e9] shadow-md'
             : 'border-[#dcd0bc] bg-white hover:bg-[#f9f6ef]'
-        } ${key === 'haengdong' ? 'col-span-2 sm:col-span-2' : ''}`;
+        }`;
 
         card.innerHTML = `
           <div class="text-[13px] sm:text-sm font-extrabold text-[#1c1917] leading-snug break-keep">${ch.tabLabel}</div>
@@ -17138,7 +17465,7 @@
 
         card.addEventListener('click', () => {
           showAllDomainsMode = false;
-          document.getElementById('toggleAllDomainsBtn').textContent = '📑 7대 분야 전체 한눈에 보기';
+          document.getElementById('toggleAllDomainsBtn').textContent = '📑 8대 분야 전체 한눈에 보기';
           activeCharKey = key;
           renderCharacterSection(a);
         });
@@ -17173,6 +17500,7 @@
               rep.p4,
               k === 'chongun' ? '④ 자리 이동·변동 해 (영전·승진·전보·점검)' : ''
             )}
+            ${rep.extra ? `<div class="mt-3">${rep.extra}</div>` : ''}
           </div>
         `;
       }).join('');
@@ -17220,11 +17548,11 @@
       document.getElementById('holisticLinkSummary').innerHTML = `
         <div class="font-black text-[#1c1917] mb-1.5">🔗 선택 시점 5중 시공간 기운 연계 판독 (${todayParts[0]}.${todayParts[1]}.${todayParts[2]} · ${targetMonthPillar.jeolgiLabel} 기준)</div>
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center text-xs font-extrabold my-2">
-          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">원국 일주</div><div class="text-sm text-[#7c2d12]">${STEMS[a.dStem]}${BRANCHES[a.dBranch]} (${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]})</div></div>
+          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">타고난 날(일주)</div><div class="text-sm text-[#7c2d12]">${STEMS[a.dStem]}${BRANCHES[a.dBranch]} (${STEMS_KOR[a.dStem]}${BRANCHES_KOR[a.dBranch]})</div></div>
           <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">${curDw.beyondTable ? '말년 대운(10년)' : '현재 대운(10년)'}</div><div class="text-sm">${STEMS[curDw.stem]}${BRANCHES[curDw.branch]} (${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]})</div></div>
-          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">올해 년운</div><div class="text-sm">${STEMS[curYear.stem]}${BRANCHES[curYear.branch]} (${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]})</div></div>
-          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">이달 월운</div><div class="text-sm">${STEMS[mStem]}${BRANCHES[mIdx]} (${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월)</div></div>
-          <div class="col-span-2 sm:col-span-1 p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">선택 일진</div><div class="text-sm">${STEMS[todayEval.dp.stem]}${BRANCHES[todayEval.dp.branch]} ${todayEval.marker}</div></div>
+          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">올해 흐름(년운)</div><div class="text-sm">${STEMS[curYear.stem]}${BRANCHES[curYear.branch]} (${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]})</div></div>
+          <div class="p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">이달 흐름(월운)</div><div class="text-sm">${STEMS[mStem]}${BRANCHES[mIdx]} (${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월)</div></div>
+          <div class="col-span-2 sm:col-span-1 p-2 rounded-xl bg-white border border-[#dcd0bc]"><div class="text-[10px] text-[#57534e]">고른 날의 기운(일진)</div><div class="text-sm">${STEMS[todayEval.dp.stem]}${BRANCHES[todayEval.dp.branch]} ${todayEval.marker}</div></div>
         </div>
         <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">
           <strong>• 시공간 연계 판독:</strong> <strong>${curDw.beyondTable ? '말년 ' : ''}${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운(${curDw.startAge}~${curDw.endAge}세)</strong>의 큰 물줄기 위에서 올해 <strong>${curYear.year}년(${STEMS_KOR[curYear.stem]}${BRANCHES_KOR[curYear.branch]}년 · ${curYear.grade})</strong>과 절기 기준 이달 <strong>${STEMS_KOR[mStem]}${BRANCHES_KOR[mIdx]}월(${STEMS[mStem]}${BRANCHES[mIdx]}月)</strong>, 오늘 <strong>${todayEval.marker} ${todayEval.label}</strong>이 맞물려 작동합니다.
@@ -17232,7 +17560,7 @@
         ${guardHtml}
       `;
 
-      document.getElementById('daeunDirBadge').textContent = `${a.isForward ? '순행(順行)' : '역행(逆行)'} · 대운수 ${a.daeunNumText || (a.daeunNum + '세')}`;
+      document.getElementById('daeunDirBadge').textContent = `${a.isForward ? '10년 운이 앞으로 흐름(순행)' : '10년 운이 뒤로 흐름(역행)'} · 10년 운 시작 나이 ${a.daeunNumText || (a.daeunNum + '세')}`;
       const strip = document.getElementById('daeunStrip');
       strip.innerHTML = '';
       let defaultDwIdx = a.daeunList.findIndex(d => d.isCurrent);
@@ -17674,7 +18002,7 @@
       const calSeun = (getMonthPillarForDate(year, month, 15, 12, 0));
       const calSeunGrade = (typeof seunGradeOf === 'function' && currentAnalysis) ? seunGradeOf(currentAnalysis, year) : '';
       document.getElementById('monthlyCountSummary').textContent =
-        `🔵 길일 ${goodDays.length}일 · ⚪ 중립일 ${neutralDays.length}일 · 🔴 주의일 ${warnDays.length}일 · ⚠️ 경계일 ${boundaryDays.length}일 · 월건 ${STEMS_KOR[calSeun.mStem]}${BRANCHES_KOR[calSeun.mBranch]}월${calSeunGrade ? ` · ${year}년 ${calSeunGrade}` : ''}`;
+        `🔵 길일 ${goodDays.length}일 · ⚪ 중립일 ${neutralDays.length}일 · 🔴 주의일 ${warnDays.length}일 · ⚠️ 경계일 ${boundaryDays.length}일 · 이달의 기운(월건) ${STEMS_KOR[calSeun.mStem]}${BRANCHES_KOR[calSeun.mBranch]}월${calSeunGrade ? ` · ${year}년 ${calSeunGrade}` : ''}`;
 
       if (defaultSelectedEval) {
         const selBtn = grid.querySelector(`.cal-day-btn[data-day="${defaultSelectedEval.day}"]`);
@@ -17724,12 +18052,12 @@
         </div>
 
         <div class="p-3 sm:p-3.5 rounded-xl bg-white border border-[#dcd0bc]">
-          <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1">① 일진 천간·지지 십성 배합 풀이</h4>
+          <h4 class="text-xs sm:text-sm font-black text-[#1c1917] mb-1">① 그날 기운(일진)의 하늘·땅 글자(천간·지지)와 열 가지 기운(십성) 배합 풀이</h4>
           <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">${ev.sipComboNarrative}</p>
         </div>
 
         <div class="p-3 sm:p-3.5 rounded-xl bg-white border border-[#dcd0bc]">
-          <h4 class="text-xs sm:text-sm font-black text-[#7c2d12] mb-1">② 종합 판정 근거 — 원국·대운·세운·월건을 함께 계산</h4>
+          <h4 class="text-xs sm:text-sm font-black text-[#7c2d12] mb-1">② 종합 판정 근거 — 사주(원국)·10년 운·한 해 운·이달 기운을 함께 계산</h4>
           <p class="text-xs sm:text-sm text-[#1c1917] leading-relaxed">${ev.pillarTriggerSummary} ${ev.reasons.join(' ')}</p>
           <p class="text-[12px] sm:text-[13px] text-[#57534e] font-bold leading-relaxed mt-1.5">계산에 들어간 값: ${ev.evidence || ''}</p>
           <p class="text-[12px] sm:text-[13px] text-[#7c2d12] font-extrabold leading-relaxed mt-1.5 bg-[#fbf4e4] border border-[#e4cfa2] rounded-lg px-2.5 py-2">
@@ -17834,16 +18162,16 @@
   (${pNames})
 ━━━━━━━━━━━━━━━━━━━━
 
-1. 원국 핵심 판독 요약 (무가감 직설)
-▪️ 한난조습 병증 : ${cd.hanhanTitle}
+1. 사주 핵심 판독 요약 (있는 그대로 직설)
+▪️ 춥고 덥고 마르고 습한 결(한난조습)의 몸 약점 : ${cd.hanhanTitle}
 ▪️ 자녀운 판정 : [${cd.childVerdictBadge}]
 ▪️ 배우자운 판정 : [${cd.spouseBadge}]
 ▪️ 재물운 판정 : [${cd.wealthBadge}]
 ▪️ 지금 전후 주요 충형 시기(가까운 ${Math.min(6, dangerAll.length)}건) : ${dangerListStr}
 ▪️ 변동·도약 연도(충+희용신, ${Math.min(6, leapAll.length)}건) : ${leapListStr}${leapAll.length ? '' : ` — 충이 희용신을 타고 오는 판이 드물어, 기운이 열리는 해(${brightListStr})에 실속을 챙기는 편이 맞습니다`}
 
-2. 시공간 운세 연계 (대운 · 올해 · 내년)
-▪️ 억부용신 : ${EL_NAME[a.eokbuYongsinEl]} / 조후용신 : ${EL_NAME[a.johuYongsinEl]}${a.eokbuYongsinEl !== a.yongsinEl ? ` / 대표 용신 : ${EL_NAME[a.yongsinEl]}` : ''}
+2. 때에 따른 운세 연계 (10년 운 · 올해 · 내년)
+▪️ 힘 균형 기운(억부용신) : ${EL_NAME[a.eokbuYongsinEl]} / 계절 온도 기운(조후용신) : ${EL_NAME[a.johuYongsinEl]}${a.eokbuYongsinEl !== a.yongsinEl ? ` / 최종 맞는 기운(대표 용신) : ${EL_NAME[a.yongsinEl]}` : ''}
 ▪️ ${curDw.beyondTable ? '말년' : '현재'} 대운 : ${STEMS_KOR[curDw.stem]}${BRANCHES_KOR[curDw.branch]} 대운 (${curDw.startAge}~${curDw.endAge}세)
 ▪️ ${yCur.year}년(${STEMS_KOR[yCur.stem]}${BRANCHES_KOR[yCur.branch]}년) : [${yCur.grade}]
 ▪️ ${yNext.year}년(${STEMS_KOR[yNext.stem]}${BRANCHES_KOR[yNext.branch]}년) : [${yNext.grade}]
@@ -17955,13 +18283,13 @@
         if (errEl) errEl.classList.add('hidden');
       });
 
-      // 7대 분야 전체 한눈에 보기 토글
+      // 8대 분야 전체 한눈에 보기 토글
       document.getElementById('toggleAllDomainsBtn').addEventListener('click', () => {
         if (!currentAnalysis) return;
         showAllDomainsMode = !showAllDomainsMode;
         document.getElementById('toggleAllDomainsBtn').textContent = showAllDomainsMode
           ? '👤 분야별로 보기'
-          : '📑 7대 분야 전체 한눈에 보기';
+          : '📑 8대 분야 전체 한눈에 보기';
         renderCharacterSection(currentAnalysis);
       });
 
@@ -19012,7 +19340,7 @@
       {
         id: 'gilil', cat: '구성 요소', name: '길일(吉日)·중립일·주의일·경계일',
         keys: [/길일|중립일|주의일|경계일|택일|손없는\s*날/],
-        def: '그날의 간지(일진)가 내 원국과 어떻게 어울리는지로 나눈 달력 표시입니다. 🔵 길일은 용신·희신이 오거나 천을귀인·일지 합이 드는 날로 계약·이사·발표에 좋고, ⚪ 중립일은 무난한 날, 🔴 주의일은 기신이 오거나 일지에 충·형이 걸린 날, ⚠️ 경계일은 판정 점수가 문턱에 걸려 점수 대신 조건 개수로 보는 날입니다.',
+        def: '그날의 간지(일진)가 내 원국과 어떻게 어울리는지로 나눈 달력 표시입니다. 🔵 길일은 용신·희신이 오거나 천을귀인·일지 합이 드는 날로 계약·이사·발표에 좋고, ⚪ 중립일은 무난한 날, 🔴 주의일은 기신이 오거나 일지에 충·형이 걸린 날, ⚠️ 경계일은 그날 점수가 길일 문턱(55.0점)·주의일 문턱(37.5점)에서 ±1.5점 안에 걸려, 가중치가 조금만 흔들려도 🔵·🔴가 뒤집힐 수 있는 날입니다(표시는 그대로 두고 ⚠️만 곁들입니다).',
         app: a => {
           const el = document.getElementById('monthlyCountSummary');
           const cnt = el && el.textContent ? el.textContent.trim() : '';
@@ -21013,7 +21341,7 @@
         { id: 'health', label: '건강·5장부 중 가장 먼저 챙길 곳', text: '건강에서 5장부 중 가장 먼저 챙길 곳을 알려 주세요', preset: { kind: 'field', id: 'health' } },
         { id: 'family', label: '배우자·가족·대인관계', text: '배우자·가족·대인관계는 어떤가요?', preset: { kind: 'field', id: 'family' } },
         { id: 'move', label: '이사·계약·문서 운과 좋은 방향', text: '이사·계약·문서 운과 좋은 방향을 알려 주세요', preset: { kind: 'field', id: 'move' } },
-        { id: 'lucky', label: '나에게 힘 주는 색·방향·습관(용신 활용)', text: '제게 힘을 주는 색과 방향, 습관을 알려 주세요', preset: { kind: 'field', id: 'lucky' } },
+        { id: 'lucky', label: '나에게 힘 주는 색·방향·습관(맞는 기운 활용)', text: '제게 힘을 주는 색과 방향, 습관을 알려 주세요', preset: { kind: 'field', id: 'lucky' } },
         { id: 'mind', label: '마음·스트레스 다스리는 법', text: '마음과 스트레스는 어떻게 다스려야 할까요?', preset: { kind: 'field', id: 'mind' } },
         { id: 'danger', label: '주의 연도(고비 참고)는 어떻게 볼까요?', text: '주의 연도, 고비는 어떻게 보면 될까요?', preset: { kind: 'field', id: 'danger' } },
         { id: 'summary', label: '내 사주 한 줄 핵심 요약', text: '제 사주를 한 줄로 요약해 주세요', preset: { kind: 'field', id: 'summary' } }
@@ -21047,7 +21375,7 @@
         <p class="qa-p">위에 있는 질문 가운데 하나를 누르시거나, 궁금한 것을 그대로 적어 주십시오.</p>
         <p class="qa-p">‘<strong>이번 달 월운</strong>’, ‘<strong>다음 달</strong>’, ‘<strong>2027년 3월</strong>’처럼 달을, ‘<strong>오늘 일운</strong>’, ‘<strong>내일 운세</strong>’, ‘<strong>12월 25일 운세</strong>’처럼 날을 붙여 물으시면 그 달·그날의 간지를 원국과 대조해 바로 답해 드립니다.</p>
         <p class="qa-p">‘설기’, ‘적천수’, ‘궁통보감’, ‘원진’, ‘인연 별’처럼 <strong>명리 용어·고전·원리</strong>도 ${QA_TERMS.length}가지를 미리 알고 있어 바로 풀이해 드립니다. “인복이 있나요”, “말년은 어떤가요” 같은 <strong>전반적인 물음</strong>도 사주 전체를 겹쳐 종합해 답합니다.</p>
-        <p class="qa-p">이 상담실은 방금 계산한 <strong>${qaEsc(a.userName || '')}님의 사주 값</strong>(원국 ${a.fullGanjiKor} · ${a.strengthType} ${a.strengthScore100}점 · 용신 ${qaElK(a.yongsinEl)})만 인용해 답합니다. 질문과 답은 <strong>어디로도 보내지 않고</strong>, 이 화면을 닫으면 사라집니다.</p>`);
+        <p class="qa-p">이 상담실은 방금 계산한 <strong>${qaEsc(a.userName || '')}님의 사주 값</strong>(사주 ${a.fullGanjiKor} · ${a.strengthType} ${a.strengthScore100}점 · 맞는 기운 ${qaElK(a.yongsinEl)})만 인용해 답합니다. 질문과 답은 <strong>어디로도 보내지 않고</strong>, 이 화면을 닫으면 사라집니다.</p>`);
     }
     function qaOnNewAnalysis(a) {
       if (!a) return;
@@ -22048,7 +22376,7 @@ function renderInspector107(a) {
       const prof = (DAY_STEM_PROFILE[a.dStem] || { title: '' });
       let personHtml = '';
       if (persona) {
-        personHtml = `<strong>${prof.title}</strong> · ${persona.bandLabel} ${a.strengthScore100}점 · 최다 <strong>${persona.topGroup} ${persona.topPct}%</strong><br/>${persona.headline}.`;
+        personHtml = `<strong>${prof.title}</strong> · ${persona.bandLabel} ${a.strengthScore100}점 · 가장 많은 기운 <strong>${persona.topGroup} ${persona.topPct}%</strong><br/>${persona.headline}.`;
       }
 
       /* ② 올해 흐름 */
@@ -22102,7 +22430,7 @@ function renderInspector107(a) {
       host.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 mb-1.5">
           <span class="text-[13px] sm:text-sm font-black text-[#1c1917]">사주 ${known ? '여덟 글자' : '여섯 글자(시간 모름)'}</span>
-          <span class="text-[11.5px] sm:text-xs font-extrabold text-[#57534e]">${a.userName || '내'} 님 · ${a.gender === 'M' ? '남' : '여'} · ${a.strengthType} ${a.strengthScore100}점 · 용신 ${EL_NAME[a.yongsinEl] || ''}</span>
+          <span class="text-[11.5px] sm:text-xs font-extrabold text-[#57534e]">${a.userName || '내'} 님 · ${a.gender === 'M' ? '남' : '여'} · ${a.strengthType} ${a.strengthScore100}점 · 맞는 기운(용신) ${EL_NAME[a.yongsinEl] || ''}</span>
         </div>
         <div class="mb-1.5">
           <button type="button" onclick="ins110EditMarital()" class="inline-flex items-center gap-1 min-h-9 px-2.5 py-1 rounded-full border-2 ${mCls110} text-[12px] font-extrabold" aria-label="혼인 상태 고치기">
