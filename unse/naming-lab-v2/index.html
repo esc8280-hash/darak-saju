@@ -1893,7 +1893,7 @@ function computeSajuSimple(input) {
       h += '<div class="note-soft">81수리(참고 표시만 — 이 프리셋 점수에는 반영하지 않음): ' + ev.suriRef.map(function (g) { return g.label + ' ' + g.n + ' ' + g.name + '(' + g.grade + ')'; }).join(' · ') + '</div>';
     }
     h += '<div class="rule-score">다락 규칙 일관성 지표: <b>' + ev.total + '점</b> / 100 <span class="small">— 보조 표시(통계로 검증된 예측 아님)</span></div>';
-    h += '<div class="target-notice">' + (ev.target && ev.target.yong ? ('보완 기준: 용신 ' + ev.target.yong + (ev.target.hui ? ' · 희신 ' + ev.target.hui : '') + ' — <b>오행 개수 기반 간이 보완</b>') : '사주 미입력 — 사주 보완은 계산하지 않았습니다(중립 계산). 1번에서 생년월일을 넣거나 보완 오행을 직접 고르세요.') + ' · 매니저판 v114 정밀 용신 연동 전입니다.</div>';
+    h += '<div class="target-notice">' + (ev.target && ev.target.yong ? ('보완 기준: 용신 ' + ev.target.yong + (ev.target.hui ? ' · 희신 ' + ev.target.hui : '') + ' — <b>오행 개수 기반 간이 보완</b> · 매니저판 v114 정밀 용신 연동 전입니다.') : '사주 미입력 — 사주 보완은 계산하지 않았습니다(중립 계산). 1번에서 생년월일을 넣거나 보완 오행을 직접 고르세요. · <b>오행 개수 기반 간이 보완</b> 단계이며 매니저판 v114 정밀 용신 연동 전입니다.') + '</div>';
 
     // 상세 (접힘)
     var d = '<details class="detail-box"' + (opt.openDetail ? ' open' : '') + '><summary>자세히 보기 — 이름 풀이 5항목</summary><div class="info-wrap">';
