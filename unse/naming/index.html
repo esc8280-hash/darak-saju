@@ -46,7 +46,11 @@
   label.fld { display: block; font-size: 14.5px; font-weight: 800; color: var(--ink-sub); margin: 12px 0 6px; }
   input[type=text], input[type=search], select { width: 100%; height: 54px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #c8b99e; background: #fff; color: var(--ink-main); font-size: 19px; font-weight: 700; font-family: inherit; }
   input:focus, select:focus { outline: 3px solid #d97706; outline-offset: 1px; }
-  input[type=text], input[type=search], select { scroll-margin-top: 96px; -webkit-user-select: text; user-select: text; }
+  input[type=text], input[type=search], select { scroll-margin-top: 96px; -webkit-user-select: text; user-select: text; touch-action: manipulation; }
+  /* 2026-12-23: 이름 칸 길이 안내 배너(무음 절삭 금지) */
+  .name-notice { margin-top: 6px; padding: 10px 12px; border-radius: 12px; background: #fff7e6; border: 1.5px solid #f59e0b; color: #7c2d12; font-size: 14px; font-weight: 800; line-height: 1.55; }
+  .name-notice.hidden { display: none; }
+  .name-fix-btn { display: inline-block; margin: 4px 0 0 4px; min-height: 44px; padding: 6px 14px; border-radius: 10px; border: 1.5px solid #b45309; background: #fff; color: #7c2d12; font-size: 14px; font-weight: 900; touch-action: manipulation; }
   .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .row > * { flex: 1 1 0; min-width: 0; }
   .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
@@ -289,7 +293,7 @@
   .gate-box { padding: 14px 12px 12px; border-radius: 16px; background: #f3ece0; border: 1.5px solid #dcd0bc; margin-bottom: 8px; }
   .gate-label { display: block; margin-bottom: 8px; font-size: 13.5px; font-weight: 900; color: #1c1917; line-height: 1.5; }
   .gate-row { display: flex; gap: 8px; align-items: stretch; }
-  #passcodeInput { flex: 1 1 auto; min-width: 0; height: 52px; padding: 0 10px; border-radius: 12px; border: 2px solid #c8b99e; background: #fff; color: #1c1917; font-size: 24px; font-weight: 900; text-align: center; letter-spacing: .35em; }
+  #passcodeInput { flex: 1 1 auto; min-width: 0; height: 52px; padding: 0 10px; border-radius: 12px; border: 2px solid #c8b99e; background: #fff; color: #1c1917; font-size: 24px; font-weight: 900; text-align: center; letter-spacing: .35em; -webkit-user-select: text; user-select: text; touch-action: manipulation; }
   #passcodeInput:focus { outline: none; border-color: #b45309; }
   #unlockBtn { flex: 0 0 auto; min-height: 52px; padding: 0 20px; border-radius: 12px; background: #102a2e; color: #fbe7a1; border: 1.5px solid #d97706; font-size: 16px; font-weight: 900; }
   #unlockBtn:active { transform: scale(.97); }
@@ -596,9 +600,10 @@
     </div>
     <label class="fld">이름 — 한글 (외자·두 글자)</label>
     <input type="text" id="curNameH" aria-label="이름 한글" placeholder="예: 도현 (한자 모르면 아래 목록)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <div id="curNameHNotice" class="name-notice hidden" role="status" aria-live="polite"></div>
     <label class="fld">이름 — 한자 (한 글자씩, 외자는 한 글자)</label>
     <input type="text" id="curHanja" aria-label="이름 한자" placeholder="예: 道賢 (모르면 비워 두고 아래 목록)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
-    <div class="help-line">한자를 모르면 아래에 뜨는 목록에서 고르세요. 읽는 음이 여러 개인 한자는 맞는 음을 누르면 됩니다.</div>
+    <div class="help-line">한글만 치고 아래 한자 목록을 누르셔도 됩니다. 한자를 직접 넣으시려면 한글을 친 뒤 키보드의 한자 변환 키를 누르세요. 읽는 음이 여러 개인 한자는 맞는 음을 누르면 됩니다.</div>
     <div id="curHanjaChips" class="chips"></div>
     <div id="curReadingBox"></div>
     <div id="curUnknownBox"></div>
@@ -637,6 +642,7 @@
     <div id="recNameBox" class="hidden">
       <label class="fld">정해 둔 한글 이름 (두 글자)</label>
       <input type="text" id="recNameH" aria-label="정해 둔 한글 이름" placeholder="예: 도현 (정해 둔 두 글자 이름)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+      <div id="recNameHNotice" class="name-notice hidden" role="status" aria-live="polite"></div>
     </div>
     <div id="recLengthBox">
       <label class="fld">이름 길이</label>
@@ -699,6 +705,7 @@
     </div>
     <label class="fld">이름 — 한글 (1~3글자)</label>
     <input type="text" id="hangulName" aria-label="순한글 이름" placeholder="예: 하늘이 (한자 없이 부르는 이름)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <div id="hangulNameNotice" class="name-notice hidden" role="status" aria-live="polite"></div>
     <div class="help-line">한자 없이 쓰는 순한글 이름입니다. 소리와 부르기 편함만 봅니다.</div>
     <button type="button" class="btn-main" id="evalHangulBtn">이 한글 이름 감정하기</button>
     <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab4Btn">🧹 처음부터 지우기</button></div>
@@ -2270,7 +2277,7 @@ function periodLifeNote(g) {
     surnameH: '', surnameHanja: '',
     presetId: 'hybrid_standard', school: 'unhae',
     saju: null, targetMode: 'auto', manualYong: '', manualHui: '',
-    curNameH: '', curHanja: '', curReadings: {},
+    curNameH: '', curHanja: '', curHanjaSlots: [], curReadings: {},
     fixedPos: 'none', fixedText: '', recMode: 'rec', recNameH: '', recLength: 2,
     allowHeung1: true, includeRare: false, tab: 'tab1', dictFilter: 'all',
     bigText: false, taste: 'modern', genderFilter: true, familyText: '', hangulName: '',
@@ -2278,6 +2285,9 @@ function periodLifeNote(g) {
     favs: [], baseFav: ''
   };
   var LAST = { ev: null, rec: null, dictChar: null, hangul: null };
+  /* curHanja 입력란에 마지막으로 우리가 써 넣은(또는 입력에서 읽어 들인) 값. 이 값과 다를 때만 입력란을
+     사용자가 직접 고친 것으로 보고 자리별 한자를 다시 읽는다(2번째 칸만 고른 상태 보존용). */
+  var curHanjaMirror = '';
   var EVREG = {}; var evSeq = 0;
   function registerEv(ev) { var k = 'e' + (++evSeq); EVREG[k] = ev; return k; }
 
@@ -2300,36 +2310,110 @@ function periodLifeNote(g) {
   function isHangulChar(ch) { var cp = ch.codePointAt(0); return cp >= 0xAC00 && cp <= 0xD7A3; }
   function hanjaFromStr(str) { return Array.from(String(str || '')).filter(isHanjaChar); }
   function hangulFromStr(str) { return Array.from(String(str || '')).filter(isHangulChar); }
-  function koreanOnly(str, max) { return hangulFromStr(str).slice(0, max).join(''); }
-  function hanjaOnly(str, max) { return hanjaFromStr(str).slice(0, max).join(''); }
-  function firstHangulOrHanja(str) { var arr = Array.from(String(str || '')).filter(function (c) { return isHangulChar(c) || isHanjaChar(c); }); return arr.length ? arr[0] : ''; }
+  /* 복사·붙여넣기로 섞여 들어오는 보이지 않는 문자(\u200B 등)·전각 공백(\u3000)·NBSP를 정리한다. */
+  function cleanInvisible(str) {
+    return String(str === null || str === undefined ? '' : str)
+      .replace(/[\u200B-\u200D\u2060\uFEFF]/g, '')
+      .replace(/[\u00A0\u3000]/g, ' ');
+  }
+  function koreanOnly(str, max) { var s = hangulFromStr(cleanInvisible(str)); return (max ? s.slice(0, max) : s).join(''); }
+  function hanjaOnly(str, max) { var s = hanjaFromStr(cleanInvisible(str)); return (max ? s.slice(0, max) : s).join(''); }
+  /* 이름 칸용: 한글 음절만 남기되 길이는 자르지 않는다(뒤 글자 무음 절삭 금지 — 길이 안내는 배너로). */
+  function hangulNoCut(str) { return hangulFromStr(cleanInvisible(str)).join(''); }
+  function curSyllsFromValue(str) { return hangulFromStr(cleanInvisible(str)); }
+  function firstHangulOrHanja(str) { var arr = Array.from(cleanInvisible(str)).filter(function (c) { return isHangulChar(c) || isHanjaChar(c); }); return arr.length ? arr[0] : ''; }
   function familyOnly(str, max) {
-    var kept = Array.from(String(str || '')).filter(function (c) { return isHangulChar(c) || c === ' ' || c === ','; });
-    return kept.join('').replace(/\s+/g, ' ').replace(/,+/g, ',').replace(/^[\s,]+|[\s,]+$/g, '').slice(0, max || 30);
+    var kept = Array.from(cleanInvisible(str)).filter(function (c) { return isHangulChar(c) || c === ' ' || c === ','; });
+    return kept.join('').replace(/\s+/g, ' ').replace(/\s*,\s*/g, ', ').replace(/,+/g, ',').replace(/^[\s,]+|[\s,]+$/g, '').slice(0, max || 30);
   }
   function famList() {
     return String(S.familyText || '').split(/[,\s]+/).map(function (x) { return x.trim(); }).filter(function (x) { return x.length >= 1; }).slice(0, 6);
   }
-  /* 한글 IME(안드로이드 Gboard·천지인·쿼티)는 글자를 조합하는 동안 input.value에 자모·미완성 음절을
-     넣고 input 이벤트(isComposing=true)를 보낸다. 조합 중에 value를 덮어쓰거나 maxlength로 자르면
-     조합이 끊겨 입력이 지워진다. 그래서 조합 중에는 값을 건드리지 않고, 조합이 끝난 뒤
-     (compositionend 또는 isComposing=false input)에만 한 번 정리한다. */
-  function imeSafeBind(el, normalize, onCommit) {
+  /* ── 한글 IME 안전 입력 (2026-12-23 안드로이드 실기기 긴급 수정) ─────────────
+     안드로이드 삼성 키보드·Gboard·인앱 WebView는 한글 조합 중(ㅇ→으→을→을ㅅ→을사→을상)에도
+     input 이벤트의 e.isComposing을 false로 보내는 경우가 있다. 그래서 input 때마다
+     el.value를 정리(normalize)하면 낱자·미완성 음절이 즉시 지워진다(한자 칸은 한글을 치는 순간 지워져
+     한자 변환 키를 쓸 수 없게 된다).
+     원칙: input 이벤트에서는 el.value를 절대 덮어쓰지 않는다(읽기 전용, 0회 보장).
+           정규화한 값으로 상태(onCommit)만 갱신하고, el.value 정리는 blur와 실행 버튼 클릭 때만 한다. */
+  var IME_BOUND = [];
+  function imeSafeBind(el, normalize, onCommit, onAfterBlur) {
     if (!el) return;
     var composing = false;
+    var lastCompositionEndAt = 0;
     function commit() {
       var before = el.value;
       var after = normalize(before);
       if (after !== before) el.value = after;
-      if (onCommit) onCommit(after);
+      if (onCommit) onCommit(after, { live: false });
+      return after;
     }
     el.addEventListener('compositionstart', function () { composing = true; });
-    el.addEventListener('compositionend', function () { composing = false; commit(); });
-    el.addEventListener('input', function (e) {
-      if (e.isComposing === true || (e.isComposing === undefined && composing)) return;
-      composing = false;
-      commit();
+    el.addEventListener('compositionend', function () { composing = false; lastCompositionEndAt = Date.now(); });
+    el.addEventListener('input', function () {
+      var val = normalize(el.value);
+      if (onCommit) onCommit(val, { live: true });
     });
+    el.addEventListener('blur', function () {
+      if (composing || Date.now() - lastCompositionEndAt < 50) {
+        /* 조합 직후 50ms 보호: 곧바로 덮어쓰지 않고 잠시 뒤 한 번만 정리한다. */
+        setTimeout(function () {
+          if (document.activeElement === el) return;
+          composing = false;
+          commit();
+          if (onAfterBlur) onAfterBlur();
+        }, 80);
+        return;
+      }
+      commit();
+      if (onAfterBlur) onAfterBlur();
+    });
+    el.__imeCommit = commit;
+    IME_BOUND.push(el);
+  }
+  /* 실행 버튼 클릭 시에만 모든 입력란의 값을 정리한다. */
+  function commitImeFields() {
+    IME_BOUND.forEach(function (el) { if (el && typeof el.__imeCommit === 'function') el.__imeCommit(); });
+  }
+
+  /* ── 이름 칸 길이 안내 배너 (무음 절삭 금지 · 2026-12-23 추가) ─────────────
+     이름 칸에 이름만이 아니라 성씨까지 적은 경우(예: 성씨 조 + “조을상”)나 3글자 이상을 적은 경우
+     입력값을 자동으로 지우거나 자르지 않고, 입력란 아래에 짧은 안내와 [이름만 남기기] 보조 버튼만 보여 준다. */
+  function nameNoticeInfo(rawVal, maxLen, surnameH) {
+    var syl = hangulFromStr(cleanInvisible(rawVal));
+    if (syl.length <= maxLen) return null;
+    var name = syl.join('');
+    var surname = surnameH || '';
+    if (surname && name.indexOf(surname) === 0) {
+      var rest = syl.slice(surname.length);
+      var restStr = rest.join('');
+      if (rest.length >= 1 && rest.length <= maxLen) {
+        return { kind: 'surname-prefix', surname: surname, rest: restStr, full: name, len: syl.length,
+          text: '‘' + surname + '’는 성씨입니다. ‘' + restStr + '’만 적으시면 됩니다.', fix: restStr };
+      }
+    }
+    return { kind: 'too-long', len: syl.length,
+      text: '성씨는 위 칸에서 고르시고, 이 칸에는 이름만(1~' + maxLen + '글자, 예: ' + (maxLen >= 3 ? '하늘이' : '도현') + ') 적어 주세요.', fix: null };
+  }
+  function renderOneNameNotice(elId, noticeId, maxLen, surnameH) {
+    var el = $(elId), box = $(noticeId);
+    if (!el || !box) return;
+    var info = nameNoticeInfo(el.value, maxLen, surnameH);
+    if (!info) { box.classList.add('hidden'); box.innerHTML = ''; box.setAttribute('data-kind', ''); return; }
+    box.classList.remove('hidden');
+    box.setAttribute('data-kind', info.kind);
+    box.innerHTML = '⚠️ <span>' + esc(info.text) + '</span>' + (info.fix !== null && info.fix !== undefined ? ' <button type="button" class="name-fix-btn" data-notice-fix="' + esc(elId) + '">이름만 남기기</button>' : '');
+    var btn = box.querySelector('.name-fix-btn');
+    if (btn) btn.addEventListener('click', function () {
+      setInputValue(elId, info.fix);
+      var el2 = $(elId); if (el2) { try { el2.blur(); } catch (e) { } }
+      renderNameNotices();
+    });
+  }
+  function renderNameNotices() {
+    renderOneNameNotice('curNameH', 'curNameHNotice', 2, S.surnameH);
+    renderOneNameNotice('recNameH', 'recNameHNotice', 2, S.surnameH);
+    renderOneNameNotice('hangulName', 'hangulNameNotice', 3, S.surnameH);
   }
 
   /* ── 사주 ─────────────────────────────────────────────────────────── */
@@ -2443,6 +2527,7 @@ function periodLifeNote(g) {
     if (miss) txt += ' (자료 없음 — 4격 계산 불가)';
     ['sharedSurname1', 'sharedSurname2', 'sharedSurname4'].forEach(function (id) { if ($(id)) $(id).textContent = txt; });
     if (typeof updateFixedHint === 'function') updateFixedHint();
+    renderNameNotices();
   }
   function bindSurname() {
     $('surnameSel').innerHTML = surnameOptionsHtml();
@@ -2453,6 +2538,8 @@ function periodLifeNote(g) {
       var s = SURNAMES[parseInt(v, 10)]; setSurname(s.h, s.hj);
     });
     function syncSurnameCustom() {
+      /* 직접 입력 모드일 때만 입력란 값을 성씨로 읽는다(목록에서 성씨를 고른 뒤 실행 버튼의 일괄 정리에서 덮어쓰지 않게). */
+      if ($('surnameSel').value !== 'custom') return;
       S.surnameH = koreanOnly($('surnameHInput').value, 2);
       S.surnameHanja = hanjaOnly($('surnameHanjaInput').value, 2);
       refreshShared(); save();
@@ -2493,7 +2580,17 @@ function periodLifeNote(g) {
   }
 
   /* ── 탭1: 이름 감정 ───────────────────────────────────────────────── */
-  function curChars() { return hanjaFromStr(S.curHanja); }
+  /* 한자 자리(슬롯) 배열: [첫째 자리, 둘째 자리]. 빈 자리는 ''로 유지해 둘째 칩을 먼저 눌러도 자리가 밀리지 않는다. */
+  function curSlotArr() {
+    var arr = Array.isArray(S.curHanjaSlots) ? S.curHanjaSlots.slice(0, 2) : (S.curHanja ? hanjaFromStr(S.curHanja).slice(0, 2) : []);
+    while (arr.length < 2) arr.push('');
+    return arr;
+  }
+  /* 이름 글자 수에 맞춘 자리별 한자 배열(빈 자리는 ''). */
+  function curChars() {
+    var n = Math.max(1, Math.min(2, curSylls().length || 1));
+    return curSlotArr().slice(0, n);
+  }
   function curSylls() { return hangulFromStr(S.curNameH); }
   function chosenReading(i) {
     var chs = curChars(), c = chs[i]; if (!c || !HANJA[c]) return curSylls()[i] || '';
@@ -2504,16 +2601,24 @@ function periodLifeNote(g) {
     return info.readings[0];
   }
   function syncCurFromInputs() {
-    var syl = hangulFromStr($('curNameH').value).slice(0, 2);
-    S.curNameH = syl.join('');
-    if ($('curNameH').value !== S.curNameH) $('curNameH').value = S.curNameH;
-    var chs = hanjaFromStr($('curHanja').value).slice(0, Math.max(1, syl.length));
-    S.curHanja = chs.join('');
-    if ($('curHanja').value !== S.curHanja) $('curHanja').value = S.curHanja;
-    Object.keys(S.curReadings).forEach(function (k) { if (parseInt(k, 10) >= chs.length) delete S.curReadings[k]; });
+    var sylStr = hangulNoCut($('curNameH').value);
+    if ($('curNameH').value !== sylStr) $('curNameH').value = sylStr;
+    S.curNameH = sylStr;
+    /* 한자 입력란은 우리가 마지막으로 쓴 값과 다를 때만(사용자가 직접 고친 경우) 자리별로 다시 읽는다. */
+    var rawH = cleanInvisible($('curHanja').value);
+    if (rawH !== curHanjaMirror) {
+      var chsIn = hanjaFromStr(rawH);
+      var slotsIn = [chsIn[0] || '', chsIn[1] || ''];
+      S.curHanjaSlots = slotsIn; S.curHanja = slotsIn.join('');
+      var normH = slotsIn.join('');
+      if ($('curHanja').value !== normH) $('curHanja').value = normH;
+      curHanjaMirror = normH;
+    }
+    Object.keys(S.curReadings).forEach(function (k) { if (parseInt(k, 10) >= curSylls().length) delete S.curReadings[k]; });
   }
   function renderCurChips() {
     var syls = curSylls(); var box = $('curHanjaChips'); var h = '';
+    if (syls.length > 2) { box.innerHTML = '<div class="small">이름은 1~2글자만 적어 주세요. 위의 안내를 확인해 주세요. (한자는 1~2글자 이름에만 고를 수 있습니다.)</div>'; return; }
     if (!syls.length) { box.innerHTML = '<div class="small">한글 이름을 넣으면 그 음(예: 서)의 인기 한자 칩이 여기에 나옵니다.</div>'; return; }
     var chs = curChars();
     syls.forEach(function (syl, i) {
@@ -2528,16 +2633,28 @@ function periodLifeNote(g) {
     box.innerHTML = h;
     box.querySelectorAll('.chip').forEach(function (b) { b.addEventListener('click', function () { setCurChar(parseInt(b.getAttribute('data-i'), 10), b.getAttribute('data-char')); }); });
   }
+  function curHanjaComplete() {
+    var syls = curSylls(); if (syls.length < 1 || syls.length > 2) return false;
+    var slots = curSlotArr();
+    if (syls.length < 2 && slots[1]) return false;
+    for (var i = 0; i < syls.length; i++) { if (!slots[i] || !HANJA[slots[i]]) return false; }
+    return true;
+  }
   function setCurChar(i, c) {
-    var chs = curChars();
-    while (chs.length < i) chs.push('');
-    chs[i] = c; S.curHanja = chs.join('').replace(/\s/g, ''); $('curHanja').value = S.curHanja;
+    /* 자리(i)를 지켜 넣는다: 둘째 자리(i=1)를 먼저 눌러도 첫째 자리로 밀리지 않는다. */
+    var slots = curSlotArr();
+    slots[i] = c;
+    S.curHanjaSlots = slots;
+    S.curHanja = slots.join('');
+    var disp = slots.join('');
+    $('curHanja').value = disp;
+    curHanjaMirror = disp;
     delete S.curReadings[i];
     renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
-    if (LAST.ev && $('tab1Result').innerHTML && curChars().length === curSylls().length) doEvalCur();
+    if (LAST.ev && $('tab1Result').innerHTML && curHanjaComplete()) doEvalCur();
   }
   function renderCurUnknown() {
-    var chs = curChars(); var unk = chs.filter(function (c) { return !HANJA[c]; });
+    var chs = curChars().filter(Boolean); var unk = chs.filter(function (c) { return !HANJA[c]; });
     var box = $('curUnknownBox');
     if (unk.length) box.innerHTML = '<div class="warn-box">이 도구의 사전(인명용 9,097자)에 없는 글자입니다: <b>' + esc(unk.join(', ')) + '</b> — 지어내지 않고 계산하지 않습니다. ③ 한자 사전에서 음·훈으로 검색해 보세요.</div>';
     else box.innerHTML = '';
@@ -2708,12 +2825,34 @@ function periodLifeNote(g) {
   }
 
   function doEvalCur(shouldScroll) {
-    if (!S.surnameH) { $('tab1Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
+    commitImeFields();
     syncCurFromInputs();
-    var syls = curSylls(), chs = curChars();
-    if (!syls.length) { $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
+    renderNameNotices();
+    if (!S.surnameH) { $('tab1Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
+    var syls = curSylls();
+    if (!syls.length) { $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요.</div>'; renderCurChips(); if (shouldScroll) scrollToResult('tab1Result'); return; }
+    if (syls.length > 2) {
+      var ni = nameNoticeInfo($('curNameH').value, 2, S.surnameH);
+      var msg = '이름은 1~2글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 도현) 적어 주세요.';
+      if (ni && ni.kind === 'surname-prefix') msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
+      $('tab1Result').innerHTML = '<div class="warn-box">' + msg + ' <span class="small">(지금 ' + syls.length + '글자: ' + esc(syls.join('')) + ')</span></div>';
+      renderCurChips(); renderCurReadings(); renderCurUnknown();
+      if (shouldScroll) scrollToResult('tab1Result');
+      return;
+    }
+    var slotArr = curSlotArr();
+    var chs = slotArr.slice(0, syls.length);
+    var chosenCount = slotArr.filter(Boolean).length;
+    /* 이름 글자 수와 한자 자리 수가 어긋나면(예: 이름을 줄였는데 뒤 한자가 남음) 말없이 자르지 않고 그때만 안내한다. */
+    if (chosenCount > syls.length || (syls.length < 2 && !!slotArr[1])) {
+      $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)은 ' + syls.length + '글자인데 한자가 ' + chosenCount + '글자 골라져 있습니다. 글자 수를 맞춰 주세요. (한자 칸을 고치시거나 이름을 ' + chosenCount + '글자에 맞춰 주세요.)</div>';
+      renderCurChips(); renderCurReadings(); renderCurUnknown();
+      if (shouldScroll) scrollToResult('tab1Result');
+      return;
+    }
     renderCurChips(); renderCurReadings(); renderCurUnknown();
-    var full = chs.length === syls.length && chs.every(function (c) { return !!HANJA[c]; });
+    var full = chs.length === syls.length && chs.every(function (c) { return !!c && !!HANJA[c]; });
+    var partial = !full && chs.some(Boolean);
     var readings = syls.map(function (s, i) { return chosenReading(i) || s; });
     var ev = evaluateName({
       surnameH: S.surnameH, surnameHanja: S.surnameHanja,
@@ -2722,21 +2861,30 @@ function periodLifeNote(g) {
       target: targetObj(), presetId: S.presetId, school: S.school, withBothSchools: true
     });
     LAST.ev = ev;
-    $('tab1Result').innerHTML = renderResult(ev, {});
+    var pre = '';
+    if (partial) {
+      var missing = []; chs.forEach(function (c, i) { if (!c) missing.push((i + 1) + '번째'); });
+      pre = '<div class="note-soft">한자가 아직 ' + (missing.length ? missing.join('·') + ' 자리가 ' : '') + '모두 골라지지 않아 한글 이름으로 감정했습니다. 한자를 모두 고르면 한자 이름으로 다시 감정합니다.</div>';
+    }
+    $('tab1Result').innerHTML = pre + renderResult(ev, {});
     if (shouldScroll) scrollToResult('tab1Result');
   }
   function bindTab1() {
-    imeSafeBind($('curNameH'), function (v) { return koreanOnly(v, 2); }, function () {
-      syncCurFromInputs();
-      // 한자 길이 맞춤
-      var chs = curChars(); var syl = curSylls();
-      while (chs.length < syl.length) chs.push('');
-      if (chs.length > syl.length) chs = chs.slice(0, syl.length);
-      S.curHanja = chs.join(''); if ($('curHanja').value !== S.curHanja) $('curHanja').value = S.curHanja;
+    /* 입력 중(input)에는 상태만 갱신하고 #curHanja 등 다른 입력란의 값을 절대 덮어쓰지 않는다. */
+    imeSafeBind($('curNameH'), function (v) { return hangulNoCut(v); }, function (val) {
+      S.curNameH = val;
+      renderCurChips(); renderCurReadings(); renderCurUnknown(); renderNameNotices(); save();
+    }, function () { renderNameNotices(); });
+    imeSafeBind($('curHanja'), function (v) { return hanjaOnly(v, 2); }, function (val, info) {
+      var raw = $('curHanja').value;
+      /* 직접 타이핑/한자 변환(live)이거나, 우리가 쓴 값과 달라졌을 때만 자리별로 다시 읽는다. */
+      if (!info || info.live || raw !== curHanjaMirror) {
+        var chs = hanjaFromStr(cleanInvisible(raw));
+        var slots = [chs[0] || '', chs[1] || ''];
+        S.curHanjaSlots = slots; S.curHanja = slots.join('');
+        curHanjaMirror = raw;
+      }
       renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
-    });
-    imeSafeBind($('curHanja'), function (v) { return hanjaOnly(v, 2); }, function (val) {
-      S.curHanja = val; renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
     });
     $('evalCurBtn').addEventListener('click', function () { doEvalCur(true); });
   }
@@ -2767,7 +2915,16 @@ function periodLifeNote(g) {
     box.innerHTML = h;
   }
   function doRecommend() {
+    commitImeFields();
+    renderNameNotices();
     if (!S.surnameH || !S.surnameHanja) { $('recResult').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; scrollToResult('recResult'); return; }
+    if (S.recMode === 'name' && curSyllsFromValue($('recNameH').value).length > 2) {
+      var rni = nameNoticeInfo($('recNameH').value, 2, S.surnameH);
+      var rmsg = rni && rni.kind === 'surname-prefix' ? ('‘' + esc(rni.surname) + '’는 성씨입니다. ‘' + esc(rni.rest) + '’만 적으시면 됩니다.') : '정해 둔 한글 이름은 1~2글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 도현) 적어 주세요.';
+      $('recResult').innerHTML = '<div class="warn-box">' + rmsg + '</div>';
+      scrollToResult('recResult');
+      return;
+    }
     var miss = SURNAMES.some(function (s) { return s.missing && s.h === S.surnameH && s.hj === S.surnameHanja; });
     if (miss) { $('recResult').innerHTML = '<div class="warn-box">선택한 성씨(서 俆)는 공개 자료에 글자 정보(획수·자원오행)가 없어 4격을 계산할 수 없습니다. 임의로 추정하지 않습니다.</div>'; scrollToResult('recResult'); return; }
     $('recResult').innerHTML = '<div class="note-soft">추천 계산 중…</div>';
@@ -2820,8 +2977,10 @@ function periodLifeNote(g) {
         var d = card.querySelector('.cand-detail'); d.classList.toggle('hidden'); this.textContent = d.classList.contains('hidden') ? '자세히 보기' : '자세히 접기';
       });
       card.querySelector('.js-send-tab1').addEventListener('click', function () {
-        S.curNameH = c.ev.givenH; S.curHanja = c.ev.givenHanja; S.curReadings = {};
-        $('curNameH').value = S.curNameH; $('curHanja').value = S.curHanja;
+        S.curNameH = c.ev.givenH; S.curHanja = c.ev.givenHanja; S.curHanjaSlots = hanjaFromStr(c.ev.givenHanja).slice(0, 2); S.curReadings = {};
+        while (S.curHanjaSlots.length < 2) S.curHanjaSlots.push('');
+        $('curNameH').value = S.curNameH; $('curHanja').value = S.curHanjaSlots.join(''); curHanjaMirror = $('curHanja').value;
+        renderNameNotices();
         switchTab('tab1'); doEvalCur(); save();
         setTimeout(function () { $('tab1Result').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
       });
@@ -2831,7 +2990,7 @@ function periodLifeNote(g) {
     document.querySelectorAll('#fixedPosPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.fixedPos = b.getAttribute('data-val'); document.querySelectorAll('#fixedPosPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); $('fixedNameBox').classList.toggle('hidden', S.fixedPos === 'none'); if (S.fixedPos === 'none') { S.fixedText = ''; $('fixedText').value = ''; } save(); updateFixedHint(); }); });
     imeSafeBind($('fixedText'), function (v) { return firstHangulOrHanja(v); }, function (val) { S.fixedText = val; updateFixedHint(); save(); });
     document.querySelectorAll('#recModePills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.recMode = b.getAttribute('data-val'); document.querySelectorAll('#recModePills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); $('recNameBox').classList.toggle('hidden', S.recMode !== 'name'); $('recLengthBox').classList.toggle('hidden', S.recMode === 'name'); save(); }); });
-    imeSafeBind($('recNameH'), function (v) { return koreanOnly(v, 2); }, function (val) { S.recNameH = val; save(); });
+    imeSafeBind($('recNameH'), function (v) { return hangulNoCut(v); }, function (val) { S.recNameH = val; renderNameNotices(); save(); }, function () { renderNameNotices(); });
     document.querySelectorAll('#recLengthPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.recLength = parseInt(b.getAttribute('data-val'), 10); document.querySelectorAll('#recLengthPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); save(); }); });
     $('allowHeung1').addEventListener('change', function () { S.allowHeung1 = this.checked; save(); renderRecNotice(); });
     $('includeRare').addEventListener('change', function () { S.includeRare = this.checked; save(); renderRecNotice(); });
@@ -2892,16 +3051,26 @@ function periodLifeNote(g) {
     var useBtn = $('dictResult').querySelector('.js-dict-use');
     if (useBtn) useBtn.addEventListener('click', function () {
       var c = useBtn.getAttribute('data-char'); var syls = curSylls();
-      // 이름의 빈 칸이나 마지막 자리에 넣는다
-      var chs = curChars(); while (chs.length < Math.max(1, syls.length)) chs.push('');
-      var idx = chs.indexOf(''); if (idx < 0) idx = chs.length - 1;
+      // 이름의 빈 자리(자리 순서 유지)나 마지막 자리에 넣는다
+      var slots = curSlotArr(); var n = Math.max(1, Math.min(2, syls.length || 1));
+      var idx = -1; for (var si = 0; si < n; si++) { if (!slots[si]) { idx = si; break; } }
+      if (idx < 0) idx = n - 1;
       if (!syls.length) { var v = HANJA[c]; S.curNameH = v.h; $('curNameH').value = S.curNameH; }
-      setCurChar(idx, c); switchTab('tab1'); save();
+      setCurChar(idx, c); renderNameNotices(); switchTab('tab1'); save();
       setTimeout(function () { $('tab1Result').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
     });
   }
+  /* 사전 검색어: 입력 중에는 값을 덮어쓰지 않고, blur·Enter(제출) 때만 앞뒤 공백·전각 공백·보이지 않는 문자를 정리한다. */
+  function cleanDictQuery() {
+    var el = $('dictQuery'); if (!el) return;
+    var v = cleanInvisible(el.value).replace(/\s+/g, ' ').trim();
+    if (el.value !== v) el.value = v;
+    renderDict();
+  }
   function bindTab3() {
     $('dictQuery').addEventListener('input', function () { renderDict(); });
+    $('dictQuery').addEventListener('blur', cleanDictQuery);
+    $('dictQuery').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); cleanDictQuery(); } });
     document.querySelectorAll('#dictFilterPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.dictFilter = b.getAttribute('data-val'); document.querySelectorAll('#dictFilterPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); renderDict(); save(); }); });
   }
 
@@ -3153,8 +3322,19 @@ function periodLifeNote(g) {
     return h;
   }
   function doEvalHangul(shouldScroll) {
+    commitImeFields();
+    renderNameNotices();
     if (!S.surnameH) { $('tab4Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
-    var nameH = hangulFromStr($('hangulName').value).slice(0, 3).join('');
+    var rawSyl = curSyllsFromValue($('hangulName').value);
+    var nameH = rawSyl.join('');
+    if (rawSyl.length > 3) {
+      var ni = nameNoticeInfo($('hangulName').value, 3, S.surnameH);
+      var msg = '이름은 1~3글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 하늘이) 적어 주세요.';
+      if (ni && ni.kind === 'surname-prefix') msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
+      $('tab4Result').innerHTML = '<div class="warn-box">' + msg + ' <span class="small">(지금 ' + rawSyl.length + '글자: ' + esc(nameH) + ')</span></div>';
+      if (shouldScroll) scrollToResult('tab4Result');
+      return;
+    }
     S.hangulName = nameH; if ($('hangulName').value !== nameH) $('hangulName').value = nameH; save();
     if (!nameH) { $('tab4Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요. 예: 하늘이</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
     var res = evaluateHangulName({ surnameH: S.surnameH, givenH: nameH, school: S.school, familyNames: famList() });
@@ -3260,9 +3440,9 @@ function periodLifeNote(g) {
     restoreSajuInputs(); refreshTargetUI(); save();
   }
   function clearTab1() {
-    S.curNameH = ''; S.curHanja = ''; S.curReadings = {}; LAST.ev = null;
-    $('curNameH').value = ''; $('curHanja').value = ''; $('tab1Result').innerHTML = '';
-    renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
+    S.curNameH = ''; S.curHanja = ''; S.curHanjaSlots = ['', '']; S.curReadings = {}; LAST.ev = null;
+    $('curNameH').value = ''; $('curHanja').value = ''; curHanjaMirror = ''; $('tab1Result').innerHTML = '';
+    renderCurChips(); renderCurReadings(); renderCurUnknown(); renderNameNotices(); save();
   }
   function clearTab2() {
     resetTab2Fields(); LAST.rec = null; $('recResult').innerHTML = '';
@@ -3291,7 +3471,11 @@ function periodLifeNote(g) {
     // 성씨 복원
     if (S.surnameH) setSurname(S.surnameH, S.surnameHanja);
     // 입력 복원
-    $('curNameH').value = S.curNameH || ''; $('curHanja').value = S.curHanja || '';
+    if (!Array.isArray(S.curHanjaSlots) || !S.curHanjaSlots.length) S.curHanjaSlots = S.curHanja ? hanjaFromStr(S.curHanja).slice(0, 2) : [];
+    while (S.curHanjaSlots.length < 2) S.curHanjaSlots.push('');
+    if (!S.curHanja) S.curHanja = S.curHanjaSlots.join('');
+    $('curNameH').value = S.curNameH || ''; $('curHanja').value = S.curHanjaSlots.join('') || S.curHanja || '';
+    curHanjaMirror = $('curHanja').value;
     $('fixedText').value = S.fixedText || '';
     $('recNameH').value = S.recNameH || '';
     $('allowHeung1').checked = !!S.allowHeung1; $('includeRare').checked = !!S.includeRare;
@@ -3311,7 +3495,7 @@ function periodLifeNote(g) {
     $('familyText').value = S.familyText || '';
     imeSafeBind($('familyText'), function (v) { return familyOnly(v, 30); }, function (val) { S.familyText = val; save(); });
     $('hangulName').value = S.hangulName || '';
-    imeSafeBind($('hangulName'), function (v) { return koreanOnly(v, 3); }, function (val) { S.hangulName = val; save(); });
+    imeSafeBind($('hangulName'), function (v) { return hangulNoCut(v); }, function (val) { S.hangulName = val; renderNameNotices(); save(); }, function () { renderNameNotices(); });
     $('evalHangulBtn').addEventListener('click', function () { doEvalHangul(true); });
     bindBeginnerHelp();
     // v3.1: 쓰기 쉬운 글자만 · 복사 문구 생년월일 포함(기본 꺼짐)
@@ -3321,7 +3505,7 @@ function periodLifeNote(g) {
     syncBirthChk();
     if (!Array.isArray(S.favs)) S.favs = [];
     if (S.saju) { renderSaju(); }
-    refreshTargetUI(); renderRecNotice(); renderCurChips(); renderCurReadings(); renderCurUnknown();
+    refreshTargetUI(); renderRecNotice(); renderCurChips(); renderCurReadings(); renderCurUnknown(); renderNameNotices();
     applyBigText(); renderCompare(); refreshFavButtons();
     if (S.tab === 'tab4' && S.hangulName && S.surnameH) { switchTab('tab4'); doEvalHangul(); S.tab = 'tab4'; }
     switchTab(S.tab || 'tab1');
@@ -3407,7 +3591,11 @@ function periodLifeNote(g) {
     var btn = document.getElementById('unlockBtn');
     if (btn) btn.addEventListener('click', verifyGatePasscode);
     var inp = document.getElementById('passcodeInput');
-    if (inp) inp.addEventListener('input', function () { var e = document.getElementById('passcodeError'); if (e) e.classList.add('hidden'); });
+    if (inp) {
+      inp.addEventListener('input', function () { var e = document.getElementById('passcodeError'); if (e) e.classList.add('hidden'); });
+      /* Enter 제출 지원(한글 조합 중 Enter는 조합 확정이므로 무시) */
+      inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && !ev.isComposing) { ev.preventDefault(); verifyGatePasscode(); } });
+    }
     var status = checkAuthStatus();
     var expBox = document.getElementById('expiredNoticeBox');
     if (status.valid) {
