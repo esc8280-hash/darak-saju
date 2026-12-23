@@ -53,12 +53,12 @@
   .btn-main { width: 100%; min-height: 58px; border: 0; border-radius: 14px; background: linear-gradient(135deg, #102a2e, #1b4a50); color: #fbe7a1; font-size: 19px; font-weight: 900; margin-top: 12px; box-shadow: 0 4px 0 #09171a; }
   .btn-main:active { transform: translateY(2px); box-shadow: 1px 1px 0 #09171a; }
   .btn-mid { min-height: 48px; padding: 6px 14px; border-radius: 12px; border: 1.5px solid var(--jade-deep); background: var(--jade-deep); color: #fbe7a1; font-size: 15px; font-weight: 800; }
-  .btn-small { min-height: 44px; padding: 6px 12px; border-radius: 10px; border: 1.5px solid var(--gold); background: #fff7e6; color: #7c2d12; font-size: 14.5px; font-weight: 800; }
+  .btn-small { min-height: 48px; padding: 6px 12px; border-radius: 10px; border: 1.5px solid var(--gold); background: #fff7e6; color: #7c2d12; font-size: 14.5px; font-weight: 800; }
   .note-soft { background: var(--bg-sub); border-radius: 12px; padding: 10px 12px; font-size: 14px; color: var(--ink-sub); margin-top: 10px; line-height: 1.65; }
   .warn-box { background: #fef2f2; border: 2px solid #fca5a5; border-radius: 12px; padding: 10px 12px; font-size: 15px; color: #7f1d1d; font-weight: 700; margin-top: 10px; line-height: 1.55; }
   .info-box { background: #eef6ff; border: 1.5px solid #93c5fd; border-radius: 12px; padding: 10px 12px; font-size: 14.5px; color: #1e3a5f; margin-top: 10px; line-height: 1.6; }
   .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
-  .chip { min-height: 46px; padding: 4px 11px; border-radius: 10px; border: 1.5px solid #c8b99e; background: #fff; font-size: 18px; font-weight: 900; color: var(--ink-main); line-height: 1.15; }
+  .chip { min-height: 48px; padding: 4px 11px; border-radius: 10px; border: 1.5px solid #c8b99e; background: #fff; font-size: 18px; font-weight: 900; color: var(--ink-main); line-height: 1.15; }
   .chip small { display: block; font-size: 12px; font-weight: 600; color: #57534e; }
   .chip.active { background: #fef3c7; border-color: #d97706; }
   .chip.chip-caution { border-color: #d97706; background: #fffbeb; }
@@ -156,7 +156,7 @@
   .fixed-banner h3 { font-size: 16px; font-weight: 900; color: #4c1d95; margin-bottom: 6px; }
   .chk-line { display: flex; gap: 8px; align-items: flex-start; font-size: 15px; font-weight: 700; color: var(--ink-sub); margin: 10px 0; line-height: 1.5; }
   .chk-line input { width: 26px; height: 26px; flex: 0 0 auto; margin-top: 2px; }
-  .dict-row { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; background: #fff; border: 1px solid #e5dac7; border-radius: 10px; padding: 8px 10px; margin-top: 6px; font-size: 15px; }
+  .dict-row { display: flex; gap: 8px; align-items: center; width: 100%; min-height: 56px; text-align: left; background: #fff; border: 1px solid #e5dac7; border-radius: 10px; padding: 8px 10px; margin-top: 6px; font-size: 15px; }
   .dict-row .dchar { font-family: 'Noto Serif KR', serif; font-size: 28px; font-weight: 900; color: var(--jade-deep); min-width: 40px; text-align: center; }
   .dict-row .dinfo { flex: 1 1 auto; font-weight: 700; color: var(--ink-sub); line-height: 1.45; }
   details.guide summary { cursor: pointer; font-size: 17px; font-weight: 900; color: var(--jade-deep); }
@@ -181,7 +181,7 @@
     html.big-text body { zoom: 1; }
     html { font-size: 12pt; }
     body { background: #fff !important; background-image: none !important; }
-    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, .reset-line, .actions { display: none !important; }
+    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, details.howto-box, .example-row, .clear-row, .reset-line, .actions { display: none !important; }
     #panel-tab1 { display: block !important; }
     .card, .eval-card { border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
     details.detail-box { border: 1px solid #999 !important; }
@@ -193,7 +193,7 @@
   .print-only { display: none; }
 
   /* ── v3 추가 ── */
-  .hero-btn { margin-top: 8px; min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid rgba(253,230,138,.7); background: rgba(255,255,255,.08); color: #fbe7a1; font-size: 14.5px; font-weight: 800; }
+  .hero-btn { margin-top: 8px; min-height: 48px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid rgba(253,230,138,.7); background: rgba(255,255,255,.08); color: #fbe7a1; font-size: 14.5px; font-weight: 800; }
   html.big-text body { zoom: 1.15; }
   .db-badge { background: #eef6ff; border: 1.5px solid #93c5fd; border-radius: 12px; padding: 8px 12px; font-size: 13.5px; color: #1e3a5f; font-weight: 700; margin-bottom: 12px; line-height: 1.6; }
   .quick-guide { background: #f0f7f4; border: 1.5px solid #86c5a8; border-radius: 12px; padding: 9px 12px; font-size: 14px; color: #123f2c; font-weight: 700; line-height: 1.65; margin: 0 0 8px; }
@@ -206,7 +206,7 @@
   .copy-box { margin-top: 8px; }
   .copy-box textarea { width: 100%; min-height: 150px; border: 1.5px solid #c8b99e; border-radius: 10px; padding: 8px 10px; font-size: 15px; font-family: inherit; line-height: 1.55; background: #fff; }
   .toast-msg { margin-top: 6px; font-size: 14px; font-weight: 800; color: #14532d; }
-  .fav-btn { min-height: 44px; padding: 6px 12px; border-radius: 10px; border: 1.5px solid #b45309; background: #fff7e6; color: #7c2d12; font-size: 14.5px; font-weight: 800; }
+  .fav-btn { min-height: 48px; padding: 6px 12px; border-radius: 10px; border: 1.5px solid #b45309; background: #fff7e6; color: #7c2d12; font-size: 14.5px; font-weight: 800; }
   .fav-btn.on { background: #b45309; color: #fff7e6; }
   .cmp-card { background: #fffdf9; border: 2px solid #c8b99e; border-radius: 16px; padding: 12px 12px; margin: 6px 0 12px; }
   .cmp-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -230,6 +230,27 @@
   .reassure-box { margin-top: 8px; background: #f0f7f4; border: 1.5px solid #86c5a8; border-radius: 12px; padding: 9px 12px; font-size: 15px; font-weight: 800; color: #123f2c; line-height: 1.6; }
   .copy-opt .chk-line { margin: 8px 0 0; font-size: 14px; font-weight: 700; }
   .copy-opt .chk-line input { width: 24px; height: 24px; }
+  /* ── v3.2: 화면 상단 사용방법 접이식 상자 ── */
+  details.howto-box { background: #fff7e0; border: 2.5px solid var(--gold); border-radius: 16px; padding: 0 14px; margin: 0 0 14px; box-shadow: 0 4px 0 #e7c98f, 0 8px 18px -12px rgba(28,25,23,.4); }
+  details.howto-box > summary { cursor: pointer; font-size: 19px; font-weight: 900; color: #7c2d12; padding: 15px 2px; line-height: 1.5; list-style-position: inside; }
+  details.howto-box[open] > summary { border-bottom: 1.5px dashed #d9c9a8; padding-bottom: 10px; }
+  details.howto-box h3 { font-size: 16.5px; font-weight: 900; color: #7c2d12; margin: 14px 0 4px; line-height: 1.5; }
+  details.howto-box p, details.howto-box li { font-size: 15.5px; line-height: 1.85; color: var(--ink-sub); }
+  details.howto-box p { margin: 4px 0; }
+  details.howto-box ol, details.howto-box ul { margin: 4px 0; padding-left: 20px; }
+  details.howto-box li { margin: 3px 0; }
+  details.howto-box b { color: var(--ink-main); }
+  details.howto-box .howto-tip { margin: 8px 0 4px; background: #f0f7f4; border: 1.5px solid #86c5a8; border-radius: 12px; padding: 9px 12px; font-size: 15px; font-weight: 800; color: #123f2c; line-height: 1.7; }
+  /* ── v3.2: 초심자 편의 — 결과 자동 스크롤 · 예시 체험 · 처음부터 지우기 ── */
+  #sajuResult, #tab1Result, #recResult, #tab4Result { scroll-margin-top: 104px; }
+  .example-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 8px 0 12px; }
+  .example-btn { flex: 1 1 100%; width: 100%; min-height: 56px; padding: 10px 12px; border-radius: 14px; border: 2px solid #b45309; background: #fff7e6; color: #7c2d12; font-size: 17px; font-weight: 900; line-height: 1.4; box-shadow: 0 3px 0 #e7c98f; text-align: center; }
+  .example-btn:active { transform: translateY(2px); box-shadow: 1px 1px 0 #e7c98f; }
+  .example-note { font-size: 13.5px; font-weight: 800; color: #92400e; }
+  .clear-row { display: flex; justify-content: flex-end; margin: 8px 0 2px; }
+  .clear-btn { min-height: 48px; padding: 8px 14px; border-radius: 12px; border: 1.5px solid #c8b99e; background: #fff; color: #57534e; font-size: 14.5px; font-weight: 800; }
+  .help-line { margin-top: 5px; font-size: 14px; font-weight: 700; color: #57534e; line-height: 1.55; }
+  input::placeholder { font-size: 16px; font-weight: 600; color: #78716c; opacity: 1; }
 </style>
 </head>
 <body>
@@ -260,6 +281,64 @@
 </header>
 
 <main>
+  <!-- 처음이세요? 사용방법 (접이식 · 기본 닫힘 · 인쇄 제외) -->
+  <details class="howto-box no-print" id="howtoBox">
+    <summary>📖 처음이세요? 사용방법 보기 (작명·이름풀이·한자사전·한글이름)</summary>
+    <p>처음 오셨으면 위에서부터 순서대로 따라 하시면 됩니다. 필요할 때 이 상자를 다시 펼쳐 보세요.</p>
+    <div class="howto-tip">✨ <b>가장 쉬운 방법</b> — 각 탭의 <b>예시로 바로 체험</b> 버튼을 한 번 눌러 보세요. 예시 이름(김 도현·김 하늘이)으로 바로 채워 실행해 보여 드립니다. 잘못 적었을 때는 <b>처음부터 지우기</b>로 그 칸만 비우면 됩니다(비교함은 그대로 남습니다).</div>
+
+    <h3>1. 시작 전 공통 준비</h3>
+    <ul>
+      <li><b>글자가 작으면</b> 맨 위 <b>🔍 글자 크게 보기</b>를 누릅니다. 한 번 더 누르면 원래 크기로 돌아옵니다.</li>
+      <li><b>✨ 예시로 바로 체험</b> — ①·②·④ 탭 위의 예시 버튼을 누르면 <b>예시 이름입니다</b>라고 적힌 예시(김 도현 · 김 하늘이)로 바로 실행됩니다.</li>
+      <li><b>🧹 처음부터 지우기</b> — 다른 사람 이름이 남지 않게 그 칸의 입력과 결과만 깨끗이 비웁니다. 비교함은 유지됩니다.</li>
+      <li><b>사주(생년월일시) 넣기</b> — 양력·음력과 생년월일·태어난 시간을 골라 <b>사주 계산하기</b>를 누릅니다. 태어난 시간을 모르면 <b>시간 모름</b> 그대로 두세요. 12시간대 모두에서 공통으로 부족한 오행만 계산합니다.</li>
+      <li><b>비워 두어도 됩니다</b> — 사주를 넣지 않아도 이름 감정·추천은 그대로 됩니다(사주 보완은 중립으로 계산).</li>
+      <li><b>성씨 고르기</b> — 206개(복성 13개 포함) 목록에서 성씨를 고릅니다. 목록에 없으면 직접 입력합니다.</li>
+    </ul>
+
+    <h3>2. ① 이름 감정(이름풀이)</h3>
+    <ol>
+      <li><b>① 이름 감정</b> 탭에서 이름 한글과 한자를 넣습니다. 한자를 모르면 이름을 넣은 뒤 화면에 뜨는 목록에서 고르고, 읽는 음이 여러 개인 한자는 맞는 음을 눌러 줍니다.</li>
+      <li><b>이 이름 감정하기</b>를 누르면 <b>사용 기준 3줄</b>·<b>등급</b>·<b>3줄 요약</b>·<b>🏅 두 학파 모두 좋음</b> 배지(운해본·해례본이 모두 80점 이상일 때)와 <b>항목별 신호등</b>(좋음 ●·보통 ◐·아쉬움 ○)이 나옵니다.</li>
+      <li><b>자세히 보기</b>를 펼치면 5가지 풀이(① 글자 뜻 ② 음양오행 보완 ③ 소리·어감 ④ 81수리 4격 ⑤ 음양 균형·한 줄 총평)가 나옵니다.</li>
+      <li>마음에 들면 <b>⭐ 비교함에 담기</b>를 누릅니다.</li>
+    </ol>
+
+    <h3>3. ② 이름 추천(작명)</h3>
+    <ul>
+      <li><b>어떤 기준으로 볼까요?</b>에서 마음에 드는 기준을 하나 고릅니다 — 다락 혼합 표준(기본) · 현대 감각·예쁜 이름 우선 · 정통 엄격형.</li>
+      <li>필요하면 <b>돌림자(항렬자)</b>를 앞글자·뒷글자 고정으로 넣고(한글·한자 모두 가능), <b>가족·형제 이름</b> · <b>쓰기 쉬운 글자만</b> · <b>81수리 흉 1개 허용</b>을 고릅니다.</li>
+      <li><b>이름 20개 추천받기</b>를 누른 뒤 후보마다 <b>자세히 보기</b> · <b>⭐ 비교함에 담기</b> · <b>① 탭에서 감정하기</b>로 이어 갑니다.</li>
+    </ul>
+
+    <h3>4. ③ 한자 사전</h3>
+    <ul>
+      <li>한글 음(예: 서)이나 뜻(예: 밝을), 또는 한자 글자를 넣어 <b>9,097자</b>를 찾습니다.</li>
+      <li>글자마다 <b>원획·오행·뜻·출처 상태</b>를 보여 줍니다.</li>
+    </ul>
+
+    <h3>5. ④ 한글 이름(순한글)</h3>
+    <ul>
+      <li>성씨와 순한글 이름을 넣고 <b>이 한글 이름 감정하기</b>를 누릅니다.</li>
+      <li>한자 획수·81수리·자원오행 없이 <b>소리(운해본·해례본)</b>·<b>모음 음양</b>·<b>부르기 편함</b>·<b>놀림 연상</b>·<b>로마자</b>만 봅니다.</li>
+    </ul>
+
+    <h3>6. 비교함 · 카톡 공유 · 인쇄</h3>
+    <ul>
+      <li><b>🗂️ 비교함</b> — 관심 후보를 최대 4개까지 담아 나란히 비교합니다(이 기기에만 저장).</li>
+      <li><b>📋 카톡·문자용 요약 복사</b> — 결과를 순수 글자로 복사합니다. 생년월일은 <b>복사 문구에 생년월일 넣기</b>를 켜야만 들어갑니다(기본 꺼짐).</li>
+      <li><b>🖨️ 인쇄 / PDF 저장</b> — 인쇄물에는 이 사용방법 상자가 나오지 않습니다.</li>
+    </ul>
+
+    <h3>7. 꼭 알아 두실 점</h3>
+    <ul>
+      <li>81수리·발음오행·자원오행·음양은 옛 성명학의 <b>참고 지표</b>입니다. 규칙에 따른 참고일 뿐, <b>통계로 검증된 예측이 아닙니다</b>.</li>
+      <li>점수가 낮아도 <b>개명을 권하는 것이 아닙니다</b>. 이미 쓰시는 이름을 바꿔야 한다는 뜻이 아닙니다.</li>
+      <li><b>출생신고 전</b>에는 가족관계등록 기준을 다시 확인하세요.</li>
+      <li>입력한 내용은 <b>이 기기(브라우저)에만</b> 저장되며, 어디에도 보내지 않습니다(외부 전송 0건).</li>
+    </ul>
+  </details>
   <div class="top-notice">
     📜 <b>전통 참고지표 안내</b> — 81수리·발음오행·자원오행·음양은 옛 성명학의 <b>참고 지표</b>입니다. <b>규칙 기반 참고이며 통계로 검증된 예측이 아닙니다.</b> <b>출생신고 전 가족관계등록 기준을 재확인하세요.</b> 입력한 내용은 이 기기(브라우저)에만 저장되고 어디에도 보내지 않습니다.
   </div>
@@ -304,6 +383,7 @@
       <button type="button" class="pill-btn active" data-val="N">상관없음</button>
     </div>
     <button type="button" class="btn-main" id="calcSajuBtn">사주 계산하기</button>
+    <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearSajuBtn">🧹 처음부터 지우기</button></div>
     <div id="sajuResult"></div>
     <details style="margin-top:10px;">
       <summary style="font-size:15px;font-weight:800;color:var(--jade-deep);cursor:pointer;">보완 오행 직접 지정하기 (다른 앱·전문가가 정한 오행이 있을 때)</summary>
@@ -379,15 +459,20 @@
   <section class="card tab-panel" id="panel-tab1">
     <h2>① 이름 감정 <span class="small">— 지금 쓰는 이름·바꿀 이름을 풀이합니다</span></h2>
     <div class="shared-surname">성씨: <span id="sharedSurname1">성씨 미선택</span></div>
+    <div class="example-row no-print">
+      <button type="button" class="example-btn" id="sampleTab1Btn">✨ 예시로 바로 체험 (김 도현 · 道賢)</button>
+      <span class="example-note">(예시 이름입니다)</span>
+    </div>
     <label class="fld">이름 — 한글 (외자·두 글자)</label>
-    <input type="text" id="curNameH" placeholder="예: 서연" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <input type="text" id="curNameH" placeholder="예: 도현 (한자 모르면 아래 목록)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     <label class="fld">이름 — 한자 (한 글자씩, 외자는 한 글자)</label>
-    <input type="text" id="curHanja" placeholder="예: 瑞淵" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
-    <div class="small" style="margin-top:4px;">아래에서 고르거나, ③ 한자 사전에서 검색해 직접 적어 주세요.</div>
+    <input type="text" id="curHanja" placeholder="예: 道賢 (모르면 비워 두고 아래 목록)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <div class="help-line">한자를 모르면 아래에 뜨는 목록에서 고르세요. 읽는 음이 여러 개인 한자는 맞는 음을 누르면 됩니다.</div>
     <div id="curHanjaChips" class="chips"></div>
     <div id="curReadingBox"></div>
     <div id="curUnknownBox"></div>
     <button type="button" class="btn-main" id="evalCurBtn">이 이름 감정하기</button>
+    <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab1Btn">🧹 처음부터 지우기</button></div>
     <div id="tab1Result" class="print-area"></div>
   </section>
 
@@ -395,6 +480,10 @@
   <section class="card tab-panel hidden" id="panel-tab2">
     <h2>② 이름 추천 <span class="small">— 돌림자(항렬자)를 지켜 추천합니다</span></h2>
     <div class="shared-surname">성씨: <span id="sharedSurname2">성씨 미선택</span></div>
+    <div class="example-row no-print">
+      <button type="button" class="example-btn" id="sampleTab2Btn">✨ 예시로 바로 체험 (김씨 · 혼합 표준 추천)</button>
+      <span class="example-note">(예시 이름입니다)</span>
+    </div>
     <div class="fixed-banner">
       <h3>🏷️ 돌림자(항렬자) — 선택 입력</h3>
       <div class="pill-group" id="fixedPosPills">
@@ -404,7 +493,7 @@
       </div>
       <div id="fixedNameBox" class="hidden">
         <label class="fld">돌림자 (한글 또는 한자, 한 글자)</label>
-        <input type="text" id="fixedText" placeholder="예: 민 또는 民" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+        <input type="text" id="fixedText" placeholder="예: 민 또는 民 (돌림자 한 글자)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
         <div id="fixedHint" class="small" style="margin-top:4px;font-weight:800;color:#5b21b6;"></div>
       </div>
       <div class="small" style="margin-top:6px;">집안 돌림자가 있으면 넣어 주세요. 돌림자 글자는 그대로 두고 나머지 한 글자로 사주 보완을 맞춰 추천합니다.</div>
@@ -416,7 +505,7 @@
     </div>
     <div id="recNameBox" class="hidden">
       <label class="fld">정해 둔 한글 이름 (두 글자)</label>
-      <input type="text" id="recNameH" placeholder="예: 서연" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+      <input type="text" id="recNameH" placeholder="예: 도현 (정해 둔 두 글자 이름)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     </div>
     <div id="recLengthBox">
       <label class="fld">이름 길이</label>
@@ -432,7 +521,7 @@
       <button type="button" class="pill-btn" data-val="unique">개성 있는 이름</button>
     </div>
     <label class="fld">가족·형제 이름 (선택 — 예: 민수, 지연)</label>
-    <input type="text" id="familyText" placeholder="가족 이름을 쉼표나 띄어쓰기로 구분해 적어 주세요" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <input type="text" id="familyText" placeholder="예: 민수, 지연 (쉼표로 구분)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     <div class="small" style="margin-top:4px;">가족 이름과 같거나 음절이 겹치는 후보는 감점하고 표시합니다. 적은 내용은 이 기기에만 저장됩니다.</div>
     <label class="chk-line"><input type="checkbox" id="genderFilter" checked /> <span><b>고른 성별에 어울리는 이름 위주로</b> — 성별 느낌은 단정이 아니라 선호를 반영하는 참고이며 이름 추천 순서에만 반영합니다.</span></label>
     <details class="detail-box" style="margin-top:8px;"><summary>처음이세요? 이름 짓는 3단계</summary>
@@ -447,6 +536,7 @@
     <label class="chk-line"><input type="checkbox" id="includeRare" /> <span><b>희귀 한자 포함</b> — 기본은 희귀 6,167자를 추천에서 뺍니다. 뜻이 있는 희귀 글자만 포함합니다.</span></label>
     <div id="recNotice" class="note-soft"></div>
     <button type="button" class="btn-main" id="recommendBtn">이름 20개 추천받기</button>
+    <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab2Btn">🧹 처음부터 지우기</button></div>
     <div id="recResult" class="print-area"></div>
   </section>
 
@@ -454,7 +544,7 @@
   <section class="card tab-panel hidden" id="panel-tab3">
     <h2>③ 한자 사전 <span class="small">— 9,097자 음·훈 검색</span></h2>
     <label class="fld">검색: 한글 음, 뜻(훈), 또는 한자 글자</label>
-    <input type="search" id="dictQuery" placeholder="예: 서 / 밝을 / 瑞" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
+    <input type="search" id="dictQuery" placeholder="예: 밝을 또는 서 (한 글자)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
     <div class="pill-group" id="dictFilterPills" style="margin-top:8px;">
       <button type="button" class="pill-btn active" data-val="all">전체 9,097</button>
       <button type="button" class="pill-btn" data-val="elig">기본 추천 풀</button>
@@ -472,9 +562,15 @@
     <h2>④ 한글 이름 감정 <span class="small">— 한자 없이, 소리 중심 순한글 이름</span></h2>
     <div class="shared-surname">성씨: <span id="sharedSurname4">성씨 미선택</span></div>
     <div class="info-box">순한글 이름은 <b>소리(발음오행 운해본·해례본)·모음 음양·부르기 어감</b>으로만 봅니다. <b>한자 획수·81수리·자원오행은 적용하지 않습니다</b>(한자가 있는 이름은 ① 탭에서 감정).</div>
+    <div class="example-row no-print">
+      <button type="button" class="example-btn" id="sampleTab4Btn">✨ 예시로 바로 체험 (김 하늘이)</button>
+      <span class="example-note">(예시 이름입니다)</span>
+    </div>
     <label class="fld">이름 — 한글 (1~3글자)</label>
-    <input type="text" id="hangulName" placeholder="예: 하늘이 / 노을 / 아름" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <input type="text" id="hangulName" placeholder="예: 하늘이 (한자 없이 부르는 이름)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <div class="help-line">한자 없이 쓰는 순한글 이름입니다. 소리와 부르기 편함만 봅니다.</div>
     <button type="button" class="btn-main" id="evalHangulBtn">이 한글 이름 감정하기</button>
+    <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab4Btn">🧹 처음부터 지우기</button></div>
     <div id="tab4Result" class="print-area"></div>
   </section>
 
@@ -2150,6 +2246,7 @@ function periodLifeNote(g) {
       S.by = String(y); S.bm = String(m); S.bd = String(d); S.hourSlot = parseInt($('birthHour').value, 10);
       S.saju = computeSajuSimple({ calType: S.calType, y: y, m: m, d: d, hourSlot: S.hourSlot });
       S.targetMode = 'auto'; renderSaju(); refreshTargetUI(); save(); renderRecNotice();
+      scrollToResult('sajuResult');
     });
     document.querySelectorAll('#yongPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.targetMode = 'manual'; S.manualYong = b.getAttribute('data-el'); if (S.manualHui === S.manualYong) S.manualHui = ''; refreshTargetUI(); save(); }); });
     document.querySelectorAll('#huiPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.targetMode = 'manual'; S.manualHui = (S.manualHui === b.getAttribute('data-el')) ? '' : b.getAttribute('data-el'); if (S.manualYong && S.manualHui === S.manualYong) S.manualHui = ''; refreshTargetUI(); save(); }); });
@@ -2438,11 +2535,11 @@ function periodLifeNote(g) {
     return h;
   }
 
-  function doEvalCur() {
-    if (!S.surnameH) { $('tab1Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; return; }
+  function doEvalCur(shouldScroll) {
+    if (!S.surnameH) { $('tab1Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
     syncCurFromInputs();
     var syls = curSylls(), chs = curChars();
-    if (!syls.length) { $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요.</div>'; return; }
+    if (!syls.length) { $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
     renderCurChips(); renderCurReadings(); renderCurUnknown();
     var full = chs.length === syls.length && chs.every(function (c) { return !!HANJA[c]; });
     var readings = syls.map(function (s, i) { return chosenReading(i) || s; });
@@ -2454,6 +2551,7 @@ function periodLifeNote(g) {
     });
     LAST.ev = ev;
     $('tab1Result').innerHTML = renderResult(ev, {});
+    if (shouldScroll) scrollToResult('tab1Result');
   }
   function bindTab1() {
     imeSafeBind($('curNameH'), function (v) { return koreanOnly(v, 2); }, function () {
@@ -2468,7 +2566,7 @@ function periodLifeNote(g) {
     imeSafeBind($('curHanja'), function (v) { return hanjaOnly(v, 2); }, function (val) {
       S.curHanja = val; renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
     });
-    $('evalCurBtn').addEventListener('click', doEvalCur);
+    $('evalCurBtn').addEventListener('click', function () { doEvalCur(true); });
   }
 
   /* ── 탭2: 이름 추천 ───────────────────────────────────────────────── */
@@ -2495,9 +2593,9 @@ function periodLifeNote(g) {
     box.innerHTML = h;
   }
   function doRecommend() {
-    if (!S.surnameH || !S.surnameHanja) { $('recResult').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; return; }
+    if (!S.surnameH || !S.surnameHanja) { $('recResult').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; scrollToResult('recResult'); return; }
     var miss = SURNAMES.some(function (s) { return s.missing && s.h === S.surnameH && s.hj === S.surnameHanja; });
-    if (miss) { $('recResult').innerHTML = '<div class="warn-box">선택한 성씨(서 俆)는 공개 자료에 글자 정보(획수·자원오행)가 없어 4격을 계산할 수 없습니다. 임의로 추정하지 않습니다.</div>'; return; }
+    if (miss) { $('recResult').innerHTML = '<div class="warn-box">선택한 성씨(서 俆)는 공개 자료에 글자 정보(획수·자원오행)가 없어 4격을 계산할 수 없습니다. 임의로 추정하지 않습니다.</div>'; scrollToResult('recResult'); return; }
     $('recResult').innerHTML = '<div class="note-soft">추천 계산 중…</div>';
     $('recommendBtn').disabled = true;
     setTimeout(function () {
@@ -2515,6 +2613,7 @@ function periodLifeNote(g) {
         $('recResult').innerHTML = '<div class="warn-box">추천 계산 중 문제가 생겼습니다: ' + esc(err.message || err) + '</div>';
       }
       $('recommendBtn').disabled = false;
+      scrollToResult('recResult');
     }, 30);
   }
   function renderRec(res, opts) {
@@ -2876,14 +2975,15 @@ function periodLifeNote(g) {
     h += '<div class="disclaimer">규칙 기반 참고 지표이며 통계로 검증된 예측이 아닙니다. 입력값은 이 기기에만 저장됩니다.</div></article>';
     return h;
   }
-  function doEvalHangul() {
-    if (!S.surnameH) { $('tab4Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; return; }
+  function doEvalHangul(shouldScroll) {
+    if (!S.surnameH) { $('tab4Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
     var nameH = hangulFromStr($('hangulName').value).slice(0, 3).join('');
     S.hangulName = nameH; if ($('hangulName').value !== nameH) $('hangulName').value = nameH; save();
-    if (!nameH) { $('tab4Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요. 예: 하늘이</div>'; return; }
+    if (!nameH) { $('tab4Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요. 예: 하늘이</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
     var res = evaluateHangulName({ surnameH: S.surnameH, givenH: nameH, school: S.school, familyNames: famList() });
     LAST.hangul = res;
     $('tab4Result').innerHTML = renderHangulResult(res);
+    if (shouldScroll) scrollToResult('tab4Result');
   }
 
   /* ── 글자 크게 보기 ── */
@@ -2927,6 +3027,82 @@ function periodLifeNote(g) {
     document.querySelectorAll('.js-birth-copy').forEach(function (b) { b.checked = !!S.includeBirthInCopy; });
   }
 
+  /* ── v3.2: 초심자 편의 — 결과 자동 스크롤 · 예시 체험 · 처음부터 지우기 ── */
+  function scrollToResult(id) {
+    setTimeout(function () {
+      var el = $(id); if (!el) return;
+      try {
+        var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      } catch (e) { try { el.scrollIntoView(true); } catch (e2) { } }
+    }, 120);
+  }
+  function setInputValue(id, val) {
+    var el = $(id); if (!el) return;
+    el.value = val;
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  function resetTab2Fields() {
+    S.fixedPos = 'none'; S.fixedText = ''; S.recMode = 'rec'; S.recNameH = ''; S.recLength = 2;
+    S.allowHeung1 = true; S.includeRare = false; S.easyWrite = false; S.familyText = ''; S.taste = 'modern'; S.genderFilter = true;
+    $('fixedText').value = ''; $('recNameH').value = ''; $('familyText').value = '';
+    $('allowHeung1').checked = true; $('includeRare').checked = false; $('easyWrite').checked = false; $('genderFilter').checked = true;
+    document.querySelectorAll('#fixedPosPills .pill-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-val') === 'none'); });
+    document.querySelectorAll('#recModePills .pill-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-val') === 'rec'); });
+    document.querySelectorAll('#recLengthPills .pill-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-val') === '2'); });
+    document.querySelectorAll('#tastePills .pill-btn').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-val') === 'modern'); });
+    $('fixedNameBox').classList.add('hidden'); $('recNameBox').classList.add('hidden'); $('recLengthBox').classList.remove('hidden');
+    updateFixedHint();
+  }
+  /* 예시 체험 — 예시 이름(김 도현 · 김 하늘이)은 지어낸 예시이며 사용자의 실제 이름이 아닙니다. */
+  function sampleTab1() {
+    setSurname('김', '金');
+    S.curReadings = {};
+    setInputValue('curNameH', '도현');
+    setInputValue('curHanja', '道賢');
+    save();
+    doEvalCur(true);
+  }
+  function sampleTab2() {
+    setSurname('김', '金');
+    S.presetId = 'hybrid_standard'; renderPresetUI();
+    resetTab2Fields();
+    save(); renderRecNotice();
+    doRecommend();
+  }
+  function sampleTab4() {
+    setSurname('김', '金');
+    setInputValue('hangulName', '하늘이');
+    save();
+    doEvalHangul(true);
+  }
+  function clearSaju() {
+    S.calType = 'solar'; S.by = ''; S.bm = ''; S.bd = ''; S.hourSlot = -1; S.gender = 'N';
+    S.saju = null; S.targetMode = 'auto'; S.manualYong = ''; S.manualHui = '';
+    $('sajuResult').innerHTML = '';
+    restoreSajuInputs(); refreshTargetUI(); save();
+  }
+  function clearTab1() {
+    S.curNameH = ''; S.curHanja = ''; S.curReadings = {}; LAST.ev = null;
+    $('curNameH').value = ''; $('curHanja').value = ''; $('tab1Result').innerHTML = '';
+    renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
+  }
+  function clearTab2() {
+    resetTab2Fields(); LAST.rec = null; $('recResult').innerHTML = '';
+    renderRecNotice(); save();
+  }
+  function clearTab4() {
+    S.hangulName = ''; $('hangulName').value = ''; LAST.hangul = null; $('tab4Result').innerHTML = '';
+    save();
+  }
+  function bindBeginnerHelp() {
+    var pairs = [
+      ['sampleTab1Btn', sampleTab1], ['sampleTab2Btn', sampleTab2], ['sampleTab4Btn', sampleTab4],
+      ['clearSajuBtn', clearSaju], ['clearTab1Btn', clearTab1], ['clearTab2Btn', clearTab2], ['clearTab4Btn', clearTab4]
+    ];
+    pairs.forEach(function (pr) { var el = $(pr[0]); if (el) el.addEventListener('click', pr[1]); });
+  }
+
   /* ── 초기화 ───────────────────────────────────────────────────────── */
   function bindTabs() { document.querySelectorAll('.tab-btn').forEach(function (b) { b.addEventListener('click', function () { switchTab(b.getAttribute('data-tab')); }); }); }
   function init() {
@@ -2959,7 +3135,8 @@ function periodLifeNote(g) {
     imeSafeBind($('familyText'), function (v) { return familyOnly(v, 30); }, function (val) { S.familyText = val; save(); });
     $('hangulName').value = S.hangulName || '';
     imeSafeBind($('hangulName'), function (v) { return koreanOnly(v, 3); }, function (val) { S.hangulName = val; save(); });
-    $('evalHangulBtn').addEventListener('click', doEvalHangul);
+    $('evalHangulBtn').addEventListener('click', function () { doEvalHangul(true); });
+    bindBeginnerHelp();
     // v3.1: 쓰기 쉬운 글자만 · 복사 문구 생년월일 포함(기본 꺼짐)
     $('easyWrite').checked = !!S.easyWrite;
     $('easyWrite').addEventListener('change', function () { S.easyWrite = this.checked; save(); renderRecNotice(); });
