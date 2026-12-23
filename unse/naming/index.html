@@ -198,7 +198,7 @@
     html.big-text body { zoom: 1; }
     html { font-size: 12pt; }
     body { background: #fff !important; background-image: none !important; }
-    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, details.howto-box, details.trust-box, details.updates-box, .font-note, .example-row, .clear-row, .reset-line, .actions, .run-status { display: none !important; }
+    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, details.howto-box, details.trust-box, .font-note, .example-row, .clear-row, .reset-line, .actions, .run-status { display: none !important; }
     #panel-tab1 { display: block !important; }
     .card, .eval-card { border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
     details.detail-box { border: 1px solid #999 !important; }
@@ -262,7 +262,7 @@
   .reassure-box { margin-top: 8px; background: #f0f7f4; border: 1.5px solid #86c5a8; border-radius: 12px; padding: 9px 12px; font-size: 15px; font-weight: 800; color: #123f2c; line-height: 1.6; }
   .copy-opt .chk-line { margin: 8px 0 0; font-size: 14px; font-weight: 700; }
   .copy-opt .chk-line input { width: 24px; height: 24px; }
-  /* ── v4.0: 신뢰 센터 · 업데이트 내역 · 한자 글꼴 안내 ── */
+  /* ── v4.0: 신뢰 센터 · 한자 글꼴 안내 ── */
   details.trust-box { background: #f0f7f4; border: 2px solid #4f9a7c; border-radius: 16px; padding: 0 14px; margin: 0 0 12px; }
   details.trust-box > summary { cursor: pointer; font-size: 18px; font-weight: 900; color: #0b3d24; padding: 13px 2px; line-height: 1.5; list-style-position: inside; }
   details.trust-box[open] > summary { border-bottom: 1.5px dashed #9ccdb8; padding-bottom: 9px; }
@@ -271,12 +271,6 @@
   details.trust-box ul { margin: 4px 0; padding-left: 20px; }
   details.trust-box li { margin: 3px 0; }
   details.trust-box b { color: var(--ink-main); }
-  details.updates-box { background: #f8f6ff; border: 2px solid #a99bd8; border-radius: 16px; padding: 0 14px; margin: 10px 0 0; }
-  details.updates-box > summary { cursor: pointer; font-size: 17px; font-weight: 900; color: #3b2d78; padding: 12px 2px; line-height: 1.5; list-style-position: inside; }
-  details.updates-box[open] > summary { border-bottom: 1.5px dashed #c3b8e8; padding-bottom: 8px; }
-  details.updates-box h3 { font-size: 15px; font-weight: 900; color: #3b2d78; margin: 12px 0 4px; }
-  details.updates-box ul { margin: 4px 0; padding-left: 20px; font-size: 14px; color: var(--ink-sub); line-height: 1.7; }
-  details.updates-box li { margin: 3px 0; }
   .font-note { margin: 0 0 12px; background: #fafafa; border: 1.5px dashed #b8b0a3; border-radius: 12px; padding: 8px 12px; font-size: 13.5px; font-weight: 700; color: #44403c; line-height: 1.6; }
   /* ── v3.2: 화면 상단 사용방법 접이식 상자 ── */
   details.howto-box { background: #fff7e0; border: 2.5px solid var(--gold); border-radius: 16px; padding: 0 14px; margin: 0 0 14px; box-shadow: 0 4px 0 #e7c98f, 0 8px 18px -12px rgba(28,25,23,.4); }
@@ -794,48 +788,6 @@
       <li>기존 다락 운세감정 일반판(`/unse/`)·매니저판(`/unse/manager/`)과 이전 작명 도우미 판들(`/unse/naming-lab/`, `/unse/naming-lab-v2/`, `/unse/naming-lab-v3/`)은 이 v4.0.2 때문에 한 글자도 바뀌지 않았습니다.</li>
       <li>복사 문구에 생년월일을 넣는 것은 <b>기본 꺼짐</b>입니다. 체크박스를 켜지 않으면 생년월일·태어난 시간·사주 원국이 복사 글에 들어가지 않습니다.</li>
       <li>실사용 자연스러움 지표·순한글 감정은 새로 더한 <b>규칙 기반 참고 지표</b>이며, 통계로 검증된 적중률·정확도가 아닙니다.</li>
-    </ul>
-  </details>
-
-  <!-- v4.0: 업데이트 내역 (개발 변경 내역은 본문에서 빼서 여기에만 둔다) -->
-  <details class="updates-box no-print" id="updatesBox">
-    <summary>📋 업데이트 내역</summary>
-    <h3>v4.0.2 · 2026-12-23 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전)</h3>
-    <ul>
-      <li><b>입력 인식 긴급 수정</b>: 이름 — 한글 칸에 한자(예: 乙相), 분해형 한글(NFD), 영문·자모만 넣었을 때 입력값이 말없이 지워지고 “이름(한글)을 아직 넣지 않으셨습니다”가 뜨던 문제를 고쳤습니다. 이제 입력값을 지우지 않고, 한자는 사전의 대표 음(乙相 → 을상)으로 자동으로 채워 바로 감정합니다.</li>
-      <li><b>한자 칸만 넣어도 감정</b>: 이름 — 한글 칸은 비우고 이름 — 한자 칸에 乙相만 넣어도 대표 음 을상으로 한글 칸을 채워 감정합니다. 사전에 없는 한자는 “한자 칸에 입력하신 글자를 사전에서 찾지 못했습니다”라고 알려 줍니다.</li>
-      <li><b>④ 한글 이름 칸 안내</b>: ④ 탭에 한자를 넣으면 “여기는 한글 이름 전용입니다. 한자 이름은 ① 이름 감정 탭에서 보실 수 있습니다.”와 [① 이름 감정 탭으로 옮기기] 버튼을 보여 줍니다. ①↔④ 탭에 이름을 적어 두고 빈칸에서 실행하면 그 이름으로 감정할지 한 번에 이어 줍니다.</li>
-      <li><b>자모·영문만 넣은 경우</b>: 지우지 않고 입력하신 내용(‘ㅇㅅ’, ‘abc’)을 그대로 보여 주며 “완성된 한글 이름을 찾지 못했습니다”라고 안내합니다.</li>
-      <li><b>브랜드 표시</b>: 乙相 로고를 화면 위·아래(제작 · 다락 조을상)와 입장 화면에 넣었습니다(외부 요청 없이 파일 안에 포함, 인쇄에도 표시).</li>
-    </ul>
-    <h3>v4.0.1 · 2026-12-23 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전)</h3>
-    <ul>
-      <li><b>먹통처럼 보이지 않는 안내</b>: 실행 버튼(사주 계산하기·이 이름 감정하기·이름 20개 추천받기·이 한글 이름 감정하기)에서 필수 입력이 빠지거나 오류가 나면 주황·붉은 <b>큰 경고 상자</b>를 화면 가운데로 가져옵니다. 성씨를 아직 고르지 않았을 때는 <b>[2번 성씨 고르러 가기]</b> 버튼으로 성씨 칸을 바로 강조합니다.</li>
-      <li><b>결과 확인 줄</b>: 정상 결과가 나오면 버튼 바로 아래에 ✅ 상태 줄을 보여 주고 결과 칸으로 부드럽게 이동합니다.</li>
-      <li><b>버전 표시 v4.0.1</b>: 화면 배지·제목·푸터·복사 문구·DB 안내를 v4.0.1로 통일해 예전 캐시 화면(v4.0)과 구분할 수 있습니다.</li>
-      <li><b>변경 없음</b>: 계산 로직·자동 품질 필터·안드로이드 한글·한자 입력 안전장치는 그대로입니다.</li>
-    </ul>
-    <h3>v4.0 · 2026-12-23 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전)</h3>
-    <ul>
-      <li><b>추천 풀 정리</b>: 기본 추천 풀을 자동 품질 게이트로 전환 — 훈 있음 + 인기·보통 계층 + 훈 의심 키워드·부수 규칙 자동 제외(1,969자). 擯·罠·撙·嶙·蝦 5자를 명시 제외하고 사유 기록. 제외 글자는 사전 검색·① 직접 입력에서 그대로 허용.</li>
-      <li><b>한자 주석</b>: 潤의 대표 훈을 ‘윤택할/젖을’로 하고 ‘다른 훈: 불을 (물에 불어 윤택함)’ 병기. 薳 원획 20·필획 16 재검산(Unihan 140.14 / 16). 다중 음 245자 메모 누락 0건 확인. recOrder를 인기 한자 음 빈도 기반 165음으로 확장(병·돌·말·술 포함, 감점 없음).</li>
-      <li><b>표기 정리</b>: 화면 버전 v4.0 통일, 푸터에 v4.0·2026-12-23·DB 2.1.0 표기(배포 커밋 해시는 CHANGELOG.md 참조). 자동 산출값은 ‘보완 오행(간이)’으로 통일하고 결과 요약 첫 줄·카톡 복사 문구·인쇄본에 포함. 개발 변경 내역을 이 상자로 이동.</li>
-      <li><b>신뢰 센터</b>: 근거·한계·검수 상태·9,389/9,349/9,097 수치 설명·오류 제보 안내를 접이식 상자로 추가.</li>
-      <li><b>개인정보 문구 정확화</b>: “입력하신 내용은 외부로 전송하지 않습니다. 사이트 접속 기록은 호스팅 서비스(GitHub Pages)에 남을 수 있습니다.” 공용 기기 안내 추가. 복사 문구 생년월일 넣기 기본 꺼짐 유지.</li>
-      <li><b>호환성·접근성</b>: 한자 글꼴 fallback 지정과 미지원 환경 안내, 주요 입력 aria-label, 인터넷 글꼴 요청 제거(글꼴을 외부에서 불러오지 않음), 핀치 확대 허용 유지, noindex·nofollow(지인 베타 안전 기본값).</li>
-      <li><b>검증</b>: 자동 검증 전체 통과 · 결정론 골든셋 100건 100/100 · IME 조합 중 삭제 0회 · v3.2 대비 추천 상위 20 비교표 · 점수 계수 ±20% 민감도 실측. <b>사람 검수(B5)는 미실시</b>.</li>
-    </ul>
-    <h3>v3.2 · 2026-12-23</h3>
-    <ul>
-      <li>화면 상단 ‘📖 처음이세요? 사용방법 보기’ 접이식 상자 · 예시로 바로 체험 3종 · 결과 자동 스크롤 · 버튼 터치 높이 48px+ · ‘처음부터 지우기’ 4곳.</li>
-    </ul>
-    <h3>v3.1 · 2026-12-23</h3>
-    <ul>
-      <li>금지 음절 2단계(병·돌·말·술은 감점 없이 참고 안내) · 복사 문구 생년월일 넣기 체크박스(기본 꺼짐) · 시간 모름 12시진 안정 모드 · 두 학파 모두 좋음 배지 · 낙인 방지 문구 · 쓰기 쉬운 글자만·같은 한자 3회 상한·받침 균형.</li>
-    </ul>
-    <h3>v3.0 · 2026-12-23</h3>
-    <ul>
-      <li>④ 한글 이름(순한글) 감정 탭 · 🗂️ 비교함(최대 4개) · 실사용 자연스러움 지표(참고) · 추천 자연스러움 개선 · 카톡·문자용 순수 텍스트 요약 복사 · 글자 크게 보기 · 4격 시기별 생활 풀이.</li>
     </ul>
   </details>
 
