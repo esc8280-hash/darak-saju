@@ -4,12 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="robots" content="noindex,nofollow" />
-<meta property="og:title" content="多樂 작명·이름감정 도우미 v4.0 (지인 배포 전 베타)" />
+<meta property="og:title" content="多樂 작명·이름감정 도우미 v4.0.1 (지인 배포 전 베타)" />
 <meta property="og:description" content="사주의 음양오행에 맞춰 이름을 감정·추천합니다. 인명용 한자 9,097자·성씨 206개. 사람(전문 작명가) 독립 검수 전 베타이며, 규칙 기반 전통 참고지표입니다." />
 <meta property="og:type" content="website" />
 <meta name="theme-color" content="#102a2e" />
-<meta name="description" content="多樂 작명·이름감정 도우미 v4.0 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전) — 사주의 음양오행에 맞춰 이름을 감정·추천합니다. 인명용 한자 9,097자·성씨 206개. 규칙 기반 전통 참고지표이며 통계로 검증된 예측이 아닙니다. 입력하신 내용은 외부로 전송하지 않습니다." />
-<title>多樂 작명·이름감정 도우미 (v4.0)</title>
+<meta name="description" content="多樂 작명·이름감정 도우미 v4.0.1 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전) — 사주의 음양오행에 맞춰 이름을 감정·추천합니다. 인명용 한자 9,097자·성씨 206개. 규칙 기반 전통 참고지표이며 통계로 검증된 예측이 아닙니다. 입력하신 내용은 외부로 전송하지 않습니다." />
+<title>多樂 작명·이름감정 도우미 (v4.0.1)</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='38,8 82,8 112,38 112,82 82,112 38,112 8,82 8,38' fill='%2312383b' stroke='%23d4a84f' stroke-width='5'/%3E%3Ctext x='60' y='69' text-anchor='middle' fill='%23fbe7a1' font-family='serif' font-weight='bold' font-size='32'%3E%E5%A4%9A%E6%A8%82%3C/text%3E%3C/svg%3E" />
 <style>
   :root {
@@ -51,6 +51,15 @@
   .name-notice { margin-top: 6px; padding: 10px 12px; border-radius: 12px; background: #fff7e6; border: 1.5px solid #f59e0b; color: #7c2d12; font-size: 14px; font-weight: 800; line-height: 1.55; }
   .name-notice.hidden { display: none; }
   .name-fix-btn { display: inline-block; margin: 4px 0 0 4px; min-height: 44px; padding: 6px 14px; border-radius: 10px; border: 1.5px solid #b45309; background: #fff; color: #7c2d12; font-size: 14px; font-weight: 900; touch-action: manipulation; }
+  /* ── v4.0.1: 먹통 방지 — 큰 경고 상자 · [2번 성씨 고르러 가기] · 실행 상태 줄 ── */
+  .warn-box.big-warn { background: #fff5f5; border: 3px solid #dc2626; border-left-width: 10px; border-radius: 14px; padding: 14px 14px 13px; font-size: 17px; font-weight: 900; color: #7f1d1d; margin-top: 10px; line-height: 1.6; box-shadow: 0 8px 20px -10px rgba(220,38,38,.55); }
+  .warn-box.big-warn .big-warn-title { display: block; font-size: 18.5px; font-weight: 900; margin-bottom: 4px; color: #991b1b; }
+  .big-warn-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 10px; padding: 8px 18px; border-radius: 12px; border: 2px solid #b45309; background: #fffbeb; color: #7c2d12; font-size: 16.5px; font-weight: 900; line-height: 1.4; touch-action: manipulation; }
+  .big-warn-btn:active { transform: scale(.98); }
+  .run-status { display: block; margin-top: 8px; padding: 9px 12px; border-radius: 12px; background: #effaf3; border: 1.5px solid #16a34a; color: #14532d; font-size: 16px; font-weight: 900; line-height: 1.5; }
+  .run-status.is-warn { background: #fff5f5; border-color: #dc2626; color: #7f1d1d; }
+  .run-status.hidden { display: none; }
+  .surname-highlight { outline: 4px solid #d97706 !important; outline-offset: 2px; box-shadow: 0 0 0 6px rgba(250,204,21,.7) !important; }
   .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .row > * { flex: 1 1 0; min-width: 0; }
   .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
@@ -189,7 +198,7 @@
     html.big-text body { zoom: 1; }
     html { font-size: 12pt; }
     body { background: #fff !important; background-image: none !important; }
-    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, details.howto-box, details.trust-box, details.updates-box, .font-note, .example-row, .clear-row, .reset-line, .actions { display: none !important; }
+    .no-print, .hero, .top-notice, footer, .tabs, #sajuCard, #surnameCard, #settingCard, #panel-tab2, #panel-tab3, details.guide, details.howto-box, details.trust-box, details.updates-box, .font-note, .example-row, .clear-row, .reset-line, .actions, .run-status { display: none !important; }
     #panel-tab1 { display: block !important; }
     .card, .eval-card { border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
     details.detail-box { border: 1px solid #999 !important; }
@@ -298,7 +307,7 @@
       <text x="70" y="79" text-anchor="middle" fill="url(#jadeGoldTop)" class="font-serif-kr" font-weight="900" font-size="25" letter-spacing="2">多樂</text>
     </svg>
   </div>
-  <div class="badge">v4.0 · 사람(전문 작명가) 독립 검수 전 베타</div>
+  <div class="badge">v4.0.1 · 사람(전문 작명가) 독립 검수 전 베타</div>
   <h1 class="font-serif-kr">多樂 작명·이름감정 도우미</h1>
   <p class="subtitle">사주의 음양오행에 맞춰 이름을 감정·추천합니다</p>
   <button type="button" class="hero-btn" id="bigTextBtn" aria-pressed="false">🔍 글자 크게 보기</button>
@@ -332,7 +341,7 @@
     <h3>3. ② 이름 추천(작명)</h3>
     <ul>
       <li><b>어떤 기준으로 볼까요?</b>에서 마음에 드는 기준을 하나 고릅니다 — 다락 혼합 표준(기본) · 현대 감각·예쁜 이름 우선 · 정통 엄격형.</li>
-      <li>v4.0 기본 추천 풀은 <b>자동 품질 필터</b>(훈 의심 키워드·부수 규칙·명시 제외 5자)를 통과한 글자만 씁니다. 사전 검색과 ① 직접 입력에서는 제외된 글자도 그대로 쓸 수 있습니다.</li>
+      <li>v4.0.1 기본 추천 풀은 <b>자동 품질 필터</b>(훈 의심 키워드·부수 규칙·명시 제외 5자)를 통과한 글자만 씁니다. 사전 검색과 ① 직접 입력에서는 제외된 글자도 그대로 쓸 수 있습니다.</li>
       <li>필요하면 <b>돌림자(항렬자)</b>를 앞글자·뒷글자 고정으로 넣고(한글·한자 모두 가능), <b>가족·형제 이름</b> · <b>쓰기 쉬운 글자만</b> · <b>81수리 흉 1개 허용</b>을 고릅니다.</li>
       <li><b>이름 20개 추천받기</b>를 누른 뒤 후보마다 <b>자세히 보기</b> · <b>⭐ 비교함에 담기</b> · <b>① 탭에서 감정하기</b>로 이어 갑니다.</li>
     </ul>
@@ -367,7 +376,7 @@
   <div class="top-notice">
     📜 <b>전통 참고지표 안내</b> — 81수리·발음오행·자원오행·음양은 옛 성명학의 <b>참고 지표</b>입니다. <b>규칙 기반 참고이며 통계로 검증된 예측이 아닙니다.</b> <b>출생신고 전 가족관계등록 기준을 재확인하세요.</b> <b>전문 작명가 상담을 대체하지 않습니다.</b><br>🔒 입력하신 내용은 외부로 전송하지 않습니다. 사이트 접속 기록은 호스팅 서비스(GitHub Pages)에 남을 수 있습니다. 입력값과 비교함은 이 기기(브라우저)에만 저장됩니다 — 비교함과 입력값이 이 기기에 남을 수 있어, 공용 기기에서는 ‘처음부터 지우기’로 비워 주세요.
   </div>
-  <div class="db-badge">📚 <b>v4.0 · DB v2.1.0 (기준일 2024-06-11)</b> · 인명용 한자 9,097자 · 성씨 206개(복성 13) · 81수리 1~81 · 기본 추천 풀 <b>자동 품질 필터 통과 1,969자</b>(인기·보통 계층, 자동 기준) · 자동 검증(내부 일관성) 통과 · <b>사람(전문 작명가) 독립 검수 전 베타</b> · 사주 보완은 <b>보완 오행(간이)</b> — 오행 개수 기반이며 정밀 용신 결과 붙여넣기는 추후 연동</div>
+  <div class="db-badge">📚 <b>v4.0.1 · DB v2.1.0 (기준일 2024-06-11)</b> · 인명용 한자 9,097자 · 성씨 206개(복성 13) · 81수리 1~81 · 기본 추천 풀 <b>자동 품질 필터 통과 1,969자</b>(인기·보통 계층, 자동 기준) · 자동 검증(내부 일관성) 통과 · <b>사람(전문 작명가) 독립 검수 전 베타</b> · 사주 보완은 <b>보완 오행(간이)</b> — 오행 개수 기반이며 정밀 용신 결과 붙여넣기는 추후 연동</div>
   <div class="font-note">🔤 한자가 네모(□)로 보이면 이 기기에 한자 글꼴이 없을 수 있습니다. 이 화면은 글꼴을 인터넷에서 불러오지 않고 기기에 있는 글꼴(Noto Serif KR·바탕·명조 등)을 사용하므로, 다른 기기나 브라우저에서 열어 보시면 좋습니다.</div>
   <!-- v4.0: 신뢰 센터 (접이식) -->
   <details class="trust-box no-print" id="trustBox">
@@ -447,6 +456,7 @@
       <button type="button" class="pill-btn active" data-val="N">상관없음</button>
     </div>
     <button type="button" class="btn-main" id="calcSajuBtn">사주 계산하기</button>
+    <div id="sajuStatus" class="run-status hidden" role="status" aria-live="polite"></div>
     <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearSajuBtn">🧹 처음부터 지우기</button></div>
     <div id="sajuResult"></div>
     <details style="margin-top:10px;">
@@ -537,6 +547,7 @@
     <div id="curReadingBox"></div>
     <div id="curUnknownBox"></div>
     <button type="button" class="btn-main" id="evalCurBtn">이 이름 감정하기</button>
+    <div id="evalCurStatus" class="run-status hidden" role="status" aria-live="polite"></div>
     <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab1Btn">🧹 처음부터 지우기</button></div>
     <div id="tab1Result" class="print-area"></div>
   </section>
@@ -602,6 +613,7 @@
     <label class="chk-line"><input type="checkbox" id="includeRare" /> <span><b>희귀 한자 포함</b> — 기본은 희귀 6,167자를 추천에서 뺍니다. 뜻이 있는 희귀 글자만 포함합니다.</span></label>
     <div id="recNotice" class="note-soft"></div>
     <button type="button" class="btn-main" id="recommendBtn">이름 20개 추천받기</button>
+    <div id="recStatus" class="run-status hidden" role="status" aria-live="polite"></div>
     <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab2Btn">🧹 처음부터 지우기</button></div>
     <div id="recResult" class="print-area"></div>
   </section>
@@ -637,6 +649,7 @@
     <div id="hangulNameNotice" class="name-notice hidden" role="status" aria-live="polite"></div>
     <div class="help-line">한자 없이 쓰는 순한글 이름입니다. 소리와 부르기 편함만 봅니다.</div>
     <button type="button" class="btn-main" id="evalHangulBtn">이 한글 이름 감정하기</button>
+    <div id="evalHangulStatus" class="run-status hidden" role="status" aria-live="polite"></div>
     <div class="clear-row no-print"><button type="button" class="clear-btn" id="clearTab4Btn">🧹 처음부터 지우기</button></div>
     <div id="tab4Result" class="print-area"></div>
   </section>
@@ -679,7 +692,7 @@
       <li>자원오행: 214부수 통설표 + 문헌·실무 다수설 예외 34자. 원획: 강희자전 원획 — 출처가 다른 232자는 숨기지 않고 <b>“출처에 따라 다름”</b>으로 표시하며, 상세 보기에만 사유를 적습니다.</li>
       <li>불용 2단계: 자동 제외(명백한 부정 의미) 132자 · <b>“전통 학파 주의 글자”</b> 249자(明·美·福·愛 포함 — 기본 기준에서는 그대로 선택 가능, 감점 없음). <b>외부 AI 도구의 참고 의견</b>은 사람 전문가 검수가 아닌 참고 의견으로만 반영했습니다.</li>
       <li>다중 음 245자 · 훈 미상 1,897자(임의 보충 안 함) · 희귀 6,167자(기본 추천 제외)</li>
-      <li>v4.0 <b>기본 추천 품질 게이트</b>: 훈 있음 + 인기·보통 계층 + 의심 키워드·부수 규칙 자동 제외 → <b>1,969자</b> 통과(제외 961자, 그중 훈 미상 807자). 명시 제외 5자(擯·罠·撙·嶙·蝦)는 사유를 기록했습니다. 제외된 글자도 사전 검색·① 직접 입력에서는 그대로 허용합니다.</li>
+      <li>v4.0.1 <b>기본 추천 품질 게이트</b>: 훈 있음 + 인기·보통 계층 + 의심 키워드·부수 규칙 자동 제외 → <b>1,969자</b> 통과(제외 961자, 그중 훈 미상 807자). 명시 제외 5자(擯·罠·撙·嶙·蝦)는 사유를 기록했습니다. 제외된 글자도 사전 검색·① 직접 입력에서는 그대로 허용합니다.</li>
       <li><b>사람 검수 상태</b>: 사람(전문 작명가) 독립 검수 <b>미실시(☐)</b> — 검수 전 베타입니다. 검수용 표(훈 있는 인기·보통 계층 2,123자)를 따로 준비해 두었습니다. 자동 검증은 내부 일관성 시험입니다.</li>
     </ul>
     <h3>6. 보완 오행(간이) 고지 · 시간 모름 안정 모드</h3>
@@ -692,7 +705,7 @@
     <ul>
       <li>당사주 기능은 넣지 않았습니다. 이름으로 운명·건강·수명을 단정하지 않습니다.</li>
       <li>입력하신 내용은 외부로 전송하지 않습니다. 사이트 접속 기록은 호스팅 서비스(GitHub Pages)에 남을 수 있습니다. 입력값은 이 기기의 localStorage에만 저장되며, 인쇄·PDF 저장도 이 기기 안에서만 합니다. 비교함과 입력값이 이 기기에 남을 수 있어, 공용 기기에서는 ‘처음부터 지우기’로 비워 주세요.</li>
-      <li>기존 다락 운세감정 일반판(`/unse/`)·매니저판(`/unse/manager/`)과 이전 작명 도우미 판들(`/unse/naming-lab/`, `/unse/naming-lab-v2/`, `/unse/naming-lab-v3/`)은 이 v4.0 때문에 한 글자도 바뀌지 않았습니다.</li>
+      <li>기존 다락 운세감정 일반판(`/unse/`)·매니저판(`/unse/manager/`)과 이전 작명 도우미 판들(`/unse/naming-lab/`, `/unse/naming-lab-v2/`, `/unse/naming-lab-v3/`)은 이 v4.0.1 때문에 한 글자도 바뀌지 않았습니다.</li>
       <li>복사 문구에 생년월일을 넣는 것은 <b>기본 꺼짐</b>입니다. 체크박스를 켜지 않으면 생년월일·태어난 시간·사주 원국이 복사 글에 들어가지 않습니다.</li>
       <li>실사용 자연스러움 지표·순한글 감정은 새로 더한 <b>규칙 기반 참고 지표</b>이며, 통계로 검증된 적중률·정확도가 아닙니다.</li>
     </ul>
@@ -701,6 +714,13 @@
   <!-- v4.0: 업데이트 내역 (개발 변경 내역은 본문에서 빼서 여기에만 둔다) -->
   <details class="updates-box no-print" id="updatesBox">
     <summary>📋 업데이트 내역</summary>
+    <h3>v4.0.1 · 2026-12-23 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전)</h3>
+    <ul>
+      <li><b>먹통처럼 보이지 않는 안내</b>: 실행 버튼(사주 계산하기·이 이름 감정하기·이름 20개 추천받기·이 한글 이름 감정하기)에서 필수 입력이 빠지거나 오류가 나면 주황·붉은 <b>큰 경고 상자</b>를 화면 가운데로 가져옵니다. 성씨를 아직 고르지 않았을 때는 <b>[2번 성씨 고르러 가기]</b> 버튼으로 성씨 칸을 바로 강조합니다.</li>
+      <li><b>결과 확인 줄</b>: 정상 결과가 나오면 버튼 바로 아래에 ✅ 상태 줄을 보여 주고 결과 칸으로 부드럽게 이동합니다.</li>
+      <li><b>버전 표시 v4.0.1</b>: 화면 배지·제목·푸터·복사 문구·DB 안내를 v4.0.1로 통일해 예전 캐시 화면(v4.0)과 구분할 수 있습니다.</li>
+      <li><b>변경 없음</b>: 계산 로직·자동 품질 필터·안드로이드 한글·한자 입력 안전장치는 그대로입니다.</li>
+    </ul>
     <h3>v4.0 · 2026-12-23 (지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전)</h3>
     <ul>
       <li><b>추천 풀 정리</b>: 기본 추천 풀을 자동 품질 게이트로 전환 — 훈 있음 + 인기·보통 계층 + 훈 의심 키워드·부수 규칙 자동 제외(1,969자). 擯·罠·撙·嶙·蝦 5자를 명시 제외하고 사유 기록. 제외 글자는 사전 검색·① 직접 입력에서 그대로 허용.</li>
@@ -731,8 +751,8 @@
   </div>
 
   <footer>
-    <div class="font-serif-kr" style="font-size:16px;font-weight:900;color:#7c2d12;">多樂 작명·이름감정 도우미 · v4.0 · 2026-12-23 · DB 2.1.0</div>
-    <div>v4.0 · 2026-12-23 · DB 2.1.0 · 배포 커밋 해시는 CHANGELOG.md 참조</div>
+    <div class="font-serif-kr" style="font-size:16px;font-weight:900;color:#7c2d12;">多樂 작명·이름감정 도우미 · v4.0.1 · 2026-12-23 · DB 2.1.0</div>
+    <div>v4.0.1 · 2026-12-23 · DB 2.1.0 · 배포 커밋 해시는 CHANGELOG.md 참조</div>
     인명용 한자표 기준일 2024-06-11 · 사람(전문 작명가) 독립 검수 전 베타 · 전통 참고지표 기반 · 입력값은 이 기기에만 저장
   </footer>
 </main>
@@ -2196,7 +2216,7 @@ function periodLifeNote(g) {
 
 /* ===== app_v4.js ===== */
 /* =====================================================================
-   多樂 작명·이름감정 도우미 — v4.0 화면 스크립트
+   多樂 작명·이름감정 도우미 — v4.0.1 화면 스크립트
    입력값은 이 기기의 localStorage에만 저장합니다. 입력하신 내용은 외부로 전송하지 않습니다.
    ===================================================================== */
 (function () {
@@ -2345,6 +2365,47 @@ function periodLifeNote(g) {
     renderOneNameNotice('hangulName', 'hangulNameNotice', 3, S.surnameH);
   }
 
+  /* ── v4.0.1: 먹통 방지 — 큰 경고 상자 · [2번 성씨 고르러 가기] · 실행 상태 줄 ─────────────
+     필수 값이 빠졌거나 오류가 있을 때는 작은 문구 대신 눈에 띄는 큰 경고 상자를 화면 가운데로 가져온다.
+     정상 결과가 나오면 버튼 바로 아래 상태 줄에 ✅로 알리고 결과 칸으로 부드럽게 이동한다. */
+  function bigWarnHtml(title, body, opt) {
+    opt = opt || {};
+    var h = '<div class="warn-box big-warn" role="alert"><span class="big-warn-title">' + esc(title) + '</span>' + body;
+    if (opt.fixEl) h += '<br><button type="button" class="big-warn-btn js-big-fix" data-fix-el="' + esc(opt.fixEl) + '" data-fix-val="' + esc(opt.fixVal || '') + '">' + esc(opt.fixLabel || '이름만 남기기') + '</button>';
+    if (opt.goSurname) h += '<br><button type="button" class="big-warn-btn js-go-surname">2번 성씨 고르러 가기</button>';
+    h += '</div>';
+    return h;
+  }
+  function scrollToCenterEl(el) {
+    if (!el) return;
+    setTimeout(function () {
+      try {
+        var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      } catch (e) { try { el.scrollIntoView(true); } catch (e2) { } }
+    }, 60);
+  }
+  function showBigWarn(containerId, title, body, opt) {
+    var box = $(containerId); if (!box) return;
+    box.innerHTML = bigWarnHtml(title, body, opt);
+    scrollToCenterEl(box.querySelector('.big-warn'));
+  }
+  function setRunStatus(statusId, text, isWarn) {
+    var el = $(statusId); if (!el) return;
+    if (!text) { el.textContent = ''; el.classList.add('hidden'); el.classList.remove('is-warn'); return; }
+    el.textContent = text; el.classList.remove('hidden'); el.classList.toggle('is-warn', !!isWarn);
+  }
+  function goToSurname() {
+    var sel = $('surnameSel'); if (!sel) return;
+    try {
+      var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+      sel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    } catch (e) { try { sel.scrollIntoView(true); } catch (e2) { } }
+    sel.classList.remove('surname-highlight'); void sel.offsetWidth; sel.classList.add('surname-highlight');
+    setTimeout(function () { try { sel.focus({ preventScroll: true }); } catch (e) { try { sel.focus(); } catch (e2) { } } }, 320);
+    setTimeout(function () { sel.classList.remove('surname-highlight'); }, 2400);
+  }
+
   /* ── 사주 ─────────────────────────────────────────────────────────── */
   function fillDateSelects() {
     var ySel = $('birthYear'), mSel = $('birthMonth');
@@ -2390,7 +2451,7 @@ function periodLifeNote(g) {
   }
   function renderSaju() {
     var r = S.saju; if (!r) { $('sajuResult').innerHTML = ''; return; }
-    if (r.error) { $('sajuResult').innerHTML = '<div class="warn-box">' + esc(r.error) + '</div>'; return; }
+    if (r.error) { $('sajuResult').innerHTML = '<div class="warn-box big-warn" role="alert"><span class="big-warn-title">⚠️ 사주를 계산하지 못했습니다</span>' + esc(r.error) + '</div>'; return; }
     var h = '<div class="pillar-grid">';
     r.pillars.forEach(function (p) { h += '<div class="pillar"><div class="p-label">' + esc(p.label) + '</div><div class="p-han">' + (p.stem >= 0 ? STEMS[p.stem] + BRANCHES[p.branch] : '—') + '</div></div>'; });
     h += '</div><div class="small" style="margin-top:6px;">양력 ' + r.solar.y + '.' + r.solar.m + '.' + r.solar.d + (r.lunar ? ' (음력 입력)' : '') + (r.hourKnown ? '' : ' · 시간 모름') + '</div>';
@@ -2423,10 +2484,20 @@ function periodLifeNote(g) {
     document.querySelectorAll('#genderPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.gender = b.getAttribute('data-val'); document.querySelectorAll('#genderPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); save(); renderRecNotice(); }); });
     $('calcSajuBtn').addEventListener('click', function () {
       var y = parseInt($('birthYear').value, 10), m = parseInt($('birthMonth').value, 10), d = parseInt($('birthDay').value, 10);
-      if (!y || !m || !d) { $('sajuResult').innerHTML = '<div class="warn-box">태어난 해·달·날을 모두 골라 주세요.</div>'; return; }
+      if (!y || !m || !d) {
+        showBigWarn('sajuResult', '⚠️ 태어난 해·달·날을 아직 다 고르지 않으셨습니다', '1번 사주의 <b>태어난 날</b>에서 해·달·날을 모두 골라 주세요.<br>(태어난 시간을 모르시면 그대로 두세요 — 시간 모름 안정 모드로 계산합니다.)');
+        setRunStatus('sajuStatus', '⚠️ 태어난 해·달·날을 모두 골라 주세요.', true);
+        return;
+      }
       S.by = String(y); S.bm = String(m); S.bd = String(d); S.hourSlot = parseInt($('birthHour').value, 10);
       S.saju = computeSajuSimple({ calType: S.calType, y: y, m: m, d: d, hourSlot: S.hourSlot });
       S.targetMode = 'auto'; renderSaju(); refreshTargetUI(); save(); renderRecNotice();
+      if (S.saju && S.saju.error) {
+        showBigWarn('sajuResult', '⚠️ 사주를 계산하지 못했습니다', esc(S.saju.error));
+        setRunStatus('sajuStatus', '⚠️ ' + S.saju.error, true);
+      } else {
+        setRunStatus('sajuStatus', '✅ 아래에 사주 계산 결과가 나왔습니다', false);
+      }
       scrollToResult('sajuResult');
     });
     document.querySelectorAll('#yongPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.targetMode = 'manual'; S.manualYong = b.getAttribute('data-el'); if (S.manualHui === S.manualYong) S.manualHui = ''; refreshTargetUI(); save(); }); });
@@ -2757,16 +2828,31 @@ function periodLifeNote(g) {
     commitImeFields();
     syncCurFromInputs();
     renderNameNotices();
-    if (!S.surnameH) { $('tab1Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab1Result'); return; }
+    if (!S.surnameH) {
+      showBigWarn('tab1Result', '⚠️ 성씨를 아직 고르지 않으셨습니다', '위 <b>2번 성씨 고르기</b>에서 성씨를 먼저 골라 주세요.<br>성씨를 고르신 뒤 다시 <b>이 이름 감정하기</b>를 누르시면 결과가 나옵니다.', { goSurname: true });
+      setRunStatus('evalCurStatus', '⚠️ 먼저 2번 성씨를 골라 주세요.', true);
+      return;
+    }
     var syls = curSylls();
-    if (!syls.length) { $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요.</div>'; renderCurChips(); if (shouldScroll) scrollToResult('tab1Result'); return; }
+    if (!syls.length) {
+      showBigWarn('tab1Result', '⚠️ 이름(한글)을 아직 넣지 않으셨습니다', '① 이름 감정의 <b>이름 — 한글</b> 칸에 이름을 적어 주세요. 예: 도현<br>한자를 모르시면 한글만 적고 아래에 나오는 한자 목록을 누르셔도 됩니다.');
+      setRunStatus('evalCurStatus', '⚠️ 이름(한글)을 먼저 넣어 주세요.', true);
+      renderCurChips();
+      return;
+    }
     if (syls.length > 2) {
       var ni = nameNoticeInfo($('curNameH').value, 2, S.surnameH);
       var msg = '이름은 1~2글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 도현) 적어 주세요.';
-      if (ni && ni.kind === 'surname-prefix') msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
-      $('tab1Result').innerHTML = '<div class="warn-box">' + msg + ' <span class="small">(지금 ' + syls.length + '글자: ' + esc(syls.join('')) + ')</span></div>';
+      var noun = '이름은 1~2글자만 적어 주세요.';
+      var fixOpt = null;
+      if (ni && ni.kind === 'surname-prefix') {
+        msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
+        noun = '‘' + ni.surname + '’는 성씨입니다. ‘' + ni.rest + '’만 적으시면 됩니다.';
+        fixOpt = { fixEl: 'curNameH', fixVal: ni.fix, fixLabel: '이름만 남기기 (' + ni.rest + ')' };
+      }
+      showBigWarn('tab1Result', '⚠️ 이름 칸을 확인해 주세요', msg + ' <span class="small">(지금 ' + syls.length + '글자: ' + esc(syls.join('')) + ')</span>', fixOpt);
+      setRunStatus('evalCurStatus', '⚠️ ' + noun, true);
       renderCurChips(); renderCurReadings(); renderCurUnknown();
-      if (shouldScroll) scrollToResult('tab1Result');
       return;
     }
     var slotArr = curSlotArr();
@@ -2774,9 +2860,9 @@ function periodLifeNote(g) {
     var chosenCount = slotArr.filter(Boolean).length;
     /* 이름 글자 수와 한자 자리 수가 어긋나면(예: 이름을 줄였는데 뒤 한자가 남음) 말없이 자르지 않고 그때만 안내한다. */
     if (chosenCount > syls.length || (syls.length < 2 && !!slotArr[1])) {
-      $('tab1Result').innerHTML = '<div class="warn-box">이름(한글)은 ' + syls.length + '글자인데 한자가 ' + chosenCount + '글자 골라져 있습니다. 글자 수를 맞춰 주세요. (한자 칸을 고치시거나 이름을 ' + chosenCount + '글자에 맞춰 주세요.)</div>';
+      showBigWarn('tab1Result', '⚠️ 이름 글자 수와 한자 자리 수가 맞지 않습니다', '이름(한글)은 ' + syls.length + '글자인데 한자가 ' + chosenCount + '글자 골라져 있습니다. 글자 수를 맞춰 주세요. (한자 칸을 고치시거나 이름을 ' + chosenCount + '글자에 맞춰 주세요.)');
+      setRunStatus('evalCurStatus', '⚠️ 이름 글자 수와 한자 자리 수를 맞춰 주세요.', true);
       renderCurChips(); renderCurReadings(); renderCurUnknown();
-      if (shouldScroll) scrollToResult('tab1Result');
       return;
     }
     renderCurChips(); renderCurReadings(); renderCurUnknown();
@@ -2796,6 +2882,7 @@ function periodLifeNote(g) {
       pre = '<div class="note-soft">한자가 아직 ' + (missing.length ? missing.join('·') + ' 자리가 ' : '') + '모두 골라지지 않아 한글 이름으로 감정했습니다. 한자를 모두 고르면 한자 이름으로 다시 감정합니다.</div>';
     }
     $('tab1Result').innerHTML = pre + renderResult(ev, {});
+    setRunStatus('evalCurStatus', '✅ 아래에 감정 결과가 나왔습니다', false);
     if (shouldScroll) scrollToResult('tab1Result');
   }
   function bindTab1() {
@@ -2834,7 +2921,7 @@ function periodLifeNote(g) {
     var t = targetObj();
     var h = '지금 설정: <b>' + esc(preset().name) + '</b> · 발음오행 <b>' + (S.school === 'haerye' ? '해례본' : '운해본') + '</b> · 보완 ' + (t ? ('<b>' + esc(targetLabel(t)) + '</b>(' + (t.kind === 'manual' ? '직접 지정' : (t.kind === 'stable' ? '시간 모름 12시진 공통' : '간이 산출')) + ')') : (S.saju && S.saju.reserved ? '<b>보완 오행(간이) 판단 유보</b>(중립 계산 — 직접 지정해 주세요)' : '<b>보완 오행(간이) 없음</b>(사주 미입력 — 사주 보완 점수는 중립 0.5로 계산)')) + ' · 기본 추천 풀(자동 품질 필터 통과) <b>' + pool.length + '자 / 음 ' + Object.keys(syls).length + '개</b>.';
     h += '<br><span class="small">' + esc(TARGET_PRIORITY) + '</span>';
-    h += '<br><b>v4.0 자동 품질 게이트</b>: 기본 추천 풀은 훈 있음 + 인기·보통 계층 + 의심 키워드/부수 자동 제외(명시 제외 5자 포함)를 통과한 <b>' + DD.meta.autoPoolOkCount.toLocaleString() + '자</b>입니다(제외 ' + DD.meta.autoPoolExcludedCount.toLocaleString() + '자 — 사전 검색·① 직접 입력에서는 그대로 허용). 사람(전문 작명가) 독립 검수 전 자동 기준입니다.';
+    h += '<br><b>v4.0.1 자동 품질 게이트</b>: 기본 추천 풀은 훈 있음 + 인기·보통 계층 + 의심 키워드/부수 자동 제외(명시 제외 5자 포함)를 통과한 <b>' + DD.meta.autoPoolOkCount.toLocaleString() + '자</b>입니다(제외 ' + DD.meta.autoPoolExcludedCount.toLocaleString() + '자 — 사전 검색·① 직접 입력에서는 그대로 허용). 사람(전문 작명가) 독립 검수 전 자동 기준입니다.';
     h += '<br>하드 필터: 자동 제외 대상 글자 · 심한 부정 연상 음절 6자(개·죽·똥·쌍·년·놈) · 같은 음절 반복은 <b>점수와 관계없이 추천에서 뺍니다</b>. 성씨와 붙여 흔한 낱말이 되면(김치·고장 등) <b>경고만</b> 표시합니다.';
     h += '<br><span class="small">‘병·돌·말·술’은 병호(秉浩)·병철(炳哲)·병수(炳秀)처럼 좋은 한자로 흔히 쓰이는 이름 음절이라 하드 제외하지 않고 참고 안내만 합니다(감정에서도 감점 없음).</span>';
     h += '<br>쓰기 쉬운 글자만: <b>' + (S.easyWrite ? '켬' : '꺼짐') + '</b> — 이름 한자 각 원획 <b>16획 이상</b>, 이름 두 글자 합계 <b>28획 초과</b>는 추천에서 뺍니다.';
@@ -2846,17 +2933,33 @@ function periodLifeNote(g) {
   function doRecommend() {
     commitImeFields();
     renderNameNotices();
-    if (!S.surnameH || !S.surnameHanja) { $('recResult').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; scrollToResult('recResult'); return; }
+    if (!S.surnameH || !S.surnameHanja) {
+      showBigWarn('recResult', '⚠️ 성씨를 아직 고르지 않으셨습니다', '위 <b>2번 성씨 고르기</b>에서 성씨를 먼저 골라 주세요.<br>성씨를 고르신 뒤 다시 <b>이름 20개 추천받기</b>를 누르시면 추천 결과가 나옵니다.', { goSurname: true });
+      setRunStatus('recStatus', '⚠️ 먼저 2번 성씨를 골라 주세요.', true);
+      return;
+    }
     if (S.recMode === 'name' && curSyllsFromValue($('recNameH').value).length > 2) {
       var rni = nameNoticeInfo($('recNameH').value, 2, S.surnameH);
-      var rmsg = rni && rni.kind === 'surname-prefix' ? ('‘' + esc(rni.surname) + '’는 성씨입니다. ‘' + esc(rni.rest) + '’만 적으시면 됩니다.') : '정해 둔 한글 이름은 1~2글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 도현) 적어 주세요.';
-      $('recResult').innerHTML = '<div class="warn-box">' + rmsg + '</div>';
-      scrollToResult('recResult');
+      var rmsg = '정해 둔 한글 이름은 1~2글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 도현) 적어 주세요.';
+      var rnoun = '정해 둔 한글 이름은 1~2글자만 적어 주세요.';
+      var ropt = null;
+      if (rni && rni.kind === 'surname-prefix') {
+        rmsg = '‘' + esc(rni.surname) + '’는 성씨입니다. ‘' + esc(rni.rest) + '’만 적으시면 됩니다.';
+        rnoun = '‘' + rni.surname + '’는 성씨입니다. ‘' + rni.rest + '’만 적으시면 됩니다.';
+        ropt = { fixEl: 'recNameH', fixVal: rni.fix, fixLabel: '이름만 남기기 (' + rni.rest + ')' };
+      }
+      showBigWarn('recResult', '⚠️ 정해 둔 한글 이름을 확인해 주세요', rmsg, ropt);
+      setRunStatus('recStatus', '⚠️ ' + rnoun, true);
       return;
     }
     var miss = SURNAMES.some(function (s) { return s.missing && s.h === S.surnameH && s.hj === S.surnameHanja; });
-    if (miss) { $('recResult').innerHTML = '<div class="warn-box">선택한 성씨(서 俆)는 공개 자료에 글자 정보(획수·자원오행)가 없어 4격을 계산할 수 없습니다. 임의로 추정하지 않습니다.</div>'; scrollToResult('recResult'); return; }
+    if (miss) {
+      showBigWarn('recResult', '⚠️ 선택한 성씨(서 俆)는 계산할 수 없습니다', '선택한 성씨(서 俆)는 공개 자료에 글자 정보(획수·자원오행)가 없어 4격을 계산할 수 없습니다. 임의로 추정하지 않습니다. 다른 성씨를 골라 주세요.');
+      setRunStatus('recStatus', '⚠️ 선택한 성씨(서 俆)는 자료가 없어 계산할 수 없습니다.', true);
+      return;
+    }
     $('recResult').innerHTML = '<div class="note-soft">추천 계산 중…</div>';
+    setRunStatus('recStatus', '⏳ 이름 20개를 고르는 중입니다…', false);
     $('recommendBtn').disabled = true;
     setTimeout(function () {
       try {
@@ -2869,22 +2972,25 @@ function periodLifeNote(g) {
         };
         var res = recommendNames(opts);
         LAST.rec = res; renderRec(res, opts);
+        if (res && !res.error && res.candidates && res.candidates.length) setRunStatus('recStatus', '✅ 아래에 추천 ' + res.candidates.length + '개가 나왔습니다', false);
+        else setRunStatus('recStatus', '⚠️ ' + ((res && res.error) ? String(res.error) : '조건에 맞는 후보가 없습니다. 조건을 바꿔 다시 시도해 주세요.'), true);
       } catch (err) {
-        $('recResult').innerHTML = '<div class="warn-box">추천 계산 중 문제가 생겼습니다: ' + esc(err.message || err) + '</div>';
+        $('recResult').innerHTML = bigWarnHtml('⚠️ 추천 계산 중 문제가 생겼습니다', esc(err.message || err));
+        setRunStatus('recStatus', '⚠️ 추천 계산 중 문제가 생겼습니다.', true);
       }
       $('recommendBtn').disabled = false;
       scrollToResult('recResult');
     }, 30);
   }
   function renderRec(res, opts) {
-    if (res.error) { $('recResult').innerHTML = '<div class="warn-box">' + esc(res.error) + '</div>'; return; }
+    if (res.error) { $('recResult').innerHTML = '<div class="warn-box big-warn" role="alert"><span class="big-warn-title">⚠️ 추천하지 못했습니다</span>' + esc(res.error) + '</div>'; return; }
     var h = '';
     if (preset().rules.excludeTraditionalCaution) h += '<div class="warn-box">정통 엄격형으로 추천했습니다 — “전통 학파 주의 글자”가 ' + DD.meta.strictExcludedPool + '자 제외되었습니다(예: 明·美·福·愛).</div>';
     var tNames = { modern: '현대 인기 이름 위주', balanced: '고르게', unique: '개성 있는 이름' };
     h += '<div class="note-soft">추천 조건: 이름 느낌 <b>' + tNames[opts.taste || 'modern'] + '</b> · 성별 느낌 반영 <b>' + (opts.genderFilter === false ? '끔' : '켬') + '</b> · 가족 이름 겹침 <b>' + ((opts.familyNames && opts.familyNames.length) ? esc(opts.familyNames.join(', ')) + ' 감점' : '없음') + '</b> · 쓰기 쉬운 글자만 <b>' + (opts.easyWrite ? '켬(이름 한자 각 16획 이상·합계 28획 초과 제외)' : '끔') + '</b> · 실사용 자연스러움(연결 발음 겹침·겹소리·놀림·된소리·받침 균형)은 <b>감점·안내</b>로 반영(자동 제외 아님), 같은 첫소리 2개·같은 끝소리 3개·같은 한자 3회 상한.</div>';
-    h += '<div class="note-soft"><b>v4.0 자동 품질 필터</b>: 기본 추천 풀은 훈 있음 + 인기·보통 계층 + 의심 키워드·부수 규칙 자동 제외(명시 제외 5자 포함)를 통과한 글자만 사용합니다(자동 기준 · 사람(전문 작명가) 독립 검수 전). 제외된 글자는 사전 검색과 ① 직접 입력에서 그대로 쓸 수 있습니다.</div>';
+    h += '<div class="note-soft"><b>v4.0.1 자동 품질 필터</b>: 기본 추천 풀은 훈 있음 + 인기·보통 계층 + 의심 키워드·부수 규칙 자동 제외(명시 제외 5자 포함)를 통과한 글자만 사용합니다(자동 기준 · 사람(전문 작명가) 독립 검수 전). 제외된 글자는 사전 검색과 ① 직접 입력에서 그대로 쓸 수 있습니다.</div>';
     h += '<div class="note-soft"><b>' + esc(preset().name) + '</b> · ' + (S.school === 'haerye' ? '해례본' : '운해본') + ' 기준 — 조합 ' + res.totalEvaluated.toLocaleString() + '개를 평가해 <b>상위 ' + res.candidates.length + '개</b>를 골랐습니다. ' + (opts.allowHeung1 ? '81수리 흉 1개 허용(흉 2개 이상 제외)' : '81수리 흉 0개만(흉 모두 제외)') + (opts.includeRare ? ' · 희귀 포함' : '') + '.<br><span class="small">🏅 “두 학파 모두 좋음” 배지는 운해본·해례본 점수가 둘 다 80점 이상일 때 붙는 표시용 배지입니다(정렬 기준 아님).</span></div>';
-    if (!res.candidates.length) { $('recResult').innerHTML = h + '<div class="warn-box">조건에 맞는 후보가 없습니다. “81수리 흉 1개 허용”을 켜거나 기준·돌림자를 바꿔 보세요.</div>'; return; }
+    if (!res.candidates.length) { $('recResult').innerHTML = h + '<div class="warn-box big-warn" role="alert"><span class="big-warn-title">⚠️ 조건에 맞는 후보가 없습니다</span>“81수리 흉 1개 허용”을 켜거나 기준·돌림자를 바꿔 보세요.</div>'; return; }
     res.candidates.forEach(function (c, i) {
       var ev = c.ev;
       var g = ev.grids.map(function (x) { return x.label + ' ' + x.reduced + ' ' + x.grade; }).join(' · ');
@@ -3022,7 +3128,7 @@ function periodLifeNote(g) {
   function summaryText(ev) {
     if (ev.kind === 'hangul') return summaryTextHangul(ev);
     var L = [];
-    L.push('多樂 작명·이름감정 도우미 (v4.0 · 지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전) — 이름 감정 결과 요약');
+    L.push('多樂 작명·이름감정 도우미 (v4.0.1 · 지인 배포 전 베타 · 사람(전문 작명가) 독립 검수 전) — 이름 감정 결과 요약');
     L.push('');
     L.push('이름: ' + ev.surnameH + ' ' + ev.givenH + (ev.givenHanja ? ' (' + ev.givenHanja + ')' : ''));
     L.push('보완 기준 첫 줄: ' + (ev.target && ev.target.yong ? (ev.target.kind === 'manual' ? targetLabel(ev.target) + ' — 직접 지정' : targetLabel(ev.target) + ' — 오행 개수 기반 간이 보완') : (S.saju && S.saju.reserved ? '보완 오행(간이): 판단 유보(중립 계산)' : '보완 오행(간이): 사주 미입력(중립 계산)')) + ' · ' + TARGET_PRIORITY);
@@ -3065,7 +3171,7 @@ function periodLifeNote(g) {
   }
   function summaryTextHangul(res) {
     var L = [];
-    L.push('多樂 작명·이름감정 도우미 (v4.0 · 지인 배포 전 베타) — 순한글 이름 감정 결과 요약');
+    L.push('多樂 작명·이름감정 도우미 (v4.0.1 · 지인 배포 전 베타) — 순한글 이름 감정 결과 요약');
     L.push('※ 보완 오행(간이): 순한글 이름은 사주 보완(오행)을 적용하지 않습니다.');
     L.push('');
     L.push('이름: ' + res.surnameH + ' ' + res.givenH + ' (순한글 · 한자 없음)');
@@ -3205,7 +3311,7 @@ function periodLifeNote(g) {
     body.querySelectorAll('.js-remove-fav').forEach(function (b) { b.addEventListener('click', function () { removeFav(b.getAttribute('data-id')); }); });
     var cb = $('cmpClearBtn'); if (cb) cb.addEventListener('click', function () { S.favs = []; S.baseFav = ''; save(); renderCompare(); refreshFavButtons(); });
     var cp = body.querySelector('.js-copy-cmp'); if (cp) cp.addEventListener('click', function () {
-      var lines = ['多樂 작명·이름감정 도우미 (v4.0 · 지인 배포 전 베타) — 비교함 요약', ''];
+      var lines = ['多樂 작명·이름감정 도우미 (v4.0.1 · 지인 배포 전 베타) — 비교함 요약', ''];
       evals.forEach(function (x, i) {
         var ev = x.ev; if (!ev) return;
         if (x.f.kind === 'hangul') lines.push((i + 1) + '. ' + ev.surnameH + ' ' + ev.givenH + ' (순한글) — 소리 어감 ' + ev.grade.key + ' ' + ev.grade.icon + ' · 자연스러움 ' + ev.nat.score + '점');
@@ -3253,22 +3359,37 @@ function periodLifeNote(g) {
   function doEvalHangul(shouldScroll) {
     commitImeFields();
     renderNameNotices();
-    if (!S.surnameH) { $('tab4Result').innerHTML = '<div class="warn-box">먼저 2번에서 성씨를 골라 주세요.</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
+    if (!S.surnameH) {
+      showBigWarn('tab4Result', '⚠️ 성씨를 아직 고르지 않으셨습니다', '위 <b>2번 성씨 고르기</b>에서 성씨를 먼저 골라 주세요.<br>성씨를 고르신 뒤 다시 <b>이 한글 이름 감정하기</b>를 누르시면 결과가 나옵니다.', { goSurname: true });
+      setRunStatus('evalHangulStatus', '⚠️ 먼저 2번 성씨를 골라 주세요.', true);
+      return;
+    }
     var rawSyl = curSyllsFromValue($('hangulName').value);
     var nameH = rawSyl.join('');
     if (rawSyl.length > 3) {
       var ni = nameNoticeInfo($('hangulName').value, 3, S.surnameH);
       var msg = '이름은 1~3글자만 적어 주세요. 성씨는 위 칸에서 고르시고, 이 칸에는 이름만(예: 하늘이) 적어 주세요.';
-      if (ni && ni.kind === 'surname-prefix') msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
-      $('tab4Result').innerHTML = '<div class="warn-box">' + msg + ' <span class="small">(지금 ' + rawSyl.length + '글자: ' + esc(nameH) + ')</span></div>';
-      if (shouldScroll) scrollToResult('tab4Result');
+      var noun = '이름은 1~3글자만 적어 주세요.';
+      var fixOpt = null;
+      if (ni && ni.kind === 'surname-prefix') {
+        msg = '‘' + esc(ni.surname) + '’는 성씨입니다. ‘' + esc(ni.rest) + '’만 적으시면 됩니다.';
+        noun = '‘' + ni.surname + '’는 성씨입니다. ‘' + ni.rest + '’만 적으시면 됩니다.';
+        fixOpt = { fixEl: 'hangulName', fixVal: ni.fix, fixLabel: '이름만 남기기 (' + ni.rest + ')' };
+      }
+      showBigWarn('tab4Result', '⚠️ 한글 이름 칸을 확인해 주세요', msg + ' <span class="small">(지금 ' + rawSyl.length + '글자: ' + esc(nameH) + ')</span>', fixOpt);
+      setRunStatus('evalHangulStatus', '⚠️ ' + noun, true);
       return;
     }
     S.hangulName = nameH; if ($('hangulName').value !== nameH) $('hangulName').value = nameH; save();
-    if (!nameH) { $('tab4Result').innerHTML = '<div class="warn-box">이름(한글)을 먼저 넣어 주세요. 예: 하늘이</div>'; if (shouldScroll) scrollToResult('tab4Result'); return; }
+    if (!nameH) {
+      showBigWarn('tab4Result', '⚠️ 이름(한글)을 아직 넣지 않으셨습니다', '④ 한글 이름 감정의 <b>이름 — 한글</b> 칸에 이름을 적어 주세요. 예: 하늘이');
+      setRunStatus('evalHangulStatus', '⚠️ 이름(한글)을 먼저 넣어 주세요.', true);
+      return;
+    }
     var res = evaluateHangulName({ surnameH: S.surnameH, givenH: nameH, school: S.school, familyNames: famList() });
     LAST.hangul = res;
     $('tab4Result').innerHTML = renderHangulResult(res);
+    setRunStatus('evalHangulStatus', '✅ 아래에 감정 결과가 나왔습니다', false);
     if (shouldScroll) scrollToResult('tab4Result');
   }
 
@@ -3282,6 +3403,12 @@ function periodLifeNote(g) {
   /* ── 인쇄 · 복사 · 비교함 버튼 (동적 결과에 대비해 위임) ── */
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target.closest('button') : null;
+    if (t && t.classList.contains('js-go-surname')) { goToSurname(); return; }
+    if (t && t.classList.contains('js-big-fix')) {
+      var fe = t.getAttribute('data-fix-el'), fv = t.getAttribute('data-fix-val');
+      if (fe) { setInputValue(fe, fv); renderNameNotices(); var feEl = $(fe); if (feEl) { try { feEl.focus(); } catch (e3) { } } }
+      return;
+    }
     if (t && t.classList.contains('js-print')) {
       var card = t.closest('.eval-card');
       if (card) card.querySelectorAll('details').forEach(function (d) { d.open = true; });
