@@ -42,6 +42,7 @@
   label.fld { display: block; font-size: 14.5px; font-weight: 800; color: var(--ink-sub); margin: 12px 0 6px; }
   input[type=text], input[type=search], select { width: 100%; height: 54px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #c8b99e; background: #fff; color: var(--ink-main); font-size: 19px; font-weight: 700; font-family: inherit; }
   input:focus, select:focus { outline: 3px solid #d97706; outline-offset: 1px; }
+  input[type=text], input[type=search], select { scroll-margin-top: 96px; -webkit-user-select: text; user-select: text; }
   .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .row > * { flex: 1 1 0; min-width: 0; }
   .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
@@ -292,8 +293,8 @@
     <select id="surnameSel" aria-label="성씨"></select>
     <div id="surnameCustomBox" class="hidden">
       <div class="row" style="margin-top:8px;">
-        <div><label class="fld">성씨 한글</label><input type="text" id="surnameHInput" maxlength="2" placeholder="예: 김" /></div>
-        <div><label class="fld">성씨 한자</label><input type="text" id="surnameHanjaInput" maxlength="2" placeholder="예: 金" /></div>
+        <div><label class="fld">성씨 한글</label><input type="text" id="surnameHInput" placeholder="예: 김" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" /></div>
+        <div><label class="fld">성씨 한자</label><input type="text" id="surnameHanjaInput" placeholder="예: 金" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" /></div>
       </div>
     </div>
     <div class="note-soft">성씨 한자는 목록에서 고르면 자동으로 들어갑니다. 같은 소리의 다른 성씨(정: 鄭·丁 등)는 목록에서 골라 주세요. <b>서(俆)</b>는 공개 자료에 글자 정보가 없어 4격을 계산하지 않습니다(임의 추정 안 함).</div>
@@ -326,9 +327,9 @@
     <h2>① 이름 감정 <span class="small">— 지금 쓰는 이름·바꿀 이름을 풀이합니다</span></h2>
     <div class="shared-surname">성씨: <span id="sharedSurname1">성씨 미선택</span></div>
     <label class="fld">이름 — 한글 (외자·두 글자)</label>
-    <input type="text" id="curNameH" maxlength="2" placeholder="예: 서연" autocomplete="off" />
+    <input type="text" id="curNameH" placeholder="예: 서연" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     <label class="fld">이름 — 한자 (한 글자씩, 외자는 한 글자)</label>
-    <input type="text" id="curHanja" maxlength="2" placeholder="예: 瑞淵" autocomplete="off" />
+    <input type="text" id="curHanja" placeholder="예: 瑞淵" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     <div class="small" style="margin-top:4px;">아래에서 고르거나, ③ 한자 사전에서 검색해 직접 적어 주세요.</div>
     <div id="curHanjaChips" class="chips"></div>
     <div id="curReadingBox"></div>
@@ -350,7 +351,7 @@
       </div>
       <div id="fixedNameBox" class="hidden">
         <label class="fld">돌림자 (한글 또는 한자, 한 글자)</label>
-        <input type="text" id="fixedText" maxlength="1" placeholder="예: 민 또는 民" autocomplete="off" />
+        <input type="text" id="fixedText" placeholder="예: 민 또는 民" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
         <div id="fixedHint" class="small" style="margin-top:4px;font-weight:800;color:#5b21b6;"></div>
       </div>
       <div class="small" style="margin-top:6px;">집안 돌림자가 있으면 넣어 주세요. 돌림자 글자는 그대로 두고 나머지 한 글자로 사주 보완을 맞춰 추천합니다.</div>
@@ -362,7 +363,7 @@
     </div>
     <div id="recNameBox" class="hidden">
       <label class="fld">정해 둔 한글 이름 (두 글자)</label>
-      <input type="text" id="recNameH" maxlength="2" placeholder="예: 서연" autocomplete="off" />
+      <input type="text" id="recNameH" placeholder="예: 서연" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
     </div>
     <div id="recLengthBox">
       <label class="fld">이름 길이</label>
@@ -382,7 +383,7 @@
   <section class="card tab-panel hidden" id="panel-tab3">
     <h2>③ 한자 사전 <span class="small">— 9,097자 음·훈 검색</span></h2>
     <label class="fld">검색: 한글 음, 뜻(훈), 또는 한자 글자</label>
-    <input type="search" id="dictQuery" placeholder="예: 서 / 밝을 / 瑞" autocomplete="off" />
+    <input type="search" id="dictQuery" placeholder="예: 서 / 밝을 / 瑞" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
     <div class="pill-group" id="dictFilterPills" style="margin-top:8px;">
       <button type="button" class="pill-btn active" data-val="all">전체 9,097</button>
       <button type="button" class="pill-btn" data-val="elig">기본 추천 풀</button>
@@ -1624,6 +1625,30 @@ function computeSajuSimple(input) {
   function isHangulChar(ch) { var cp = ch.codePointAt(0); return cp >= 0xAC00 && cp <= 0xD7A3; }
   function hanjaFromStr(str) { return Array.from(String(str || '')).filter(isHanjaChar); }
   function hangulFromStr(str) { return Array.from(String(str || '')).filter(isHangulChar); }
+  function koreanOnly(str, max) { return hangulFromStr(str).slice(0, max).join(''); }
+  function hanjaOnly(str, max) { return hanjaFromStr(str).slice(0, max).join(''); }
+  function firstHangulOrHanja(str) { var arr = Array.from(String(str || '')).filter(function (c) { return isHangulChar(c) || isHanjaChar(c); }); return arr.length ? arr[0] : ''; }
+  /* 한글 IME(안드로이드 Gboard·천지인·쿼티)는 글자를 조합하는 동안 input.value에 자모·미완성 음절을
+     넣고 input 이벤트(isComposing=true)를 보낸다. 조합 중에 value를 덮어쓰거나 maxlength로 자르면
+     조합이 끊겨 입력이 지워진다. 그래서 조합 중에는 값을 건드리지 않고, 조합이 끝난 뒤
+     (compositionend 또는 isComposing=false input)에만 한 번 정리한다. */
+  function imeSafeBind(el, normalize, onCommit) {
+    if (!el) return;
+    var composing = false;
+    function commit() {
+      var before = el.value;
+      var after = normalize(before);
+      if (after !== before) el.value = after;
+      if (onCommit) onCommit(after);
+    }
+    el.addEventListener('compositionstart', function () { composing = true; });
+    el.addEventListener('compositionend', function () { composing = false; commit(); });
+    el.addEventListener('input', function (e) {
+      if (e.isComposing === true || (e.isComposing === undefined && composing)) return;
+      composing = false;
+      commit();
+    });
+  }
 
   /* ── 사주 ─────────────────────────────────────────────────────────── */
   function fillDateSelects() {
@@ -1732,7 +1757,13 @@ function computeSajuSimple(input) {
       if (v === 'custom') { $('surnameCustomBox').classList.remove('hidden'); S.surnameH = hangulFromStr($('surnameHInput').value).join(''); S.surnameHanja = hanjaFromStr($('surnameHanjaInput').value).join(''); refreshShared(); save(); return; }
       var s = SURNAMES[parseInt(v, 10)]; setSurname(s.h, s.hj);
     });
-    ['surnameHInput', 'surnameHanjaInput'].forEach(function (id) { $(id).addEventListener('input', function () { S.surnameH = hangulFromStr($('surnameHInput').value).join(''); S.surnameHanja = hanjaFromStr($('surnameHanjaInput').value).join(''); refreshShared(); save(); }); });
+    function syncSurnameCustom() {
+      S.surnameH = koreanOnly($('surnameHInput').value, 2);
+      S.surnameHanja = hanjaOnly($('surnameHanjaInput').value, 2);
+      refreshShared(); save();
+    }
+    imeSafeBind($('surnameHInput'), function (v) { return koreanOnly(v, 2); }, syncSurnameCustom);
+    imeSafeBind($('surnameHanjaInput'), function (v) { return hanjaOnly(v, 2); }, syncSurnameCustom);
   }
 
   /* ── 프리셋·유파 ───────────────────────────────────────────────────── */
@@ -1779,10 +1810,10 @@ function computeSajuSimple(input) {
   function syncCurFromInputs() {
     var syl = hangulFromStr($('curNameH').value).slice(0, 2);
     S.curNameH = syl.join('');
-    $('curNameH').value = S.curNameH;
+    if ($('curNameH').value !== S.curNameH) $('curNameH').value = S.curNameH;
     var chs = hanjaFromStr($('curHanja').value).slice(0, Math.max(1, syl.length));
     S.curHanja = chs.join('');
-    $('curHanja').value = S.curHanja;
+    if ($('curHanja').value !== S.curHanja) $('curHanja').value = S.curHanja;
     Object.keys(S.curReadings).forEach(function (k) { if (parseInt(k, 10) >= chs.length) delete S.curReadings[k]; });
   }
   function renderCurChips() {
@@ -1940,19 +1971,17 @@ function computeSajuSimple(input) {
     $('tab1Result').innerHTML = renderResult(ev, {});
   }
   function bindTab1() {
-    $('curNameH').addEventListener('input', function () {
-      this.value = hangulFromStr(this.value).slice(0, 2).join('');
+    imeSafeBind($('curNameH'), function (v) { return koreanOnly(v, 2); }, function () {
       syncCurFromInputs();
       // 한자 길이 맞춤
       var chs = curChars(); var syl = curSylls();
       while (chs.length < syl.length) chs.push('');
       if (chs.length > syl.length) chs = chs.slice(0, syl.length);
-      S.curHanja = chs.join(''); $('curHanja').value = S.curHanja;
+      S.curHanja = chs.join(''); if ($('curHanja').value !== S.curHanja) $('curHanja').value = S.curHanja;
       renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
     });
-    $('curHanja').addEventListener('input', function () {
-      this.value = hanjaFromStr(this.value).slice(0, 2).join('');
-      S.curHanja = this.value; renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
+    imeSafeBind($('curHanja'), function (v) { return hanjaOnly(v, 2); }, function (val) {
+      S.curHanja = val; renderCurChips(); renderCurReadings(); renderCurUnknown(); save();
     });
     $('evalCurBtn').addEventListener('click', doEvalCur);
   }
@@ -2031,9 +2060,9 @@ function computeSajuSimple(input) {
   }
   function bindTab2() {
     document.querySelectorAll('#fixedPosPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.fixedPos = b.getAttribute('data-val'); document.querySelectorAll('#fixedPosPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); $('fixedNameBox').classList.toggle('hidden', S.fixedPos === 'none'); if (S.fixedPos === 'none') { S.fixedText = ''; $('fixedText').value = ''; } save(); updateFixedHint(); }); });
-    $('fixedText').addEventListener('input', function () { S.fixedText = Array.from(this.value.trim())[0] || ''; this.value = S.fixedText; updateFixedHint(); save(); });
+    imeSafeBind($('fixedText'), function (v) { return firstHangulOrHanja(v); }, function (val) { S.fixedText = val; updateFixedHint(); save(); });
     document.querySelectorAll('#recModePills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.recMode = b.getAttribute('data-val'); document.querySelectorAll('#recModePills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); $('recNameBox').classList.toggle('hidden', S.recMode !== 'name'); $('recLengthBox').classList.toggle('hidden', S.recMode === 'name'); save(); }); });
-    $('recNameH').addEventListener('input', function () { this.value = hangulFromStr(this.value).slice(0, 2).join(''); S.recNameH = this.value; save(); });
+    imeSafeBind($('recNameH'), function (v) { return koreanOnly(v, 2); }, function (val) { S.recNameH = val; save(); });
     document.querySelectorAll('#recLengthPills .pill-btn').forEach(function (b) { b.addEventListener('click', function () { S.recLength = parseInt(b.getAttribute('data-val'), 10); document.querySelectorAll('#recLengthPills .pill-btn').forEach(function (x) { x.classList.toggle('active', x === b); }); save(); }); });
     $('allowHeung1').addEventListener('change', function () { S.allowHeung1 = this.checked; save(); renderRecNotice(); });
     $('includeRare').addEventListener('change', function () { S.includeRare = this.checked; save(); renderRecNotice(); });
