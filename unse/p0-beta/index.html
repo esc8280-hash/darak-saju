@@ -895,6 +895,8 @@
      70대 어르신도 '누를 곳'을 한눈에 알아보도록, 접힌 줄은 ▶, 펼친 줄은 ▼로
      줄 오른쪽 끝에 크고 진하게 그린다. 브라우저 기본 삼각형은 지운다. */
   details > summary { list-style: none; position: relative; padding-right: 2.2em; }
+  /* 2026-12-27: Tailwind px-* 클래스(명시도 0,1,0)가 padding-right를 덮어 화살표와 글자가 겹치던 것 수정 */
+  details > summary[class] { padding-right: 2.2em; }
   details > summary::-webkit-details-marker { display: none; }
   details > summary::marker { content: ''; }
   details > summary::after {
