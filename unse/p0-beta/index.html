@@ -1336,6 +1336,7 @@
               <option value="22">해시 (亥時 · 21:00 ~ 22:59)</option>
             </select>
             <p class="text-[12px] text-[#57534e] font-bold mt-1">※ 시진은 하루를 표준시계 기준으로 두 시간씩 나눈 열두 칸입니다. 태어난 시각을 분까지 넣으면 경도·서머타임 보정 후 그 시각이 속한 시진으로 다시 계산합니다.</p>
+            <p id="p0BirthTimeBoundaryNote" class="text-[12.5px] sm:text-[13px] text-[#7c2d12] font-extrabold bg-[#fff8e1] border border-[#e0b752] rounded-xl px-2.5 py-2 mt-1.5 leading-relaxed">⏰ 태어난 시각이 시주 경계(예: 00:59·01:00)에 가깝거나 진태양시 보정(출생지 경도·서머타임)을 켠 경우, 앞뒤 시각의 시주가 달라질 수 있으니 1~2분 앞뒤로 한 번 더 계산해 보세요.</p>
           </div>
 
           <!-- v110: 혼인 상태를 ⚙️ 설정 밖으로 꺼내 입력 화면에서 바로 보이고 고칠 수 있게 한다 -->
@@ -1617,6 +1618,9 @@
               <table id="pillarTable" class="w-full border-collapse text-center table-fixed"></table>
             </div>
             <p class="text-[13.5px] font-bold text-[#57534e] mb-3 -mt-2">※ 표에서 12운성(기운의 열두 단계)은 일간(나) 기준, 12신살(해마다 돌아가는 열두 별)은 일지(태어난 날의 지지) 기준으로 셉니다. '본기'는 그 자리 속에 숨은 대표 기운을, '격국'(정관격 등)은 사주의 짜임에 붙는 이름을 뜻합니다.</p>
+
+            <!-- P0 v3(2026-12-27): A3 여덟 글자 '역할 한 줄' — 기존 계산값만 쉬운 말로 옮김(새 점수 없음) -->
+            <div id="p0RolesBox" class="p-3.5 sm:p-4 rounded-2xl bg-white border-2 border-[#1e3a5f]/60 mb-3.5"></div>
   
             <div class="p-3.5 sm:p-4 rounded-2xl bg-[#f3ece0] border border-[#e3d7c3] mb-3">
               <h3 class="text-sm sm:text-base font-black text-[#7c2d12] mb-1.5">🔗 사주 안 글자끼리의 만남과 부딪힘(합·충·형·파·해) 관계도</h3>
@@ -2561,6 +2565,48 @@
           </div>
         </details>
 
+        <!-- P0 v3(2026-12-27): A1 「내 명식으로 AI에게 물어보기 — 프롬프트 2 복사」 카드 + A5 체크리스트 -->
+        <details id="fold-aiPrompt" class="v108-fold">
+          <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#1e3a5f]/70 bg-[#fffdf9] px-4 py-3.5 shadow-sm">
+            <span class="v108-fold-title">🤖 내 명식으로 AI에게 물어보기 — 프롬프트 2 복사 (ChatGPT·제미나이·클로드)</span>
+            <span class="v108-fold-sub"><span class="fold-when-closed">펼쳐 보기</span><span class="fold-when-open">접기</span></span>
+          </summary>
+          <div class="v108-fold-body mt-3">
+            <section id="p0AiPromptCard" class="hanji-card bg-[#fffdf9] border-[3px] border-[#1e3a5f] rounded-3xl p-4 sm:p-5 shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2.5 border-b-2 border-[#dbe4f0]">
+                <h2 class="font-serif-kr text-base sm:text-lg font-black text-[#1e3a5f]">🤖 내 명식으로 AI에게 물어보기 — 프롬프트 2 복사</h2>
+                <span class="text-[11.5px] sm:text-xs font-extrabold text-[#1e3a5f] bg-[#e8f0fb] border border-[#b7cfea] rounded-full px-2.5 py-0.5">외부 자동 전송 없음 · 복사 후 직접 붙여넣기</span>
+              </div>
+              <p class="text-[13.5px] sm:text-[14.5px] font-bold text-[#1c1917] leading-relaxed mb-2.5">
+                초코서당(초명) 님이 영상에서 보여 준 <strong>프롬프트 2</strong> 문장에, 이 앱이 계산한 <strong>내 명식</strong>(여덟 글자·십성·지장간·강약·용신·대운·올해/내년 세운)과 아래 <strong>상담 전 질문지</strong> 내용을 자동으로 채워 넣었습니다. 복사해서 ChatGPT·제미나이·클로드에 붙여넣으면, 만세력을 다시 뽑히지 않고 이 명식 그대로 다른 AI의 해석을 비교해 볼 수 있습니다.
+              </p>
+              <button type="button" id="p0AiCopyBtn" class="w-full min-h-14 px-4 py-3 rounded-2xl bg-[#1e3a5f] text-white text-[17px] sm:text-[18px] font-black shadow-md active:scale-[0.99]">📋 프롬프트 2 복사하기</button>
+              <p id="p0AiCopyStatus" class="mt-2 mb-2 text-[13px] sm:text-[14px] font-extrabold text-[#14532d] leading-relaxed" role="status" aria-live="polite"></p>
+              <p id="p0AiPromptMeta" class="text-[12px] sm:text-[13px] font-extrabold text-[#57534e] mb-1.5"></p>
+              <label for="p0AiPromptPreview" class="block text-[13.5px] sm:text-[14px] font-black text-[#1c1917] mb-1">📄 프롬프트 미리 보기 (자동 채움 · 복사가 안 되면 여기 글을 길게 눌러 전체 선택 → 복사)</label>
+              <textarea id="p0AiPromptPreview" readonly rows="12" aria-label="프롬프트 2 미리 보기 (자동 채움)"
+                class="w-full p-2.5 rounded-2xl border-2 border-[#c8b99e] bg-[#fbf8f2] text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed"
+                style="min-height:220px; user-select:text; -webkit-user-select:text; white-space:pre-wrap;"></textarea>
+              <p class="mt-2 text-[12.5px] sm:text-[13px] font-extrabold text-[#7c2d12] leading-relaxed">
+                🔒 이 프롬프트는 이 화면에서만 만들어지며 <strong>외부로 자동 전송하지 않습니다</strong>. 복사한 뒤 본인이 직접 AI에 붙여 넣는 방식입니다 — 붙여넣는 순간 사주 정보가 그 서비스로 전송되니, 공용 기기에서는 붙여넣지 마십시오.
+              </p>
+              <div id="p0AiChecklist" class="mt-3 p-3 rounded-2xl bg-[#fff8e1] border-2 border-[#e0b752]">
+                <h3 class="text-[14px] sm:text-[15px] font-black text-[#78350f] mb-1.5">✅ AI에게 묻기 전 체크리스트 5가지</h3>
+                <ol class="list-decimal pl-5 space-y-1.5 text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
+                  <li><strong>생년월일시만 넣지 말고</strong>, 이 앱이 계산한 만세력 명식(여덟 글자·대운·세운)을 그대로 넘기십시오 — AI는 사주·대운을 잘못 뽑는 경우가 많습니다.</li>
+                  <li><strong>출생시간이 모르거나 시주 경계</strong>(예: 00:59·01:00)에 가깝거나 진태양시 보정을 켰다면, 그 사실을 함께 적고 앞뒤 시각의 시주가 달라질 수 있음을 알리십시오.</li>
+                  <li><strong>삶의 맥락을 함께 적으십시오</strong> — 지금 고민과 최근 3년 겪은 일을 [상담 전 질문지]에 적으면 이 프롬프트에 자동으로 들어갑니다.</li>
+                  <li><strong>AI도 틀릴 수 있습니다</strong> — 결론마다 “어느 글자·어느 작용에서 나온 말인지” 근거를 요구하고, 답은 참고로만 보십시오.</li>
+                  <li><strong>의료·투자·사망은 단정하지 않게 하십시오</strong> — 병명·수술·죽음·주식 종목을 묻거나 단정하는 답은 받아들이지 말고 전문가와 상의하십시오.</li>
+                </ol>
+              </div>
+              <p class="mt-2 text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-relaxed">
+                근거 — 프롬프트 문장: 초코서당(초명) 「챗GPT, 사주 실력 좀 볼까?」 6:32~7:04 화면·자막 확인본(prompt2-korean.txt) · 명식 값: 위에서 계산한 원국·십성·지장간·강약·용신·대운·세운 값 그대로 · 질문지: 제6부에 직접 입력하신 내용.
+              </p>
+            </section>
+          </div>
+        </details>
+
         <!-- [0-Z] v68 제6부 · 💬 내 사주 맞춤 Q&A 상담실 (결과 말미) -->
         <details id="fold-qa" class="v108-fold">
           <summary class="v108-fold-summary cursor-pointer select-none rounded-3xl border-2 border-[#c8b99e] bg-[#fffdf9] px-4 py-3.5 shadow-sm">
@@ -2578,6 +2624,49 @@
               질문과 답은 <strong>어디로도 전송·저장되지 않고</strong>, 이 화면을 닫으면 사라집니다.
             </p>
   
+            <!-- P0 v3(2026-12-27): A2 상담 전 질문지 (선택 입력 · 기기 저장 안 함 · 외부 전송 0) -->
+            <div id="p0IntakeCard" class="p-3 sm:p-3.5 rounded-2xl bg-white border-2 border-[#0f766e] mb-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                <h3 class="text-[15px] sm:text-[16px] font-black text-[#0f5f57]">🗒️ 상담 전 질문지 <span class="text-[12.5px] sm:text-[13px] font-extrabold text-[#57534e]">(선택 입력 · 적지 않아도 됩니다)</span></h3>
+                <span class="text-[11.5px] sm:text-xs font-extrabold text-[#57534e]">기기 저장 안 함 · 외부 전송 0</span>
+              </div>
+              <p class="text-[12.5px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed mb-2">
+                지금 고민과 최근 3년 있으셨던 일을 적어 두시면, 아래 Q&amp;A 답변과 위 <strong>[🤖 AI에게 물어보기]</strong> 프롬프트에 맥락으로 함께 들어갑니다. 적은 내용은 이 화면 안에서만 쓰고 <strong>어디로도 보내거나 저장하지 않으며</strong>, 화면을 닫으면 사라집니다.
+              </p>
+              <label for="intakeConcern" class="block text-[14px] sm:text-[15px] font-black text-[#0f5f57] mb-1">1. 지금 가장 궁금한 것 · 고민 (1~2줄)</label>
+              <textarea id="intakeConcern" rows="2" maxlength="300" placeholder="예: 올해 이직을 해도 될지 고민입니다."
+                class="w-full min-h-16 p-2.5 rounded-2xl border-2 border-[#c8b99e] bg-white text-[15px] sm:text-[16px] font-bold text-[#1c1917] leading-relaxed"></textarea>
+              <div class="mt-2.5">
+                <span class="block text-[14px] sm:text-[15px] font-black text-[#0f5f57] mb-1">2. 관심 분야 (여러 개 고르셔도 됩니다 · 선택)</span>
+                <div id="intakeInterests" class="flex flex-wrap gap-1.5" role="group" aria-label="관심 분야">
+                  <button type="button" class="intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold" data-val="성격" aria-pressed="false">성격</button>
+                  <button type="button" class="intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold" data-val="직업/진로" aria-pressed="false">직업/진로</button>
+                  <button type="button" class="intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold" data-val="재물" aria-pressed="false">재물</button>
+                  <button type="button" class="intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold" data-val="관계" aria-pressed="false">관계</button>
+                  <button type="button" class="intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold" data-val="올해 흐름" aria-pressed="false">올해 흐름</button>
+                </div>
+              </div>
+              <label for="intakeRecent" class="block mt-2.5 text-[14px] sm:text-[15px] font-black text-[#0f5f57] mb-1">3. 최근 3년 겪은 일 (선택 — 크게 좋았던 일·힘들었던 일)</label>
+              <textarea id="intakeRecent" rows="2" maxlength="300" placeholder="예: 2024년에 일터를 옮겼고, 2025년에는 가족이 아팠습니다."
+                class="w-full min-h-16 p-2.5 rounded-2xl border-2 border-[#c8b99e] bg-white text-[15px] sm:text-[16px] font-bold text-[#1c1917] leading-relaxed"></textarea>
+              <div class="flex justify-end mt-2">
+                <button type="button" id="p0IntakeClearBtn" class="min-h-11 px-4 py-2 rounded-xl bg-white border-2 border-[#c8b99e] text-[14px] font-extrabold text-[#44403c]">↺ 질문지 비우기</button>
+              </div>
+            </div>
+
+            <!-- P0 v3(2026-12-27): A8 Q&A 질문 예시 보강 -->
+            <div id="p0QaGuideBox" class="p-3 rounded-2xl bg-white border border-[#b9d8d3] mb-3 text-[13px] sm:text-[13.5px] font-bold text-[#1c1917] leading-relaxed">
+              <div class="font-black text-[#0f5f57] mb-1">💡 이렇게 물어보시면 답이 좋아집니다</div>
+              <ul class="list-disc pl-5 space-y-1">
+                <li>“일주/일지 한 글자만으로 배우자·성격을 단정하지 말고 전체 구조로 설명해 줘”</li>
+                <li>“지금 고민과 최근 3년 일을 고려해서 흐름을 봐 줘” — 위 <strong>상담 전 질문지</strong>에 적은 내용을 맥락으로 함께 봅니다.</li>
+                <li>“2027년 재물은 어때? 근거가 된 글자도 알려 줘” — 시기·분야·근거를 붙여 묻기</li>
+              </ul>
+              <div class="font-black text-[#991b1b] mt-2 mb-1">🚫 사주로 답할 수 없어 피하시는 것이 좋은 질문</div>
+              <p>죽는 날·수명, 병명·수술 날짜, 로또 번호·주식 종목처럼 사주로 맞힐 수 없는 질문은 <strong>한계를 먼저 밝히고</strong> 답합니다.</p>
+              <p class="mt-1 text-[11.5px] sm:text-[12px] font-bold text-[#57534e]">근거: 이 앱의 Q&A가 실제로 답할 수 있는 분야(원국·강약·용신·대운·세운·분야별 풀이)와, 맞힐 수 없다고 밝힌 항목(로또·주식 종목·병명·사망)에서 고른 예시 질문입니다.</p>
+            </div>
+
             <div id="qaChips" class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3"></div>
   
             <p class="text-[13px] font-black text-[#0f5f57] mb-1.5">📖 명리 용어·고전 바로 묻기</p>
@@ -11434,6 +11523,10 @@
         return `<div class="${i === bi ? 'bg-[#b71c1c]' : 'bg-[#dccaa6]'} h-full" style="width:${w.toFixed(3)}%${i < V78_DIST_BANDS.length - 1 ? ';border-right:1px solid #f3ece0' : ''}" title="${b.label} ${b.lo}~${b.hi}점 ${w.toFixed(1)}%"></div>`;
       }).join('');
       host.innerHTML = `
+        <div id="p0StrengthDef" class="mb-2 p-2.5 rounded-xl bg-[#fff8e1] border-2 border-[#e0b752] text-[12.5px] sm:text-[13.5px] font-bold text-[#78350f] leading-relaxed">
+          <strong>신강·신약이란?</strong> 신강·신약은 유입(비겁+인성)과 유출(식상+재성+관성)의 균형 비율일 뿐, 사람의 강함이나 좋음을 뜻하지 않습니다.
+          <div class="mt-1 text-[11.5px] sm:text-[12px] font-bold text-[#57534e]">근거: 이 사주는 일간을 돕는 글자(비겁·인성)와 빼앗는 글자(식상·재성·관성)의 세력을 100점으로 환산해 ${sc}점(${a.strengthType})으로 계산했습니다.</div>
+        </div>
         <div class="p-2.5 rounded-xl bg-white border border-[#d4bc8c]">
           <div class="flex flex-wrap items-center justify-between gap-x-2">
             <span class="text-[12.5px] sm:text-[13.5px] font-black text-[#7c2d12]">📍 내 사주 힘의 위치(신강·중화·신약) — 실제 계산한 사주와 견주기</span>
@@ -16594,6 +16687,285 @@
       };
     }
 
+    /* ══════════════════════════════════════════════════════════════════════════
+       P0 v3(2026-12-27) — A1 AI 프롬프트 2 자동 채움 · A2 상담 전 질문지 · A3 역할 한 줄
+       · A5 체크리스트(정적 HTML) · A9 근거 한 줄.
+       - 외부 전송(fetch) 0 · localStorage 저장 0. 화면 안에서만 문자열을 조립한다.
+       - 명식 값은 이미 계산된 currentAnalysis 값만 그대로 옮긴다(새 계산·새 점수 0).
+       ══════════════════════════════════════════════════════════════════════════ */
+    const P0_POS_ROLE = {
+      year: '조상·어린 시절(가족의 바탕)을 보는 자리',
+      month: '부모·사회(일터)의 자리이자 태어난 달의 계절(월령)을 쥔 자리',
+      day: '나 자신과 배우자를 보는 자리(일간이 이 기둥 위에 섭니다)',
+      hour: '자녀·말년과 일의 결실을 보는 자리'
+    };
+    const P0_SIP_ROLE = {
+      '비견': '나와 같은 기운 — 스스로 서고 동료와 나란히 하는 힘',
+      '겁재': '나와 같은 기운을 겨루는 쪽 — 추진력과 경쟁, 몫을 다투는 자리',
+      '식신': '내가 만들어 내는 기운 — 재능·표현·먹을복',
+      '상관': '드러내고 바꾸는 기운 — 말·기술·기획(규칙과 부딪히기도)',
+      '편재': '크게 돌고 벌어지는 재물 — 사업·인맥·현실 감각',
+      '정재': '꾸준히 모으는 재물 — 살림·월급·현실 감각',
+      '편관': '나를 누르고 키우는 책임 — 직장·권위·큰 시험',
+      '정관': '바르게 지키는 책임 — 직장·명예·규칙',
+      '편인': '낯선 것을 파고드는 배움 — 직관·기술·특수한 공부',
+      '정인': '받쳐 주는 배움 — 어머니·학문·자격·귀인'
+    };
+
+    function p0RoleForPillar(a, p) {
+      const keyLabel = { year: '년', month: '월', day: '일', hour: '시' };
+      const isDay = p.key === 'day';
+      const stemSip = isDay ? '일간(나)' : getSipsung(a.dStem, p.stem);
+      const mainStem = getBranchMainStem(p.branch);
+      const mainSip = getSipsung(a.dStem, mainStem);
+      const stemsNow = [a.yStem, a.mStem, a.dStem, a.hStem].filter(x => x >= 0);
+      const tu = JIJANGGAN[p.branch].filter(x => x >= 0 && stemsNow.indexOf(x) >= 0);
+      const rooted = (BRANCHES_EL[p.branch] === STEMS_EL[p.stem]) || (BRANCHES_EL[p.branch] === ELEM_GENERATED_BY[STEMS_EL[p.stem]]);
+      const lbl = keyLabel[p.key];
+      const rels = (a.interactions || []).filter(x => x.pair && x.pair.indexOf(lbl) >= 0).map(x => `${x.pair} ${x.label}`);
+      const jjg = JIJANGGAN[p.branch].filter(x => x >= 0).map(x => `${STEMS[x]}(${getSipsung(a.dStem, x)})`).join('·');
+      const stemRole = isDay
+        ? `겉의 천간 ${STEMS[p.stem]}(${STEMS_FULL[p.stem]})은 '나'를 뜻하는 기준 글자이며, 모든 십성이 이 글자를 기준으로 정해집니다`
+        : `겉의 천간 ${STEMS[p.stem]}(${stemSip})은 '${P0_SIP_ROLE[stemSip] || stemSip}' 역할을 맡습니다`;
+      const branchRole = `속의 지지 ${BRANCHES[p.branch]} 본기 ${STEMS[mainStem]}(${mainSip})은 '${P0_SIP_ROLE[mainSip] || mainSip}' 바탕이 됩니다${p.key === 'month' ? `(월지=월령이라 계절의 문이며, 격국 ${a.gyeokgukName}을 세는 기준입니다)` : ''}`;
+      const ev = [];
+      ev.push(`천간 ${STEMS[p.stem]}의 십성 '${stemSip}'`);
+      ev.push(`지지 ${BRANCHES[p.branch]} 본기 ${STEMS[mainStem]}(${mainSip})`);
+      ev.push(`지장간 ${jjg}`);
+      ev.push(tu.length ? `지장간 ${tu.map(x => STEMS[x]).join('·')}이 천간에 드러남(투출)` : '지장간이 천간에 드러나지 않음');
+      ev.push(rooted ? '천간 기운이 지지에 뿌리를 둠(통근)' : '천간 기운이 지지에서 받쳐 주지 않음(무근에 가까움)');
+      if (rels.length) ev.push(`작용: ${rels.join(' / ')}`);
+      const posName = { year: '년주', month: '월주', day: '일주', hour: '시주' }[p.key];
+      return {
+        title: `${posName} ${STEMS[p.stem]}${BRANCHES[p.branch]}(${STEMS_KOR[p.stem]}${BRANCHES_KOR[p.branch]})`,
+        role: `${P0_POS_ROLE[p.key]}입니다. ${stemRole}. ${branchRole}.`,
+        ev: `근거: ${ev.join(' · ')}`
+      };
+    }
+
+    function renderP0Roles(a) {
+      const host = document.getElementById('p0RolesBox');
+      if (!host || !a) return;
+      const items = [];
+      ['year', 'month', 'day', 'hour'].forEach(k => {
+        const p = (a.pillars || []).find(x => x.key === k);
+        if (!p) return;
+        if (p.stem < 0 || p.branch < 0) {
+          if (k === 'hour') items.push({
+            title: '시주 — 시간 모름',
+            role: '태어난 시간을 몰라 시주 자리는 비워 두었습니다. 시각을 아시면 12시진 가운데 하나를 넣어 다시 계산해 보세요.',
+            ev: '근거: 입력한 태어난 시간이 "시간 모름"이라 년·월·일 세 기둥만 계산했습니다.'
+          });
+          return;
+        }
+        items.push(p0RoleForPillar(a, p));
+      });
+      const globalRels = (a.interactions || []).filter(x => x.pair === '원국삼합' || x.pair === '원국방합').map(x => x.label);
+      host.innerHTML = `
+        <h3 class="text-sm sm:text-base font-black text-[#1e3a5f] mb-1.5">🧩 여덟 글자, 각 글자가 맡은 역할 한 줄</h3>
+        <p class="text-[12px] sm:text-[13px] font-bold text-[#57534e] mb-2 leading-relaxed">십성의 일반적인 설명을 나열하는 대신, 이 사주 전체 구조 안에서 각 글자가 어떤 자리와 역할을 하는지 한 줄로 적었습니다. 새로 계산하거나 점수를 더한 것은 아니고, 위 표에 이미 나온 십성·지장간·통근·투출·합충 값을 쉬운 말로 옮긴 것입니다.</p>
+        <ol class="space-y-2">
+          ${items.map(it => `<li class="p-2.5 rounded-xl bg-[#f8fafc] border border-[#cbd5e1]">
+            <div class="text-[13.5px] sm:text-[14.5px] font-extrabold text-[#1c1917] leading-relaxed"><strong class="text-[#1e3a5f]">${it.title}</strong> — ${it.role}</div>
+            <div class="mt-1 text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-relaxed">${it.ev}</div>
+          </li>`).join('')}
+        </ol>
+        ${globalRels.length ? `<p class="mt-2 text-[12px] font-bold text-[#57534e] leading-relaxed">근거 — 원국 전체 작용: ${globalRels.join(' / ')}</p>` : ''}
+      `;
+    }
+
+    function p0IntakeValues() {
+      const concernEl = document.getElementById('intakeConcern');
+      const recentEl = document.getElementById('intakeRecent');
+      const interests = [];
+      document.querySelectorAll('#intakeInterests .intake-interest[aria-pressed="true"]').forEach(b => interests.push(b.getAttribute('data-val')));
+      return {
+        concern: concernEl ? String(concernEl.value || '').trim().slice(0, 300) : '',
+        recent: recentEl ? String(recentEl.value || '').trim().slice(0, 300) : '',
+        interests: interests
+      };
+    }
+
+    function p0IntakeContextHtml() {
+      const v = p0IntakeValues();
+      const parts = [];
+      if (v.concern) parts.push(`지금 고민 — “${qaEsc(v.concern)}”`);
+      if (v.interests.length) parts.push(`관심 분야 — ${qaEsc(v.interests.join(', '))}`);
+      if (v.recent) parts.push(`최근 3년 겪은 일 — “${qaEsc(v.recent)}”`);
+      if (!parts.length) return '';
+      return `<div class="qa-note" style="text-align:left;font-weight:800;background:#ecfdf5;border:1px solid #99f6e4;border-radius:10px;padding:6px 8px">🗒 말씀하신 맥락을 함께 참고해 답했습니다: ${parts.join(' · ')}. (적어 주신 맥락은 경향으로만 짚고 단정하지 않습니다.)</div>`;
+    }
+
+    function p0BirthPlaceLabel() {
+      const prov = document.getElementById('birthProvince');
+      const reg = document.getElementById('birthRegion');
+      if (!prov) return '';
+      if (!prov.value) return '출생지 모름(서울로 가정)';
+      if (prov.value === 'custom') {
+        const lon = document.getElementById('birthLon');
+        return `경도 직접 입력 ${lon ? lon.value : ''}°`;
+      }
+      const o = reg && reg.options ? reg.options[reg.selectedIndex] : null;
+      const full = (o && o.dataset && o.dataset.full) ? o.dataset.full : '';
+      return full || prov.value;
+    }
+
+    function p0BirthTimeText(a) {
+      const ex = document.getElementById('exactTimeInput');
+      const hb = document.getElementById('birthHour');
+      const known = !!(a && a.hBranch >= 0 && a.hStem >= 0);
+      if (!known) return '시간 모름(시주 없음)';
+      let t = '';
+      if (ex && ex.value) t = ex.value;
+      if (!t && hb && hb.value !== '-1') {
+        const o = hb.options[hb.selectedIndex];
+        t = o ? String(o.textContent).split(' (')[0].trim() : '';
+      }
+      if (!t) t = `${BRANCHES_KOR[a.hBranch]}시`;
+      return t;
+    }
+
+    function buildP0AiPromptText() {
+      const a = currentAnalysis;
+      if (!a) return '';
+      const known = a.hBranch >= 0 && a.hStem >= 0;
+      const calMap = { solar: '양력', lunar: '음력(평달)', leap: '음력(윤달)' };
+      let calKey = '';
+      try { calKey = (typeof getPillVal === 'function') ? getPillVal('calGroup') : ''; } catch (e) { calKey = ''; }
+      const calTxt = calMap[calKey] || (String(a.calLabel || '').indexOf('음력') === 0 ? '음력' : '양력');
+      const gg = (st, br) => `${STEMS[st]}${BRANCHES[br]}`;
+      const pillarTxt = `연주 ${gg(a.yStem, a.yBranch)} / 월주 ${gg(a.mStem, a.mBranch)} / 일주 ${gg(a.dStem, a.dBranch)} / 시주 ${known ? gg(a.hStem, a.hBranch) : '시간 모름(시주 없음)'}`;
+      const stemSip = [`년간 ${STEMS[a.yStem]}(${getSipsung(a.dStem, a.yStem)})`, `월간 ${STEMS[a.mStem]}(${getSipsung(a.dStem, a.mStem)})`, `일간 ${STEMS[a.dStem]}(나)`];
+      if (known) stemSip.push(`시간 ${STEMS[a.hStem]}(${getSipsung(a.dStem, a.hStem)})`);
+      const brSip = [`년지 ${BRANCHES[a.yBranch]}(${getSipsung(a.dStem, getBranchMainStem(a.yBranch))})`, `월지 ${BRANCHES[a.mBranch]}(${getSipsung(a.dStem, getBranchMainStem(a.mBranch))})`, `일지 ${BRANCHES[a.dBranch]}(${getSipsung(a.dStem, getBranchMainStem(a.dBranch))})`];
+      if (known) brSip.push(`시지 ${BRANCHES[a.hBranch]}(${getSipsung(a.dStem, getBranchMainStem(a.hBranch))})`);
+      const jjg = (label, br) => `${label} ${BRANCHES[br]}: ${JIJANGGAN[br].filter(x => x >= 0).map(x => `${STEMS[x]}(${getSipsung(a.dStem, x)})`).join('·')}`;
+      const jjgList = [jjg('년지', a.yBranch), jjg('월지', a.mBranch), jjg('일지', a.dBranch)];
+      if (known) jjgList.push(jjg('시지', a.hBranch));
+      const dwList = (a.daeunList || []).slice(0, 10).map(d => `${d.startAge}세 ${STEMS[d.stem]}${BRANCHES[d.branch]}`).join(' → ');
+      const cur = (a.daeunList || []).find(d => d.isCurrent) || null;
+      const curEndYear = cur ? (cur.endYear || new Date(cur.endMs).getUTCFullYear()) : null;
+      const curTxt = cur ? `${STEMS[cur.stem]}${BRANCHES[cur.branch]}(${cur.startYear}~${curEndYear}년 · ${cur.startAge}~${cur.endAge}세)` : '해당 없음';
+      const y0 = a.baseNowYear || new Date().getFullYear();
+      const r0 = (typeof qaYearRec === 'function') ? qaYearRec(a, y0) : null;
+      const r1 = (typeof qaYearRec === 'function') ? qaYearRec(a, y0 + 1) : null;
+      const sy = (y, r) => r ? `${y}년 ${STEMS[r.stem]}${BRANCHES[r.branch]} (천간 ${STEMS[r.stem]} · 지지 ${BRANCHES[r.branch]})` : `${y}년 -`;
+      const saeTxt = `${sy(y0, r0)} / ${sy(y0 + 1, r1)}`;
+      const v = p0IntakeValues();
+      const concernTxt = v.concern || '(아직 적지 않음 — [제6부] 상담 전 질문지에 적으면 여기에 자동으로 들어갑니다)';
+      const lines = [
+        '다음 사주를 자평명리의 관점에서 분석해줘.',
+        '',
+        '[내 명식 — 만세력 프로그램으로 계산한 값이니 다시 계산하지 말고 이 값만 그대로 쓸 것]',
+        `- 생년월일시: ${a.calLabel || `${a.year}년 ${a.month}월 ${a.day}일`} ${p0BirthTimeText(a)} (양력/음력: ${calTxt})`,
+        `- 성별: ${a.gender === 'M' ? '남성' : '여성'}`,
+        `- 출생지: ${p0BirthPlaceLabel() || '미입력'}`,
+        `- 사주 여덟 글자: ${pillarTxt}`,
+        `- 일간(나): ${STEMS[a.dStem]}(${STEMS_FULL[a.dStem]})`,
+        `- 월령(월지): ${BRANCHES[a.mBranch]}(${BRANCHES_FULL[a.mBranch]})`,
+        `- 천간 십성: ${stemSip.join(' / ')}`,
+        `- 지지 본기 십성: ${brSip.join(' / ')}`,
+        `- 지장간: ${jjgList.join(' / ')}`,
+        `- 오행 개수: 목${a.elRaw.wood} 화${a.elRaw.fire} 토${a.elRaw.earth} 금${a.elRaw.metal} 수${a.elRaw.water}`,
+        `- 일간 강약: ${a.strengthType} (점수 ${a.strengthScore100}점)`,
+        `- 억부 용신: ${EL_NAME[a.eokbuYongsinEl]} / 조후 용신: ${EL_NAME[a.johuYongsinEl]} / 대표 용신: ${EL_NAME[a.yongsinEl]} (희신: ${EL_NAME[a.huisinEl]} / 기신: ${EL_NAME[a.gisinEl]})`,
+        `- 대운: ${dwList} (현재 대운: ${curTxt})`,
+        `- 세운: ${saeTxt}`,
+        `- 지금 나의 질문/고민: ${concernTxt}`,
+        `- 관심 분야: ${v.interests.length ? v.interests.join(', ') : '(적지 않음)'}`,
+        `- 최근 3년 겪은 일: ${v.recent || '(적지 않음)'}`,
+        '',
+        '위 명식을 바탕으로 월령, 일간의 강약, 통근, 투간, 천간과 지지의 상호작용, 십성의 구조와 기능과 역할, 용신이나 격국 등을 종합적으로 판단해줘.',
+        '십성의 일반적인 특징만 나열하지 말고, 사주 전체의 구조에서 각 간지가 어떤 역할을 하는지 설명해 줘.',
+        '대운 역시 그리고 세운 역시 원국과의 상호작용을 중심으로 해석하고, 모든 해석에는 근거를 제시해 줘.',
+        '학파(억부·조후·격국 등)에 따라 해석이 갈리는 부분은 어느 관점인지 밝혀 줘.',
+        '죽음·질병·사건의 시점을 단정하지 말고, 경향과 조건으로만 말해 줘.',
+        '초등학생도 이해할 수 있는 말로, 어려운 용어는 괄호로 풀어서 설명해 줘.'
+      ];
+      return lines.join('\n');
+    }
+
+    function renderP0AiPrompt(a) {
+      const ta = document.getElementById('p0AiPromptPreview');
+      if (!ta) return;
+      const txt = buildP0AiPromptText();
+      ta.value = txt;
+      const meta = document.getElementById('p0AiPromptMeta');
+      if (meta) meta.textContent = txt
+        ? `지금 명식(${(a && a.userName) ? a.userName + ' 님' : '내 명식'})과 상담 전 질문지 내용으로 자동 채웠습니다 · ${txt.length.toLocaleString()}자`
+        : '위에서 사주를 계산하시면 내 명식으로 자동 채워집니다.';
+      const st = document.getElementById('p0AiCopyStatus');
+      if (st) st.textContent = '';
+    }
+
+    async function p0AiCopyPrompt() {
+      const ta = document.getElementById('p0AiPromptPreview');
+      const st = document.getElementById('p0AiCopyStatus');
+      const txt = ta ? ta.value : '';
+      if (!txt) {
+        if (st) st.textContent = '⚠️ 먼저 위에서 사주를 계산해 주십시오.';
+        return;
+      }
+      let ok = false;
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(txt);
+          ok = true;
+        }
+      } catch (e) { ok = false; }
+      if (!ok) {
+        try {
+          const wasReadonly = ta.hasAttribute('readonly');
+          if (wasReadonly) ta.removeAttribute('readonly');
+          ta.focus();
+          ta.select();
+          if (ta.setSelectionRange) ta.setSelectionRange(0, txt.length);
+          ok = document.execCommand('copy');
+          if (wasReadonly) ta.setAttribute('readonly', 'readonly');
+        } catch (e2) { ok = false; }
+      }
+      if (st) {
+        st.textContent = ok
+          ? '✅ 복사했습니다. 이제 ChatGPT·제미나이·클로드에 직접 붙여넣으십시오. (이 화면에서 외부로 자동 전송되지 않았습니다)'
+          : '⚠️ 자동 복사가 되지 않았습니다. 아래 미리 보기 글을 길게 눌러 전체 선택한 뒤 복사해 주십시오.';
+        st.className = 'mt-2 mb-2 text-[13px] sm:text-[14px] font-extrabold leading-relaxed ' + (ok ? 'text-[#14532d]' : 'text-[#991b1b]');
+      }
+      try { showToast(ok ? '✅ 프롬프트를 복사했습니다.' : '아래 미리 보기 글을 길게 눌러 복사해 주십시오.'); } catch (e) { }
+    }
+
+    function p0InitAiPromptTools() {
+      const copyBtn = document.getElementById('p0AiCopyBtn');
+      if (copyBtn) copyBtn.addEventListener('click', p0AiCopyPrompt);
+      const concern = document.getElementById('intakeConcern');
+      const recent = document.getElementById('intakeRecent');
+      const onChange = () => { try { renderP0AiPrompt(currentAnalysis); } catch (e) { } };
+      if (concern) concern.addEventListener('input', onChange);
+      if (recent) recent.addEventListener('input', onChange);
+      const group = document.getElementById('intakeInterests');
+      if (group) {
+        group.addEventListener('click', (ev) => {
+          const b = ev.target.closest('.intake-interest');
+          if (!b) return;
+          const on = b.getAttribute('aria-pressed') === 'true';
+          b.setAttribute('aria-pressed', on ? 'false' : 'true');
+          b.className = 'intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 text-[14px] font-extrabold ' + (!on ? 'bg-[#0f766e] border-[#0f766e] text-white' : 'bg-white border-[#5eaaa8] text-[#0f5f57]');
+          onChange();
+        });
+      }
+      const clr = document.getElementById('p0IntakeClearBtn');
+      if (clr) clr.addEventListener('click', () => {
+        if (concern) concern.value = '';
+        if (recent) recent.value = '';
+        if (group) group.querySelectorAll('.intake-interest').forEach(b => {
+          b.setAttribute('aria-pressed', 'false');
+          b.className = 'intake-interest min-h-11 px-3 py-1.5 rounded-full border-2 bg-white border-[#5eaaa8] text-[#0f5f57] text-[14px] font-extrabold';
+        });
+        onChange();
+        try { showToast('질문지를 비웠습니다.'); } catch (e) { }
+      });
+    }
+    document.addEventListener('DOMContentLoaded', function () { try { p0InitAiPromptTools(); } catch (e) { } });
+
     function renderAllSections() {
       const a = currentAnalysis;
       document.getElementById('resultArea').classList.remove('hidden');
@@ -16693,6 +17065,7 @@
       }).join('')}</tr></tbody>`;
 
       document.getElementById('pillarTable').innerHTML = tHtml;
+      try { renderP0Roles(a); } catch (e) { console.warn('P0 여덟 글자 역할', e); }
 
       const interTags = document.getElementById('resInteractionTags');
       const interExplain = document.getElementById('resInteractionExplain');
@@ -16855,6 +17228,7 @@
       try { renderInspector107(a); } catch (e) { console.warn('v107 검증관', e && e.stack ? e.stack : e); }
       try { renderHero108(a); } catch (e) { console.warn('v108 핵심 요약', e && e.stack ? e.stack : e); }
       try { renderP0Bridge(a); } catch (e) { console.warn('P0 작명 연동', e && e.stack ? e.stack : e); }
+      try { renderP0AiPrompt(a); } catch (e) { console.warn('P0 AI 프롬프트', e && e.stack ? e.stack : e); }
 
       document.getElementById('resultArea').scrollIntoView({ behavior: 'smooth' });
     }
@@ -17581,6 +17955,10 @@
       area.innerHTML = keysToRender.map((k, idx) => {
         const ch = CHARACTER_MASTERS[k];
         const rep = getCharacterReportData(a, k);
+        /* P0 v3(2026-12-27): A7 직업·적성운 한계 수치가 접힌 곳 깊숙이만 있지 않도록 카드 핵심 요약 부근에 1줄 노출 */
+        const jobLimitHtml = (k === 'jigeop')
+          ? `<div id="p0JobLimitNote" class="p-2.5 sm:p-3 mb-3 rounded-2xl bg-[#fff8e1] border-2 border-[#b45309] text-[12.5px] sm:text-[13.5px] font-black text-[#78350f] leading-relaxed">⚠️ 한계 — 직업은 미검증: 공개 인물 <strong>4,712명</strong> 직업과 대조했을 때 1순위 적중이 <strong>15.8%</strong>('모두 같은 계열' 37.6%보다 낮음)로 우연과 같은 수준입니다. 직업을 맞히는 표가 아니라 <strong>일의 형태</strong>를 돌아보는 참고로만 보십시오. <span class="font-bold text-[#57534e]">(근거: 기존 직업 라벨 대조 실측값)</span></div>`
+          : '';
         return `
           <div class="${idx > 0 ? 'mt-6 pt-6 border-t-2 border-dashed border-[#dcd0bc]' : ''}">
             <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-[#102a2e] to-[#1b3c42] text-[#faf6ee] mb-3.5 shadow-sm">
@@ -17594,6 +17972,7 @@
               </div>
             </div>
 
+            ${jobLimitHtml}
             ${buildFourPartDirectHTML(
               `${String(ch.tabLabel).replace(/^[^\s]+\s*\d+\.\s*/, '')} — 4단 풀이`,
               rep.badge,
@@ -21459,7 +21838,10 @@
         { id: 'lucky', label: '나에게 힘 주는 색·방향·습관(맞는 기운 활용)', text: '제게 힘을 주는 색과 방향, 습관을 알려 주세요', preset: { kind: 'field', id: 'lucky' } },
         { id: 'mind', label: '마음·스트레스 다스리는 법', text: '마음과 스트레스는 어떻게 다스려야 할까요?', preset: { kind: 'field', id: 'mind' } },
         { id: 'danger', label: '주의 연도(고비 참고)는 어떻게 볼까요?', text: '주의 연도, 고비는 어떻게 보면 될까요?', preset: { kind: 'field', id: 'danger' } },
-        { id: 'summary', label: '내 사주 한 줄 핵심 요약', text: '제 사주를 한 줄로 요약해 주세요', preset: { kind: 'field', id: 'summary' } }
+        { id: 'summary', label: '내 사주 한 줄 핵심 요약', text: '제 사주를 한 줄로 요약해 주세요', preset: { kind: 'field', id: 'summary' } },
+        { id: 'wholeStructure', label: '일주·일지 한 글자만으로 배우자·성격을 단정하지 말고 전체 구조로 설명', text: '일주/일지 한 글자만으로 배우자·성격을 단정하지 말고 전체 구조로 설명해 줘', preset: { kind: 'general' } },
+        { id: 'contextFlow', label: '지금 고민과 최근 3년 겪은 일을 고려해 흐름 보기', text: '지금 고민과 최근 3년 일을 고려해서 흐름을 봐 줘', preset: { kind: 'general' } },
+        { id: 'withEvidence', label: '결론마다 근거가 된 글자와 작용을 짚어서 설명', text: '결론마다 근거가 된 글자와 작용을 짚어서 설명해 줘', preset: { kind: 'general' } }
       ];
     }
 
@@ -21516,7 +21898,8 @@
       qaLastAsk = { id: id || ta, at: now };
       qaPush('me', qaEsc(ta));
       const ans = qaAnswerFor(a, ta, preset);
-      qaPush('ai', ans);
+      const ctxHtml = (typeof p0IntakeContextHtml === 'function') ? p0IntakeContextHtml() : '';
+      qaPush('ai', ctxHtml + ans);
     }
 
     function qaInit() {
