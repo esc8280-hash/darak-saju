@@ -16738,12 +16738,16 @@
       if (cd.isYearGm) gmPosList.push('년지(조상·초년궁)');
       if (cd.isMonthGm) gmPosList.push('월지(부모·사회궁)');
       if (cd.isHourGm) gmPosList.push('시지(자녀·말년궁)');
-      const goodShort = a.sinsalList.filter(s => s.type === 'good').map(s => s.short || s.name);
-      const warnShort = a.sinsalList.filter(s => s.type === 'warn').map(s => s.short || s.name);
+      /* 2026-12-27: 별 이름표(위 칩)와 같은 목록을 아래 설명에서 또 나열하던 3중 반복을 걷어 내고,
+         좋은 별·살필 별·공망의 뜻만 한 번씩 쉬운 말로 적는다(계산·판정값은 그대로). */
+      const goodOnly = a.sinsalList.filter(s => s.type === 'good');
+      const warnOnly = a.sinsalList.filter(s => s.type === 'warn' && !/공망/.test(String(s.name || '')));
       document.getElementById('resSinsalExplain').innerHTML = `
-        • <strong>좋은 별:</strong> ${goodShort.length ? goodShort.join(' · ') + ' — 어려울 때 힘이 되어 주는 자리입니다.' : '두드러지게 드러난 좋은 별은 없습니다. 좋은 별이 적다고 인덕이 없는 것은 아니니, 아래 성격·대인관계 풀이와 함께 보십시오.'}<br/>
-        • <strong>조금 더 살필 별:</strong> ${warnShort.length ? warnShort.join(' · ') + ' — 나쁜 일이 정해졌다는 뜻이 아니라, 그런 기운이 겹치는 해에 이동·계약·건강을 한 번 더 살피라는 표시입니다.' : '원국에 크게 몰아치는 별은 없습니다.'}<br/>
-        • <strong>비어 있는 자리(공망):</strong> ${gmPosList.length ? `원국에서 <strong>${gmPosList.join(', ')}</strong>가 60갑자에서 짝이 없는 두 글자에 놓였습니다. 그 자리의 몫(자녀·부모·말년 등)은 크게 기대하기보다 스스로 챙기면 마음이 편하다는 뜻으로 읽으십시오.` : '원국 지지에는 이 두 글자가 직접 걸리지 않았습니다. 대운·세운에서 그 글자가 올 때는 일이 헛돌기 쉬우니 서류와 약속을 한 번 더 확인하십시오.'}
+        ${goodOnly.length
+          ? '✦ <strong>좋은 별</strong>은 어려울 때 힘이 되어 주는 자리입니다.'
+          : '✦ 두드러지게 드러난 좋은 별은 없습니다. 좋은 별이 적다고 인덕이 없는 것은 아니니, 아래 성격·대인관계 풀이와 함께 보십시오.'}
+        ${warnOnly.length ? '<br/>◆ <strong>조금 더 살필 별</strong>은 나쁜 일이 정해졌다는 뜻이 아니라, 그런 기운이 겹치는 해에 이동·계약·건강을 한 번 더 살피라는 표시입니다.' : ''}
+        <br/>○ <strong>비어 있는 자리(공망)</strong> — ${gmPosList.length ? `이 사주는 ${gmPosList.join(', ')}가 공망입니다. 그 자리의 몫은 크게 기대하기보다 스스로 챙기면 마음이 편하다는 뜻으로 읽으십시오.` : '원국 지지에는 직접 걸리지 않았습니다. 대운·세운에서 그 글자가 올 때는 서류와 약속을 한 번 더 확인하십시오.'}
         <details class="mt-2 rounded-xl bg-white border border-[#dcd0bc]">
           <summary class="cursor-pointer text-[12.5px] sm:text-[13px] font-extrabold text-[#7c2d12] px-2.5 py-2">📖 자세한 원리 — 별 이름의 한자와 옛 책의 표현</summary>
           <div class="px-2.5 pb-2.5 text-[12px] sm:text-[12.5px] text-[#44403c] leading-relaxed">
