@@ -1641,8 +1641,9 @@
               <div id="yongsinPlainBox" class="text-[13.5px] sm:text-[15px] font-bold text-[#1c1917] leading-relaxed"></div>
               <!-- 2026-12-28 A안(초코서당 fCLH1u1mxtk 영상 검토 · P0 시험판 전용): 5신 구조 쉬운 풀이 · 유리/불리 해 행동 전략 · 참고 도구 한 줄 (화면 전용, 계산 무관) -->
               <div id="p0FiveSinCard" class="mt-2.5 p-3 sm:p-3.5 rounded-2xl bg-white border-2 border-[#e4cfa2]">
-                <h4 class="text-[14px] sm:text-[15.5px] font-black text-[#7c2d12] mb-1.5">🧭 다섯 기운의 쉬운 풀이<br class="sm:hidden"><span class="whitespace-nowrap">— 내 편 3 · 주의 2</span></h4>
+                <h4 class="text-[14px] sm:text-[15.5px] font-black text-[#7c2d12] mb-1.5">🧭 다섯 기운의 쉬운 풀이<br class="sm:hidden"><span id="p0FiveSinTitleCount" class="whitespace-nowrap">— 내 편 3 · 주의 2</span></h4>
                 <div id="p0FiveSinBox" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+                <div id="p0OverlapNote" class="hidden mt-2 rounded-xl border border-[#cbd5e1] bg-[#f8fafc] p-2 text-[11.5px] sm:text-[12.5px] font-bold text-[#334155] leading-snug"></div>
                 <div id="p0FlowStrategyBox" class="mt-2 rounded-xl border-2 border-[#e4cfa2] bg-[#faf6ee] p-2.5 space-y-1"></div>
                 <p id="p0ReferenceNote" class="mt-2.5 pt-2 border-t border-dashed border-[#e4cfa2] text-[12.5px] sm:text-[13px] font-bold text-[#57534e] leading-relaxed">사주는 길흉을 단정하는 점술이 아니라, 흐름을 미리 살피고 삶의 전략을 세우는 참고 도구입니다.</p>
               </div>
@@ -16669,28 +16670,44 @@
     const P0_OHAENG_LABEL = { wood: '나무(목·木)', fire: '불(화·火)', earth: '흙(토·土)', metal: '쇠(금·金)', water: '물(수·水)' };
     /* ══════════════════════════════════════════════════════════════════════════
        2026-12-28 A안 — 초코서당(초명) 영상 「사주를 풀이하는 일반적인 순서와 방법」 검토 반영(P0 시험판 전용).
-       · 5신 구조 쉬운 풀이(용신·희신·한신 = 내 편 3 / 기신·구신 = 주의 2)
+       · 5신 구조 쉬운 풀이(용신·희신·한신 = 내 편 / 기신·구신 = 주의)
        · 유리한 해 / 불리한 해 행동 전략 안내 · 참고 도구 한 줄
        이미 계산된 값(a.yongsinEl·a.huisinEl·a.gisinEl)만 그대로 써서 화면 문장만 만든다.
        새 점수·새 계산 0 · fetch 0 · localStorage 0.
+       · 2026-12-28 겹침 모순 수정: 구신이 용신·희신과 같은 오행이면(무작위 4,000표본의 6%)
+         주의 칸과 불리한 해 괄호에서 빼고 '겹침 참고'로 따로 안내한다. 같은 오행이
+         유리한 쪽과 불리한 쪽에 동시에 표시되지 않게 한다. 계산 로직은 그대로다.
        ══════════════════════════════════════════════════════════════════════════ */
     const P0_EL_ORDER_5 = ['wood', 'fire', 'earth', 'metal', 'water'];
     const P0_EL_GEN_BY_5 = { wood: 'water', fire: 'wood', earth: 'fire', metal: 'earth', water: 'metal' };
     const P0_EL_KO_5 = { wood: '나무(목·木)', fire: '불(화·火)', earth: '흙(토·土)', metal: '쇠(금·金)', water: '물(수·水)' };
     const P0_EL_SOON_5 = { wood: '나무', fire: '불', earth: '흙', metal: '쇠', water: '물' };
+    const P0_EL_TOPIC_5 = { wood: '나무는', fire: '불은', earth: '흙은', metal: '쇠는', water: '물은' };
     function renderP0FiveSin(a) {
       const host = document.getElementById('p0FiveSinBox');
       const flow = document.getElementById('p0FlowStrategyBox');
+      const overlapBox = document.getElementById('p0OverlapNote');
+      const countEl = document.getElementById('p0FiveSinTitleCount');
       if (!host || !flow || !a) return;
+      const uniq = (arr) => arr.filter((e, i, s) => e && s.indexOf(e) === i);
       const yong = a.yongsinEl, hui = a.huisinEl, gi = a.gisinEl;
       const gu = P0_EL_GEN_BY_5[gi];
-      const used = [yong, hui, gi, gu];
+      const goodCore = uniq([yong, hui]);                        // 내 편: 용신·희신(같으면 하나)
+      const used = uniq([yong, hui, gi, gu]);
       const han = P0_EL_ORDER_5.filter(el => used.indexOf(el) < 0);
-      const guOverlap = (gu === yong || gu === hui);
-      const hanKo = han.length ? han.map(e => P0_EL_KO_5[e]).join(' · ') : P0_EL_KO_5[yong];
+      const guOverlapRole = gu === yong ? '용신' : (gu === hui ? '희신' : null);
+      // 구신이 용신·희신과 겹치면 주의 칸·불리한 해에서 뺀다(같은 오행이 양쪽에 나오지 않게).
+      const badEls = uniq([gi, gu]).filter(el => goodCore.indexOf(el) < 0);   // 보통 [gi, gu] · 겹침이면 [gi]
+      const badHasGi = badEls.indexOf(gi) >= 0;
+      const badHasGu = badEls.indexOf(gu) >= 0;
+      const goodCount = goodCore.length + han.length;            // 보통 3 · 겹침이면 4
+      const badCount = badEls.length;                            // 보통 2 · 겹침이면 1
       const hanDesc = han.length
         ? '결정적으로 돕지도, 해치지도 않는 보통 기운'
         : '이 사주에서는 다른 역할과 겹쳐 따로 떼어 놓지 않았어요';
+      const hanElTxt = han.length === 0
+        ? P0_EL_KO_5[yong]
+        : (han.length === 1 ? P0_EL_KO_5[han[0]] : `남은 보통 기운 ${han.length}개: ${han.map(e => P0_EL_KO_5[e]).join(' · ')}`);
       const row = (role, hanja, elTxt, desc, cls) => `
             <li class="text-[12.5px] sm:text-[13.5px] font-bold text-[#1c1917] leading-snug">
               <span class="font-black ${cls}">${role}</span> <span class="text-[11px] font-extrabold text-[#57534e]">${hanja}</span>
@@ -16698,26 +16715,38 @@
             </li>`;
       host.innerHTML = `
         <div class="rounded-xl border-2 border-[#86c28a] bg-[#f4fbf1] p-2">
-          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#166534] mb-1">👍 내 편 3 — 나를 돕는 기운</div>
+          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#166534] mb-1">👍 내 편 ${goodCount} — 나를 돕는 기운</div>
           <ul class="space-y-1">
             ${row('용신', '用神', P0_EL_KO_5[yong], '이 사주에 가장 필요한 기운', 'text-[#166534]')}
             ${row('희신', '喜神', P0_EL_KO_5[hui], hui === yong ? '이 사주에서는 용신과 같은 기운으로 잡혀 있어요' : '용신을 도와 함께 좋게 하는 기운', 'text-[#166534]')}
-            ${row('한신', '閑神', hanKo, hanDesc, 'text-[#166534]')}
+            ${row('한신', '閑神', hanElTxt, hanDesc, 'text-[#166534]')}
           </ul>
         </div>
         <div class="rounded-xl border-2 border-[#e0b752] bg-[#fffaf0] p-2">
-          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#92400e] mb-1">⚠️ 주의 2 — 힘을 빼는 기운</div>
+          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#92400e] mb-1">⚠️ 주의 ${badCount} — 힘을 빼는 기운</div>
           <ul class="space-y-1">
-            ${row('기신', '忌神', P0_EL_KO_5[gi], '나에게 부담이 되는 기운 · 겹치는 해엔 무리하지 않기', 'text-[#92400e]')}
-            ${row('구신', '仇神', P0_EL_KO_5[gu], guOverlap ? '기신을 돕는 기운인데, 이 사주에서는 다른 역할과 겹쳐 있어요' : '기신을 도와 힘을 키워 주는 기운', 'text-[#92400e]')}
+            ${badHasGi ? row('기신', '忌神', P0_EL_KO_5[gi], '나에게 부담이 되는 기운 · 겹치는 해엔 무리하지 않기', 'text-[#92400e]') : ''}
+            ${badHasGu ? row('구신', '仇神', P0_EL_KO_5[gu], '기신을 도와 힘을 키워 주는 기운', 'text-[#92400e]') : ''}
           </ul>
         </div>
-        <p class="sm:col-span-2 text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-snug">내 편 3은 나를 받쳐 주는 기운, 주의 2는 내 기운을 깎거나 그 힘을 거드는 기운이에요. 한신은 큰 판단의 기준으로 삼지 않아요.</p>`;
-      const goodTxt = [yong, hui].filter((e, i, arr) => arr.indexOf(e) === i).map(e => P0_EL_SOON_5[e]).join('·');
-      const badTxt = [gi, gu].filter((e, i, arr) => arr.indexOf(e) === i).map(e => P0_EL_SOON_5[e]).join('·');
+        <p class="sm:col-span-2 text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-snug">내 편은 나를 받쳐 주는 기운, 주의는 내 기운을 깎거나 그 힘을 거드는 기운이에요. 한신은 큰 판단의 기준으로 삼지 않아요.</p>`;
+      if (overlapBox) {
+        if (guOverlapRole) {
+          overlapBox.classList.remove('hidden');
+          overlapBox.innerHTML = `🔗 <strong>겹침 참고</strong> — 구신 仇神은 원래 기신을 돕는 기운이에요. 그런데 이 사주에서는 ${P0_EL_TOPIC_5[gu]} <strong>${guOverlapRole}</strong>과 같은 기운이라, 기신을 돕기도 하지만 ${guOverlapRole} 역할을 먼저 따릅니다. 그래서 주의 칸과 불리한 해 목록에서 뺐어요.`;
+        } else {
+          overlapBox.classList.add('hidden');
+          overlapBox.innerHTML = '';
+        }
+      }
+      if (countEl) countEl.textContent = `— 내 편 ${goodCount} · 주의 ${badCount}`;
+      const goodTxt = goodCore.map(e => P0_EL_SOON_5[e]).join('·');
+      const badTxt = badEls.map(e => P0_EL_SOON_5[e]).join('·');
+      const badRoleTxt = [badHasGi ? '기신' : '', badHasGu ? '구신' : ''].filter(Boolean).join('·');
       flow.innerHTML = `
         <p class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed">🌤️ <strong class="text-[#166534]">유리한 해</strong> (용신·희신: ${goodTxt}) — 자기 확신을 가지고 <strong>한 가지 일에 집중</strong>해 보세요.</p>
-        <p class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed">☂️ <strong class="text-[#92400e]">불리한 해</strong> (기신·구신: ${badTxt}) — 무리하게 넓히기보다 <strong>건강 관리·공부</strong>로 힘을 다지고, <strong>안정된 규모</strong>를 지켜 보세요.</p>`;
+        <p class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed">☂️ <strong class="text-[#92400e]">불리한 해</strong> (${badRoleTxt}: ${badTxt}) — 무리하게 넓히기보다 <strong>건강 관리·공부</strong>로 힘을 다지고, <strong>안정된 규모</strong>를 지켜 보세요.</p>
+        ${guOverlapRole ? `<p class="text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-snug">※ 겹치는 ${P0_EL_TOPIC_5[gu]} ${guOverlapRole}과 같은 기운이라 불리한 해 목록에서 뺐어요.</p>` : ''}`;
     }
 
     function renderP0Bridge(a) {
