@@ -1639,6 +1639,13 @@
               <p class="text-[12px] sm:text-[12.5px] font-bold text-[#57534e] mb-1.5 leading-relaxed">타고난 기운이 어느 쪽으로 치우쳤는지, 무엇을 보태면 균형이 잡히는지만 먼저 읽으십시오. 옛 책의 산출 원리(적천수·궁통보감과 힘의 균형·계절 온도 풀이)는 아래 <strong>자세한 원리</strong>에 그대로 두었습니다.</p>
               <!-- v72: 일반 피감정인이 바로 읽을 '핵심 결론 2줄'만 펼쳐 두고, 어려운 정량 산출 근거는 아래 details로 접는다 -->
               <div id="yongsinPlainBox" class="text-[13.5px] sm:text-[15px] font-bold text-[#1c1917] leading-relaxed"></div>
+              <!-- 2026-12-28 A안(초코서당 fCLH1u1mxtk 영상 검토 · P0 시험판 전용): 5신 구조 쉬운 풀이 · 유리/불리 해 행동 전략 · 참고 도구 한 줄 (화면 전용, 계산 무관) -->
+              <div id="p0FiveSinCard" class="mt-2.5 p-3 sm:p-3.5 rounded-2xl bg-white border-2 border-[#e4cfa2]">
+                <h4 class="text-[14px] sm:text-[15.5px] font-black text-[#7c2d12] mb-1.5">🧭 다섯 기운의 쉬운 풀이 — 내 편 3 · 주의 2</h4>
+                <div id="p0FiveSinBox" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+                <div id="p0FlowStrategyBox" class="mt-2 rounded-xl border-2 border-[#e4cfa2] bg-[#faf6ee] p-2.5 space-y-1"></div>
+                <p id="p0ReferenceNote" class="mt-2.5 pt-2 border-t border-dashed border-[#e4cfa2] text-[12.5px] sm:text-[13px] font-bold text-[#57534e] leading-relaxed">사주는 길흉을 단정하는 점술이 아니라, 흐름을 미리 살피고 삶의 전략을 세우는 참고 도구입니다.</p>
+              </div>
   
               <details id="yongsinDetailBox" class="mt-2.5 rounded-xl bg-white border border-[#dcd0bc]" ontoggle="var l=document.getElementById('yongsinDetailLabel');if(l){l.textContent=this.open?'📖 자세한 원리·산출 근거 접기':'📖 자세한 원리·산출 근거 보기 (적천수·짜임 풀이)';}">
                 <summary class="cursor-pointer text-[13px] sm:text-sm font-extrabold text-[#7c2d12] px-2.5 py-2.5"><span id="yongsinDetailLabel">📖 자세한 원리·산출 근거 보기 (적천수·짜임 풀이)</span></summary>
@@ -16660,6 +16667,59 @@
        ══════════════════════════════════════════════════════════════════════ */
     const P0_SHARED_OHAENG_KEY = 'darak_shared_ohaeng_v1';
     const P0_OHAENG_LABEL = { wood: '나무(목·木)', fire: '불(화·火)', earth: '흙(토·土)', metal: '쇠(금·金)', water: '물(수·水)' };
+    /* ══════════════════════════════════════════════════════════════════════════
+       2026-12-28 A안 — 초코서당(초명) 영상 「사주를 풀이하는 일반적인 순서와 방법」 검토 반영(P0 시험판 전용).
+       · 5신 구조 쉬운 풀이(용신·희신·한신 = 내 편 3 / 기신·구신 = 주의 2)
+       · 유리한 해 / 불리한 해 행동 전략 안내 · 참고 도구 한 줄
+       이미 계산된 값(a.yongsinEl·a.huisinEl·a.gisinEl)만 그대로 써서 화면 문장만 만든다.
+       새 점수·새 계산 0 · fetch 0 · localStorage 0.
+       ══════════════════════════════════════════════════════════════════════════ */
+    const P0_EL_ORDER_5 = ['wood', 'fire', 'earth', 'metal', 'water'];
+    const P0_EL_GEN_BY_5 = { wood: 'water', fire: 'wood', earth: 'fire', metal: 'earth', water: 'metal' };
+    const P0_EL_KO_5 = { wood: '나무(목·木)', fire: '불(화·火)', earth: '흙(토·土)', metal: '쇠(금·金)', water: '물(수·水)' };
+    const P0_EL_SOON_5 = { wood: '나무', fire: '불', earth: '흙', metal: '쇠', water: '물' };
+    function renderP0FiveSin(a) {
+      const host = document.getElementById('p0FiveSinBox');
+      const flow = document.getElementById('p0FlowStrategyBox');
+      if (!host || !flow || !a) return;
+      const yong = a.yongsinEl, hui = a.huisinEl, gi = a.gisinEl;
+      const gu = P0_EL_GEN_BY_5[gi];
+      const used = [yong, hui, gi, gu];
+      const han = P0_EL_ORDER_5.filter(el => used.indexOf(el) < 0);
+      const guOverlap = (gu === yong || gu === hui);
+      const hanKo = han.length ? han.map(e => P0_EL_KO_5[e]).join(' · ') : P0_EL_KO_5[yong];
+      const hanDesc = han.length
+        ? '결정적으로 돕지도, 해치지도 않는 보통 기운'
+        : '이 사주에서는 다른 역할과 겹쳐 따로 떼어 놓지 않았어요';
+      const row = (role, hanja, elTxt, desc, cls) => `
+            <li class="text-[12.5px] sm:text-[13.5px] font-bold text-[#1c1917] leading-snug">
+              <span class="font-black ${cls}">${role}</span> <span class="text-[11px] font-extrabold text-[#57534e]">${hanja}</span>
+              <span class="font-black">${elTxt}</span> <span class="text-[#44403c]">— ${desc}</span>
+            </li>`;
+      host.innerHTML = `
+        <div class="rounded-xl border-2 border-[#86c28a] bg-[#f4fbf1] p-2">
+          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#166534] mb-1">👍 내 편 3 — 나를 돕는 기운</div>
+          <ul class="space-y-1">
+            ${row('용신', '用神', P0_EL_KO_5[yong], '이 사주에 가장 필요한 기운', 'text-[#166534]')}
+            ${row('희신', '喜神', P0_EL_KO_5[hui], hui === yong ? '이 사주에서는 용신과 같은 기운으로 잡혀 있어요' : '용신을 도와 함께 좋게 하는 기운', 'text-[#166534]')}
+            ${row('한신', '閑神', hanKo, hanDesc, 'text-[#166534]')}
+          </ul>
+        </div>
+        <div class="rounded-xl border-2 border-[#e0b752] bg-[#fffaf0] p-2">
+          <div class="text-[12.5px] sm:text-[13.5px] font-black text-[#92400e] mb-1">⚠️ 주의 2 — 힘을 빼는 기운</div>
+          <ul class="space-y-1">
+            ${row('기신', '忌神', P0_EL_KO_5[gi], '나에게 부담이 되는 기운 · 겹치는 해엔 무리하지 않기', 'text-[#92400e]')}
+            ${row('구신', '仇神', P0_EL_KO_5[gu], guOverlap ? '기신을 돕는 기운인데, 이 사주에서는 다른 역할과 겹쳐 있어요' : '기신을 도와 힘을 키워 주는 기운', 'text-[#92400e]')}
+          </ul>
+        </div>
+        <p class="sm:col-span-2 text-[11.5px] sm:text-[12px] font-bold text-[#57534e] leading-snug">내 편 3은 나를 받쳐 주는 기운, 주의 2는 내 기운을 깎거나 그 힘을 거드는 기운이에요. 한신은 큰 판단의 기준으로 삼지 않아요.</p>`;
+      const goodTxt = [yong, hui].filter((e, i, arr) => arr.indexOf(e) === i).map(e => P0_EL_SOON_5[e]).join('·');
+      const badTxt = [gi, gu].filter((e, i, arr) => arr.indexOf(e) === i).map(e => P0_EL_SOON_5[e]).join('·');
+      flow.innerHTML = `
+        <p class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed">🌤️ <strong class="text-[#166534]">유리한 해</strong> (용신·희신: ${goodTxt}) — 자기 확신을 가지고 <strong>한 가지 일에 집중</strong>해 보세요.</p>
+        <p class="text-[12px] sm:text-[13px] font-bold text-[#1c1917] leading-relaxed">☂️ <strong class="text-[#92400e]">불리한 해</strong> (기신·구신: ${badTxt}) — 무리하게 넓히기보다 <strong>건강 관리·공부</strong>로 힘을 다지고, <strong>안정된 규모</strong>를 지켜 보세요.</p>`;
+    }
+
     function renderP0Bridge(a) {
       const body = document.getElementById('p0BridgeBody');
       const btn = document.getElementById('p0ShareOhaengBtn');
@@ -17214,6 +17274,8 @@
             <div>• <strong>맞는 기운(용신·희신):</strong> ${good} / <strong>피할 기운(기신):</strong> ${EL_PLAIN[a.gisinEl]}${a.yongOverride ? ' <span class="text-[11.5px] text-[#14532d]">(겪으신 해로 다시 맞춘 값)</span>' : ''}</div>
           </div>`;
       })();
+
+      try { renderP0FiveSin(a); } catch (e) { console.warn('P0 다섯 기운 풀이', e); }
 
       renderCoreSummary(a);
       try { renderStrengthPosition(a); } catch (e) { console.warn('신강약 내 위치', e); }
